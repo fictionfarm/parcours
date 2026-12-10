@@ -1,0 +1,49 @@
+/* 课本目录 (UI v7), on the tool frame in src/v3/pages/tools7.css, and the picture/video overlay.
+   The reader's own rules stay in textbook.css and pages7.css; everything here is scoped to the
+   contents page (.c7) except the overlay, which opens over both.
+   Sizes from src/v3/ui/foundation.css; colours only --ui-* and --skin-*. */
+
+html:root .main3 .page3.rd-tool.c7 { font: var(--type-body); }
+.c7 .rd-bar > :is(.btn3, .rd-bar-note) { flex: none; }
+html:root .main3 .c7 .rd-bar h1.c7-title { min-width: 0; margin: 0; overflow: hidden; color: var(--ui-ink); font: 400 var(--t-title)/28px var(--ui-serif); text-overflow: ellipsis; white-space: nowrap; }
+html:root .main3 .c7 .textbook3-warning { margin: 0; padding: 0; background: none; color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .c7 .textbook3-warning .btn3 { min-height: 24px; margin-inline-start: var(--s-2); padding: 0 10px; }
+
+/* Index: unit titles are navigation, in the interface face. */
+html:root .main3 .c7 .rd-index .rd-row { text-align: left; }
+html:root .main3 .c7 .rd-index .rd-row > span { font-family: var(--ui-font); font-size: var(--t-body); }
+
+/* Detail: what the unit holds, then what can be opened. */
+.c7 .rd-detail p { margin: var(--s-1) 0 0; }
+html:root .main3 .c7 .rd-detail .note3 { color: var(--ui-muted); font: var(--type-small); }
+.c7 .c7-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin: var(--s-3) 0 0; }
+html:root .main3 .c7 .rd-detail .btn3 { min-height: 24px; padding: 0 10px; }
+.c7 .rd-detail a:not(.btn3) { color: var(--ui-ink); text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+
+/* The six steps of a unit, in order. */
+html:root .main3 .c7 .textbook3-unit-steps { margin-top: var(--s-4); padding: 0; }
+.c7 .textbook3-unit-steps ol { margin: 0; padding-left: 1.6em; }
+.c7 .textbook3-unit-steps li { padding: var(--s-1) 0; font: var(--type-body); }
+.c7 .textbook3-unit-steps li::marker { color: var(--ui-muted); font: var(--type-small); }
+.c7 .textbook3-unit-steps small { color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .c7 .textbook3-unit-steps .note3 { margin: 2px 0 0; }
+html:root .main3 .c7 .textbook3-unit-steps .btn3 { min-height: 20px; margin-inline-start: var(--s-1); padding: 0 6px; font: var(--type-small); }
+
+/* Sections of the unit: one link a row, the French title in the reading serif. */
+.c7 .textbook3-sections { margin: var(--s-4) 0 0; padding: 0; list-style: none; }
+.c7 .textbook3-sections li { margin: 0; padding: var(--s-1) 0; }
+html:root .main3 .c7 .textbook3-sections [lang="fr"] { font: 400 var(--t-read)/1.4 var(--ui-serif); }
+.c7 .textbook3-sections li { color: var(--ui-muted); font: var(--type-small); }
+
+/* Media without a page: a row of filled buttons. */
+.c7 .textbook3-media-list { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: var(--s-4) 0 0; padding: 0; list-style: none; }
+.c7 .textbook3-media-list:empty { display: none; }
+.c7 .rd-detail > .textbook3-media-list:first-of-type { margin-top: 0; }
+
+/* The picture and video overlay: a surface over the reading area, no ruled border. */
+html:root .textbook3-overlay { padding: var(--s-4); border: 0; border-radius: var(--r-surface); background: var(--ui-bg); color: var(--ui-ink); box-shadow: 0 0 0 .5px rgb(0 0 0 / .1), 0 12px 40px rgb(0 0 0 / .12); font: var(--type-body); }
+html:root .textbook3-overlay-content { gap: var(--s-3); }
+.textbook3-overlay-content > .row3 { gap: var(--s-2); }
+.textbook3-overlay-content > .row3 > strong { flex: 1; min-width: 0; overflow: hidden; font: var(--type-label); text-overflow: ellipsis; white-space: nowrap; }
+.textbook3-overlay-content > :is(img, video) { border-radius: var(--r-control); }
+.textbook3-overlay .error3 { margin: 0; font: var(--type-small); }

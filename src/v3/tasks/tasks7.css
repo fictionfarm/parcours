@@ -1,0 +1,69 @@
+/* 阶梯任务 (UI v7), on the tool frame in src/v3/pages/tools7.css. tasks.css keeps the shared
+   pieces (the 今天 hint, the history under 我的); these rules apply to this page only.
+   Sizes from src/v3/ui/foundation.css; colours only --ui-* and --skin-*. */
+
+.t7 .rd-bar > :is(select, .rd-bar-note, .btn3) { flex: none; }
+.t7 > :is(.t7-line, .rd-empty) { margin: 0; }
+.t7-line { margin: var(--s-1) 0 0; color: var(--ui-muted); font: var(--type-small); }
+.t7 a:not(.btn3) { color: var(--ui-ink); text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+
+/* ---------- Index: each stage, its rungs as rows ---------- */
+html:root .main3 .t7 .tasks10-stages { padding: 0; border: 0; border-image: none; background: none; }
+.t7 .tasks10-stages section + section { margin-top: 0; }
+.t7 .tasks10-stages ol { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
+html:root .main3 .t7 .tasks10-stages h2.rd-group { margin: var(--s-4) 0 var(--s-1); padding: 0 10px; color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .t7 .tasks10-stages > section:first-child > h2.rd-group { margin-top: 0; }
+html:root .main3 .t7 .tasks10-rung { min-height: 30px; padding: 3px 10px; border: 0; }
+.t7 .tasks10-rung:hover { background: var(--skin-row-hover); }
+.t7 .tasks10-rung[aria-current="step"] { background: var(--skin-surface-hover); font-weight: 600; }
+.t7 .t7-self { flex: none; color: var(--ui-muted); font: var(--type-caption); }
+
+/* ---------- The open rung: a surface whose body scrolls under its title ---------- */
+html:root .main3 .t7 .tasks10-work { display: flex; flex-direction: column; overflow: hidden; }
+html:root .main3 .t7 .tasks10-work > h2 { flex: none; margin: 0 0 var(--s-3); }
+.t7 .tasks10-work > :is(.t7-status, p) { flex: none; }
+.t7 .t7-status { color: var(--ui-ink); font: var(--type-body); }
+.t7 .t7-status:empty { display: contents; }
+.t7 .tasks10-scroll { flex: 0 1 auto; min-height: 0; padding: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; overflow-wrap: anywhere; }
+.t7 .tasks10-scroll:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); border-radius: var(--r-control); }
+.t7 .rd-detail p { margin: var(--s-2) 0 0; }
+.t7 .tasks10-scroll > :first-child { margin-top: 0; }
+.t7 .rd-detail [lang="fr"] { font-family: var(--ui-serif); }
+.t7 .rd-detail :is(p, li, dd, label)[lang="fr"], .t7 .rd-detail :is(p, li, dt) > [lang="fr"] { font-size: var(--t-read); line-height: 1.5; }
+.t7 .rd-detail ul, .t7 .rd-detail ol { margin: var(--s-2) 0 0; padding-left: 1.4em; }
+.t7 .rd-detail li { margin: var(--s-1) 0; }
+.t7 .rd-detail .error3 { font: var(--type-small); }
+
+/* Requirements: a quiet disclosure. */
+.t7 .tasks10-requirements { margin: var(--s-4) 0 0; }
+.t7 .rd-detail summary { width: fit-content; margin-inline-start: calc(-1 * var(--s-2)); padding: 2px var(--s-2); border-radius: var(--r-control); color: var(--ui-muted); font: var(--type-small); cursor: default; }
+.t7 .rd-detail summary:hover { background: var(--skin-row-hover); color: var(--ui-ink); }
+.t7 .rd-detail summary:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+
+/* Buttons inside: the row height. Secondary ones are filled; a skin may draw round them. */
+.t7 .tasks10-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin-top: var(--s-3); }
+html:root .main3 .t7 .rd-detail .btn3 { min-height: 24px; padding: 0 10px; }
+.t7 .rd-detail > .btn3, .t7 .tasks10-scroll > .btn3 { margin-top: var(--s-3); margin-right: var(--s-2); }
+/* A choice that has been made (接受 / 不接受): the chosen segment's look. */
+html:root .main3 .t7 .rd-detail .btn3[aria-pressed="true"] { border-color: transparent; background: var(--skin-control-on); box-shadow: 0 0 0 .5px rgb(0 0 0 / .08), 0 1px 2px rgb(0 0 0 / .08); font-weight: 600; }
+
+/* Fields: no border, a quiet fill. The draft is French, in the reading serif. */
+html:root .app3 .main3 .t7 .rd-detail select { height: 24px; min-height: 24px; background-color: var(--skin-control-bg); }
+.t7 .rd-detail label { color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .t7 .tasks10-writing textarea { box-sizing: border-box; width: 100%; min-height: 140px; margin-top: var(--s-1); padding: var(--s-2); border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); font: var(--type-read); resize: vertical; }
+.t7 .tasks10-checks { margin-top: var(--s-2); color: var(--ui-muted); font: var(--type-small); }
+.t7 .tasks10-checks p { margin: var(--s-1) 0 0; }
+.t7 .tasks10-checks mark, .t7 .tasks10-feedback mark { border-radius: 2px; background: var(--skin-surface-hover); color: inherit; }
+html:root .main3 .t7 .tasks10-self label { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin: var(--s-2) 0; }
+
+/* The marking: a line above, then criteria as rows. */
+html:root .main3 .t7 .tasks10-feedback { margin-top: var(--s-5); padding-top: var(--s-4); border-top: 0; box-shadow: inset 0 .5px 0 var(--ui-line); }
+.t7 .tasks10-scores { margin: var(--s-2) 0 0; }
+html:root .main3 .t7 .tasks10-scores div { padding: var(--s-2) 0; border-bottom: 0; box-shadow: inset 0 -.5px 0 var(--ui-line); }
+.t7 .tasks10-scores dt { font: var(--type-label); }
+.t7 .tasks10-scores dd { margin: var(--s-1) 0 0; color: var(--ui-muted); font: var(--type-small); }
+.t7 .tasks10-feedback li { margin: var(--s-3) 0; }
+html:root .main3 .t7 .tasks10-feedback .btn3[aria-pressed="true"] { border-color: transparent; }
+
+/* Pages not yet redrawn are set at 14px (pages7.css); this one uses the 13px body. */
+html:root .main3 .page3.rd-tool.t7 { font: var(--type-body); }

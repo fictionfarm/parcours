@@ -1,0 +1,161 @@
+/* UI v6 tokens are scoped by use: existing page palettes and typography stay unchanged. */
+:root {
+  --ui-bg: #fff;
+  --ui-ink: #1d1d1f;
+  --ui-muted: #6e6e73;
+  --ui-faint: #aeaeb2;
+  --ui-line: rgba(0,0,0,.08);
+  --ui-good: #4f6f5d;
+  --ui-hover: rgba(0,0,0,.04);
+  --ui-glass: rgba(245,245,247,.78);
+  --ui-glass-shadow: 0 2px 8px rgba(0,0,0,.04);
+  --ui-font: -apple-system, 'SF Pro Text', 'PingFang SC', sans-serif;
+  --ui-serif: 'New York', ui-serif, 'Newsreader Variable', Newsreader, serif;
+  --shell-duration: 240ms;
+  --shell-ease: cubic-bezier(0.32, 0.72, 0, 1);
+  /* The page panel sits a hairline inside the window, its corners concentric with the window's. */
+  --window-radius: 26px;
+  --workspace-gap: 5px;
+  --workspace-radius: calc(var(--window-radius) - var(--workspace-gap));
+}
+/* Use the root's layout viewport instead of a second dynamic-viewport measure.
+   One explicit row also prevents intrinsic page height from sizing the shell. */
+#root { min-height: 0; overflow: hidden; }
+.app3 { display: grid; grid-template-columns: auto minmax(0,1fr); grid-template-rows: minmax(0,1fr); height: 100%; min-height: 0; overflow: hidden; background: transparent; }
+.workspace { display: flex; flex-direction: column; min-width: 0; min-height: 0; margin: var(--workspace-gap) var(--workspace-gap) var(--workspace-gap) 0; border: .5px solid var(--ui-line); border-radius: var(--workspace-radius); box-shadow: var(--ui-glass-shadow); overflow: hidden; background: var(--ui-bg); }
+.main3 { flex: 1; min-width: 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; background: var(--ui-bg); }
+.sidebar, .topbar { color: var(--ui-ink); font: 400 13px/1.5 var(--ui-font); line-break: strict; text-align: left; }
+.sidebar { width: 220px; min-width: 0; padding: 0 8px 8px; display: flex; flex-direction: column; min-height: 0; background: var(--ui-glass); -webkit-backdrop-filter: blur(20px) saturate(150%); backdrop-filter: blur(20px) saturate(150%); }
+.sidebar-head { height: max(52px, var(--titlebar-height, 0px)); flex: none; }
+.sidebar-toggle, .sidebar .sidebar-settings { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 8px; color: var(--ui-muted); background: transparent; }
+/* The bridge supplies measured native geometry. Browser mode reserves no fake traffic lights. */
+.sidebar-toggle { position: fixed; z-index: 30; top: calc(var(--traffic-y, 26px) - 16px); left: max(12px, calc(var(--traffic-right, 0px) + 8px)); }
+.sidebar-settings { flex: none; margin-top: auto; }
+.sidebar nav { flex: 1; min-height: 0; overflow-y: auto; padding-block: 4px 12px; }
+.sidebar ul { list-style: none; margin: 0; padding: 0; }
+.nav-groups { display: flex; flex-direction: column; gap: 12px; }
+.nav-group-row { display: flex; align-items: center; position: relative; }
+/* A fixed icon column keeps its center at x=28 in both sidebar widths. */
+.sidebar .nav-group-row > a { flex: 1; min-width: 0; display: grid; grid-template-columns: 40px minmax(0,1fr); gap: 0; padding: 4px 36px 4px 0; }
+.nav-group-row > a > svg { justify-self: center; }
+.nav-label { min-width: 0; overflow: hidden; white-space: nowrap; opacity: 1; visibility: visible; }
+.is-collapsed .nav-label { opacity: 0; visibility: hidden; }
+.nav-group-toggle { position: absolute; top: 0; right: 0; display: flex; align-items: center; justify-content: center; flex: none; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: var(--ui-muted); }
+.nav-chevron { transform: rotate(0deg); }
+.nav-group-toggle[aria-expanded='true'] .nav-chevron { transform: rotate(90deg); }
+.is-collapsed .nav-group-toggle { opacity: 0; visibility: hidden; pointer-events: none; }
+.nav-children { display: grid; grid-template-rows: 0fr; opacity: 0; visibility: hidden; }
+.nav-children[data-expanded='true'] { grid-template-rows: 1fr; opacity: 1; visibility: visible; }
+.sidebar .nav-child-list { min-height: 0; overflow: hidden; padding-inline-start: 16px; }
+@media (prefers-reduced-motion: no-preference) {
+  .sidebar { transition: width var(--shell-duration) var(--shell-ease); }
+  .topbar { transition: padding-left var(--shell-duration) var(--shell-ease); }
+  .nav-children { transition: grid-template-rows var(--shell-duration) var(--shell-ease), opacity var(--shell-duration) var(--shell-ease), visibility 0s var(--shell-duration); }
+  .nav-children[data-expanded='true'] { transition-delay: 0s; }
+  .nav-chevron { transition: transform var(--shell-duration) var(--shell-ease); }
+  /* Labels leave during the first third and return during the final third. */
+  .nav-label, .nav-group-toggle { transition: opacity 80ms var(--shell-ease) 160ms, visibility 0s 160ms; }
+  .is-collapsed .nav-label, .is-collapsed .nav-group-toggle { transition: opacity 80ms var(--shell-ease), visibility 0s 80ms; }
+}
+/* Reduced motion, from the system or from 设置 (data-reduced-motion, shell/appearance.ts): the sidebar does not slide. */
+html[data-reduced-motion='on'] :is(.sidebar, .topbar, .nav-children, .nav-chevron) { transition: none !important; }
+.sidebar a { display: flex; align-items: center; gap: 8px; min-height: 32px; padding: 4px 8px; border-radius: 8px; text-decoration: none; white-space: nowrap; color: var(--ui-muted); }
+/* A soft ring instead of a hard black outline: it marks keyboard focus without boxing the row. */
+.sidebar :is(a, button):focus-visible, .sidebar-toggle:focus-visible { outline: none; box-shadow: inset 0 0 0 1.5px rgb(73 58 51 / .32), 0 0 0 3px rgb(255 255 255 / .7); }
+.sidebar a svg { flex: none; }
+.sidebar a.active, .sidebar-settings[aria-current='page'] { background: var(--ui-hover); color: var(--ui-ink); font-weight: 600; }
+.sidebar-toggle:hover, .sidebar :is(a, button):hover { background: var(--ui-hover); color: var(--ui-ink); }
+.is-collapsed .sidebar { width: 56px; }
+.sidebar .sidebar-settings { margin-inline: 4px; }
+.is-collapsed .sidebar .nav-group-row > a { padding-right: 0; }
+.topbar { flex: none; height: calc(max(52px, var(--titlebar-height, 0px)) - 16px); display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-inline: 32px; position: relative; z-index: 20; }
+.is-collapsed .topbar { padding-left: max(32px, calc(var(--traffic-right, 0px) - 56px + 48px)); }
+.step-progress { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--ui-muted); font-variant-numeric: tabular-nums; }
+.step-progress > span:first-child { color: var(--ui-ink); font-weight: 500; }
+.skip-link { position: fixed; top: -100px; left: 16px; z-index: 100; background: var(--ui-bg); color: var(--ui-ink); padding: 8px 12px; font: 13px/1.5 var(--ui-font); }
+.skip-link:focus { top: 4px; }
+@supports (text-autospace: normal) { .sidebar, .topbar { text-autospace: normal; } }
+@media (prefers-reduced-transparency: reduce) { .sidebar { background: #f5f5f7; -webkit-backdrop-filter: none; backdrop-filter: none; } }
+@media (prefers-contrast: more) { .sidebar { background: var(--ui-bg); border-color: var(--ui-muted); } }
+@media (forced-colors: active) {
+  .sidebar a.active { outline: 1px solid Highlight; }
+  .sidebar :is(a, button):focus-visible, .sidebar-toggle:focus-visible { outline-color: Highlight; }
+}
+
+/* Only a confirmed native visual-effect backing enables transparent web surfaces.
+   This overrides browser contrast/transparency fallbacks: AppKit owns those modes. */
+html[data-native-vibrancy='on'],
+html[data-native-vibrancy='on'] body,
+html[data-native-vibrancy='on'] .app3 { background: transparent; }
+html[data-native-vibrancy='on'] .sidebar { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* The persistent toolbar replaces the old 16px window gutter. Avoid adding the
+   literature reader's former 32px top inset again below that toolbar. */
+.workspace .reader5:not(.cahiers5) { padding-top: 8px; }
+@media (prefers-color-scheme: dark) {
+  html[data-native-vibrancy='on'] .sidebar,
+  html[data-native-vibrancy='on'] .sidebar-toggle {
+    --ui-ink: #f5f5f7;
+    --ui-muted: #aeaeb2;
+    --ui-hover: rgba(255,255,255,.08);
+    --ui-line: rgba(255,255,255,.12);
+  }
+}
+
+/* Demo liquid glass: surface-only opt-in. Existing layout and shape rules stay in
+   their components; the native sidebar is deliberately never an opt-in target. */
+@property --ui-glass-alpha { syntax: '<number>'; inherits: false; initial-value: .22; }
+@property --ui-glass-density { syntax: '<number>'; inherits: false; initial-value: 1; }
+@property --ui-glass-saturation { syntax: '<number>'; inherits: false; initial-value: 1.8; }
+@property --ui-glass-brightness { syntax: '<number>'; inherits: false; initial-value: 1.06; }
+@property --ui-glass-tint-color { syntax: '<color>'; inherits: false; initial-value: white; }
+@property --ui-glass-ink { syntax: '<color>'; inherits: true; initial-value: rgb(0 0 0 / .86); }
+@property --ui-glass-secondary { syntax: '<color>'; inherits: true; initial-value: rgb(32 32 36 / .7); }
+:root {
+  --ui-glass-light-edge: inset 1.5px 1.5px 1px -1px rgb(255 255 255 / .95), inset -1.5px -1.5px 1px -1px rgb(255 255 255 / .55), inset 0 0 0 .5px rgb(255 255 255 / .3), 0 0 0 .5px rgb(0 0 0 / .06), 0 6px 24px rgb(0 0 0 / .08);
+  --ui-glass-dark-edge: inset 1.5px 1.5px 1px -1px rgb(255 255 255 / .32), inset -1.5px -1.5px 1px -1px rgb(255 255 255 / .18), inset 0 0 0 .5px rgb(255 255 255 / .1), 0 0 0 .5px rgb(0 0 0 / .3), 0 6px 24px rgb(0 0 0 / .2);
+  --ui-glass-light-solid: #fff;
+  --ui-glass-dark-solid: #141418;
+  --ui-glass-control-light-edge: inset 0 1px 1px rgb(255 255 255 / .7), inset 0 -1px 0 rgb(255 255 255 / .2), 0 2px 8px rgb(0 0 0 / .04);
+  --ui-glass-control-dark-edge: inset 0 1px 1px rgb(255 255 255 / .2), inset 0 -1px 0 rgb(255 255 255 / .08), 0 2px 8px rgb(0 0 0 / .08);
+}
+html[data-demo='on'] [data-ui-glass] {
+  --ui-glass-lens: ;
+  --ui-glass-edge: var(--ui-glass-light-edge);
+  --ui-glass-alpha-used: min(1, calc(var(--ui-glass-alpha) + var(--ui-glass-control-emphasis, 0)));
+  --ui-glass-tint: color-mix(in srgb, var(--ui-glass-tint-color) calc(var(--ui-glass-alpha-used) * 100%), transparent);
+  --ui-ink: var(--ui-glass-ink);
+  --ui-muted: var(--ui-glass-secondary);
+  --onboarding-ink: var(--ui-glass-ink);
+  --onboarding-muted: var(--ui-glass-secondary);
+  --st-ink: var(--ui-glass-ink);
+  --st-dim: var(--ui-glass-secondary);
+  background: radial-gradient(ellipse at top left, rgb(255 255 255 / var(--ui-glass-highlight, .3)), transparent 55%), var(--ui-glass-tint) !important;
+  -webkit-backdrop-filter: blur(2px) saturate(var(--ui-glass-saturation)) brightness(var(--ui-glass-brightness)) var(--ui-glass-lens) !important;
+  backdrop-filter: blur(2px) saturate(var(--ui-glass-saturation)) brightness(var(--ui-glass-brightness)) var(--ui-glass-lens) !important;
+  box-shadow: var(--ui-glass-edge) !important;
+  color: var(--ui-glass-ink) !important;
+  transition: backdrop-filter var(--duration-md, 300ms) var(--ease-out, cubic-bezier(0,0,.58,1)), opacity var(--duration-sm, 200ms) var(--ease-out, cubic-bezier(0,0,.58,1));
+}
+html[data-demo='on'] [data-ui-glass-ink='light'] { --ui-glass-edge: var(--ui-glass-dark-edge); }
+html[data-demo='on'] :is(button,input,select)[data-ui-glass]:hover:not(:disabled) { --ui-glass-alpha-used: min(1, calc(var(--ui-glass-alpha) + var(--ui-glass-control-emphasis, 0) + .14)); }
+/* Onboarding pill controls keep the glass tint but take their soft edges from onboarding.css. */
+html[data-demo='on'] .onboarding-card[data-ui-glass] { --ui-glass-edge: var(--onboarding-track-edge); --ui-glass-control-emphasis: .1; }
+html[data-demo='on'] .onboarding-button[data-ui-glass] { --ui-glass-edge: var(--onboarding-raised-edge); }
+html[data-demo='on'] .onboarding-primary[data-ui-glass] { --ui-glass-edge: var(--onboarding-primary-edge); }
+html[data-demo='on'] .onboarding-button[data-ui-glass]:active:not(:disabled) { --ui-glass-alpha-used: min(1, calc(var(--ui-glass-alpha) + var(--ui-glass-control-emphasis, 0) + .22)); }
+html[data-demo='on'] :is(.onboarding-input, .onboarding-select)[data-ui-glass] { --ui-glass-edge: var(--onboarding-sunken-edge); background: rgb(110 100 94 / .07) !important; }
+html[data-demo='on'] .onboarding-select[data-ui-glass] { background: var(--onboarding-chevron) no-repeat right 15px center / 10px 6px, rgb(110 100 94 / .07) !important; }
+html[data-demo='on'] :is(.onboarding-input, .onboarding-select)[data-ui-glass]:hover:not(:disabled) { background-color: rgb(110 100 94 / .1) !important; }
+html[data-demo='on'] :is(.onboarding-input, .onboarding-select)[data-ui-glass]:focus-visible { box-shadow: var(--onboarding-sunken-edge), 0 0 0 3px rgb(255 255 255 / .9), 0 0 0 4.5px rgb(73 58 51 / .32) !important; }
+html[data-demo='on'] [data-ui-glass] :is(h1,h2,h3,p,svg,.player-time,.player-subtitle,.onboarding-page-number,.onboarding-download-status) { mix-blend-mode: var(--ui-glass-blend, multiply); }
+html[data-demo='on'] [data-ui-glass] svg { color: currentColor; }
+@media (prefers-reduced-motion: reduce) { html[data-demo='on'] [data-ui-glass] { transition: none; } }
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  html[data-demo='on'] [data-ui-glass] { background: var(--ui-glass-light-solid) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  html[data-demo='on'] [data-ui-glass-ink='light'] { background: var(--ui-glass-dark-solid) !important; }
+}
+@media (forced-colors: active) {
+  html[data-demo='on'] [data-ui-glass] { background: Canvas !important; color: CanvasText !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; box-shadow: inset 0 0 0 1px CanvasText !important; }
+  html[data-demo='on'] [data-ui-glass] :is(h1,h2,h3,p,svg,label,span) { color: CanvasText; mix-blend-mode: normal; }
+}

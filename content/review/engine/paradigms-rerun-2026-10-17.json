@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6-astra",
+  "effort": "medium",
+  "verbs": 3,
+  "compared": 117,
+  "differences": [],
+  "pronominalBases": {
+    "lever": "se lever",
+    "promener": "se promener",
+    "reposer": "se reposer",
+    "dépêcher": "se dépêcher",
+    "habiller": "s’habiller"
+  }
+}

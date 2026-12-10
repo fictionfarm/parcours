@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "reviewedBy": "Claude",
+  "reviewedAt": "2026-11-05",
+  "topics": [
+    { "key": "present", "level": "A1", "labelZh": "现在时", "labelFr": "le présent" },
+    { "key": "passe-compose", "level": "A1", "labelZh": "复合过去时", "labelFr": "le passé composé" }
+  ]
+}

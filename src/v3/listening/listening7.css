@@ -1,0 +1,106 @@
+/* 盲听's exercise pages (prepare, play, retell, answer, result, saved result) on the v7 foundation
+   (docs/design-v7-foundation.md). The layout is the v6 one: a column of facts and the next step on
+   the left, one surface on the right. Only sizes, fills and lines change here; a skin changes the
+   --skin-* values and nothing else. Rules start with `html:root .main3 .rd-listen` so they win over
+   app3.css, pages5.css, ui.css and the crayon overrides of the older classes. */
+
+/* ---------- Frame ---------- */
+html:root .main3 .rd-listen { color: var(--ui-ink); font: var(--type-body); }
+html:root .main3 .rd-listen .page5-head { min-height: 28px; margin-bottom: var(--s-3); padding-bottom: var(--s-3); border-bottom: .5px solid var(--ui-line); }
+html:root .main3 .rd-listen .page5-head-right { gap: var(--s-3); }
+html:root .main3 .rd-listen .page5-info { color: var(--ui-muted); font: var(--type-small); font-variant-numeric: tabular-nums; }
+html:root .main3 .rd-listen .page5-subtitle { font: var(--type-read); }
+html:root .main3 .rd-listen :is(h1, h2, h3):focus { outline: none; box-shadow: none; }
+html:root .main3 .rd-listen .page5-columns { gap: var(--s-3); }
+/* The facts column is not a surface: only the right side is one block of content. */
+html:root .main3 .rd-listen .page5-columns > section:first-child { gap: 0; }
+html:root .main3 .rd-listen .page5-columns > section:first-child > .page5-scroll { padding-top: var(--skin-surface-pad); }
+html:root .main3 .rd-listen .page5-columns > section:first-child h2 { margin: 0 0 var(--s-2); font: 500 var(--t-read)/1.4 var(--ui-serif); }
+html:root .main3 .rd-listen .page5-columns > section:first-child .note3 { margin: 0 0 var(--s-1); }
+html:root .main3 .rd-listen .page5-columns > section:first-child .next3 { margin-top: var(--s-4); }
+
+/* One surface. The crayon skin's coloured panels become the surface variables; `data-primary`
+   carries the one coloured outline a screen may have. */
+html:root .main3 .rd-listen .panel5 { padding: var(--skin-surface-pad); border: var(--skin-surface-border); border-image: var(--skin-surface-frame); border-radius: var(--r-surface); background: var(--skin-surface-bg); }
+html:root .main3 .rd-listen .panel5[data-primary] { border-image: var(--skin-surface-frame-primary); }
+/* The surface is as tall as what it holds, and scrolls inside only past the bottom of the window. */
+html:root .main3 .rd-listen .page5-columns > .panel5 { align-self: start; max-height: 100%; }
+/* Between passes the right side has nothing to show; an empty surface would read as a missing one. */
+html:root .main3 .rd-listen .page5-columns > .panel5:has(> .page5-scroll:only-child:empty) { visibility: hidden; }
+html:root .main3 .rd-listen-entry .panel5 { align-self: flex-start; width: min(100%, 480px); flex: none; }
+html:root .main3 .rd-listen :is(.panel5 > h2, .page5-columns h2, .page5-columns h3) { margin: 0 0 var(--s-2); font: var(--type-label); }
+html:root .main3 .rd-listen .page5-columns section + section { margin-top: var(--s-4); }
+html:root .main3 .rd-listen .page5-columns p { margin: var(--s-1) 0; }
+
+/* Regions scroll with the trackpad and show no scrollbar, as the tool pages do. */
+html:root .main3 .rd-listen :is(.page5-scroll, .material5-scroll) { scrollbar-width: none; }
+html:root .main3 .rd-listen :is(.page5-scroll, .material5-scroll)::-webkit-scrollbar { display: none; }
+html:root .main3 .rd-listen .page5-footer { gap: var(--s-2); padding-top: var(--s-3); }
+html:root .main3 .rd-listen .page5-footer :is(p, .row3) { margin: 0; }
+
+/* ---------- Text ---------- */
+html:root .main3 .rd-listen .note3 { color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .rd-listen :is(.count3, .step3) { color: var(--ui-muted); font: var(--type-small); font-variant-numeric: tabular-nums; }
+html:root .main3 .rd-listen .error3 { font: var(--type-body); }
+html:root .main3 .rd-listen a:not(.btn3) { color: var(--ui-ink); text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+/* A score to see at a glance. */
+html:root .main3 .rd-listen .fluency3-score { margin: 0 0 var(--s-1); font: 600 var(--t-title)/1.3 var(--ui-font); font-variant-numeric: tabular-nums; }
+html:root .main3 .rd-listen p.listening3-programme { margin: var(--s-4) 0 var(--s-2); font: var(--type-title); }
+html:root .main3 .rd-listen :is(.speaking3-text, .speaking3-quote) { font: var(--type-read); max-width: none; }
+html:root .main3 .rd-listen blockquote { margin: var(--s-2) 0; padding-left: var(--s-3); border-left: 2px solid var(--ui-line); font: var(--type-read); }
+
+/* ---------- Controls: two heights, one dark button, the rest filled ---------- */
+/* Buttons inside the content (定位原文依据, 重试 …) are the 24px row size. */
+html:root .main3 .rd-listen :is(.listening3-results, .material5-feedback, .material5-scroll, .listening3-transcript) .btn3 { min-height: 24px; padding: 0 10px; }
+html:root .main3 .rd-listen :is(.listening3-results, .listening3-transcript) .btn3.quiet { margin-left: calc(-1 * var(--s-2)); }
+html:root .main3 .rd-listen :is(button, a, input, textarea, select, [tabindex]):focus-visible { outline: none; box-shadow: var(--skin-focus); }
+
+/* Fields: no border, a quiet fill, the control radius. French is typed in the reading serif. */
+html:root .main3 .rd-listen :is(textarea, input:not([type="checkbox"], [type="radio"], [type="range"])) { border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); }
+html:root .main3 .rd-listen textarea { box-sizing: border-box; padding: var(--s-2) var(--s-3); font: var(--type-read); }
+html:root .main3 .rd-listen .speaking3-turn textarea { min-height: 120px; padding: var(--s-2) var(--s-3); border: 0; background: var(--skin-control-bg); }
+html:root .main3 .rd-listen .speaking3-turn .writing3-label { display: block; margin: var(--s-3) 0 var(--s-1); color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .rd-listen .speaking3-turn .row3 { gap: var(--s-2); margin: var(--s-2) 0; }
+html:root .main3 .rd-listen .speaking3-clock { font: 600 var(--t-title)/1.3 var(--ui-font); font-variant-numeric: tabular-nums; }
+
+/* ---------- 答题 ---------- */
+html:root .main3 .rd-listen .card3 > .count3 { margin: 0 0 var(--s-2); }
+html:root .main3 .rd-listen .card3 > h2.listening3-question { margin: 0 0 var(--s-4); font: var(--type-title); }
+html:root .main3 .rd-listen .card3 > h2:not([lang]) { margin: 0 0 var(--s-2); font: var(--type-label); }
+/* Options read like rows: a light fill under the pointer, the chosen one filled and bold. */
+html:root .main3 .rd-listen .listening3-options { display: grid; gap: 2px; margin: 0 0 var(--s-3); }
+html:root .main3 .rd-listen .listening3-options > button { display: flex; align-items: baseline; gap: var(--s-3); min-height: 36px; padding: 6px 10px; border: 0; border-radius: var(--r-control); box-shadow: none; background: transparent; color: var(--ui-ink); font: var(--type-read); text-align: left; }
+html:root .main3 .rd-listen .listening3-options > button:hover { background: var(--skin-row-hover); }
+html:root .main3 .rd-listen .listening3-options > button[aria-pressed="true"] { background: var(--skin-surface-hover); font-weight: 600; }
+html:root .main3 .rd-listen .listening3-options > button:focus-visible { box-shadow: var(--skin-focus-inset); }
+html:root .main3 .rd-listen .listening3-options .count3 { flex: none; width: 1em; color: var(--ui-muted); font: var(--type-caption); text-align: center; }
+html:root .main3 .rd-listen .listening3-options > button[aria-pressed="true"] .count3 { color: var(--ui-ink); }
+/* Dictation: the sentence in the reading serif, the field filled like every other one. */
+html:root .main3 .rd-listen .listening3-gap { margin: 0 0 var(--s-2); font: var(--type-read); }
+html:root .main3 .rd-listen .listening3-gap input { height: 24px; margin-inline: 2px; padding: 0 6px; border: 0; border-radius: var(--r-mark); background: var(--skin-control-bg); font: inherit; text-align: left; }
+html:root .main3 .rd-listen .listening5-sentence input { box-sizing: border-box; width: 100%; height: 28px; margin: 0; padding: 0 var(--s-2); border-radius: var(--r-control); }
+html:root .main3 .rd-listen .accents3 { gap: var(--s-1); margin: var(--s-2) 0; }
+html:root .main3 .rd-listen .accents3 button { min-width: 24px; width: auto; height: 24px; padding: 0 4px; border: 0; border-radius: var(--r-mark); background: var(--skin-control-bg); color: var(--ui-ink); font: 400 var(--t-read)/24px var(--ui-serif); }
+html:root .main3 .rd-listen .accents3 button:hover { background: var(--skin-control-hover); }
+html:root .main3 .rd-listen .card3 .next3 { margin-top: var(--s-3); }
+
+/* ---------- Results ---------- */
+html:root .main3 .rd-listen .listening3-results { margin: 0; padding: 0; list-style: none; }
+html:root .main3 .rd-listen .listening3-results > li { margin: 0; padding: var(--s-3) 0; border: 0; border-radius: 0; background: none; box-shadow: inset 0 .5px 0 var(--ui-line); }
+html:root .main3 .rd-listen .listening3-results p { margin: 0 0 var(--s-1); }
+html:root .main3 .rd-listen .listening3-results [lang="fr"] { font: var(--type-read); }
+html:root .main3 .rd-listen .feedback3 .verdict { margin: 0 0 var(--s-1); font: var(--type-label); }
+html:root .main3 .rd-listen .feedback3.is-right .verdict { color: var(--ui-good); }
+html:root .main3 .rd-listen .feedback3 .key { margin: 0 0 var(--s-1); font: var(--type-read); }
+html:root .main3 .rd-listen .feedback3 .why { color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .rd-listen .listening3-results mark,
+html:root .main3 .rd-listen .listening3-transcript mark { border-radius: 2px; background: var(--skin-control-hover); color: inherit; }
+html:root .main3 .rd-listen .listening5-word-diff { gap: var(--s-1) var(--s-3); margin: var(--s-1) 0; }
+html:root .main3 .rd-listen .listening5-word { border-bottom: .5px solid var(--ui-line); }
+html:root .main3 .rd-listen .listening5-word .note3 { font: var(--type-caption); }
+html:root .main3 .rd-listen .listening3-transcript { margin-top: var(--s-5); }
+html:root .main3 .rd-listen .listening3-transcript article { font: 400 var(--t-read)/1.7 var(--ui-serif); }
+html:root .main3 .rd-listen .listening3-transcript article p { margin: 0; }
+html:root .main3 .rd-listen .listening3-evidence-number { color: var(--ui-muted); font: var(--type-caption); }
+html:root .main3 .rd-listen .material5-rfi-evidence { outline: 0; border-radius: var(--r-mark); box-shadow: var(--skin-focus); }
+html:root .main3 .rd-listen [data-transcript-reading]:focus-visible { box-shadow: var(--skin-focus); border-radius: var(--r-control); }

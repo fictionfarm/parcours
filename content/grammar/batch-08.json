@@ -1,0 +1,3860 @@
+{
+  "batch": "grammar-08",
+  "title": "A1 第四组：复合过去时、代词式动词、情态动词、代词、比较、命令式、关系代词、同音词",
+  "createdAt": "2026-12-10",
+  "author": "claude-fable-5-2",
+  "levelBasis": "points.json 的等级（课本 L’atelier 与 CEFR 大纲）",
+  "items": [
+    {
+      "id": "g8-001",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · manger · 复合过去时",
+      "answer": "j’ai mangé",
+      "accept": [],
+      "verb": {
+        "inf": "manger",
+        "tense": "passé composé",
+        "person": "je"
+      },
+      "explanationZh": "复合过去时 = avoir 的现在时 + 过去分词；-er 动词的过去分词以 -é 结尾：j’ai mangé。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "j’ai mangé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-002",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · finir · 复合过去时",
+      "answer": "tu as fini",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "passé composé",
+        "person": "tu"
+      },
+      "explanationZh": "-ir 动词（finir 类）的过去分词以 -i 结尾：tu as fini。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "tu as fini",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-003",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "il · prendre · 复合过去时",
+      "answer": "il a pris",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "prendre 的过去分词不规则：pris。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "il a pris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-004",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · faire · 复合过去时",
+      "answer": "nous avons fait",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "passé composé",
+        "person": "nous"
+      },
+      "explanationZh": "faire 的过去分词是 fait。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nous avons fait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-005",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · voir · 复合过去时",
+      "answer": "vous avez vu",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "passé composé",
+        "person": "vous"
+      },
+      "explanationZh": "voir 的过去分词是 vu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vous avez vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-006",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · avoir · 复合过去时",
+      "answer": "ils ont eu",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "passé composé",
+        "person": "ils"
+      },
+      "explanationZh": "avoir 的过去分词是 eu，助动词也是 avoir：ils ont eu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ils ont eu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-007",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · être · 复合过去时",
+      "answer": "j’ai été",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "passé composé",
+        "person": "je"
+      },
+      "explanationZh": "être 的过去分词是 été，助动词用 avoir：j’ai été。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "j’ai été",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-008",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Hier, nous ___ un bon film.",
+      "hint": "regarder · 复合过去时",
+      "answer": "avons regardé",
+      "accept": [],
+      "verb": {
+        "inf": "regarder",
+        "tense": "passé composé",
+        "person": "nous"
+      },
+      "explanationZh": "hier 说明是过去完成的事：avons + regardé。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "avons regardé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-009",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Tu ___ ton café ?",
+      "hint": "boire · 复合过去时",
+      "answer": "as bu",
+      "accept": [],
+      "verb": {
+        "inf": "boire",
+        "tense": "passé composé",
+        "person": "tu"
+      },
+      "explanationZh": "boire 的过去分词是 bu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "as bu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-010",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle ___ une lettre à sa mère.",
+      "hint": "écrire · 复合过去时",
+      "answer": "a écrit",
+      "accept": [],
+      "verb": {
+        "inf": "écrire",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "écrire 的过去分词是 écrit。用 avoir 作助动词时，过去分词不和主语配合。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "a écrit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-011",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "J’___ le bus ce matin.",
+      "hint": "prendre · 复合过去时",
+      "answer": "ai pris",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "passé composé",
+        "person": "je"
+      },
+      "explanationZh": "prendre 的过去分词是 pris：j’ai pris。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ai pris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-012",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ils ___ trois heures.",
+      "hint": "attendre · 复合过去时",
+      "answer": "ont attendu",
+      "accept": [],
+      "verb": {
+        "inf": "attendre",
+        "tense": "passé composé",
+        "person": "ils"
+      },
+      "explanationZh": "-dre 动词的过去分词多以 -u 结尾：attendu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ont attendu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-013",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Vous ___ le journal ?",
+      "hint": "lire · 复合过去时",
+      "answer": "avez lu",
+      "accept": [],
+      "verb": {
+        "inf": "lire",
+        "tense": "passé composé",
+        "person": "vous"
+      },
+      "explanationZh": "lire 的过去分词是 lu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "avez lu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-014",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le bébé ___ toute la nuit.",
+      "hint": "dormir · 复合过去时",
+      "answer": "a dormi",
+      "accept": [],
+      "verb": {
+        "inf": "dormir",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "dormir 的过去分词是 dormi，助动词用 avoir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "a dormi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-015",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "On ___ ouvrir la porte.",
+      "hint": "pouvoir · 复合过去时",
+      "answer": "a pu",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "pouvoir 的过去分词是 pu；on 用第三人称单数：on a pu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "a pu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-016",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Mes parents ___ une maison.",
+      "hint": "acheter · 复合过去时",
+      "answer": "ont acheté",
+      "accept": [],
+      "verb": {
+        "inf": "acheter",
+        "tense": "passé composé",
+        "person": "ils"
+      },
+      "explanationZh": "-er 动词的过去分词以 -é 结尾：ont acheté。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ont acheté",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-017",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "J’___ mes clés !",
+      "hint": "perdre · 复合过去时",
+      "answer": "ai perdu",
+      "accept": [],
+      "verb": {
+        "inf": "perdre",
+        "tense": "passé composé",
+        "person": "je"
+      },
+      "explanationZh": "perdre 的过去分词是 perdu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ai perdu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-018",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle a ___ un message.",
+      "options": [
+        "reçu",
+        "recevu",
+        "recevé"
+      ],
+      "answer": "reçu",
+      "accept": [],
+      "explanationZh": "recevoir 的过去分词是 reçu，c 下面有软音符。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "reçu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-019",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous avons ___ la fenêtre.",
+      "options": [
+        "ouvri",
+        "ouvert",
+        "ouvré"
+      ],
+      "answer": "ouvert",
+      "accept": [],
+      "explanationZh": "ouvrir 的过去分词不规则：ouvert。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ouvert",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-020",
+      "point": "passe-compose-avoir",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu as ___ la vérité ?",
+      "options": [
+        "dis",
+        "disé",
+        "dit"
+      ],
+      "answer": "dit",
+      "accept": [],
+      "explanationZh": "dire 的过去分词是 dit，以 t 结尾；dis 是现在时。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "dit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-021",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elle · sortir · 复合过去时",
+      "answer": "elle est sortie",
+      "accept": [],
+      "verb": {
+        "inf": "sortir",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "sortir 用 être 作助动词，过去分词和主语配合：elle 是阴性，加 e。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "elle est sortie",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-022",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · arriver · 复合过去时",
+      "answer": "ils sont arrivés",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "passé composé",
+        "person": "ils"
+      },
+      "explanationZh": "arriver 用 être；主语是阳性复数，过去分词加 s。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ils sont arrivés",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-023",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elles · rester · 复合过去时",
+      "answer": "elles sont restées",
+      "accept": [],
+      "verb": {
+        "inf": "rester",
+        "tense": "passé composé",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "rester 用 être；主语是阴性复数，过去分词加 es。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "elles sont restées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-024",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "il · venir · 复合过去时",
+      "answer": "il est venu",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "venir 用 être，过去分词是 venu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "il est venu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-025",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elle · aller · 复合过去时",
+      "answer": "elle est allée",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "aller 用 être；主语是阴性，过去分词加 e：allée。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "elle est allée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-026",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Marie ___ à huit heures.",
+      "hint": "arriver · 复合过去时",
+      "answer": "est arrivée",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "用 être 的动词，过去分词和主语配合：Marie 是阴性，arrivée。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est arrivée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-027",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Mes frères ___ hier soir.",
+      "hint": "rentrer · 复合过去时",
+      "answer": "sont rentrés",
+      "accept": [],
+      "verb": {
+        "inf": "rentrer",
+        "tense": "passé composé",
+        "person": "ils"
+      },
+      "explanationZh": "rentrer 用 être；主语是阳性复数：rentrés。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sont rentrés",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-028",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle ___ à Lyon en 1990.",
+      "hint": "naître · 复合过去时",
+      "answer": "est née",
+      "accept": [],
+      "verb": {
+        "inf": "naître",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "naître 用 être，过去分词是 né；主语是阴性：née。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est née",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-029",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Paul ___ dans l’escalier.",
+      "hint": "tomber · 复合过去时",
+      "answer": "est tombé",
+      "accept": [],
+      "verb": {
+        "inf": "tomber",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "tomber 用 être：il est tombé。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est tombé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-030",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Les filles ___ dans le jardin.",
+      "hint": "sortir · 复合过去时",
+      "answer": "sont sorties",
+      "accept": [],
+      "verb": {
+        "inf": "sortir",
+        "tense": "passé composé",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "sortir 用 être；主语是阴性复数：sorties。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sont sorties",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-031",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Tu ___ chez toi hier, Paul ?",
+      "hint": "rester · 复合过去时",
+      "answer": "es resté",
+      "accept": [],
+      "verb": {
+        "inf": "rester",
+        "tense": "passé composé",
+        "person": "tu"
+      },
+      "explanationZh": "rester 用 être；对 Paul 说话，阳性单数：resté。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "es resté",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-032",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Sa grand-mère ___ en 2010.",
+      "hint": "mourir · 复合过去时",
+      "answer": "est morte",
+      "accept": [],
+      "verb": {
+        "inf": "mourir",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "mourir 用 être，过去分词是 mort；主语是阴性：morte。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est morte",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-033",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le train ___ à l’heure.",
+      "hint": "partir · 复合过去时",
+      "answer": "est parti",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "partir 用 être：le train est parti。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est parti",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-034",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ils ___ partis à midi.",
+      "options": [
+        "sont",
+        "ont",
+        "sommes"
+      ],
+      "answer": "sont",
+      "accept": [],
+      "explanationZh": "partir 的复合过去时用 être：ils sont partis。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-035",
+      "point": "passe-compose-etre",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle est ___ au premier étage.",
+      "options": [
+        "monté",
+        "montée",
+        "montés"
+      ],
+      "answer": "montée",
+      "accept": [],
+      "explanationZh": "助动词是 être，过去分词和主语 elle 配合：montée。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "montée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-036",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · se lever · 现在时",
+      "answer": "je me lève",
+      "accept": [],
+      "verb": {
+        "inf": "se lever",
+        "tense": "présent",
+        "person": "je"
+      },
+      "explanationZh": "代词式动词在主语和动词之间加自反代词：je me lève。lever 在不发音的词尾前 e 变 è。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "je me lève",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-037",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · se coucher · 现在时",
+      "answer": "tu te couches",
+      "accept": [],
+      "verb": {
+        "inf": "se coucher",
+        "tense": "présent",
+        "person": "tu"
+      },
+      "explanationZh": "tu 对应的自反代词是 te：tu te couches。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "tu te couches",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-038",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · se promener · 现在时",
+      "answer": "nous nous promenons",
+      "accept": [],
+      "verb": {
+        "inf": "se promener",
+        "tense": "présent",
+        "person": "nous"
+      },
+      "explanationZh": "nous 的自反代词也是 nous，所以出现两次：nous nous promenons。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nous nous promenons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-039",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · s’habiller · 现在时",
+      "answer": "ils s’habillent",
+      "accept": [],
+      "verb": {
+        "inf": "s’habiller",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "se 在元音或哑音 h 前省音成 s’：ils s’habillent。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ils s’habillent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-040",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle ___ à sept heures.",
+      "hint": "se réveiller · 现在时",
+      "answer": "se réveille",
+      "accept": [],
+      "verb": {
+        "inf": "se réveiller",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "第三人称的自反代词是 se：elle se réveille。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "se réveille",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-041",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je ___ les mains avant le repas.",
+      "hint": "se laver · 现在时",
+      "answer": "me lave",
+      "accept": [],
+      "verb": {
+        "inf": "se laver",
+        "tense": "présent",
+        "person": "je"
+      },
+      "explanationZh": "「洗手」是 se laver les mains：je me lave les mains，不用主有形容词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "me lave",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-042",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Vous ___ à quelle heure ?",
+      "hint": "se coucher · 现在时",
+      "answer": "vous couchez",
+      "accept": [],
+      "verb": {
+        "inf": "se coucher",
+        "tense": "présent",
+        "person": "vous"
+      },
+      "explanationZh": "vous 的自反代词也是 vous：vous vous couchez。空格前已经有主语 vous。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vous couchez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-043",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Les enfants ___ dans le parc.",
+      "hint": "s’amuser · 现在时",
+      "answer": "s’amusent",
+      "accept": [],
+      "verb": {
+        "inf": "s’amuser",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "se 在元音前省音：ils s’amusent。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "s’amusent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-044",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Tu ___ comment ?",
+      "hint": "s’appeler · 现在时",
+      "answer": "t’appelles",
+      "accept": [],
+      "verb": {
+        "inf": "s’appeler",
+        "tense": "présent",
+        "person": "tu"
+      },
+      "explanationZh": "te 在元音前省音成 t’：tu t’appelles。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "t’appelles",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-045",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "On ___ devant le cinéma ?",
+      "hint": "se retrouver · 现在时",
+      "answer": "se retrouve",
+      "accept": [],
+      "verb": {
+        "inf": "se retrouver",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "on 用第三人称单数，自反代词是 se：on se retrouve。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "se retrouve",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-046",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Nous ___ tôt le lundi.",
+      "hint": "se lever · 现在时",
+      "answer": "nous levons",
+      "accept": [],
+      "verb": {
+        "inf": "se lever",
+        "tense": "présent",
+        "person": "nous"
+      },
+      "explanationZh": "nous nous levons；nous、vous 的词干不变音，写 levons。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nous levons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-047",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il ___ tous les matins.",
+      "hint": "se raser · 现在时",
+      "answer": "se rase",
+      "accept": [],
+      "verb": {
+        "inf": "se raser",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "il se rase：自反代词 se 放在动词前。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "se rase",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-048",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je ne ___ pas tôt le dimanche.",
+      "options": [
+        "lève me",
+        "se lève",
+        "me lève"
+      ],
+      "answer": "me lève",
+      "accept": [],
+      "explanationZh": "否定时 ne 放在自反代词前，pas 放在动词后：je ne me lève pas。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "me lève",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-049",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous ___ à huit heures devant la gare.",
+      "options": [
+        "nous retrouvons",
+        "se retrouvons",
+        "vous retrouvons"
+      ],
+      "answer": "nous retrouvons",
+      "accept": [],
+      "explanationZh": "自反代词要和主语一致：nous nous retrouvons。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nous retrouvons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-050",
+      "point": "verbes-pronominaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Vous ___ comment ?",
+      "options": [
+        "s’appelez",
+        "vous appelez",
+        "appelez-vous"
+      ],
+      "answer": "vous appelez",
+      "accept": [],
+      "explanationZh": "vous 的自反代词是 vous：vous vous appelez comment ?",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vous appelez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-051",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je ne ___ pas venir demain, je travaille.",
+      "options": [
+        "peut",
+        "pouvoir",
+        "peux"
+      ],
+      "answer": "peux",
+      "accept": [],
+      "explanationZh": "主语 je 用 peux；pouvoir 要变位，后面的 venir 保持不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "peux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-052",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il ___ partir tôt pour prendre son train.",
+      "options": [
+        "doit",
+        "dois",
+        "devoir"
+      ],
+      "answer": "doit",
+      "accept": [],
+      "explanationZh": "主语 il 用 doit；devoir + 不定式表示「必须」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "doit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-053",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous voulons ___ ce film.",
+      "options": [
+        "voyons",
+        "voir",
+        "vu"
+      ],
+      "answer": "voir",
+      "accept": [],
+      "explanationZh": "vouloir 后面的动词用不定式：nous voulons voir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "voir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-054",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il ___ réserver une table.",
+      "options": [
+        "fait",
+        "faux",
+        "faut"
+      ],
+      "answer": "faut",
+      "accept": [],
+      "explanationZh": "il faut + 不定式表示「必须、需要」；falloir 只有 il 这个人称。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "faut",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-055",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu peux ___ la fenêtre ?",
+      "options": [
+        "ouvrir",
+        "ouvres",
+        "ouvert"
+      ],
+      "answer": "ouvrir",
+      "accept": [],
+      "explanationZh": "pouvoir 后面的动词用不定式：tu peux ouvrir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ouvrir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-056",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Vous ___ parler plus lentement, s’il vous plaît ?",
+      "hint": "pouvoir · 现在时",
+      "answer": "pouvez",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "présent",
+        "person": "vous"
+      },
+      "explanationZh": "请求别人做事：vous pouvez + 不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "pouvez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-057",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle ___ apprendre le japonais.",
+      "hint": "vouloir · 现在时",
+      "answer": "veut",
+      "accept": [],
+      "verb": {
+        "inf": "vouloir",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "vouloir + 不定式表示「想要」；第三人称单数是 veut。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "veut",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-058",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Nous ___ finir ce travail avant midi.",
+      "hint": "devoir · 现在时",
+      "answer": "devons",
+      "accept": [],
+      "verb": {
+        "inf": "devoir",
+        "tense": "présent",
+        "person": "nous"
+      },
+      "explanationZh": "devoir + 不定式表示「必须」；nous 的形式是 devons。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "devons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-059",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il faut ___ un billet avant de monter.",
+      "hint": "acheter 的正确形式",
+      "answer": "acheter",
+      "accept": [],
+      "explanationZh": "il faut 后面的动词用不定式，不变位。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "acheter",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-060",
+      "point": "modaux-infinitif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je voudrais ___ une chambre pour deux nuits.",
+      "hint": "réserver 的正确形式",
+      "answer": "réserver",
+      "accept": [],
+      "explanationZh": "je voudrais（vouloir 的礼貌说法）后面接不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "réserver",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-061",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Tu connais Paul ? — Oui, je ___ connais bien.",
+      "options": [
+        "la",
+        "le",
+        "les"
+      ],
+      "answer": "le",
+      "accept": [],
+      "explanationZh": "直接宾语代词代替 Paul（阳性单数），用 le，放在动词前。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "le",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-062",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Tu regardes la télé ? — Non, je ne ___ regarde jamais.",
+      "options": [
+        "le",
+        "y",
+        "la"
+      ],
+      "answer": "la",
+      "accept": [],
+      "explanationZh": "代替 la télé（阴性单数），用 la；否定时 ne 放在代词前。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-063",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Vous prenez ces chaussures ? — Oui, je ___ prends.",
+      "options": [
+        "les",
+        "le",
+        "la"
+      ],
+      "answer": "les",
+      "accept": [],
+      "explanationZh": "代替复数名词 ces chaussures，用 les。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "les",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-064",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Tu vas à la piscine ? — Oui, ___ le mardi.",
+      "options": [
+        "je la vais",
+        "j’y vais",
+        "je le vais"
+      ],
+      "answer": "j’y vais",
+      "accept": [],
+      "explanationZh": "y 代替「à + 地点」，放在动词前，je 在 y 前省音：j’y vais。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "j’y vais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-065",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Tu aimes ce film ? — Oui, je ___.",
+      "options": [
+        "adore le",
+        "le adore",
+        "l’adore"
+      ],
+      "answer": "l’adore",
+      "accept": [],
+      "explanationZh": "宾语代词放在动词前，在元音前省音成 l’：je l’adore。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "l’adore",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-066",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Ils habitent à Lyon ? — Oui, ils ___ habitent depuis dix ans.",
+      "options": [
+        "y",
+        "la",
+        "les"
+      ],
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "y 代替地点 à Lyon：ils y habitent。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-067",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Cette chanson, je ___ tous les jours.",
+      "options": [
+        "la écoute",
+        "l’écoute",
+        "écoute la"
+      ],
+      "answer": "l’écoute",
+      "accept": [],
+      "explanationZh": "代替 cette chanson 的 la 放在动词前，在元音前省音：je l’écoute。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "l’écoute",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-068",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "— Où sont mes clés ? — Je ne ___ vois pas.",
+      "hint": "宾语代词或 y",
+      "answer": "les",
+      "accept": [],
+      "explanationZh": "代替 mes clés（复数），用 les。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "les",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-069",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "— Tu rappelles Marie ? — Oui, je ___ rappelle ce soir.",
+      "hint": "宾语代词或 y",
+      "answer": "la",
+      "accept": [],
+      "explanationZh": "代替 Marie（阴性单数），用 la。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "la",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，问句的 appelles 和答句的 rappelle 不一致，问句改成 rappelles；重新盲做答 la，一致。"
+      }
+    },
+    {
+      "id": "g8-070",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "— Vous allez au marché ? — Oui, on ___ va ensemble.",
+      "hint": "宾语代词或 y",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "y 代替 au marché（à + 地点）：on y va。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-071",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ce livre, je ___ lis pour la deuxième fois.",
+      "hint": "宾语代词或 y",
+      "answer": "le",
+      "accept": [],
+      "explanationZh": "代替 ce livre（阳性单数），用 le。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "le",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-072",
+      "point": "pronoms-cod-y-a1",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "— Vous restez à Paris ? — Oui, nous ___ restons une semaine.",
+      "hint": "宾语代词或 y",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "y 代替 à Paris：nous y restons。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-073",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Paul est ___ grand que son frère.",
+      "options": [
+        "très",
+        "beaucoup",
+        "plus"
+      ],
+      "answer": "plus",
+      "accept": [],
+      "explanationZh": "比较级是 plus + 形容词 + que。très 和 beaucoup 不能和 que 搭配。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "plus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-074",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ce film est ___ intéressant que le livre.",
+      "options": [
+        "moins",
+        "peu",
+        "pas"
+      ],
+      "answer": "moins",
+      "accept": [],
+      "explanationZh": "「不如」用 moins + 形容词 + que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "moins",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-075",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle court aussi vite ___ moi.",
+      "options": [
+        "comme",
+        "que",
+        "de"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "比较的第二项用 que 引出：aussi vite que moi，不用 comme。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-076",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ce gâteau est ___ que l’autre.",
+      "options": [
+        "plus bon",
+        "mieux",
+        "meilleur"
+      ],
+      "answer": "meilleur",
+      "accept": [],
+      "explanationZh": "bon 的比较级是 meilleur，不说 plus bon。mieux 是副词 bien 的比较级。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "meilleur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-077",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle chante ___ que moi.",
+      "options": [
+        "mieux",
+        "meilleur",
+        "plus bien"
+      ],
+      "answer": "mieux",
+      "accept": [],
+      "explanationZh": "修饰动词用副词：bien 的比较级是 mieux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mieux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-078",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "J’ai ___ de travail que toi.",
+      "options": [
+        "très",
+        "plus",
+        "aussi"
+      ],
+      "answer": "plus",
+      "accept": [],
+      "explanationZh": "比较名词的数量用 plus de / moins de / autant de + 名词 + que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "plus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-079",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il a autant ___ livres que moi.",
+      "options": [
+        "des",
+        "que",
+        "de"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "autant de + 名词，de 后面不加冠词：autant de livres。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-080",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Mon appartement est aussi cher ___ le tien.",
+      "options": [
+        "que",
+        "comme",
+        "de"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "同级比较是 aussi + 形容词 + que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-081",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le train est ___ rapide que le bus.",
+      "hint": "+",
+      "answer": "plus",
+      "accept": [],
+      "explanationZh": "「比……更」：plus + 形容词 + que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "plus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-082",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "En été, il y a ___ de touristes qu’en hiver.",
+      "hint": "+",
+      "answer": "plus",
+      "accept": [],
+      "explanationZh": "名词数量的比较：plus de + 名词 + que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "plus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-083",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ma sœur est ___ grande que moi : nous faisons la même taille.",
+      "hint": "=",
+      "answer": "aussi",
+      "accept": [],
+      "explanationZh": "「和……一样」：aussi + 形容词 + que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aussi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-084",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ce restaurant est ___ cher que l’autre.",
+      "hint": "−",
+      "answer": "moins",
+      "accept": [],
+      "explanationZh": "「不如……」：moins + 形容词 + que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "moins",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-085",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il travaille ___ que son collègue.",
+      "hint": "=，一个词",
+      "answer": "autant",
+      "accept": [],
+      "explanationZh": "比较动词用 autant que：il travaille autant que…。aussi 只和形容词、副词连用。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "autant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-086",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ce vin est ___ que l’autre.",
+      "hint": "bon，+",
+      "answer": "meilleur",
+      "accept": [],
+      "explanationZh": "bon 的比较级不规则：meilleur。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "meilleur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-087",
+      "point": "comparaison",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Tu parles français ___ que moi.",
+      "hint": "bien，+",
+      "answer": "mieux",
+      "accept": [],
+      "explanationZh": "bien 的比较级不规则：mieux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mieux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-088",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ la porte, s’il te plaît.",
+      "hint": "fermer · 命令式（tu）",
+      "answer": "Ferme",
+      "accept": [],
+      "verb": {
+        "inf": "fermer",
+        "tense": "impératif présent",
+        "person": "tu"
+      },
+      "explanationZh": "-er 动词的命令式 tu 形式没有 s：Ferme !",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ferme",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "提示加上人称（tu）后重新盲做，一致。g8-089 至 g8-097 同样处理。"
+      }
+    },
+    {
+      "id": "g8-089",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ vos livres à la page dix.",
+      "hint": "ouvrir · 命令式（vous）",
+      "answer": "Ouvrez",
+      "accept": [],
+      "verb": {
+        "inf": "ouvrir",
+        "tense": "impératif présent",
+        "person": "vous"
+      },
+      "explanationZh": "命令式的 vous 形式和现在时一样，去掉主语：Ouvrez。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ouvrez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-090",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ au cinéma ce soir !",
+      "hint": "aller · 命令式（nous）",
+      "answer": "Allons",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "impératif présent",
+        "person": "nous"
+      },
+      "explanationZh": "nous 的命令式表示「我们……吧」：Allons au cinéma !",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Allons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-091",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ tes devoirs avant le dîner.",
+      "hint": "finir · 命令式（tu）",
+      "answer": "Finis",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "impératif présent",
+        "person": "tu"
+      },
+      "explanationZh": "非 -er 动词的 tu 命令式保留 s：Finis。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Finis",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-092",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ patients, le spectacle va commencer.",
+      "hint": "être · 命令式（vous）",
+      "answer": "Soyez",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "impératif présent",
+        "person": "vous"
+      },
+      "explanationZh": "être 的命令式不规则：sois、soyons、soyez。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Soyez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-093",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "N’___ pas peur, Léo !",
+      "hint": "avoir · 命令式（tu）",
+      "answer": "aie",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "impératif présent",
+        "person": "tu"
+      },
+      "explanationZh": "avoir 的命令式不规则：aie、ayons、ayez。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aie",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-094",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ ce médicament deux fois par jour.",
+      "hint": "prendre · 命令式（vous）",
+      "answer": "Prenez",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "impératif présent",
+        "person": "vous"
+      },
+      "explanationZh": "vous 的命令式：Prenez。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Prenez",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "第一轮盲做答 Prends：原提示「prendre · 命令式」没写人称，Prends 和 Prenez 都对。提示改成「prendre · 命令式（vous）」后重新盲做，答 Prenez，一致。"
+      }
+    },
+    {
+      "id": "g8-095",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ plus fort, je n’entends rien.",
+      "hint": "parler · 命令式（tu）",
+      "answer": "Parle",
+      "accept": [],
+      "verb": {
+        "inf": "parler",
+        "tense": "impératif présent",
+        "person": "tu"
+      },
+      "explanationZh": "-er 动词的 tu 命令式去掉 s：Parle。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Parle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-096",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ une pause !",
+      "hint": "faire · 命令式（nous）",
+      "answer": "Faisons",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "impératif présent",
+        "person": "nous"
+      },
+      "explanationZh": "nous 的命令式：Faisons une pause（我们休息一下吧）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Faisons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-097",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ne ___ pas si vite !",
+      "hint": "manger · 命令式（tu）",
+      "answer": "mange",
+      "accept": [],
+      "verb": {
+        "inf": "manger",
+        "tense": "impératif présent",
+        "person": "tu"
+      },
+      "explanationZh": "否定命令式用 ne… pas 夹住动词；-er 动词的 tu 形式没有 s。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mange",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-098",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ à la boulangerie, s’il te plaît.",
+      "options": [
+        "Vas",
+        "Va",
+        "Aller"
+      ],
+      "answer": "Va",
+      "accept": [],
+      "explanationZh": "aller 的 tu 命令式是 va，没有 s。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Va",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-099",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___-toi, il est huit heures !",
+      "options": [
+        "Lèves",
+        "Te lève",
+        "Lève"
+      ],
+      "answer": "Lève",
+      "accept": [],
+      "explanationZh": "代词式动词的肯定命令式，代词放在动词后并变成 toi：Lève-toi !",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Lève",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-100",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ne ___ pas en retard !",
+      "options": [
+        "sois",
+        "es",
+        "être"
+      ],
+      "answer": "sois",
+      "accept": [],
+      "explanationZh": "être 的 tu 命令式是 sois：Ne sois pas en retard !",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sois",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-101",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___-moi ton stylo, s’il te plaît.",
+      "options": [
+        "Donnes",
+        "Donne",
+        "Donner"
+      ],
+      "answer": "Donne",
+      "accept": [],
+      "explanationZh": "-er 动词的 tu 命令式没有 s：Donne-moi。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Donne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-102",
+      "point": "imperatif",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ calmes, les enfants !",
+      "options": [
+        "Reste",
+        "Rester",
+        "Restez"
+      ],
+      "answer": "Restez",
+      "accept": [],
+      "explanationZh": "对几个人说话用 vous 的命令式：Restez calmes。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Restez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-103",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est un acteur ___ joue très bien.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "关系代词在从句里作主语，用 qui：qui joue。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-104",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Le film ___ je regarde est italien.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "在从句里作直接宾语，用 que；从句已经有主语 je。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-105",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est la ville ___ je suis né.",
+      "options": [
+        "que",
+        "qui",
+        "où"
+      ],
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "表示地点用 où：la ville où je suis né。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-106",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "J’ai une amie ___ parle cinq langues.",
+      "options": [
+        "qui",
+        "qu’",
+        "où"
+      ],
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "作 parle 的主语，用 qui。qui 从不省音。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-107",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Voici le livre ___ tu cherches.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "作 cherches 的直接宾语，用 que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-108",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est le jour ___ nous partons.",
+      "options": [
+        "que",
+        "qui",
+        "où"
+      ],
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "où 也可以表示时间：le jour où…（……的那一天）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-109",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Le gâteau ___ est sur la table est pour toi.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "作 est 的主语，用 qui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-110",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "La chanson ___ est très connue.",
+      "options": [
+        "qui elle chante",
+        "qu’elle chante",
+        "que elle chante"
+      ],
+      "answer": "qu’elle chante",
+      "accept": [],
+      "explanationZh": "作 chante 的宾语用 que，在元音前省音成 qu’。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qu’elle chante",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-111",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je connais un restaurant ___ est ouvert le dimanche.",
+      "hint": "关系代词",
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "后面直接是动词 est，关系代词作主语，用 qui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-112",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "C’est le quartier ___ j’habite.",
+      "hint": "关系代词",
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "表示地点：le quartier où j’habite。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-113",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Les gens ___ tu invites sont sympas.",
+      "hint": "关系代词",
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "作 invites 的直接宾语，用 que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-114",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle a un chien ___ s’appelle Milou.",
+      "hint": "关系代词",
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "作 s’appelle 的主语，用 qui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-115",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le pull ___ tu portes est joli.",
+      "hint": "关系代词",
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "作 portes 的直接宾语，用 que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-116",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "C’est le café ___ nous prenons le petit déjeuner.",
+      "hint": "关系代词",
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "从句已经有主语和宾语，le café 是地点，用 où。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-117",
+      "point": "relatifs-qui-que-ou",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "C’est un film ___ finit bien.",
+      "hint": "关系代词",
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "作 finit 的主语，用 qui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-118",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il ___ un rendez-vous à midi.",
+      "options": [
+        "à",
+        "as",
+        "a"
+      ],
+      "answer": "a",
+      "accept": [],
+      "explanationZh": "a 是动词 avoir（可以换成 avait）；à 是介词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "a",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-119",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je vais ___ la gare.",
+      "options": [
+        "à",
+        "a",
+        "as"
+      ],
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "这里是介词 à，带重音符；a 是动词 avoir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-120",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle ___ fatiguée.",
+      "options": [
+        "et",
+        "est",
+        "es"
+      ],
+      "answer": "est",
+      "accept": [],
+      "explanationZh": "est 是动词 être；et 是连词「和」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-121",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Du pain ___ du fromage, s’il vous plaît.",
+      "options": [
+        "est",
+        "es",
+        "et"
+      ],
+      "answer": "et",
+      "accept": [],
+      "explanationZh": "连接两个名词用连词 et。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "et",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-122",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ils ___ deux enfants.",
+      "options": [
+        "ont",
+        "on",
+        "sont"
+      ],
+      "answer": "ont",
+      "accept": [],
+      "explanationZh": "ont 是 avoir 的第三人称复数；on 是代词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-123",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ va au cinéma ce soir ?",
+      "options": [
+        "Ont",
+        "On",
+        "Ons"
+      ],
+      "answer": "On",
+      "accept": [],
+      "explanationZh": "on 是主语代词，可以换成 il；ont 是动词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "On",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-124",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Mes amis ___ en vacances.",
+      "options": [
+        "son",
+        "ont",
+        "sont"
+      ],
+      "answer": "sont",
+      "accept": [],
+      "explanationZh": "sont 是动词 être：ils sont en vacances。son 是主有形容词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-125",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il cherche ___ portefeuille.",
+      "options": [
+        "son",
+        "sont",
+        "sons"
+      ],
+      "answer": "son",
+      "accept": [],
+      "explanationZh": "son 是主有形容词，后面跟名词；sont 是动词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "son",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-126",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu préfères le thé ___ le café ?",
+      "options": [
+        "où",
+        "ou",
+        "on"
+      ],
+      "answer": "ou",
+      "accept": [],
+      "explanationZh": "ou 不带重音符是「或者」；où 是「哪里」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ou",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-127",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ est mon sac ?",
+      "options": [
+        "Ou",
+        "On",
+        "Où"
+      ],
+      "answer": "Où",
+      "accept": [],
+      "explanationZh": "问地点用 où，带重音符。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-128",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ une bonne idée !",
+      "options": [
+        "C’est",
+        "Ces",
+        "Ses"
+      ],
+      "answer": "C’est",
+      "accept": [],
+      "explanationZh": "c’est = ce + est，后面可以接带冠词的名词；ces、ses 后面直接接复数名词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "C’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g8-129",
+      "point": "homophones-grammaticaux",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Regarde ___ nuages là-bas !",
+      "options": [
+        "ses",
+        "ces",
+        "c’est"
+      ],
+      "answer": "ces",
+      "accept": [],
+      "explanationZh": "ces 是指示形容词（这些、那些）；ses 是「他的、她的」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ces",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

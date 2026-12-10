@@ -1,0 +1,160 @@
+{
+  "source": "Claude 2026-11-04，按 L'atelier B1 课本「Tableau des contenus」（印刷 p.6–11）的 Grammaire 一栏整理，按左页单元行的纵坐标对齐到单元；只列语法和栏内列出的动词。第 0 单元是 Bonjour / Bienvenue ! 复习单元。",
+  "book": "latelier-b1",
+  "units": {
+    "0": {
+      "title": "Bonjour / Bienvenue !",
+      "grammar": [
+        "Révision des temps sous forme de repérage : présent de l'indicatif et de l'impératif, passé composé, imparfait, futur proche et simple.",
+        "Les mots masculins en -ée"
+      ],
+      "verbs": [
+        "porter"
+      ],
+      "points": [
+        "present-irreguliers",
+        "passe-compose-auxiliaire-accord",
+        "imparfait-formation",
+        "futur-simple"
+      ]
+    },
+    "1": {
+      "title": "Écoute",
+      "grammar": [
+        "Le subjonctif présent (1) : exprimer la nécessité et la volonté",
+        "Les indéfinis : distinguer les adjectifs et les pronoms"
+      ],
+      "verbs": [
+        "jouer",
+        "prendre"
+      ],
+      "points": [
+        "subjonctif-present"
+      ]
+    },
+    "2": {
+      "title": "Travail",
+      "grammar": [
+        "Les adjectifs : différencier le sens selon la place et la forme",
+        "Les participes passés : accorder en fonction de l’auxiliaire et de la place du COD"
+      ],
+      "verbs": [
+        "mettre avoir"
+      ],
+      "points": [
+        "passe-compose-auxiliaire-accord"
+      ]
+    },
+    "3": {
+      "title": "Vie",
+      "grammar": [
+        "Le gérondif : exprimer la manière et la simultanéité",
+        "La cause et la conséquence : faire la distinction et comprendre leur lien"
+      ],
+      "verbs": [
+        "charger",
+        "entraîner"
+      ],
+      "points": []
+    },
+    "4": {
+      "title": "Recyclage",
+      "grammar": [
+        "Les pronoms relatifs : réviser qui, que, où et découvrir dont",
+        "Le plus-que-parfait : reconnaître sa forme et son antériorité"
+      ],
+      "verbs": [
+        "trouver",
+        "suivre"
+      ],
+      "points": [
+        "relatifs-dont-ce-qui",
+        "plus-que-parfait"
+      ]
+    },
+    "5": {
+      "title": "Curiosité",
+      "grammar": [
+        "Le discours indirect : rapporter au présent",
+        "La mise en relief"
+      ],
+      "verbs": [
+        "servir",
+        "dire"
+      ],
+      "points": [
+        "discours-indirect-present"
+      ]
+    },
+    "6": {
+      "title": "Actualité",
+      "grammar": [
+        "La nominalisation",
+        "La forme passive"
+      ],
+      "verbs": [
+        "lancer",
+        "donner"
+      ],
+      "points": [
+        "passif"
+      ]
+    },
+    "7": {
+      "title": "Innovation",
+      "grammar": [
+        "La condition et l’hypothèse",
+        "Les pronoms relatifs composés"
+      ],
+      "verbs": [
+        "passer",
+        "mettre"
+      ],
+      "points": [
+        "conditionnel-present"
+      ]
+    },
+    "8": {
+      "title": "Aventure",
+      "grammar": [
+        "Le participe présent : faire une relation",
+        "Le subjonctif présent (2) : exprimer une peur et une émotion"
+      ],
+      "verbs": [
+        "vivre",
+        "se fier"
+      ],
+      "points": [
+        "subjonctif-present",
+        "gerondif-participe-present"
+      ]
+    },
+    "9": {
+      "title": "Espace",
+      "grammar": [
+        "L’opposition et la concession",
+        "Le discours indirect : rapporter au passé"
+      ],
+      "verbs": [
+        "montrer",
+        "paraître"
+      ],
+      "points": []
+    },
+    "10": {
+      "title": "Égalité",
+      "grammar": [
+        "Le plus-que-parfait : savoir l’utiliser en lien avec l’imparfait et le passé composé",
+        "Les doubles pronoms"
+      ],
+      "verbs": [
+        "savoir",
+        "assister"
+      ],
+      "points": [
+        "plus-que-parfait",
+        "passe-compose-imparfait-recit"
+      ]
+    }
+  }
+}

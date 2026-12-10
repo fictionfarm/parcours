@@ -1,0 +1,24 @@
+/* Extends existing v3 lists/forms; all colors and fonts use the shared tokens. */
+.word3-controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 20px; }
+.word3-controls label, .word3-edit label { display: grid; gap: 4px; }
+.word3-controls input, .word3-controls select, .word3-edit textarea { font: inherit; color: var(--v-ink); background: var(--v-paper); border: 1px solid var(--v-line); border-radius: 6px; padding: 8px; max-width: 100%; }
+.word3-controls input[type='search'] { width: 280px; }
+.word3-form { font-size: 22px; margin-right: 12px; }
+.word3-detail { padding: 12px 0 8px; overflow-wrap: anywhere; }
+.word3-edit { display: grid; gap: 10px; margin-top: 20px; }
+.word3-edit textarea { width: 100%; min-height: 64px; resize: vertical; }
+.word3-edit label:has(input[type='checkbox']) { display: flex; align-items: center; }
+.word3-definition { white-space: pre-wrap; overflow-wrap: anywhere; }
+.word3-analysis { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 6px; max-width: 100%; }
+.word3-analysis-answer { font: 13px/1.6 var(--v-sans); color: var(--v-dim); }
+.word3-analysis-answer:not([hidden]) { display: grid; }
+.word3-table { width: 100%; border-collapse: collapse; margin: 24px 0; table-layout: fixed; }
+.word3-table caption { text-align: left; font-weight: 600; padding-bottom: 8px; }
+.word3-table th, .word3-table td { text-align: left; border-bottom: 1px solid var(--v-line); padding: 7px 8px; vertical-align: top; overflow-wrap: anywhere; }
+.word3-table th:first-child { width: 30%; }
+.word3-table tbody th { font-weight: 400; }
+.word3-table td { font-size: 20px; }
+.word3-forms p[lang='fr'], .tense3-examples [lang='fr'] { font-size: 21px; }
+.app3 .selection-translate .word3-actions { margin-top: 12px; }
+.app3 .selection-translate .word3-analysis { margin: 4px 0 8px; }
+.app3 .selection-translate footer { flex-wrap: wrap; }

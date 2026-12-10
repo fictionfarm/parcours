@@ -1,0 +1,98 @@
+/* 盲听 on Neon's layout (listening.html). The catalogue: groups, tracks, a ready drawer.
+   The round itself: a player card on the left, the work on the right, five steps in the toolbar. */
+
+/* ---------- Catalogue ---------- */
+.main3:has(> .v8-listen) { display: flex; flex-direction: column; overflow: hidden; }
+html:root .main3 .page3.v8-listen { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 16px var(--v8-page-x) 18px; }
+.v8-listen-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 194px minmax(0, 1fr) 304px; gap: 16px; }
+html:root .main3 .v8-listen ul { margin: 0; padding: 0; list-style: none; }
+.v8-listen-groups { min-height: 0; padding: 0 2px 0 0; }
+.v8-listen-groups ul { display: flex; flex-direction: column; gap: 2px; }
+.v8-listen-groups .v8-row { min-height: 38px; padding: 6px 10px; color: var(--ink-2); font: 400 var(--t-body)/1.3 var(--font-sans); }
+.v8-listen-groups .v8-row[aria-pressed='true'] { color: var(--ink); font-weight: 600; }
+.v8-listen-groups .v8-row-title { flex: 1; min-width: 0; }
+.v8-listen-groups .v8-row-tail { color: var(--faint); font: 400 var(--t-micro)/1 var(--font-sans); }
+.v8-listen-tracks { min-width: 0; min-height: 0; display: flex; flex-direction: column; border-radius: var(--r-panel); background: var(--paper, #fff); box-shadow: 0 0 0 0.5px var(--line), 0 1px 3px rgba(45, 42, 38, 0.04); overflow: hidden; }
+.v8-listen-head { flex: none; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 13px 14px 11px; border-bottom: 0.5px solid var(--line); }
+html:root .main3 .v8-listen-head h2 { margin: 0; min-width: 0; overflow: hidden; color: var(--ink); font: 600 var(--t-body)/1.3 var(--font-sans); text-overflow: ellipsis; white-space: nowrap; }
+.v8-listen-head span { flex: none; color: var(--muted); font: 400 var(--t-meta)/1.3 var(--font-sans); }
+.v8-listen-tracks > ul { flex: 1; min-height: 0; }
+.v8-listen-tracks li + li { border-top: 0.5px solid var(--line); }
+.v8-track { --motion-hover: rgba(58, 54, 48, 0.03); box-sizing: border-box; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 57px; padding: 10px 14px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: default; }
+.v8-track:hover { background: rgba(58, 54, 48, 0.03); }
+.v8-track[aria-pressed='true'] { --motion-hover: var(--slate-soft); background: var(--slate-soft); }
+.v8-track:focus-visible { outline: none; box-shadow: inset 0 0 0 2px var(--slate-ring); }
+.v8-track-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.v8-track-title { overflow: hidden; color: var(--ink); font: 400 var(--t-lead)/1.35 var(--font-serif); text-overflow: ellipsis; white-space: nowrap; }
+.v8-track-title:not([lang='fr']) { font: 500 var(--t-body)/1.4 var(--font-sans); }
+.v8-track small { color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-listen-empty { margin: auto; padding: 24px; color: var(--muted); font-size: var(--t-body); text-align: center; }
+html:root .app3 .v8-toolbar-lead select.v8-listen-book { height: 28px; max-width: 200px; padding: 0 26px 0 12px; border: 0; border-radius: var(--r-pill); background-color: rgba(255, 255, 255, 0.9); box-shadow: var(--glass-edge); color: var(--ink); font: 500 var(--t-meta)/1 var(--font-sans); }
+
+/* The ready drawer: what the chosen track is, how to do it, the start pinned to the bottom. */
+.v8-ready { min-height: 0; display: flex; flex-direction: column; padding: 16px; border-radius: var(--r-panel); background: var(--surface, rgba(58, 54, 48, 0.04)); box-shadow: inset 0 0 0 0.5px var(--line); overflow-y: auto; scrollbar-width: none; }
+.v8-ready:empty { visibility: hidden; }
+.v8-ready-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 6px; }
+html:root .main3 .v8-ready h2 { margin: 0; color: var(--ink); font: 500 var(--t-heading)/1.3 var(--font-serif); text-wrap: balance; }
+html:root .main3 .v8-ready h2:not([lang='fr']) { font: 600 var(--t-lead)/1.35 var(--font-sans); }
+.v8-ready-note { margin: 3px 0 0; color: var(--muted); font-size: var(--t-meta); }
+.v8-ready-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 0; }
+.v8-ready-facts > div { padding: 9px 11px; border-radius: var(--r-control); background: rgba(255, 255, 255, 0.82); box-shadow: 0 0 0 0.5px var(--line); }
+.v8-ready-facts dt { color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); }
+.v8-ready-facts dd { margin: 3px 0 0; color: var(--ink); font: 600 var(--t-body)/1.3 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .main3 .v8-ready-modes { display: flex; flex-direction: column; gap: 7px; margin: 14px 0 0; padding: 0; border: 0; min-width: 0; }
+.v8-ready-modes legend { margin: 0 0 7px; padding: 0; color: var(--ink-2); font: 600 var(--t-micro)/1.4 var(--font-sans); }
+.v8-ready-modes p { margin: 0; color: var(--muted); font-size: var(--t-meta); }
+.v8-ready-modes label { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border-radius: var(--r-control); background: rgba(255, 255, 255, 0.5); box-shadow: 0 0 0 0.5px var(--line); cursor: default; }
+.v8-ready-modes label[data-checked] { background: #fff; box-shadow: 0 0 0 1.5px var(--slate-deep, #3a4651), 0 2px 8px rgba(45, 56, 66, 0.1); }
+html:root .main3 .v8-ready-modes input[type='radio'] { appearance: none; flex: none; box-sizing: border-box; width: 14px; height: 14px; margin: 2px 0 0; border: 1.5px solid var(--line-strong); border-radius: 50%; background: #fff; }
+html:root .main3 .v8-ready-modes input[type='radio']:checked { border: 4px solid var(--slate-deep, #3a4651); }
+html:root .main3 .v8-ready-modes input[type='radio']:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--slate-ring); }
+.v8-ready-modes label span { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.v8-ready-modes label b { color: var(--ink); font: 600 var(--t-body)/1.35 var(--font-sans); }
+.v8-ready-modes label small { color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); }
+.v8-ready-actions { display: flex; flex-direction: column; gap: 8px; margin-top: auto; padding-top: 14px; }
+.v8-ready-actions::before { content: ''; height: 0; margin-bottom: 6px; border-top: 0.5px solid var(--line); }
+html:root:not([data-skin='crayon']) .v8-ready .v8-ready-start { display: flex; align-items: center; justify-content: center; height: 34px; font-size: var(--t-body); text-decoration: none; }
+.v8-ready-start[aria-disabled='true'] { opacity: 0.45; pointer-events: none; }
+.v8-ready-more { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; }
+html:root:not([data-skin='crayon']) .v8-ready-more .btn3 { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+
+@media (max-width: 1120px) {
+  .v8-listen-grid { grid-template-columns: 160px minmax(0, 1fr) 272px; gap: 12px; }
+}
+
+/* ---------- The five steps of a round, in the middle of the toolbar ---------- */
+.v8-toolbar-lead:has(> .v8-steps) { position: absolute; left: 50%; transform: translateX(-50%); }
+.topbar:has(.v8-steps) .step-progress { visibility: hidden; }
+.v8-steps { display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.v8-steps li { display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 9px 0 6px; border-radius: var(--r-pill); color: var(--faint); font: 500 var(--t-micro)/1 var(--font-sans); white-space: nowrap; }
+.v8-steps i { box-sizing: border-box; display: inline-grid; place-items: center; width: 13px; height: 13px; border: 1px solid currentColor; border-radius: 50%; font: 600 8px/1 var(--font-sans); font-style: normal; }
+.v8-steps li[data-done] { color: var(--sage); }
+.v8-steps li[aria-current='step'] { background: var(--mauve-soft); color: var(--ink); }
+@media (max-width: 1120px) { .v8-steps li:not([aria-current='step']) { padding: 0 3px; font-size: 0; gap: 0; } }
+
+/* ---------- The round: player card on the left, the work on the right ---------- */
+html:root .main3 .page3.rd-listen { padding: 16px var(--v8-page-x) 18px; }
+html:root .main3 .page3.rd-listen .page5-head { min-height: 0; margin: 0 0 10px; padding: 0; border: 0; }
+html:root .main3 .page3.rd-listen .page5-head h1 { margin: 0; color: var(--ink-2); font: 600 var(--t-meta)/1.4 var(--font-sans); }
+html:root .main3 .page3.rd-listen .page5-info { color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+html:root .main3 .page3.rd-listen .page5-columns { grid-template-columns: 316px minmax(0, 1fr); gap: 16px; align-items: stretch; }
+html:root .main3 .page3.rd-listen .page5-columns > section:first-child { padding: 0 16px 16px; border-radius: var(--r-panel); background: var(--surface, rgba(58, 54, 48, 0.04)); box-shadow: inset 0 0 0 0.5px var(--line); }
+html:root .main3 .page3.rd-listen .page5-columns > section:first-child > .page5-scroll { padding-top: 16px; }
+html:root .main3 .page3.rd-listen .page5-columns > section:first-child h2 { margin: 0 0 6px; color: var(--ink); font: 500 var(--t-heading)/1.3 var(--font-serif); }
+html:root .main3 .page3.rd-listen .page5-columns > section:first-child .note3 { color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .main3 .page3.rd-listen .page5-columns > section:first-child .next3 { margin-top: 14px; }
+html:root .main3 .page3.rd-listen .page5-columns > section:first-child .next3 .btn3 { width: 100%; height: 34px; justify-content: center; }
+html:root .main3 .page3.rd-listen .panel5 { align-self: stretch; padding: 18px 20px; border: 0; border-image: none; border-radius: var(--r-panel); background: var(--paper, #fff); box-shadow: 0 0 0 0.5px var(--line), 0 1px 3px rgba(45, 42, 38, 0.04); }
+html:root .main3 .page3.rd-listen .page5-columns > .panel5 { align-self: stretch; max-height: none; }
+html:root .main3 .page3.rd-listen-entry .panel5 { align-self: flex-start; width: min(100%, 460px); }
+html:root .main3 .page3.rd-listen .page5-footer { justify-content: flex-end; padding-top: 12px; border-top: 0.5px solid var(--line); }
+html:root .main3 .page3.rd-listen :is(textarea, input:not([type='checkbox'], [type='radio'], [type='range'])) { border: 1px solid var(--line-strong); background: var(--field-bg, #fff); }
+html:root .main3 .page3.rd-listen .listening3-options > button { border-radius: var(--r-control); box-shadow: inset 0 0 0 0.5px var(--line); background: rgba(255, 255, 255, 0.5); }
+html:root .main3 .page3.rd-listen .listening3-options > button[aria-pressed='true'] { background: #fff; box-shadow: inset 0 0 0 1.5px var(--slate-deep, #3a4651); }
+/* The steps in the toolbar already name the pass: the heading stays for screen readers and focus. */
+html:root .main3 .page3.rd-listen:not(.rd-listen-entry) .page5-head h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+html:root .main3 .page3.rd-listen:not(.rd-listen-entry) .page5-head:not(:has(.page5-info:not(:empty))) { margin: 0; }
+html:root .main3 .page3.rd-listen .page5-head-right { margin-inline-start: auto; }
+html:root .main3 .page3.rd-listen .page5-columns > .panel5 { margin-top: 0; }

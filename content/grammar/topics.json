@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "reviewedBy": "Claude",
+  "reviewedAt": "2026-12-10T03:00:00.000Z",
+  "topics": [
+    {
+      "key": "present-indicatif",
+      "level": "A1",
+      "labelZh": "直陈式现在时",
+      "labelFr": "le présent de l'indicatif"
+    },
+    {
+      "key": "negation",
+      "level": "A1",
+      "labelZh": "否定",
+      "labelFr": "la négation"
+    },
+    {
+      "key": "interrogation",
+      "level": "A1",
+      "labelZh": "疑问句",
+      "labelFr": "l'interrogation"
+    },
+    {
+      "key": "articles-noms",
+      "level": "A1",
+      "labelZh": "名词与冠词",
+      "labelFr": "le nom et l'article"
+    },
+    {
+      "key": "c-est-il-est",
+      "level": "A1",
+      "labelZh": "c’est 与 il est",
+      "labelFr": "« c’est » et « il est »"
+    },
+    {
+      "key": "adjectif-accord",
+      "level": "A1",
+      "labelZh": "形容词的性数配合",
+      "labelFr": "l'accord de l'adjectif"
+    },
+    {
+      "key": "adjectif-place",
+      "level": "A1",
+      "labelZh": "形容词的位置",
+      "labelFr": "la place de l'adjectif"
+    },
+    {
+      "key": "possessifs",
+      "level": "A1",
+      "labelZh": "主有形容词",
+      "labelFr": "les possessifs"
+    },
+    {
+      "key": "demonstratifs",
+      "level": "A1",
+      "labelZh": "指示形容词与指示代词",
+      "labelFr": "les démonstratifs"
+    },
+    {
+      "key": "quantite",
+      "level": "A1",
+      "labelZh": "数量的表达",
+      "labelFr": "l'expression de la quantité"
+    },
+    {
+      "key": "prepositions-lieu",
+      "level": "A1",
+      "labelZh": "地点介词",
+      "labelFr": "la situation dans l'espace"
+    },
+    {
+      "key": "expression-temps",
+      "level": "A1",
+      "labelZh": "时间的表达",
+      "labelFr": "l'expression du temps"
+    },
+    {
+      "key": "futur-proche",
+      "level": "A1",
+      "labelZh": "最近将来时",
+      "labelFr": "le futur proche"
+    },
+    {
+      "key": "passe-compose",
+      "level": "A1",
+      "labelZh": "复合过去时",
+      "labelFr": "le passé composé"
+    },
+    {
+      "key": "verbes-pronominaux",
+      "level": "A1",
+      "labelZh": "代词式动词",
+      "labelFr": "les verbes pronominaux"
+    },
+    {
+      "key": "pronoms-toniques",
+      "level": "A1",
+      "labelZh": "重读人称代词",
+      "labelFr": "les pronoms toniques"
+    },
+    {
+      "key": "imperatif",
+      "level": "A1",
+      "labelZh": "命令式",
+      "labelFr": "l'impératif"
+    },
+    {
+      "key": "comparaison",
+      "level": "A1",
+      "labelZh": "比较级与最高级",
+      "labelFr": "le comparatif et le superlatif"
+    },
+    {
+      "key": "relatifs-simples",
+      "level": "A1",
+      "labelZh": "简单关系代词",
+      "labelFr": "les pronoms relatifs simples"
+    },
+    {
+      "key": "homophones-grammaticaux",
+      "level": "A1",
+      "labelZh": "语法同音词",
+      "labelFr": "les homophones grammaticaux"
+    },
+    {
+      "key": "periphrases-verbales",
+      "level": "A1",
+      "labelZh": "venir de、être en train de 等",
+      "labelFr": "venir de, être en train de, être sur le point de"
+    },
+    {
+      "key": "il-y-a-impersonnels",
+      "level": "A1",
+      "labelZh": "il y a 与无人称 il",
+      "labelFr": "« il y a » et les verbes impersonnels"
+    },
+    {
+      "key": "pronoms-complements",
+      "level": "A2",
+      "labelZh": "宾语代词、y 和 en",
+      "labelFr": "les pronoms compléments, y et en"
+    },
+    {
+      "key": "imparfait",
+      "level": "A2",
+      "labelZh": "未完成过去时",
+      "labelFr": "l'imparfait"
+    },
+    {
+      "key": "futur-simple",
+      "level": "A2",
+      "labelZh": "简单将来时",
+      "labelFr": "le futur simple"
+    },
+    {
+      "key": "infinitif-apres-verbe",
+      "level": "A2",
+      "labelZh": "动词和介词后接不定式",
+      "labelFr": "l'infinitif après un verbe ou une préposition"
+    },
+    {
+      "key": "adverbe",
+      "level": "A2",
+      "labelZh": "副词",
+      "labelFr": "l'adverbe"
+    },
+    {
+      "key": "indefinis",
+      "level": "A2",
+      "labelZh": "泛指形容词与泛指代词",
+      "labelFr": "les indéfinis"
+    },
+    {
+      "key": "conditionnel-hypothese",
+      "level": "A2",
+      "labelZh": "条件式现在时与假设",
+      "labelFr": "le conditionnel présent et l'hypothèse"
+    },
+    {
+      "key": "relations-logiques",
+      "level": "A2",
+      "labelZh": "逻辑关系：原因、结果、让步",
+      "labelFr": "les relations logiques"
+    },
+    {
+      "key": "verbes-prepositions",
+      "level": "A2",
+      "labelZh": "动词与介词的搭配",
+      "labelFr": "les verbes et leurs prépositions"
+    },
+    {
+      "key": "exclamation",
+      "level": "A2",
+      "labelZh": "感叹句",
+      "labelFr": "la phrase exclamative"
+    },
+    {
+      "key": "passe-compose-imparfait",
+      "level": "B1",
+      "labelZh": "叙事中复合过去时与未完成过去时的分工",
+      "labelFr": "passé composé et imparfait dans le récit"
+    },
+    {
+      "key": "plus-que-parfait",
+      "level": "B1",
+      "labelZh": "愈过去时",
+      "labelFr": "le plus-que-parfait"
+    },
+    {
+      "key": "subjonctif-present",
+      "level": "B1",
+      "labelZh": "虚拟式现在时",
+      "labelFr": "le subjonctif présent"
+    },
+    {
+      "key": "passif",
+      "level": "B1",
+      "labelZh": "被动语态",
+      "labelFr": "la voix passive"
+    },
+    {
+      "key": "gerondif-participe-present",
+      "level": "B1",
+      "labelZh": "副动词、现在分词与动形容词",
+      "labelFr": "le gérondif, le participe présent et l'adjectif verbal"
+    },
+    {
+      "key": "participe-passe-preposition",
+      "level": "B1",
+      "labelZh": "用作形容词或介词的过去分词",
+      "labelFr": "le participe passé à valeur d'adjectif ou de préposition"
+    },
+    {
+      "key": "discours-indirect-present",
+      "level": "B1",
+      "labelZh": "间接引语（主句现在时）",
+      "labelFr": "le discours indirect au présent"
+    },
+    {
+      "key": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "labelZh": "时态配合与间接引语（主句过去时）",
+      "labelFr": "la concordance des temps au discours indirect"
+    },
+    {
+      "key": "relatifs-composes",
+      "level": "B1",
+      "labelZh": "复合关系代词",
+      "labelFr": "les pronoms relatifs composés"
+    },
+    {
+      "key": "infinitif-passe",
+      "level": "B1",
+      "labelZh": "不定式过去时",
+      "labelFr": "l'infinitif passé"
+    },
+    {
+      "key": "tournures-impersonnelles",
+      "level": "B1",
+      "labelZh": "无人称结构",
+      "labelFr": "les tournures impersonnelles"
+    },
+    {
+      "key": "prepositions-emplois",
+      "level": "B1",
+      "labelZh": "介词的用法",
+      "labelFr": "l'emploi des prépositions"
+    },
+    {
+      "key": "conditionnel-passe",
+      "level": "B2",
+      "labelZh": "条件式过去时与 si + 愈过去时",
+      "labelFr": "le conditionnel passé"
+    },
+    {
+      "key": "subjonctif-concession-but",
+      "level": "B2",
+      "labelZh": "虚拟式：怀疑、让步、目的、条件",
+      "labelFr": "le subjonctif : doute, concession, but, condition"
+    },
+    {
+      "key": "futur-anterieur",
+      "level": "B2",
+      "labelZh": "先将来时",
+      "labelFr": "le futur antérieur"
+    },
+    {
+      "key": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "labelZh": "强调句与名词化",
+      "labelFr": "la mise en relief et la nominalisation"
+    },
+    {
+      "key": "passe-simple-reconnaissance",
+      "level": "B2",
+      "labelZh": "简单过去时（认得即可）",
+      "labelFr": "le passé simple (reconnaissance)"
+    },
+    {
+      "key": "subjonctif-passe",
+      "level": "B2",
+      "labelZh": "虚拟式过去时",
+      "labelFr": "le subjonctif passé"
+    },
+    {
+      "key": "relatives-subjonctif",
+      "level": "B2",
+      "labelZh": "关系从句里的虚拟式",
+      "labelFr": "le subjonctif dans la proposition relative"
+    },
+    {
+      "key": "reprise-nominale-pronominale",
+      "level": "B2",
+      "labelZh": "名词替换与代词替换",
+      "labelFr": "la reprise nominale et pronominale"
+    },
+    {
+      "key": "probabilite",
+      "level": "B2",
+      "labelZh": "推测的表达",
+      "labelFr": "l'expression de la probabilité"
+    },
+    {
+      "key": "faire-laisser-infinitif",
+      "level": "B2",
+      "labelZh": "faire / laisser + 不定式",
+      "labelFr": "« faire » et « laisser » + infinitif"
+    },
+    {
+      "key": "accord-sujet-verbe",
+      "level": "B2",
+      "labelZh": "主语和动词的配合",
+      "labelFr": "l'accord du verbe avec le sujet"
+    }
+  ]
+}

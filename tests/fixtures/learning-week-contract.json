@@ -1,0 +1,48 @@
+[
+  {
+    "name": "completed course advances before the next calendar week",
+    "startDate": "2026-09-05",
+    "today": "2026-09-05",
+    "expectedWeek": 4,
+    "tasks": [
+      { "weekId": 1, "category": "grammar", "required": true, "status": "completed" },
+      { "weekId": 3, "category": "grammar", "required": true, "status": "completed" },
+      { "weekId": 3, "category": "input", "required": true, "status": "completed" },
+      { "weekId": 3, "category": "vocabulary", "required": true, "status": "completed" },
+      { "weekId": 3, "category": "writing", "required": true, "status": "completed" },
+      { "weekId": 4, "category": "grammar", "required": true, "status": "planned" }
+    ]
+  },
+  {
+    "name": "B1 self assessment exempts earlier courses and starts week 21",
+    "startDate": "2026-09-05",
+    "today": "2026-09-05",
+    "expectedWeek": 21,
+    "tasks": [
+      { "weekId": 1, "category": "grammar", "required": true, "status": "skipped" },
+      { "weekId": 3, "category": "grammar", "required": true, "status": "skipped" },
+      { "weekId": 11, "category": "input", "required": true, "status": "skipped" },
+      { "weekId": 20, "category": "writing", "required": true, "status": "skipped" },
+      { "weekId": 21, "category": "grammar", "required": true, "status": "planned" },
+      { "weekId": 22, "category": "grammar", "required": true, "status": "planned" }
+    ]
+  },
+  {
+    "name": "retired setup and empty review queues cannot block the next course",
+    "startDate": "2026-09-05",
+    "today": "2026-09-05",
+    "expectedWeek": 4,
+    "tasks": [
+      { "weekId": 1, "category": "grammar", "required": true, "status": "completed" },
+      { "weekId": 1, "category": "input", "required": true, "status": "planned" },
+      { "weekId": 1, "category": "writing", "required": true, "status": "planned" },
+      { "weekId": 2, "category": "grammar", "required": true, "status": "planned" },
+      { "weekId": 2, "category": "input", "required": true, "status": "planned" },
+      { "weekId": 2, "category": "review", "required": true, "status": "planned" },
+      { "weekId": 3, "category": "grammar", "required": true, "status": "completed" },
+      { "weekId": 3, "category": "review", "required": true, "status": "planned" },
+      { "weekId": 3, "category": "input", "required": false, "status": "planned" },
+      { "weekId": 4, "category": "grammar", "required": true, "status": "planned" }
+    ]
+  }
+]

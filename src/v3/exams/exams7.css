@@ -1,0 +1,104 @@
+/* 考试样题's working pages (section practice, writing and speaking practice, mock exam, results)
+   on the v7 foundation (docs/design-v7-foundation.md). The v6 layout stays: the paper on the left,
+   the answer card on the right. Only sizes, fills and lines change; a skin changes the --skin-*
+   values and nothing else. Rules start with `html:root .main3 .rd-exam` so they win over app3.css,
+   pages5.css, ui.css, exams.css and the crayon overrides of the older classes.
+   The page viewer keeps its own scrolling and zoom; only its frame and toolbar are restyled. */
+
+/* ---------- Frame ---------- */
+html:root .main3 .rd-exam .page5-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s-3); }
+html:root .main3 .rd-exam .page5-title > .btn3.quiet { margin-left: calc(-1 * var(--s-2)); }
+/* Facts, then the page's one action, on the head's line. */
+html:root .main3 .rd-exam .page5-head-right { flex-direction: row; flex-wrap: nowrap; align-items: center; max-width: 60%; gap: var(--s-3); }
+html:root .main3 .rd-exam .page5-head-right .row3 { flex-wrap: nowrap; gap: var(--s-2); }
+html:root .main3 .rd-exam .page5-info .number5 { margin: 0; color: var(--ui-ink); font: 600 var(--t-small)/1.4 var(--ui-font); }
+html:root .main3 .rd-exam .page5-info label { display: inline-flex; align-items: center; gap: var(--s-1); }
+html:root .main3 .rd-exam input[type="checkbox"] { width: 16px; height: 16px; margin: 0; border: 0; border-radius: var(--r-mark); background: var(--skin-control-bg); }
+html:root .main3 .rd-exam input[type="checkbox"]:checked { background: var(--skin-accent); }
+html:root .main3 .rd-exam input[type="checkbox"]:checked::before { color: var(--skin-on-accent); font-size: var(--t-caption); }
+html:root .main3 .rd-exam input[type="checkbox"]:disabled { opacity: .45; }
+html:root .main3 .rd-exam .exam6-audio { gap: var(--s-2); color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .rd-exam .exam6-audio select { min-height: 28px; font: var(--type-body); }
+html:root .main3 .rd-exam :is(h1, h2, h3):focus { outline: none; box-shadow: none; }
+html:root .main3 .rd-exam .exam5-error { margin: 0 0 var(--s-3); font: var(--type-body); }
+/* The card is as tall as what it holds and scrolls inside past the bottom of the window. */
+html:root .main3 .rd-exam .mock6-summary { margin: 0 0 var(--s-3); font: var(--type-body); }
+
+/* Surfaces. The crayon skin's coloured panels become the surface variables; the answer card has
+   `data-primary`, the one coloured outline a screen may have. */
+html:root .main3 .rd-exam .panel5 > h2,
+html:root .main3 .rd-exam .exam6-card h2 { margin: 0 0 var(--s-3); font: var(--type-label); }
+/* A score to see at a glance. */
+html:root .main3 .rd-exam .exam6-card h3 { margin: var(--s-4) 0 var(--s-2); font: var(--type-label); }
+html:root .main3 .rd-exam :is(.exam6-card, .mock6-intro-scroll, .mock6-paused, .prep6-transcripts) { scrollbar-width: none; }
+html:root .main3 .rd-exam :is(.exam6-card, .mock6-intro-scroll, .mock6-paused, .prep6-transcripts)::-webkit-scrollbar { display: none; }
+html:root .main3 .rd-exam .exam6-card #exam5-answers > section { margin-top: var(--s-4); border-top: 0; box-shadow: inset 0 .5px 0 var(--ui-line); }
+html:root .main3 .rd-exam .mock6-next,
+html:root .main3 .rd-exam .mock6-intro { align-self: flex-start; width: min(100%, 560px); }
+html:root .main3 .rd-exam .mock6-intro { flex: 0 1 auto; min-height: 0; }
+html:root .main3 .rd-exam .mock6-intro p,
+html:root .main3 .rd-exam .mock6-next p,
+html:root .main3 .rd-exam .mock6-paused p { margin: 0 0 var(--s-2); }
+html:root .main3 .rd-exam .mock6-durations { margin: 0 0 var(--s-3); padding-left: var(--s-5); font-variant-numeric: tabular-nums; }
+html:root .main3 .rd-exam .mock6-durations li { margin-block: var(--s-1); }
+html:root .main3 .rd-exam .mock6-paused { align-self: flex-start; flex: none; width: min(100%, 480px); }
+
+/* ---------- Text ---------- */
+html:root .main3 .rd-exam .note3 { margin: var(--s-1) 0; color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .rd-exam .error3 { font: var(--type-body); }
+html:root .main3 .rd-exam .exam6-correct { color: var(--ui-good); }
+html:root .main3 .rd-exam p { margin: var(--s-1) 0; }
+html:root .main3 .rd-exam :is(.exam6-answer, .exam6-production-review, .prep6-transcripts) [lang="fr"]:not(textarea, button, select) { font: var(--type-read); }
+
+/* ---------- Controls: two heights, one dark button, the rest filled ---------- */
+/* Inside the card and the viewer, buttons are the 24px row size. */
+html:root .main3 .rd-exam :is(.exam6-card, .exam6-toolbar, .mock6-paused) .btn3 { min-height: 24px; padding: 0 10px; }
+html:root .main3 .rd-exam .exam6-card h3 > .btn3.quiet { margin-left: calc(-1 * var(--s-2)); color: var(--ui-ink); font: var(--type-label); }
+html:root .main3 .rd-exam .exam6-card h3 > .btn3.quiet:disabled { opacity: 1; }
+html:root .main3 .rd-exam :is(button, a, input, textarea, select, [tabindex]):focus-visible { outline: none; box-shadow: var(--skin-focus); }
+
+/* Fields: no border, a quiet fill, the control radius. French is written in the reading serif. */
+html:root .main3 .rd-exam :is(textarea, input:not([type="checkbox"], [type="radio"], [type="range"])) { border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); }
+html:root .main3 .rd-exam textarea { box-sizing: border-box; padding: var(--s-2) var(--s-3); font: var(--type-read); }
+html:root .main3 .rd-exam textarea:not([lang]) { font: var(--type-body); }
+html:root .main3 .app3 .rd-exam select,
+html:root .app3 .main3 .rd-exam select { background-color: var(--skin-control-bg); }
+html:root .main3 .rd-exam .exam6-answer select { justify-self: start; width: auto; max-width: 100%; height: 24px; min-height: 24px; font: var(--type-body); }
+
+/* The segmented look for the paper's tabs (考生册 / 官方答案页 / 听力原文 / 评分表) and the mock
+   result's sections. They stay tabs with their panels; only the drawing changes. */
+html:root .main3 .rd-exam .filter5 { flex: none; display: inline-flex; flex-wrap: wrap; align-self: flex-start; gap: 0; margin: 0 0 var(--s-2); padding: 2px; border-radius: var(--r-control); background: var(--skin-control-bg); }
+html:root .main3 .rd-exam .filter5 button { height: 24px; padding: 0 10px; border: 0; border-radius: 6px; background: none; color: var(--skin-control-ink); font: var(--type-small); line-height: 24px; white-space: nowrap; }
+html:root .main3 .rd-exam .filter5 button[aria-selected="true"] { background: var(--skin-control-on); box-shadow: 0 0 0 .5px rgb(0 0 0 / .08), 0 1px 2px rgb(0 0 0 / .08); color: var(--ui-ink); font-weight: 500; }
+html:root .main3 .rd-exam .filter5 button:focus-visible { box-shadow: var(--skin-focus-inset); }
+html:root .main3 .rd-exam > .filter5 { margin-bottom: var(--s-3); }
+
+/* ---------- The paper ---------- */
+html:root .main3 .rd-exam .exam5-material-notes .note3 { margin: 0 0 var(--s-1); }
+html:root .main3 .rd-exam .exam6-toolbar { flex-wrap: nowrap; }
+html:root .main3 .rd-exam .exam6-toolbar span { flex: 0 1 auto; min-width: 0; overflow: hidden; color: var(--ui-muted); font: var(--type-small); font-variant-numeric: tabular-nums; text-overflow: ellipsis; white-space: nowrap; }
+html:root .main3 .rd-exam .exam6-image:focus-visible { box-shadow: var(--skin-focus-inset); }
+html:root .main3 .rd-exam .prep6-transcripts { margin-bottom: var(--s-2); }
+html:root .main3 .rd-exam .prep6-transcripts summary { color: var(--ui-muted); font: var(--type-small); }
+
+/* ---------- The answer card ---------- */
+html:root .main3 .rd-exam .exam6-answer h3 { margin: 0 0 var(--s-2); color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .rd-exam .exam6-answer :is(label, legend) { gap: var(--s-1); color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .rd-exam .exam6-answer legend { margin-bottom: var(--s-1); }
+html:root .main3 .rd-exam .exam6-answer textarea { min-height: 72px; color: var(--ui-ink); }
+html:root .main3 .rd-exam.mock6-page .exam6-answer textarea { min-height: 160px; }
+/* Choices read as one segmented row; the chosen ones are lifted. */
+html:root .main3 .rd-exam .exam6-answer fieldset > .row3 { display: inline-flex; flex-wrap: wrap; gap: 0; padding: 2px; border-radius: var(--r-control); background: var(--skin-control-bg); }
+html:root .main3 .rd-exam .exam6-answer fieldset > .row3 > .btn3 { min-height: 24px; padding: 0 10px; border: 0; border-radius: 6px; background: none; color: var(--skin-control-ink); font: var(--type-body); }
+html:root .main3 .rd-exam .exam6-answer fieldset > .row3 > .btn3:hover { color: var(--ui-ink); }
+html:root .main3 .rd-exam .exam6-answer fieldset > .row3 > .btn3[aria-pressed="true"] { background: var(--skin-control-on); box-shadow: 0 0 0 .5px rgb(0 0 0 / .08), 0 1px 2px rgb(0 0 0 / .08); color: var(--ui-ink); font-weight: 600; }
+html:root .main3 .rd-exam .exam6-answer fieldset > .row3 > .btn3:focus-visible { box-shadow: var(--skin-focus-inset); }
+html:root .main3 .rd-exam .accents3 { gap: var(--s-1); margin: var(--s-2) 0 0; }
+html:root .main3 .rd-exam .accents3 button { min-width: 24px; width: auto; height: 24px; padding: 0 4px; border: 0; border-radius: var(--r-mark); background: var(--skin-control-bg); color: var(--ui-ink); font: 400 var(--t-read)/24px var(--ui-serif); }
+html:root .main3 .rd-exam .accents3 button:hover { background: var(--skin-control-hover); }
+
+/* ---------- Writing and speaking review ---------- */
+html:root .main3 .rd-exam .exam6-production-review .row3 { gap: var(--s-2); }
+html:root .main3 .rd-exam .exam6-production-review h4 { margin: var(--s-3) 0 var(--s-1); font: var(--type-label); }
+html:root .main3 .rd-exam .exam6-production-review :is(ul, ol) { margin: var(--s-1) 0; padding-left: var(--s-5); }
+html:root .main3 .rd-exam .exam6-criterion { padding: var(--s-2) 0; border-bottom: 0; box-shadow: inset 0 -.5px 0 var(--ui-line); }

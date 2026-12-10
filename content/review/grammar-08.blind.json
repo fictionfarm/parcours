@@ -1,0 +1,793 @@
+{
+  "batch": "grammar-08",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 129,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g8-001",
+      "key": "j’ai mangé",
+      "answer": "j’ai mangé",
+      "agree": true
+    },
+    {
+      "id": "g8-002",
+      "key": "tu as fini",
+      "answer": "tu as fini",
+      "agree": true
+    },
+    {
+      "id": "g8-003",
+      "key": "il a pris",
+      "answer": "il a pris",
+      "agree": true
+    },
+    {
+      "id": "g8-004",
+      "key": "nous avons fait",
+      "answer": "nous avons fait",
+      "agree": true
+    },
+    {
+      "id": "g8-005",
+      "key": "vous avez vu",
+      "answer": "vous avez vu",
+      "agree": true
+    },
+    {
+      "id": "g8-006",
+      "key": "ils ont eu",
+      "answer": "ils ont eu",
+      "agree": true
+    },
+    {
+      "id": "g8-007",
+      "key": "j’ai été",
+      "answer": "j’ai été",
+      "agree": true
+    },
+    {
+      "id": "g8-008",
+      "key": "avons regardé",
+      "answer": "avons regardé",
+      "agree": true
+    },
+    {
+      "id": "g8-009",
+      "key": "as bu",
+      "answer": "as bu",
+      "agree": true
+    },
+    {
+      "id": "g8-010",
+      "key": "a écrit",
+      "answer": "a écrit",
+      "agree": true
+    },
+    {
+      "id": "g8-011",
+      "key": "ai pris",
+      "answer": "ai pris",
+      "agree": true
+    },
+    {
+      "id": "g8-012",
+      "key": "ont attendu",
+      "answer": "ont attendu",
+      "agree": true
+    },
+    {
+      "id": "g8-013",
+      "key": "avez lu",
+      "answer": "avez lu",
+      "agree": true
+    },
+    {
+      "id": "g8-014",
+      "key": "a dormi",
+      "answer": "a dormi",
+      "agree": true
+    },
+    {
+      "id": "g8-015",
+      "key": "a pu",
+      "answer": "a pu",
+      "agree": true
+    },
+    {
+      "id": "g8-016",
+      "key": "ont acheté",
+      "answer": "ont acheté",
+      "agree": true
+    },
+    {
+      "id": "g8-017",
+      "key": "ai perdu",
+      "answer": "ai perdu",
+      "agree": true
+    },
+    {
+      "id": "g8-018",
+      "key": "reçu",
+      "answer": "reçu",
+      "agree": true
+    },
+    {
+      "id": "g8-019",
+      "key": "ouvert",
+      "answer": "ouvert",
+      "agree": true
+    },
+    {
+      "id": "g8-020",
+      "key": "dit",
+      "answer": "dit",
+      "agree": true
+    },
+    {
+      "id": "g8-021",
+      "key": "elle est sortie",
+      "answer": "elle est sortie",
+      "agree": true
+    },
+    {
+      "id": "g8-022",
+      "key": "ils sont arrivés",
+      "answer": "ils sont arrivés",
+      "agree": true
+    },
+    {
+      "id": "g8-023",
+      "key": "elles sont restées",
+      "answer": "elles sont restées",
+      "agree": true
+    },
+    {
+      "id": "g8-024",
+      "key": "il est venu",
+      "answer": "il est venu",
+      "agree": true
+    },
+    {
+      "id": "g8-025",
+      "key": "elle est allée",
+      "answer": "elle est allée",
+      "agree": true
+    },
+    {
+      "id": "g8-026",
+      "key": "est arrivée",
+      "answer": "est arrivée",
+      "agree": true
+    },
+    {
+      "id": "g8-027",
+      "key": "sont rentrés",
+      "answer": "sont rentrés",
+      "agree": true
+    },
+    {
+      "id": "g8-028",
+      "key": "est née",
+      "answer": "est née",
+      "agree": true
+    },
+    {
+      "id": "g8-029",
+      "key": "est tombé",
+      "answer": "est tombé",
+      "agree": true
+    },
+    {
+      "id": "g8-030",
+      "key": "sont sorties",
+      "answer": "sont sorties",
+      "agree": true
+    },
+    {
+      "id": "g8-031",
+      "key": "es resté",
+      "answer": "es resté",
+      "agree": true
+    },
+    {
+      "id": "g8-032",
+      "key": "est morte",
+      "answer": "est morte",
+      "agree": true
+    },
+    {
+      "id": "g8-033",
+      "key": "est parti",
+      "answer": "est parti",
+      "agree": true
+    },
+    {
+      "id": "g8-034",
+      "key": "sont",
+      "answer": "sont",
+      "agree": true
+    },
+    {
+      "id": "g8-035",
+      "key": "montée",
+      "answer": "montée",
+      "agree": true
+    },
+    {
+      "id": "g8-036",
+      "key": "je me lève",
+      "answer": "je me lève",
+      "agree": true
+    },
+    {
+      "id": "g8-037",
+      "key": "tu te couches",
+      "answer": "tu te couches",
+      "agree": true
+    },
+    {
+      "id": "g8-038",
+      "key": "nous nous promenons",
+      "answer": "nous nous promenons",
+      "agree": true
+    },
+    {
+      "id": "g8-039",
+      "key": "ils s’habillent",
+      "answer": "ils s’habillent",
+      "agree": true
+    },
+    {
+      "id": "g8-040",
+      "key": "se réveille",
+      "answer": "se réveille",
+      "agree": true
+    },
+    {
+      "id": "g8-041",
+      "key": "me lave",
+      "answer": "me lave",
+      "agree": true
+    },
+    {
+      "id": "g8-042",
+      "key": "vous couchez",
+      "answer": "vous couchez",
+      "agree": true
+    },
+    {
+      "id": "g8-043",
+      "key": "s’amusent",
+      "answer": "s’amusent",
+      "agree": true
+    },
+    {
+      "id": "g8-044",
+      "key": "t’appelles",
+      "answer": "t’appelles",
+      "agree": true
+    },
+    {
+      "id": "g8-045",
+      "key": "se retrouve",
+      "answer": "se retrouve",
+      "agree": true
+    },
+    {
+      "id": "g8-046",
+      "key": "nous levons",
+      "answer": "nous levons",
+      "agree": true
+    },
+    {
+      "id": "g8-047",
+      "key": "se rase",
+      "answer": "se rase",
+      "agree": true
+    },
+    {
+      "id": "g8-048",
+      "key": "me lève",
+      "answer": "me lève",
+      "agree": true
+    },
+    {
+      "id": "g8-049",
+      "key": "nous retrouvons",
+      "answer": "nous retrouvons",
+      "agree": true
+    },
+    {
+      "id": "g8-050",
+      "key": "vous appelez",
+      "answer": "vous appelez",
+      "agree": true
+    },
+    {
+      "id": "g8-051",
+      "key": "peux",
+      "answer": "peux",
+      "agree": true
+    },
+    {
+      "id": "g8-052",
+      "key": "doit",
+      "answer": "doit",
+      "agree": true
+    },
+    {
+      "id": "g8-053",
+      "key": "voir",
+      "answer": "voir",
+      "agree": true
+    },
+    {
+      "id": "g8-054",
+      "key": "faut",
+      "answer": "faut",
+      "agree": true
+    },
+    {
+      "id": "g8-055",
+      "key": "ouvrir",
+      "answer": "ouvrir",
+      "agree": true
+    },
+    {
+      "id": "g8-056",
+      "key": "pouvez",
+      "answer": "pouvez",
+      "agree": true
+    },
+    {
+      "id": "g8-057",
+      "key": "veut",
+      "answer": "veut",
+      "agree": true
+    },
+    {
+      "id": "g8-058",
+      "key": "devons",
+      "answer": "devons",
+      "agree": true
+    },
+    {
+      "id": "g8-059",
+      "key": "acheter",
+      "answer": "acheter",
+      "agree": true
+    },
+    {
+      "id": "g8-060",
+      "key": "réserver",
+      "answer": "réserver",
+      "agree": true
+    },
+    {
+      "id": "g8-061",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g8-062",
+      "key": "la",
+      "answer": "la",
+      "agree": true
+    },
+    {
+      "id": "g8-063",
+      "key": "les",
+      "answer": "les",
+      "agree": true
+    },
+    {
+      "id": "g8-064",
+      "key": "j’y vais",
+      "answer": "j’y vais",
+      "agree": true
+    },
+    {
+      "id": "g8-065",
+      "key": "l’adore",
+      "answer": "l’adore",
+      "agree": true
+    },
+    {
+      "id": "g8-066",
+      "key": "y",
+      "answer": "y",
+      "agree": true
+    },
+    {
+      "id": "g8-067",
+      "key": "l’écoute",
+      "answer": "l’écoute",
+      "agree": true
+    },
+    {
+      "id": "g8-068",
+      "key": "les",
+      "answer": "les",
+      "agree": true
+    },
+    {
+      "id": "g8-069",
+      "key": "la",
+      "answer": "la",
+      "agree": true
+    },
+    {
+      "id": "g8-070",
+      "key": "y",
+      "answer": "y",
+      "agree": true
+    },
+    {
+      "id": "g8-071",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g8-072",
+      "key": "y",
+      "answer": "y",
+      "agree": true
+    },
+    {
+      "id": "g8-073",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g8-074",
+      "key": "moins",
+      "answer": "moins",
+      "agree": true
+    },
+    {
+      "id": "g8-075",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g8-076",
+      "key": "meilleur",
+      "answer": "meilleur",
+      "agree": true
+    },
+    {
+      "id": "g8-077",
+      "key": "mieux",
+      "answer": "mieux",
+      "agree": true
+    },
+    {
+      "id": "g8-078",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g8-079",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g8-080",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g8-081",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g8-082",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g8-083",
+      "key": "aussi",
+      "answer": "aussi",
+      "agree": true
+    },
+    {
+      "id": "g8-084",
+      "key": "moins",
+      "answer": "moins",
+      "agree": true
+    },
+    {
+      "id": "g8-085",
+      "key": "autant",
+      "answer": "autant",
+      "agree": true
+    },
+    {
+      "id": "g8-086",
+      "key": "meilleur",
+      "answer": "meilleur",
+      "agree": true
+    },
+    {
+      "id": "g8-087",
+      "key": "mieux",
+      "answer": "mieux",
+      "agree": true
+    },
+    {
+      "id": "g8-088",
+      "key": "Ferme",
+      "answer": "Ferme",
+      "agree": true
+    },
+    {
+      "id": "g8-089",
+      "key": "Ouvrez",
+      "answer": "Ouvrez",
+      "agree": true
+    },
+    {
+      "id": "g8-090",
+      "key": "Allons",
+      "answer": "Allons",
+      "agree": true
+    },
+    {
+      "id": "g8-091",
+      "key": "Finis",
+      "answer": "Finis",
+      "agree": true
+    },
+    {
+      "id": "g8-092",
+      "key": "Soyez",
+      "answer": "Soyez",
+      "agree": true
+    },
+    {
+      "id": "g8-093",
+      "key": "aie",
+      "answer": "aie",
+      "agree": true
+    },
+    {
+      "id": "g8-094",
+      "key": "Prenez",
+      "answer": "Prenez",
+      "agree": true
+    },
+    {
+      "id": "g8-095",
+      "key": "Parle",
+      "answer": "Parle",
+      "agree": true
+    },
+    {
+      "id": "g8-096",
+      "key": "Faisons",
+      "answer": "Faisons",
+      "agree": true
+    },
+    {
+      "id": "g8-097",
+      "key": "mange",
+      "answer": "mange",
+      "agree": true
+    },
+    {
+      "id": "g8-098",
+      "key": "Va",
+      "answer": "Va",
+      "agree": true
+    },
+    {
+      "id": "g8-099",
+      "key": "Lève",
+      "answer": "Lève",
+      "agree": true
+    },
+    {
+      "id": "g8-100",
+      "key": "sois",
+      "answer": "sois",
+      "agree": true
+    },
+    {
+      "id": "g8-101",
+      "key": "Donne",
+      "answer": "Donne",
+      "agree": true
+    },
+    {
+      "id": "g8-102",
+      "key": "Restez",
+      "answer": "Restez",
+      "agree": true
+    },
+    {
+      "id": "g8-103",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g8-104",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g8-105",
+      "key": "où",
+      "answer": "où",
+      "agree": true
+    },
+    {
+      "id": "g8-106",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g8-107",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g8-108",
+      "key": "où",
+      "answer": "où",
+      "agree": true
+    },
+    {
+      "id": "g8-109",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g8-110",
+      "key": "qu’elle chante",
+      "answer": "qu’elle chante",
+      "agree": true
+    },
+    {
+      "id": "g8-111",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g8-112",
+      "key": "où",
+      "answer": "où",
+      "agree": true
+    },
+    {
+      "id": "g8-113",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g8-114",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g8-115",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g8-116",
+      "key": "où",
+      "answer": "où",
+      "agree": true
+    },
+    {
+      "id": "g8-117",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g8-118",
+      "key": "a",
+      "answer": "a",
+      "agree": true
+    },
+    {
+      "id": "g8-119",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g8-120",
+      "key": "est",
+      "answer": "est",
+      "agree": true
+    },
+    {
+      "id": "g8-121",
+      "key": "et",
+      "answer": "et",
+      "agree": true
+    },
+    {
+      "id": "g8-122",
+      "key": "ont",
+      "answer": "ont",
+      "agree": true
+    },
+    {
+      "id": "g8-123",
+      "key": "On",
+      "answer": "On",
+      "agree": true
+    },
+    {
+      "id": "g8-124",
+      "key": "sont",
+      "answer": "sont",
+      "agree": true
+    },
+    {
+      "id": "g8-125",
+      "key": "son",
+      "answer": "son",
+      "agree": true
+    },
+    {
+      "id": "g8-126",
+      "key": "ou",
+      "answer": "ou",
+      "agree": true
+    },
+    {
+      "id": "g8-127",
+      "key": "Où",
+      "answer": "Où",
+      "agree": true
+    },
+    {
+      "id": "g8-128",
+      "key": "C’est",
+      "answer": "C’est",
+      "agree": true
+    },
+    {
+      "id": "g8-129",
+      "key": "ces",
+      "answer": "ces",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g8-069"
+    ],
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "date": "2026-12-10",
+    "reason": "抽查后改了这些题的题干、提示或选项，按新题重新盲做（Opus 5.5 子代理，只看到题目）。"
+  }
+}

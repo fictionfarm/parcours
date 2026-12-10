@@ -1,0 +1,635 @@
+{
+  "batch": "grammar-02",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "items": 100,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g2-001",
+      "key": "l’",
+      "codex": "l’",
+      "agree": true
+    },
+    {
+      "id": "g2-002",
+      "key": "le lui",
+      "codex": "le lui",
+      "agree": true
+    },
+    {
+      "id": "g2-003",
+      "key": "lui",
+      "codex": "lui",
+      "agree": true
+    },
+    {
+      "id": "g2-004",
+      "key": "leur",
+      "codex": "leur",
+      "agree": true
+    },
+    {
+      "id": "g2-005",
+      "key": "y",
+      "codex": "y",
+      "agree": true
+    },
+    {
+      "id": "g2-006",
+      "key": "en",
+      "codex": "en",
+      "agree": true
+    },
+    {
+      "id": "g2-007",
+      "key": "y",
+      "codex": "y",
+      "agree": true
+    },
+    {
+      "id": "g2-008",
+      "key": "en",
+      "codex": "en",
+      "agree": true
+    },
+    {
+      "id": "g2-009",
+      "key": "l’",
+      "codex": "l’",
+      "agree": true
+    },
+    {
+      "id": "g2-010",
+      "key": "les",
+      "codex": "les",
+      "agree": true
+    },
+    {
+      "id": "g2-011",
+      "key": "leur",
+      "codex": "leur",
+      "agree": true
+    },
+    {
+      "id": "g2-012",
+      "key": "en",
+      "codex": "en",
+      "agree": true
+    },
+    {
+      "id": "g2-013",
+      "key": "y",
+      "codex": "y",
+      "agree": true
+    },
+    {
+      "id": "g2-014",
+      "key": "te les",
+      "codex": "te les",
+      "agree": true
+    },
+    {
+      "id": "g2-015",
+      "key": "en",
+      "codex": "en",
+      "agree": true
+    },
+    {
+      "id": "g2-016",
+      "key": "l’",
+      "codex": "l’",
+      "agree": true
+    },
+    {
+      "id": "g2-017",
+      "key": "y",
+      "codex": "y",
+      "agree": true
+    },
+    {
+      "id": "g2-018",
+      "key": "j’avais vu",
+      "codex": "j’avais vu",
+      "agree": true
+    },
+    {
+      "id": "g2-019",
+      "key": "elle était partie",
+      "codex": "elle était partie",
+      "agree": true
+    },
+    {
+      "id": "g2-020",
+      "key": "ils avaient pris",
+      "codex": "ils avaient pris",
+      "agree": true
+    },
+    {
+      "id": "g2-021",
+      "key": "nous étions arrivés",
+      "codex": "nous étions arrivés",
+      "agree": true
+    },
+    {
+      "id": "g2-022",
+      "key": "tu avais fini",
+      "codex": "tu avais fini",
+      "agree": true
+    },
+    {
+      "id": "g2-023",
+      "key": "elles s’étaient levées",
+      "codex": "elles s’étaient levées",
+      "agree": true
+    },
+    {
+      "id": "g2-024",
+      "key": "avait commencé",
+      "codex": "avait commencé",
+      "agree": true
+    },
+    {
+      "id": "g2-025",
+      "key": "avions tourné",
+      "codex": "avions tourné",
+      "agree": true
+    },
+    {
+      "id": "g2-026",
+      "key": "avait tourné",
+      "codex": "avait tourné",
+      "agree": true
+    },
+    {
+      "id": "g2-027",
+      "key": "étaient partis",
+      "codex": "étaient partis",
+      "agree": true
+    },
+    {
+      "id": "g2-028",
+      "key": "avais oublié",
+      "codex": "avais oublié",
+      "agree": true
+    },
+    {
+      "id": "g2-029",
+      "key": "avait dit",
+      "codex": "avait dit",
+      "agree": true
+    },
+    {
+      "id": "g2-030",
+      "key": "avaient changé",
+      "codex": "avaient changé",
+      "agree": true
+    },
+    {
+      "id": "g2-031",
+      "key": "avait vécu",
+      "codex": "avait vécu",
+      "agree": true
+    },
+    {
+      "id": "g2-032",
+      "key": "avait ouvert",
+      "codex": "avait ouvert",
+      "agree": true
+    },
+    {
+      "id": "g2-033",
+      "key": "avaient filmé",
+      "codex": "avaient filmé",
+      "agree": true
+    },
+    {
+      "id": "g2-034",
+      "key": "était parti",
+      "codex": "était parti",
+      "agree": true
+    },
+    {
+      "id": "g2-035",
+      "key": "est éclairée",
+      "codex": "est éclairée",
+      "agree": true
+    },
+    {
+      "id": "g2-036",
+      "key": "sont construits",
+      "codex": "sont construits",
+      "agree": true
+    },
+    {
+      "id": "g2-037",
+      "key": "a été écrit",
+      "codex": "a été écrit",
+      "agree": true
+    },
+    {
+      "id": "g2-038",
+      "key": "ont été tournées",
+      "codex": "ont été tournées",
+      "agree": true
+    },
+    {
+      "id": "g2-039",
+      "key": "est couvert",
+      "codex": "est couvert",
+      "agree": true
+    },
+    {
+      "id": "g2-040",
+      "key": "est visitée",
+      "codex": "est visitée",
+      "agree": true
+    },
+    {
+      "id": "g2-041",
+      "key": "ont été développées",
+      "codex": "ont été développées",
+      "agree": true
+    },
+    {
+      "id": "g2-042",
+      "key": "est accompagné",
+      "codex": "est accompagné",
+      "agree": true
+    },
+    {
+      "id": "g2-043",
+      "key": "a été réalisé",
+      "codex": "a été réalisé",
+      "agree": true
+    },
+    {
+      "id": "g2-044",
+      "key": "ont été envoyées",
+      "codex": "ont été envoyées",
+      "agree": true
+    },
+    {
+      "id": "g2-045",
+      "key": "est lu",
+      "codex": "est lu",
+      "agree": true
+    },
+    {
+      "id": "g2-046",
+      "key": "est couverte",
+      "codex": "est couverte",
+      "agree": true
+    },
+    {
+      "id": "g2-047",
+      "key": "est interviewé",
+      "codex": "est interviewé",
+      "agree": true
+    },
+    {
+      "id": "g2-048",
+      "key": "est connue",
+      "codex": "est connue",
+      "agree": true
+    },
+    {
+      "id": "g2-049",
+      "key": "ont été écrites",
+      "codex": "ont été écrites",
+      "agree": true
+    },
+    {
+      "id": "g2-050",
+      "key": "est fermée",
+      "codex": "est fermée",
+      "agree": true
+    },
+    {
+      "id": "g2-051",
+      "key": "ont été cousus",
+      "codex": "ont été cousus",
+      "agree": true
+    },
+    {
+      "id": "g2-052",
+      "key": "en buvant",
+      "codex": "en buvant",
+      "agree": true
+    },
+    {
+      "id": "g2-053",
+      "key": "en vivant",
+      "codex": "en vivant",
+      "agree": true
+    },
+    {
+      "id": "g2-054",
+      "key": "en portant",
+      "codex": "en portant",
+      "agree": true
+    },
+    {
+      "id": "g2-055",
+      "key": "en lisant",
+      "codex": "en lisant",
+      "agree": true
+    },
+    {
+      "id": "g2-056",
+      "key": "en marchant",
+      "codex": "en marchant",
+      "agree": true
+    },
+    {
+      "id": "g2-057",
+      "key": "en ouvrant",
+      "codex": "en ouvrant",
+      "agree": true
+    },
+    {
+      "id": "g2-058",
+      "key": "en prenant",
+      "codex": "en prenant",
+      "agree": true
+    },
+    {
+      "id": "g2-059",
+      "key": "en revoyant",
+      "codex": "en revoyant",
+      "agree": true
+    },
+    {
+      "id": "g2-060",
+      "key": "En flânant",
+      "codex": "En flânant",
+      "agree": true
+    },
+    {
+      "id": "g2-061",
+      "key": "en regardant",
+      "codex": "en regardant",
+      "agree": true
+    },
+    {
+      "id": "g2-062",
+      "key": "En traversant",
+      "codex": "En traversant",
+      "agree": true
+    },
+    {
+      "id": "g2-063",
+      "key": "En arrivant",
+      "codex": "En arrivant",
+      "agree": true
+    },
+    {
+      "id": "g2-064",
+      "key": "en préparant",
+      "codex": "en préparant",
+      "agree": true
+    },
+    {
+      "id": "g2-065",
+      "key": "Sachant",
+      "codex": "Sachant",
+      "agree": true
+    },
+    {
+      "id": "g2-066",
+      "key": "représentant",
+      "codex": "représentant",
+      "agree": true
+    },
+    {
+      "id": "g2-067",
+      "key": "tenant",
+      "codex": "tenant",
+      "agree": true
+    },
+    {
+      "id": "g2-068",
+      "key": "En travaillant",
+      "codex": "En travaillant",
+      "agree": true
+    },
+    {
+      "id": "g2-069",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g2-070",
+      "key": "que",
+      "codex": "que",
+      "agree": true
+    },
+    {
+      "id": "g2-071",
+      "key": "Ce qui",
+      "codex": "Ce qui",
+      "agree": true
+    },
+    {
+      "id": "g2-072",
+      "key": "Ce que",
+      "codex": "Ce que",
+      "agree": true
+    },
+    {
+      "id": "g2-073",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g2-074",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g2-075",
+      "key": "Ce qui",
+      "codex": "Ce qui",
+      "agree": true
+    },
+    {
+      "id": "g2-076",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g2-077",
+      "key": "que",
+      "codex": "que",
+      "agree": true
+    },
+    {
+      "id": "g2-078",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g2-079",
+      "key": "Ce qui",
+      "codex": "Ce qui",
+      "agree": true
+    },
+    {
+      "id": "g2-080",
+      "key": "Ce que",
+      "codex": "Ce que",
+      "agree": true
+    },
+    {
+      "id": "g2-081",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g2-082",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g2-083",
+      "key": "Ce qui",
+      "codex": "Ce qui",
+      "agree": true
+    },
+    {
+      "id": "g2-084",
+      "key": "ce que",
+      "codex": "ce que",
+      "agree": true
+    },
+    {
+      "id": "g2-085",
+      "key": "si",
+      "codex": "si",
+      "agree": true
+    },
+    {
+      "id": "g2-086",
+      "key": "ce que",
+      "codex": "ce que",
+      "agree": true
+    },
+    {
+      "id": "g2-087",
+      "key": "ce qui",
+      "codex": "ce qui",
+      "agree": true
+    },
+    {
+      "id": "g2-088",
+      "key": "où",
+      "codex": "où",
+      "agree": true
+    },
+    {
+      "id": "g2-089",
+      "key": "de",
+      "codex": "de",
+      "agree": true
+    },
+    {
+      "id": "g2-090",
+      "key": "ce que",
+      "codex": "ce que",
+      "agree": true
+    },
+    {
+      "id": "g2-091",
+      "key": "si",
+      "codex": "si",
+      "agree": true
+    },
+    {
+      "id": "g2-092",
+      "key": "qu’il",
+      "codex": "qu’il",
+      "agree": true
+    },
+    {
+      "id": "g2-093",
+      "key": "ce que",
+      "codex": "ce que",
+      "agree": true
+    },
+    {
+      "id": "g2-094",
+      "key": "ce qui",
+      "codex": "ce qui",
+      "agree": true
+    },
+    {
+      "id": "g2-095",
+      "key": "si",
+      "codex": "si",
+      "agree": true
+    },
+    {
+      "id": "g2-096",
+      "key": "où",
+      "codex": "où",
+      "agree": true
+    },
+    {
+      "id": "g2-097",
+      "key": "quand",
+      "codex": "quand",
+      "agree": true
+    },
+    {
+      "id": "g2-098",
+      "key": "de",
+      "codex": "de",
+      "agree": true
+    },
+    {
+      "id": "g2-099",
+      "key": "son",
+      "codex": "son",
+      "agree": true
+    },
+    {
+      "id": "g2-100",
+      "key": "lui",
+      "codex": "lui",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g2-025",
+      "g2-027",
+      "g2-029",
+      "g2-030",
+      "g2-032",
+      "g2-033",
+      "g2-034",
+      "g2-039",
+      "g2-053",
+      "g2-054",
+      "g2-058",
+      "g2-062",
+      "g2-084",
+      "g2-088",
+      "g2-092",
+      "g2-093",
+      "g2-094",
+      "g2-095"
+    ],
+    "model": "gpt-6-astra",
+    "effort": "high",
+    "date": "2026-10-20",
+    "reason": "审核时改了这些题的题干或提示，按新题重新盲做。第一次盲做只有 g2-025 不一致（Codex 答 avions déjà tourné）。"
+  }
+}

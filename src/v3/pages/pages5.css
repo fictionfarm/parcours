@@ -1,0 +1,106 @@
+/* v5 page bodies share the shell's remaining height, including nested book routes. */
+.page5-fixed { max-width: none; }
+.page5-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 28px; min-height: 0; flex: 1; }
+.page5-stack { display: flex; flex-direction: column; min-width: 0; min-height: 0; gap: 12px; }
+/* Short summaries hug their content; long summaries still scroll within the available column. */
+.page5-scroll { overflow: auto; overscroll-behavior: contain; min-height: 0; min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.page5-scroll > :first-child { margin-top: 0; }
+.page5-footer { flex: none; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding-top: 12px; }
+.page5-columns h2, .page5-columns h3 { margin: 0 0 12px; font-size: 17px; }
+.page5-columns section + section { margin-top: 20px; }
+.page5-columns p { margin: 8px 0; }
+.page5-index-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 64px; padding: 8px; width: 100%; border: 0; background: transparent; text-align: left; color: var(--v-ink); text-decoration: none; }
+.page5-index-row > span { min-width: 0; }
+.page5-index-row small { display: block; color: var(--v-dim); font-size: 13px; }
+.paged5 { display: flex; flex-direction: column; min-height: 0; flex: 1; }
+.paged5-body { flex: 1; min-height: 0; contain: size; overflow: auto; overscroll-behavior: contain; }
+.paged5 .pager5 { flex: none; }
+.paged5 .list5 > li { padding-block: 8px; }
+.page5-fixed .filter5 button { font-size: 13px; }
+.page5-fixed input[type='search'] { width: 100%; min-width: 0; }
+.page5-fixed .page5-head { min-width: 0; }
+.page5-fixed .page5-head-right { flex-shrink: 1; min-width: 0; flex-wrap: wrap; gap: 12px; }
+.page5-fixed .page5-title h1 { overflow-wrap: anywhere; }
+/* Native select/checkbox semantics and keyboard handling remain intact. */
+.main3 select { appearance: none; background-color: var(--v-paper); border: 1px solid var(--v-line); border-radius: 8px; color: var(--v-ink); padding: 7px 30px 7px 10px; min-height: 36px; max-width: 100%; font: inherit; background-image: linear-gradient(45deg, transparent 50%, var(--v-dim) 50%), linear-gradient(135deg, var(--v-dim) 50%, transparent 50%); background-position: calc(100% - 16px) 50%, calc(100% - 11px) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.main3 input[type='checkbox'] { appearance: none; width: 24px; height: 24px; vertical-align: middle; border: 1px solid var(--v-line); border-radius: 6px; background: var(--v-paper); display: inline-grid; place-content: center; flex: none; margin: 0 6px 0 0; }
+.main3 input[type='checkbox']:checked { background: var(--v-ink); border-color: var(--v-ink); }
+.main3 input[type='checkbox']:checked::before { content: '✓'; color: var(--v-paper); font-size: 17px; }
+.main3 :is(select, input[type='checkbox']):focus-visible { outline: 2px solid var(--skin-focus-color); outline-offset: 2px; }
+.star5, .speak5-button { min-width: 32px; min-height: 32px; padding: 4px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; vertical-align: middle; }
+.speak5 { display: inline; font: 13px/1.5 var(--v-sans); }
+.speak5-error { display: block; color: var(--v-bad); font: 13px/1.5 var(--v-sans); }
+.speak5-status:empty { display: none; }
+@media (max-height: 760px) {
+  .page5-fixed > .page5-head { margin-bottom: 16px; padding-bottom: 12px; gap: 12px; }
+}
+@media (forced-colors: active) {
+  .main3 select, .main3 input[type='checkbox'] { appearance: auto; background-image: none; }
+  .main3 input[type='checkbox']::before { content: none; }
+}
+.page5-stack > .page5-stack { flex: 1; }
+.history5-list { height: min(300px, 42vh); display: flex; flex-direction: column; margin-bottom: 16px; }
+.main3:has(> .textbook3-book) { display: flex; flex-direction: column; }
+.main3 > .textbook3-book { flex: 1; height: auto; }
+.main3:has(> .textbook3-book) > :not(.textbook3-book) { flex: none; }
+.textbook3-outlet { overflow: hidden; display: flex; flex-direction: column; }
+.textbook3-reader.page5-fixed { height: auto; }
+.textbook3-reader .page5-head-right > .btn3, .cahiers5 .page5-head-right > .btn3 { white-space: nowrap; }
+.textbook3-reader .page5-head-right .btn3 { font-size: 13px; min-height: 32px; padding: 4px 8px; }
+.textbook3-reader .page5-head h1 { font-size: 36px; line-height: 1.25; }
+.textbook5-keyboard { flex: none; margin: 8px 0 0; }
+.textbook3-reading-area { border-radius: 16px; background: var(--v-oat-2); overflow: hidden; }
+.textbook3-side { background: transparent; }
+.reader5 .reader-article { max-width: 70ch; font-size: 19px; }
+/* A long imported book's pages: below the text, the same width. */
+.reader5 .reader-main > .pager5 { max-width: 70ch; margin-top: 24px; }
+.reader5 .page5-head-right .btn3 { font-size: 13px; padding: 4px 8px; }
+.reader5 .reader-contents { position: absolute; top: 0; right: 0; bottom: 0; max-width: 85%; border: 1px solid var(--v-line); box-shadow: var(--v-shadow); }
+.reader5 .reader-page { padding-inline: 0; }
+/* The title is outside this scroller, so the old sticky-header offset no longer applies. */
+.reader5 .reading3-range { scroll-margin-top: 0; }
+.page5-fixed.session3 { max-width: none; }
+.page5-fixed .summary3 { flex: 1; min-height: 0; margin: 0; }
+.page5-fixed .card3 { border: 0; border-radius: 0; background: transparent; padding: 0; margin: 0; }
+.page5-fixed .feedback3 { border: 0; background: transparent; padding: 0; }
+.page5-fixed .fluency3-text, .page5-fixed .fluency3-sentence { margin: 0; padding: 0; background: transparent; border: 0; }
+.page5-fixed .fluency3-text p, .page5-fixed .speaking3-text { font: 19px/1.6 var(--v-serif); max-width: 70ch; }
+.page5-fixed .fluency3-sentence .prompt3 { font-size: 36px; }
+.page5-fixed .page5-footer :is(p, .row3) { margin: 0; }
+.page5-fixed .page5-footer .row3 { gap: 8px; }
+.workspace5 .page5-scroll > form { margin: 0; }
+.workspace5 .page5-scroll textarea { max-width: 100%; min-height: 160px; resize: vertical; }
+.workspace5 input { max-width: 100%; }
+.workspace5 .writing3-outline { grid-template-columns: 1fr; }
+.writing5-result-actions { display: grid; gap: 8px; width: 100%; }
+.writing5-result-actions .btn3 { font-size: 13px; padding: 6px 10px; min-height: 32px; }
+.writing5-result-actions .note3 { font-size: 13px; }
+.writing3 .page5-head-right label { font-size: 13px; }
+.listening5-columns .listening3-transcript { padding: 0; background: transparent; border: 0; }
+.listening5-columns .options3 > button { font-size: 19px; }
+.listening5-sentence input { width: 100%; min-width: 0; }
+.listening3 .speaking3-turn textarea { display: block; width: 100%; max-width: 100%; min-height: 160px; padding: 12px 14px; resize: vertical; border: 1px solid var(--v-line); border-radius: 8px; background: var(--v-paper); color: var(--v-ink); font: 19px/1.5 var(--v-serif); }
+.listening3 .speaking3-turn textarea:focus-visible { outline: 2px solid var(--skin-focus-color); outline-offset: 2px; }
+.listening3 .speaking3-turn audio { width: min(100%, 420px); display: block; margin-block: 16px; }
+.listening5-word-diff { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+.listening5-word { border-bottom: 1px solid var(--v-line); }
+.listening5-word.is-wrong, .listening5-word.is-missing, .listening5-word.is-extra { color: var(--v-bad); }
+.listening5-source-word { color: var(--v-bad); text-decoration: underline wavy; text-underline-offset: 4px; }
+.listening5-source-word.is-missing { text-decoration-style: dashed; }
+.listening5-source-word.is-extra { text-decoration: none; }
+/* On the oat evidence highlight the shared --v-bad reaches only 4.1:1; a darker shade of the same red keeps AA (5.1:1). */
+.listening3 mark .listening5-source-word { color: #6f423e; }
+.page5-fixed.speaking3 .speaking3-clock { font: 36px/1.5 var(--v-mono); }
+.reader5-body { display: flex; flex-direction: column; flex: 1; min-height: 0; position: relative; }
+.page5-head h1[lang='fr'] { font-family: var(--v-serif); }
+/* Newsreader's wide zero needs a shorter ch measure to target about 70 prose characters. */
+.cahiers5 .reader-main { padding-inline: 76px 24px; }
+.cahiers5 .reader-folio { position: absolute; left: -64px; top: .45em; width: 48px; text-align: right; }
+.textbook3-warning { flex: none; margin-bottom: 12px; }
+.page5-fixed.fluency3 .form3 .fluency3-question, .page5-fixed.fluency3 .fluency3-question [lang='fr'] { font-size: 36px; line-height: 1.5; }
+.page5-fixed.fluency3 .form3 input { width: 100%; }
+
+/* Retell text scrolls independently; submission and the waiting reason stay on the paper. */
+.listening5-retell { flex: 1; overflow: hidden; }
+.listening5-retell-actions { align-items: flex-start; }
+.listening5-retell-actions > p { flex-basis: 100%; }

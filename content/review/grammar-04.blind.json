@@ -1,0 +1,609 @@
+{
+  "batch": "grammar-04",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "items": 100,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g4-001",
+      "key": "venir",
+      "codex": "venir",
+      "agree": true
+    },
+    {
+      "id": "g4-002",
+      "key": "être",
+      "codex": "être",
+      "agree": true
+    },
+    {
+      "id": "g4-003",
+      "key": "voir",
+      "codex": "voir",
+      "agree": true
+    },
+    {
+      "id": "g4-004",
+      "key": "sentir",
+      "codex": "sentir",
+      "agree": true
+    },
+    {
+      "id": "g4-005",
+      "key": "prendre",
+      "codex": "prendre",
+      "agree": true
+    },
+    {
+      "id": "g4-006",
+      "key": "avoir",
+      "codex": "avoir",
+      "agree": true
+    },
+    {
+      "id": "g4-007",
+      "key": "sortir",
+      "codex": "sortir",
+      "agree": true
+    },
+    {
+      "id": "g4-008",
+      "key": "revenir",
+      "codex": "revenir",
+      "agree": true
+    },
+    {
+      "id": "g4-009",
+      "key": "connaître",
+      "codex": "connaître",
+      "agree": true
+    },
+    {
+      "id": "g4-010",
+      "key": "découvrir",
+      "codex": "découvrir",
+      "agree": true
+    },
+    {
+      "id": "g4-011",
+      "key": "s’arrêter",
+      "codex": "s’arrêter",
+      "agree": true
+    },
+    {
+      "id": "g4-012",
+      "key": "courir",
+      "codex": "courir",
+      "agree": true
+    },
+    {
+      "id": "g4-013",
+      "key": "attendre",
+      "codex": "attendre",
+      "agree": true
+    },
+    {
+      "id": "g4-014",
+      "key": "mourir",
+      "codex": "mourir",
+      "agree": true
+    },
+    {
+      "id": "g4-015",
+      "key": "conduire",
+      "codex": "conduire",
+      "agree": true
+    },
+    {
+      "id": "g4-016",
+      "key": "croire",
+      "codex": "croire",
+      "agree": true
+    },
+    {
+      "id": "g4-017",
+      "key": "venir",
+      "codex": "venir",
+      "agree": true
+    },
+    {
+      "id": "g4-018",
+      "key": "redevenir",
+      "codex": "redevenir",
+      "agree": true
+    },
+    {
+      "id": "g4-019",
+      "key": "pouvoir",
+      "codex": "pouvoir",
+      "agree": true
+    },
+    {
+      "id": "g4-020",
+      "key": "devoir",
+      "codex": "devoir",
+      "agree": true
+    },
+    {
+      "id": "g4-021",
+      "key": "se produire",
+      "codex": "se produire",
+      "agree": true
+    },
+    {
+      "id": "g4-022",
+      "key": "fonder",
+      "codex": "fonder",
+      "agree": true
+    },
+    {
+      "id": "g4-023",
+      "key": "retenait",
+      "codex": "retenait",
+      "agree": true
+    },
+    {
+      "id": "g4-024",
+      "key": "se trouvait",
+      "codex": "se trouvait",
+      "agree": true
+    },
+    {
+      "id": "g4-025",
+      "key": "savait",
+      "codex": "savait",
+      "agree": true
+    },
+    {
+      "id": "g4-026",
+      "key": "regardait",
+      "codex": "regardait",
+      "agree": true
+    },
+    {
+      "id": "g4-027",
+      "key": "faisait",
+      "codex": "faisait",
+      "agree": true
+    },
+    {
+      "id": "g4-028",
+      "key": "voulait",
+      "codex": "voulait",
+      "agree": true
+    },
+    {
+      "id": "g4-029",
+      "key": "essayait",
+      "codex": "essayait",
+      "agree": true
+    },
+    {
+      "id": "g4-030",
+      "key": "descendaient",
+      "codex": "descendaient",
+      "agree": true
+    },
+    {
+      "id": "g4-031",
+      "key": "attendait",
+      "codex": "attendait",
+      "agree": true
+    },
+    {
+      "id": "g4-032",
+      "key": "commençait",
+      "codex": "commençait",
+      "agree": true
+    },
+    {
+      "id": "g4-033",
+      "key": "prenait",
+      "codex": "prenait",
+      "agree": true
+    },
+    {
+      "id": "g4-034",
+      "key": "disait",
+      "codex": "disait",
+      "agree": true
+    },
+    {
+      "id": "g4-035",
+      "key": "avait",
+      "codex": "avait",
+      "agree": true
+    },
+    {
+      "id": "g4-036",
+      "key": "devait",
+      "codex": "devait",
+      "agree": true
+    },
+    {
+      "id": "g4-037",
+      "key": "était",
+      "codex": "était",
+      "agree": true
+    },
+    {
+      "id": "g4-038",
+      "key": "avait dû",
+      "codex": "avait dû",
+      "agree": true
+    },
+    {
+      "id": "g4-039",
+      "key": "était arrivé",
+      "codex": "était arrivé",
+      "agree": true
+    },
+    {
+      "id": "g4-040",
+      "key": "avait vu",
+      "codex": "avait vu",
+      "agree": true
+    },
+    {
+      "id": "g4-041",
+      "key": "avaient perdu",
+      "codex": "avaient perdu",
+      "agree": true
+    },
+    {
+      "id": "g4-042",
+      "key": "avait été",
+      "codex": "avait été",
+      "agree": true
+    },
+    {
+      "id": "g4-043",
+      "key": "avait payé",
+      "codex": "avait payé",
+      "agree": true
+    },
+    {
+      "id": "g4-044",
+      "key": "était allée",
+      "codex": "était allée",
+      "agree": true
+    },
+    {
+      "id": "g4-045",
+      "key": "s’était levée",
+      "codex": "s’était levée",
+      "agree": true
+    },
+    {
+      "id": "g4-046",
+      "key": "avait fini",
+      "codex": "avait fini",
+      "agree": true
+    },
+    {
+      "id": "g4-047",
+      "key": "avait oublié",
+      "codex": "avait oublié",
+      "agree": true
+    },
+    {
+      "id": "g4-048",
+      "key": "en",
+      "codex": "en",
+      "agree": true
+    },
+    {
+      "id": "g4-049",
+      "key": "lui",
+      "codex": "lui",
+      "agree": true
+    },
+    {
+      "id": "g4-050",
+      "key": "leur",
+      "codex": "leur",
+      "agree": true
+    },
+    {
+      "id": "g4-051",
+      "key": "y",
+      "codex": "y",
+      "agree": true
+    },
+    {
+      "id": "g4-052",
+      "key": "leur",
+      "codex": "leur",
+      "agree": true
+    },
+    {
+      "id": "g4-053",
+      "key": "te",
+      "codex": "te",
+      "agree": true
+    },
+    {
+      "id": "g4-054",
+      "key": "le",
+      "codex": "le",
+      "agree": true
+    },
+    {
+      "id": "g4-055",
+      "key": "y",
+      "codex": "y",
+      "agree": true
+    },
+    {
+      "id": "g4-056",
+      "key": "la",
+      "codex": "la",
+      "agree": true
+    },
+    {
+      "id": "g4-057",
+      "key": "en",
+      "codex": "en",
+      "agree": true
+    },
+    {
+      "id": "g4-058",
+      "key": "nous",
+      "codex": "nous",
+      "agree": true
+    },
+    {
+      "id": "g4-059",
+      "key": "leur",
+      "codex": "leur",
+      "agree": true
+    },
+    {
+      "id": "g4-060",
+      "key": "les",
+      "codex": "les",
+      "agree": true
+    },
+    {
+      "id": "g4-061",
+      "key": "y",
+      "codex": "y",
+      "agree": true
+    },
+    {
+      "id": "g4-062",
+      "key": "le",
+      "codex": "le",
+      "agree": true
+    },
+    {
+      "id": "g4-063",
+      "key": "en",
+      "codex": "en",
+      "agree": true
+    },
+    {
+      "id": "g4-064",
+      "key": "lui",
+      "codex": "lui",
+      "agree": true
+    },
+    {
+      "id": "g4-065",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g4-066",
+      "key": "que",
+      "codex": "que",
+      "agree": true
+    },
+    {
+      "id": "g4-067",
+      "key": "ce que",
+      "codex": "ce que",
+      "agree": true
+    },
+    {
+      "id": "g4-068",
+      "key": "que",
+      "codex": "que",
+      "agree": true
+    },
+    {
+      "id": "g4-069",
+      "key": "où",
+      "codex": "où",
+      "agree": true
+    },
+    {
+      "id": "g4-070",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g4-071",
+      "key": "ce qui",
+      "codex": "ce qui",
+      "agree": true
+    },
+    {
+      "id": "g4-072",
+      "key": "qui",
+      "codex": "qui",
+      "agree": true
+    },
+    {
+      "id": "g4-073",
+      "key": "dont",
+      "codex": "dont",
+      "agree": true
+    },
+    {
+      "id": "g4-074",
+      "key": "que",
+      "codex": "que",
+      "agree": true
+    },
+    {
+      "id": "g4-075",
+      "key": "où",
+      "codex": "où",
+      "agree": true
+    },
+    {
+      "id": "g4-076",
+      "key": "sache",
+      "codex": "sache",
+      "agree": true
+    },
+    {
+      "id": "g4-077",
+      "key": "fasse",
+      "codex": "fasse",
+      "agree": true
+    },
+    {
+      "id": "g4-078",
+      "key": "mette",
+      "codex": "mette",
+      "agree": true
+    },
+    {
+      "id": "g4-079",
+      "key": "tienne",
+      "codex": "tienne",
+      "agree": true
+    },
+    {
+      "id": "g4-080",
+      "key": "ayez été",
+      "codex": "ayez été",
+      "agree": true
+    },
+    {
+      "id": "g4-081",
+      "key": "marquée",
+      "codex": "marquée",
+      "agree": true
+    },
+    {
+      "id": "g4-082",
+      "key": "conduite",
+      "codex": "conduite",
+      "agree": true
+    },
+    {
+      "id": "g4-083",
+      "key": "remarquée",
+      "codex": "remarquée",
+      "agree": true
+    },
+    {
+      "id": "g4-084",
+      "key": "occupée",
+      "codex": "occupée",
+      "agree": true
+    },
+    {
+      "id": "g4-085",
+      "key": "entouré",
+      "codex": "entouré",
+      "agree": true
+    },
+    {
+      "id": "g4-086",
+      "key": "tenant",
+      "codex": "tenant",
+      "agree": true
+    },
+    {
+      "id": "g4-087",
+      "key": "essuyant",
+      "codex": "essuyant",
+      "agree": true
+    },
+    {
+      "id": "g4-088",
+      "key": "trépignant",
+      "codex": "trépignant",
+      "agree": true
+    },
+    {
+      "id": "g4-089",
+      "key": "regardant",
+      "codex": "regardant",
+      "agree": true
+    },
+    {
+      "id": "g4-090",
+      "key": "s’avançant",
+      "codex": "s’avançant",
+      "agree": true
+    },
+    {
+      "id": "g4-091",
+      "key": "de",
+      "codex": "de",
+      "agree": true
+    },
+    {
+      "id": "g4-092",
+      "key": "rester",
+      "codex": "rester",
+      "agree": true
+    },
+    {
+      "id": "g4-093",
+      "key": "à",
+      "codex": "à",
+      "agree": true
+    },
+    {
+      "id": "g4-094",
+      "key": "de",
+      "codex": "de",
+      "agree": true
+    },
+    {
+      "id": "g4-095",
+      "key": "de",
+      "codex": "de",
+      "agree": true
+    },
+    {
+      "id": "g4-096",
+      "key": "à",
+      "codex": "à",
+      "agree": true
+    },
+    {
+      "id": "g4-097",
+      "key": "à",
+      "codex": "à",
+      "agree": true
+    },
+    {
+      "id": "g4-098",
+      "key": "à",
+      "codex": "à",
+      "agree": true
+    },
+    {
+      "id": "g4-099",
+      "key": "de",
+      "codex": "de",
+      "agree": true
+    },
+    {
+      "id": "g4-100",
+      "key": "à",
+      "codex": "à",
+      "agree": true
+    }
+  ]
+}

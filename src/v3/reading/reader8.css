@@ -1,0 +1,58 @@
+/* The readers on Neon's layout (reader.html): the window's toolbar carries the way back, the
+   title and the actions; the page is the text on the left and its notes on the right.
+   Loaded after pages7.css, which still lays the paragraphs and the focus mode out. */
+
+.v8-toolbar-title { min-width: 0; max-width: 38ch; overflow: hidden; color: var(--ink); font: 600 var(--t-body)/1.3 var(--font-sans); text-overflow: ellipsis; white-space: nowrap; }
+.v8-toolbar-title[lang='fr'] { font: 500 var(--t-lead)/1.3 var(--font-serif); }
+.v8-toolbar-group { display: contents; }
+.v8-toolbar-actions .rd-focus-enter { order: -2; }
+.v8-toolbar-actions .v8-quick { order: 9; }
+.v8-toolbar-actions :is(.btn3, select) { flex: none; white-space: nowrap; }
+.v8-toolbar-actions select { height: 28px; max-width: 180px; padding: 0 26px 0 10px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); background-color: rgba(255, 255, 255, 0.7); color: var(--ink); font: 400 var(--t-meta)/1 var(--font-sans); }
+/* Focus puts the toolbar away with the sidebar. */
+.app3:has(.rd-read[data-focus]) .topbar { display: none; }
+
+/* The heading above the text: what it is in small type, the title in the reading serif. */
+html:root .main3 .rd-read .page5-head[data-toolbar] { flex-direction: column; align-items: flex-start; gap: 3px; margin: 0; padding: 14px 0 10px 40px; border: 0; }
+html:root .main3 .rd-read .page5-head[data-toolbar] .page5-title { flex: none; flex-direction: column-reverse; align-items: flex-start; gap: 3px; max-width: 100%; }
+html:root .main3 .rd-read .page5-head[data-toolbar] .page5-title h1 { max-width: 100%; margin: 0; color: var(--ink); font: 500 22px/1.25 var(--font-serif); letter-spacing: -0.005em; }
+html:root .main3 .rd-read .page5-head[data-toolbar] .page5-head-right { order: -1; gap: 0; }
+html:root .main3 .rd-read .page5-head[data-toolbar] .page5-head-right:not(:has(.page5-info)) { display: none; }
+html:root .main3 .rd-read .page5-head[data-toolbar] .page5-info { margin: 0; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+/* Outside the shell (a page alone in a test) the actions stay in the head. */
+html:root .main3 .rd-read .page5-head[data-toolbar] .page5-head-right .v8-toolbar-group { display: inline-flex; gap: 6px; margin-inline-start: 12px; }
+
+/* Text on the left, a column of notes on the right. */
+html:root .main3 .rd-read .reader-main { padding: 6px 28px 64px 0; }
+html:root .main3 .rd-read .reader-article { --rd-gutter: 40px; --rd-margin: 264px; max-width: calc(36em + var(--rd-gutter) + var(--rd-margin) + 36px); margin-inline: auto; padding-inline: var(--rd-gutter) calc(var(--rd-margin) + 36px); }
+/* On a wide window the column (text and its margin of notes) sits in the middle, and the title stays over it:
+   the head is as wide as the article; 4px makes up for the scroller being 8px narrower than the head's row. */
+html:root .main3 .rd-read .page5-head[data-toolbar]:has(~ .reader5-body .literature3-reader, ~ .reader5-body .reader-article:not(.material5-layout *)) { box-sizing: border-box; width: 100%; max-width: calc(36 * 19px * var(--read-scale, 1) + 340px); margin-inline: auto; position: relative; inset-inline-start: -4px; }
+html:root .main3 .rd-read .material5-layout .reader-article { --rd-margin: 0px; padding-inline-end: 0; }
+html:root .main3 .rd-read .reading3-paragraph > p[lang='fr'] { color: var(--ink); font-family: var(--font-serif); line-height: 1.68; }
+html:root .main3 .rd-read .explanation3 > .btn3 { border-radius: var(--r-pill); color: var(--faint); box-shadow: none; background: none; }
+html:root .main3 .rd-read .explanation3 > .btn3:hover { background: rgba(58, 54, 48, 0.06); color: var(--ink); }
+html:root .main3 .rd-read .explanation3 > .btn3[aria-expanded='true'] { background: var(--slate-soft); color: var(--slate); }
+html:root .main3 .rd-read .explanation3-body:not([hidden]) { border: 0; border-image: none; border-radius: var(--r-control); background: rgba(58, 54, 48, 0.045); box-shadow: none; }
+html:root .main3 .rd-read :is(.reader-meta, .reader-note, .reader-scan-note) { color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .main3 .rd-read .reading3-finish { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-top: 14px; padding-top: 14px; border-top: 0.5px solid var(--line); }
+
+/* The notes of one paragraph are one small paper card beside it. */
+html:root .main3 .rd-read .rd-note { gap: 7px; margin-top: 2px; padding: 9px 12px; border-radius: var(--r-control); background: rgba(58, 54, 48, 0.04); box-sizing: border-box; }
+html:root .main3 .rd-read .rd-note li { color: var(--ink-2); font: 400 var(--t-meta)/1.45 var(--font-sans); }
+html:root .main3 .rd-read .rd-note b { margin-inline-end: 6px; color: var(--ink); font: 500 15px/1.35 var(--font-serif); }
+html:root .main3 .rd-read .rd-note small { margin-top: 1px; color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+/* Beside the page images the notes take the left margin; the page's audio is on the right. */
+html:root .main3 .rd-read .rd-book-notes { top: 14px; right: auto; left: 14px; width: 180px; }
+html:root .main3 .rd-read .rd-focus-exit { top: 10px; right: 20px; height: 26px; padding: 0 12px; border-radius: var(--r-pill); background: rgba(255, 255, 255, 0.8); color: var(--muted); font: 500 var(--t-meta)/26px var(--font-sans); box-shadow: var(--glass-edge); }
+html:root .main3 .rd-read .rd-focus-exit:hover { color: var(--ink); }
+
+/* The notes need 264 px beside a readable column; below that they step aside, as beside the question panel. */
+@media (max-width: 1120px) {
+  html:root .main3 .rd-read .reader-article { --rd-margin: 212px; padding-inline-end: calc(var(--rd-margin) + 24px); }
+}
+
+/* The textbook is page images: its title is already in the toolbar, so the head keeps one line
+   (the unit and the printed page) and the page gets the height. */
+html:root .main3 .rd-book .page5-head[data-toolbar] { padding: 8px 0 8px 4px; }
+html:root .main3 .rd-book .page5-head[data-toolbar] .page5-title h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

@@ -1,0 +1,661 @@
+{
+  "batch": "grammar-10",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 107,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g10-001",
+      "key": "lentement",
+      "answer": "lentement",
+      "agree": true
+    },
+    {
+      "id": "g10-002",
+      "key": "Heureusement",
+      "answer": "Heureusement",
+      "agree": true
+    },
+    {
+      "id": "g10-003",
+      "key": "vraiment",
+      "answer": "vraiment",
+      "agree": true
+    },
+    {
+      "id": "g10-004",
+      "key": "facilement",
+      "answer": "facilement",
+      "agree": true
+    },
+    {
+      "id": "g10-005",
+      "key": "Évidemment",
+      "answer": "Évidemment",
+      "agree": true
+    },
+    {
+      "id": "g10-006",
+      "key": "couramment",
+      "answer": "couramment",
+      "agree": true
+    },
+    {
+      "id": "g10-007",
+      "key": "doucement",
+      "answer": "doucement",
+      "agree": true
+    },
+    {
+      "id": "g10-008",
+      "key": "sérieusement",
+      "answer": "sérieusement",
+      "agree": true
+    },
+    {
+      "id": "g10-009",
+      "key": "poliment",
+      "answer": "poliment",
+      "agree": true
+    },
+    {
+      "id": "g10-010",
+      "key": "bien",
+      "answer": "bien",
+      "agree": true
+    },
+    {
+      "id": "g10-011",
+      "key": "trop",
+      "answer": "trop",
+      "agree": true
+    },
+    {
+      "id": "g10-012",
+      "key": "prudemment",
+      "answer": "prudemment",
+      "agree": true
+    },
+    {
+      "id": "g10-013",
+      "key": "souvent",
+      "answer": "souvent",
+      "agree": true
+    },
+    {
+      "id": "g10-014",
+      "key": "mal",
+      "answer": "mal",
+      "agree": true
+    },
+    {
+      "id": "g10-015",
+      "key": "vraiment",
+      "answer": "vraiment",
+      "agree": true
+    },
+    {
+      "id": "g10-016",
+      "key": "quelques",
+      "answer": "quelques",
+      "agree": true
+    },
+    {
+      "id": "g10-017",
+      "key": "Chaque",
+      "answer": "Chaque",
+      "agree": true
+    },
+    {
+      "id": "g10-018",
+      "key": "tous",
+      "answer": "tous",
+      "agree": true
+    },
+    {
+      "id": "g10-019",
+      "key": "toute",
+      "answer": "toute",
+      "agree": true
+    },
+    {
+      "id": "g10-020",
+      "key": "Quelqu’un",
+      "answer": "Quelqu’un",
+      "agree": true
+    },
+    {
+      "id": "g10-021",
+      "key": "quelque chose",
+      "answer": "quelque chose",
+      "agree": true
+    },
+    {
+      "id": "g10-022",
+      "key": "plusieurs",
+      "answer": "plusieurs",
+      "agree": true
+    },
+    {
+      "id": "g10-023",
+      "key": "Tout",
+      "answer": "Tout",
+      "agree": true
+    },
+    {
+      "id": "g10-024",
+      "key": "quelqu’un",
+      "answer": "quelqu’un",
+      "agree": true
+    },
+    {
+      "id": "g10-025",
+      "key": "Tous",
+      "answer": "Tous",
+      "agree": true
+    },
+    {
+      "id": "g10-026",
+      "key": "toutes",
+      "answer": "toutes",
+      "agree": true
+    },
+    {
+      "id": "g10-027",
+      "key": "Chaque",
+      "answer": "Chaque",
+      "agree": true
+    },
+    {
+      "id": "g10-028",
+      "key": "quelque",
+      "answer": "quelque",
+      "agree": true
+    },
+    {
+      "id": "g10-029",
+      "key": "tout",
+      "answer": "tout",
+      "agree": true
+    },
+    {
+      "id": "g10-030",
+      "key": "quelques",
+      "answer": "quelques",
+      "agree": true
+    },
+    {
+      "id": "g10-031",
+      "key": "depuis",
+      "answer": "depuis",
+      "agree": true
+    },
+    {
+      "id": "g10-032",
+      "key": "il y a",
+      "answer": "il y a",
+      "agree": true
+    },
+    {
+      "id": "g10-033",
+      "key": "dans",
+      "answer": "dans",
+      "agree": true
+    },
+    {
+      "id": "g10-034",
+      "key": "pendant",
+      "answer": "pendant",
+      "agree": true
+    },
+    {
+      "id": "g10-035",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g10-036",
+      "key": "depuis",
+      "answer": "depuis",
+      "agree": true
+    },
+    {
+      "id": "g10-037",
+      "key": "dans",
+      "answer": "dans",
+      "agree": true
+    },
+    {
+      "id": "g10-038",
+      "key": "il y a",
+      "answer": "il y a",
+      "agree": true
+    },
+    {
+      "id": "g10-039",
+      "key": "depuis",
+      "answer": "depuis",
+      "agree": true
+    },
+    {
+      "id": "g10-040",
+      "key": "depuis",
+      "answer": "depuis",
+      "agree": true
+    },
+    {
+      "id": "g10-041",
+      "key": "il y a",
+      "answer": "il y a",
+      "agree": true
+    },
+    {
+      "id": "g10-042",
+      "key": "dans",
+      "answer": "dans",
+      "agree": true
+    },
+    {
+      "id": "g10-043",
+      "key": "pendant",
+      "answer": "pendant",
+      "agree": true
+    },
+    {
+      "id": "g10-044",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g10-045",
+      "key": "depuis",
+      "answer": "depuis",
+      "agree": true
+    },
+    {
+      "id": "g10-046",
+      "key": "parce que",
+      "answer": "parce que",
+      "agree": true
+    },
+    {
+      "id": "g10-047",
+      "key": "donc",
+      "answer": "donc",
+      "agree": true
+    },
+    {
+      "id": "g10-048",
+      "key": "Comme",
+      "answer": "Comme",
+      "agree": true
+    },
+    {
+      "id": "g10-049",
+      "key": "pour",
+      "answer": "pour",
+      "agree": true
+    },
+    {
+      "id": "g10-050",
+      "key": "à cause des travaux",
+      "answer": "à cause des travaux",
+      "agree": true
+    },
+    {
+      "id": "g10-051",
+      "key": "alors",
+      "answer": "alors",
+      "agree": true
+    },
+    {
+      "id": "g10-052",
+      "key": "car",
+      "answer": "car",
+      "agree": true
+    },
+    {
+      "id": "g10-053",
+      "key": "Pourquoi",
+      "answer": "Pourquoi",
+      "agree": true
+    },
+    {
+      "id": "g10-054",
+      "key": "pour",
+      "answer": "pour",
+      "agree": true
+    },
+    {
+      "id": "g10-055",
+      "key": "parce que",
+      "answer": "parce que",
+      "agree": true
+    },
+    {
+      "id": "g10-056",
+      "key": "donc",
+      "answer": "donc",
+      "agree": true
+    },
+    {
+      "id": "g10-057",
+      "key": "Comme",
+      "answer": "Comme",
+      "agree": true
+    },
+    {
+      "id": "g10-058",
+      "key": "pour",
+      "answer": "pour",
+      "agree": true
+    },
+    {
+      "id": "g10-059",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g10-060",
+      "key": "cause",
+      "answer": "cause",
+      "agree": true
+    },
+    {
+      "id": "g10-061",
+      "key": "resterons",
+      "answer": "resterons",
+      "agree": true
+    },
+    {
+      "id": "g10-062",
+      "key": "es",
+      "answer": "es",
+      "agree": true
+    },
+    {
+      "id": "g10-063",
+      "key": "avez",
+      "answer": "avez",
+      "agree": true
+    },
+    {
+      "id": "g10-064",
+      "key": "sera",
+      "answer": "sera",
+      "agree": true
+    },
+    {
+      "id": "g10-065",
+      "key": "ai",
+      "answer": "ai",
+      "agree": true
+    },
+    {
+      "id": "g10-066",
+      "key": "arriverons",
+      "answer": "arriverons",
+      "agree": true
+    },
+    {
+      "id": "g10-067",
+      "key": "va",
+      "answer": "va",
+      "agree": true
+    },
+    {
+      "id": "g10-068",
+      "key": "lis",
+      "answer": "lis",
+      "agree": true
+    },
+    {
+      "id": "g10-069",
+      "key": "as",
+      "answer": "as",
+      "agree": true
+    },
+    {
+      "id": "g10-070",
+      "key": "fera",
+      "answer": "fera",
+      "agree": true
+    },
+    {
+      "id": "g10-071",
+      "key": "êtes",
+      "answer": "êtes",
+      "agree": true
+    },
+    {
+      "id": "g10-072",
+      "key": "rate",
+      "answer": "rate",
+      "agree": true
+    },
+    {
+      "id": "g10-073",
+      "key": "voudrais",
+      "answer": "voudrais",
+      "agree": true
+    },
+    {
+      "id": "g10-074",
+      "key": "Pourriez",
+      "answer": "Pourriez",
+      "agree": true
+    },
+    {
+      "id": "g10-075",
+      "key": "aimerais",
+      "answer": "aimerais",
+      "agree": true
+    },
+    {
+      "id": "g10-076",
+      "key": "devrais",
+      "answer": "devrais",
+      "agree": true
+    },
+    {
+      "id": "g10-077",
+      "key": "voudrions",
+      "answer": "voudrions",
+      "agree": true
+    },
+    {
+      "id": "g10-078",
+      "key": "Pourrais",
+      "answer": "Pourrais",
+      "agree": true
+    },
+    {
+      "id": "g10-079",
+      "key": "devriez",
+      "answer": "devriez",
+      "agree": true
+    },
+    {
+      "id": "g10-080",
+      "key": "Auriez-vous",
+      "answer": "Auriez-vous",
+      "agree": true
+    },
+    {
+      "id": "g10-081",
+      "key": "parlerais",
+      "answer": "parlerais",
+      "agree": true
+    },
+    {
+      "id": "g10-082",
+      "key": "aimerais",
+      "answer": "aimerais",
+      "agree": true
+    },
+    {
+      "id": "g10-083",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g10-084",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g10-085",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g10-086",
+      "key": "d’un stylo",
+      "answer": "d’un stylo",
+      "agree": true
+    },
+    {
+      "id": "g10-087",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g10-088",
+      "key": "au",
+      "answer": "au",
+      "agree": true
+    },
+    {
+      "id": "g10-089",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g10-090",
+      "key": "des",
+      "answer": "des",
+      "agree": true
+    },
+    {
+      "id": "g10-091",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g10-092",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g10-093",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g10-094",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g10-095",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g10-096",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g10-097",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g10-098",
+      "key": "Quelle",
+      "answer": "Quelle",
+      "agree": true
+    },
+    {
+      "id": "g10-099",
+      "key": "Qu’il",
+      "answer": "Qu’il",
+      "agree": true
+    },
+    {
+      "id": "g10-100",
+      "key": "Comme",
+      "answer": "Comme",
+      "agree": true
+    },
+    {
+      "id": "g10-101",
+      "key": "Quels",
+      "answer": "Quels",
+      "agree": true
+    },
+    {
+      "id": "g10-102",
+      "key": "Que",
+      "answer": "Que",
+      "agree": true
+    },
+    {
+      "id": "g10-103",
+      "key": "Quelle",
+      "answer": "Quelle",
+      "agree": true
+    },
+    {
+      "id": "g10-104",
+      "key": "Quel",
+      "answer": "Quel",
+      "agree": true
+    },
+    {
+      "id": "g10-105",
+      "key": "Comme",
+      "answer": "Comme",
+      "agree": true
+    },
+    {
+      "id": "g10-106",
+      "key": "Quelles",
+      "answer": "Quelles",
+      "agree": true
+    },
+    {
+      "id": "g10-107",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g10-081"
+    ],
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "date": "2026-12-10",
+    "reason": "抽查后改了这些题的题干、提示或选项，按新题重新盲做（Opus 5.5 子代理，只看到题目）。"
+  }
+}

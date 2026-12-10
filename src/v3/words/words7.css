@@ -1,0 +1,74 @@
+/* 词汇库 (UI v7), on the tool frame in src/v3/pages/tools7.css: search and filters in the top row,
+   an index that scrolls, the selected word (or the import form) as one surface.
+   Sizes come from src/v3/ui/foundation.css. Colours are only --ui-* and --skin-* values, so the
+   crayon skin applies through its variables. Rules that must win over pages7.css carry html:root. */
+
+/* ---------- Top row ---------- */
+.w7 .rd-bar > :is(select, .rd-seg, .rd-bar-note, .btn3) { flex: none; }
+/* With 返回练习 as well the row is full at the smallest window; the search gives way first. */
+.w7 .rd-bar > .rd-search { flex: 0 1 auto; min-width: 140px; }
+
+/* ---------- Index: the word in the reading serif, its meaning under it ---------- */
+html:root .main3 .w7 .w7-row { flex-direction: column; align-items: stretch; justify-content: center; gap: 0; min-height: 44px; padding: 4px 10px; text-align: left; }
+.w7-lemma [lang="fr"] { font: 400 var(--t-read)/1.3 var(--ui-serif); }
+.w7-row small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.w7 .rd-index .error3 { font: var(--type-small); }
+
+/* ---------- Detail ---------- */
+.w7 .w7-detail:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+html:root .main3 .w7 .w7-detail[data-empty] { padding: 0; border: 0; border-image: none; background: none; }
+html:root .main3 .w7 .rd-detail h2.word5-lemma { overflow-wrap: anywhere; font: var(--type-title); }
+.w7-head { align-items: center; }
+.w7-head > :is(.star5, .btn3.quiet) { margin-left: auto; }
+html:root .main3 .w7 .star5 { min-width: 24px; min-height: 24px; padding: 0; border-radius: var(--r-control); color: var(--ui-muted); font-size: var(--t-read); line-height: 1; }
+html:root .main3 .w7 .star5[aria-pressed="true"], html:root .main3 .w7 .star5:hover { color: var(--ui-ink); }
+.w7-meaning { margin: 0; color: var(--ui-ink); font: var(--type-body); overflow-wrap: anywhere; }
+.w7-line { margin: var(--s-1) 0 0; color: var(--ui-muted); font: var(--type-small); }
+.w7-line:empty { margin: 0; }
+.w7 .rd-detail :is(.w7-line, .w7-meaning) a { color: var(--ui-ink); text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+
+/* Forms met in reading: the form and its sentence in the reading serif, one per row. */
+.w7-forms { margin: 0; padding: 0; list-style: none; }
+.w7-forms > li { padding: var(--s-2) 0; box-shadow: inset 0 .5px 0 var(--ui-line); }
+.w7-forms > li:first-child { padding-top: 0; box-shadow: none; }
+.w7-form { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-1); }
+.w7-form > [lang="fr"] { font: 400 var(--t-read)/1.4 var(--ui-serif); }
+/* Revealing the analysis must not move its own hover target onto another line. */
+.w7-form .word3-analysis { flex-basis: 100%; }
+html:root .main3 .w7 .word3-analysis .btn3 { min-height: 24px; margin-inline-start: calc(-1 * var(--s-2)); padding: 0 var(--s-2); border: 0; background: none; color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .w7 .word3-analysis .btn3:hover { background: var(--skin-row-hover); color: var(--ui-ink); }
+.w7 .word3-analysis-answer { color: var(--ui-muted); font: var(--type-small); }
+.w7-forms blockquote { margin: var(--s-1) 0 0; color: var(--ui-ink); font: 400 var(--t-read)/1.55 var(--ui-serif); overflow-wrap: anywhere; }
+
+/* Buttons inside the surface: the row height, filled (tools7.css fills every non-quiet one). */
+.w7-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin: var(--s-4) 0 0; }
+html:root .main3 .w7 .rd-detail .btn3 { min-height: 24px; padding: 0 10px; }
+
+/* Disclosures: the dictionary's own definition, and editing. */
+.w7 .rd-detail details { margin-top: var(--s-4); }
+.w7 .rd-detail details + details { margin-top: var(--s-1); }
+.w7 .rd-detail summary { width: fit-content; margin-inline-start: calc(-1 * var(--s-2)); padding: 2px var(--s-2); border-radius: var(--r-control); color: var(--ui-muted); font: var(--type-small); cursor: default; }
+.w7 .rd-detail summary:hover { background: var(--skin-row-hover); color: var(--ui-ink); }
+.w7 .rd-detail summary:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+.w7 .word3-definition { margin: var(--s-2) 0 0; font: var(--type-body); white-space: pre-wrap; overflow-wrap: anywhere; }
+.w7 .word3-edit { display: grid; gap: var(--s-2); margin-top: var(--s-2); }
+.w7 .word3-edit label { display: grid; gap: var(--s-1); color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .w7 .word3-edit textarea { box-sizing: border-box; width: 100%; min-height: 64px; padding: 6px var(--s-2); border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); font: var(--type-body); resize: vertical; }
+.w7 .word3-edit .w7-actions { margin: 0; }
+
+/* Import: a file, one primary button, then what happened. */
+.w7-import { display: grid; gap: var(--s-3); }
+.w7-import .w7-actions { margin: 0; }
+.w7-file { display: grid; justify-items: start; gap: var(--s-1); color: var(--ui-muted); font: var(--type-small); }
+.w7-file > span { color: var(--ui-ink); }
+html:root .main3 .w7 .w7-file input[type="file"] { max-width: 100%; height: auto; padding: 0; border: 0; border-radius: 0; background: none; color: var(--ui-muted); font: var(--type-small); }
+.w7-file input[type="file"]::file-selector-button { height: 24px; margin-right: var(--s-2); padding: 0 10px; border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); font: var(--type-body); }
+.w7-file input[type="file"]:focus-visible { outline: none; }
+.w7-file input[type="file"]:focus-visible::file-selector-button { box-shadow: var(--skin-focus); }
+.w7-progress { margin: var(--s-3) 0 0; color: var(--ui-ink); font: var(--type-body); }
+.w7-progress:empty { margin: 0; }
+.w7-failures { margin: var(--s-2) 0 0; padding: 0; list-style: none; color: var(--ui-muted); font: var(--type-small); }
+.w7 .rd-detail .error3 { font: var(--type-small); }
+
+/* Pages not yet redrawn are set at 14px (pages7.css); this one uses the 13px body. */
+html:root .main3 .page3.rd-tool.w7 { font: var(--type-body); }

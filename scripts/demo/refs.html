@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benjour · 参考板</title>
+<!-- Reference board (demo only). Images load from each app's App Store page and are not stored
+     in this repository. Click a picture to mark it; the marks stay in this browser. -->
+<style>
+  :root { color-scheme: light; --ink: #1d1d1f; --dim: #6e6e73; --like: #5f7f6e; --no: #b5564e; }
+  body { margin: 0; padding: 20px 24px 60px; background: #f4f2ee; color: var(--ink); font: 13px/1.5 -apple-system, "PingFang SC", sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; margin: -20px -24px 8px; padding: 14px 24px; background: rgb(244 242 238 / .92); backdrop-filter: blur(12px); display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 15px; }
+  header p { margin: 0; color: var(--dim); }
+  header output { margin-left: auto; color: var(--dim); }
+  header button { all: unset; padding: 3px 12px; border-radius: 6px; background: rgb(0 0 0 / .06); font-size: 12px; cursor: default; }
+  h2 { margin: 34px 0 4px; font-size: 17px; font-weight: 600; }
+  h3 { margin: 22px 0 2px; font-size: 13px; font-weight: 600; }
+  h3 + p { margin: 0 0 10px; color: var(--dim); }
+  .row { display: flex; gap: 12px; overflow-x: auto; padding: 4px 2px 10px; }
+  figure { position: relative; flex: none; margin: 0; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 0 0 .5px rgb(0 0 0 / .12), 0 4px 14px rgb(0 0 0 / .06); cursor: default; }
+  figure img { display: block; height: 420px; width: auto; }
+  figure.mac img { height: 400px; }
+  figure[data-mark]::after { position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: #fff; font-size: 18px; box-shadow: 0 2px 8px rgb(0 0 0 / .25); }
+  figure[data-mark="like"]::after { content: "♥"; background: var(--like); }
+  figure[data-mark="no"]::after { content: "✕"; background: var(--no); }
+  figure[data-mark="like"] { box-shadow: 0 0 0 3px var(--like); }
+  figure[data-mark="no"] { box-shadow: 0 0 0 3px var(--no); opacity: .55; }
+  figcaption { position: absolute; left: 10px; bottom: 8px; padding: 1px 7px; border-radius: 6px; background: rgb(0 0 0 / .55); color: #fff; font-size: 11px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>参考板 · Mac 应用</h1>
+  <p>点一下图片：喜欢 ♥，再点：不要 ✕，第三下：取消。选完点“复制我的选择”发给我。</p>
+  <output id="count"></output>
+  <button type="button" id="copy">复制我的选择</button>
+</header>
+<h2>整体气质和今天页</h2>
+<h3>Things 3</h3><p>看：侧栏加一页清单；字小、留白多、很静；今天只列今天的事</p><div class="row">
+<figure class="mac" data-id="Things 3 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/98/87/d89887d8-e25f-5be8-322a-2a8b33772922/Mac_-_1.png/1280x800bb.webp" alt="Things 3 截图 1"><figcaption>Things 3 1</figcaption></figure>
+<figure class="mac" data-id="Things 3 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/38/04/03380433-bcf4-06f3-f4dc-65e9975cb9a8/Mac_-_2.png/1280x800bb.webp" alt="Things 3 截图 2"><figcaption>Things 3 2</figcaption></figure>
+<figure class="mac" data-id="Things 3 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/30/06/6b300695-2036-d47d-1e6e-7e57f53f4f62/Mac_-_3.png/1280x800bb.webp" alt="Things 3 截图 3"><figcaption>Things 3 3</figcaption></figure>
+<figure class="mac" data-id="Things 3 4" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/ff/91/04ff91f9-5b90-ebe4-5612-2ed2c8a3a181/Mac_-_4.png/1280x800bb.webp" alt="Things 3 截图 4"><figcaption>Things 3 4</figcaption></figure>
+</div>
+<h3>Day One</h3><p>看：每天一条的记录怎么排；连续天数和日历怎么放</p><div class="row">
+<figure class="mac" data-id="Day One 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/ea/4d/36ea4d03-cc5b-c1fe-dec0-fe8db8438c7b/9616e6e1-eb84-4ad2-b510-63f91517ed26_Mac1-DayOne.png/1280x800bb.webp" alt="Day One 截图 1"><figcaption>Day One 1</figcaption></figure>
+<figure class="mac" data-id="Day One 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/10/c6/2610c62c-aa1f-331b-10bc-6f9d7971837a/a0d8e438-0519-4e57-8d86-2e4807552aff_Mac2-DayOne.png/1280x800bb.webp" alt="Day One 截图 2"><figcaption>Day One 2</figcaption></figure>
+<figure class="mac" data-id="Day One 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/77/ad/1777adcc-3a6a-2c57-cd59-99b2090c60a3/b92f6312-a18b-4488-866b-56d500ee8eb2_Mac3-DayOne.png/1280x800bb.webp" alt="Day One 截图 3"><figcaption>Day One 3</figcaption></figure>
+<figure class="mac" data-id="Day One 4" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/95/2e/cf952ed1-0789-536e-8026-85e7131cfcf3/b9a002a6-6656-4f33-9743-c0a74615c9ab_Mac4-DayOne.png/1280x800bb.webp" alt="Day One 截图 4"><figcaption>Day One 4</figcaption></figure>
+</div>
+<h3>Agenda</h3><p>看：按日期推进的内容，一条主线往下走</p><div class="row">
+<figure class="mac" data-id="Agenda 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/0b/42/1c/0b421cc3-0347-8088-a017-5527f11471a9/39794b73-0a29-4d89-9829-19dce6659ba6_Mac-1.png/1280x800bb.webp" alt="Agenda 截图 1"><figcaption>Agenda 1</figcaption></figure>
+<figure class="mac" data-id="Agenda 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6d/ef/9f/6def9fea-5e60-8f12-9249-0761461ec1b8/b849212f-3ab3-4556-a37c-c2f1867574a6_Mac-2.png/1280x800bb.webp" alt="Agenda 截图 2"><figcaption>Agenda 2</figcaption></figure>
+<figure class="mac" data-id="Agenda 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/0e/a8/40/0ea84051-842c-38dc-49be-f12d5dc4996d/008261a0-2d16-4c9e-8aa4-3660288a0a05_Mac-3.png/1280x800bb.webp" alt="Agenda 截图 3"><figcaption>Agenda 3</figcaption></figure>
+<figure class="mac" data-id="Agenda 4" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/d3/1a/c7/d31ac78e-2922-02ac-3cb9-578e52a10334/d5a3d3d2-0df6-49f3-a80e-3a7f2f85ba71_Mac-4.png/1280x800bb.webp" alt="Agenda 截图 4"><figcaption>Agenda 4</figcaption></figure>
+</div>
+<h2>书架和阅读</h2>
+<h3>Mela</h3><p>看：带封面图的库怎么排成格子；进入一篇后的专注模式</p><div class="row">
+<figure class="mac" data-id="Mela 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/e0/04/fb/e004fbee-1875-9d09-7a8a-fbbe749a58a0/9ace4e85-e423-4f7f-91af-8432bcadf3d1_library-light.png/1280x800bb.webp" alt="Mela 截图 1"><figcaption>Mela 1</figcaption></figure>
+<figure class="mac" data-id="Mela 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/42/44/32/4244327b-ab4d-a365-12a1-97900a47ec78/2eacfaae-4b5f-4eab-82af-f1403d1d2a13_2-cookmode.png/1280x800bb.webp" alt="Mela 截图 2"><figcaption>Mela 2</figcaption></figure>
+<figure class="mac" data-id="Mela 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/c3/a1/1a/c3a11af6-0652-ea92-4c5e-7eae3376a59f/da2c6ceb-f2cd-4e4f-bee9-e685b49df2b2_browser-light.png/1280x800bb.webp" alt="Mela 截图 3"><figcaption>Mela 3</figcaption></figure>
+<figure class="mac" data-id="Mela 4" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/ad/a7/55/ada755fb-c169-420f-fe7e-ec7463fffa05/3b330749-a920-47e6-9a77-156f968ce773_calendar-light.png/1280x800bb.webp" alt="Mela 截图 4"><figcaption>Mela 4</figcaption></figure>
+</div>
+<h3>Bear</h3><p>看：长文字的排版、三栏结构、标签侧栏</p><div class="row">
+<figure class="mac" data-id="Bear 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/5a/10/6c5a1080-a6cf-dcbd-7335-d5410da22fa1/Markdown@2x.png/1280x800bb.webp" alt="Bear 截图 1"><figcaption>Bear 1</figcaption></figure>
+<figure class="mac" data-id="Bear 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/9b/3f/ba9b3f41-ec90-a06e-bb4f-0c43b61004fa/Keyboard@2x.png/1280x800bb.webp" alt="Bear 截图 2"><figcaption>Bear 2</figcaption></figure>
+<figure class="mac" data-id="Bear 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/0a/7b/b30a7b97-fc28-cce3-fd5e-9b8fcd966036/Workspaces@2x.png/1280x800bb.webp" alt="Bear 截图 3"><figcaption>Bear 3</figcaption></figure>
+</div>
+<h2>做题、复习和看进步</h2>
+<h3>Flash Cards</h3><p>看：Mac 上的卡片复习界面，一次一题</p><div class="row">
+<figure class="mac" data-id="Flash Cards 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/44/16/41441636-6f07-0560-4539-468b188f1c71/Flash-Cards-Screenshot-1-2880x1800.png/1280x800bb.webp" alt="Flash Cards 截图 1"><figcaption>Flash Cards 1</figcaption></figure>
+<figure class="mac" data-id="Flash Cards 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/6b/8d/166b8db3-32bc-2d40-5e95-bc75f75a1b37/Flash-Cards-Screenshot-2-2880x1800.png/1280x800bb.webp" alt="Flash Cards 截图 2"><figcaption>Flash Cards 2</figcaption></figure>
+<figure class="mac" data-id="Flash Cards 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/ce/37/6bce3799-3c8c-b5b5-2a38-5bdb06cdb6e0/13d422dc-c58d-4219-a996-408cd3d97667_Review.png/1280x800bb.webp" alt="Flash Cards 截图 3"><figcaption>Flash Cards 3</figcaption></figure>
+</div>
+<h3>Tyme</h3><p>看：统计数字和图表在 Mac 上怎么排，用在“一个月前和现在”</p><div class="row">
+<figure class="mac" data-id="Tyme 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/b8/c9/94b8c91c-8014-c120-be83-b1c97006217c/Macbook_2880x1800-2026-EN1_Mac_EN.png/1280x800bb.webp" alt="Tyme 截图 1"><figcaption>Tyme 1</figcaption></figure>
+<figure class="mac" data-id="Tyme 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/c7/d0/54c7d00e-4b86-f655-403c-1e04e5cde087/Macbook_2880x1800-2026-EN2_Mac_EN.png/1280x800bb.webp" alt="Tyme 截图 2"><figcaption>Tyme 2</figcaption></figure>
+<figure class="mac" data-id="Tyme 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/81/8f/32818f9c-fc59-4b91-cba3-8332f7f672c4/Macbook_2880x1800-2026-EN3_Mac_EN.png/1280x800bb.webp" alt="Tyme 截图 3"><figcaption>Tyme 3</figcaption></figure>
+<figure class="mac" data-id="Tyme 4" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/80/f9/ac80f9a3-e2f6-e829-7081-cb9e48ba935e/Macbook_2880x1800-2026-EN4_Mac_EN.png/1280x800bb.webp" alt="Tyme 截图 4"><figcaption>Tyme 4</figcaption></figure>
+</div>
+<h3>Fantastical</h3><p>看：信息很多时怎么保持清楚；侧栏里的小日历和列表</p><div class="row">
+<figure class="mac" data-id="Fantastical 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/db/93/1adb934e-8037-124e-7ea0-20af969dd1a9/Screen_1.jpg/1280x800bb.webp" alt="Fantastical 截图 1"><figcaption>Fantastical 1</figcaption></figure>
+<figure class="mac" data-id="Fantastical 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/b7/9e/2cb79e34-599e-bab1-cd57-b9b29c5fef26/Screen_2.jpg/1280x800bb.webp" alt="Fantastical 截图 2"><figcaption>Fantastical 2</figcaption></figure>
+<figure class="mac" data-id="Fantastical 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/95/7b/3a957b90-5798-2701-34e1-42d22163ca74/Screen_3.jpg/1280x800bb.webp" alt="Fantastical 截图 3"><figcaption>Fantastical 3</figcaption></figure>
+</div>
+<h2>质感</h2>
+<h3>Elpass</h3><p>看：玻璃、圆角、图标和留白的精致程度</p><div class="row">
+<figure class="mac" data-id="Elpass 1" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/5b/f4/fa/5bf4fa59-56fb-cb42-53b3-882a1304c847/f3f75c5b-30e0-4c37-95fa-0b467fd9b457_Hero@2x.png/1280x800bb.webp" alt="Elpass 截图 1"><figcaption>Elpass 1</figcaption></figure>
+<figure class="mac" data-id="Elpass 2" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/06/8a/bb/068abb62-ecf8-f60d-6bea-71b13cdcf472/fb964334-e867-4037-9c06-d0717284c687_Frame_69@2x.png/1280x800bb.webp" alt="Elpass 截图 2"><figcaption>Elpass 2</figcaption></figure>
+<figure class="mac" data-id="Elpass 3" tabindex="0"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b1/4b/be/b14bbecf-7f6f-e28d-e392-14466c99218d/pr_source.png/1280x800bb.webp" alt="Elpass 截图 3"><figcaption>Elpass 3</figcaption></figure>
+</div>
+<script>
+  const KEY = 'benjour.demo.refs.mac', figures = [...document.querySelectorAll('figure')]
+  let marks = {}
+  try { marks = JSON.parse(localStorage.getItem(KEY) ?? '{}') } catch { /* start empty */ }
+  const NEXT = { undefined: 'like', like: 'no', no: undefined }
+  function paint() {
+    for (const figure of figures) { const mark = marks[figure.dataset.id]; if (mark) figure.dataset.mark = mark; else delete figure.dataset.mark }
+    const values = Object.values(marks)
+    document.getElementById('count').textContent = `喜欢 ${values.filter((v) => v === 'like').length} · 不要 ${values.filter((v) => v === 'no').length}`
+    try { localStorage.setItem(KEY, JSON.stringify(marks)) } catch { /* not remembered */ }
+  }
+  function cycle(figure) { const next = NEXT[marks[figure.dataset.id]]; if (next) marks[figure.dataset.id] = next; else delete marks[figure.dataset.id]; paint() }
+  for (const figure of figures) {
+    figure.addEventListener('click', () => cycle(figure))
+    figure.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); cycle(figure) } })
+  }
+  document.getElementById('copy').addEventListener('click', async (event) => {
+    const pick = (kind) => Object.entries(marks).filter(([, v]) => v === kind).map(([id]) => id).join('、') || '无'
+    const text = `喜欢：${pick('like')}\n不要：${pick('no')}`
+    try { await navigator.clipboard.writeText(text); event.target.textContent = '已复制' } catch { prompt('复制这段发给我', text) }
+  })
+  paint()
+</script>
+</body>
+</html>

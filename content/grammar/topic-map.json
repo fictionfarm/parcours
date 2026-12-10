@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "reviewedBy": "Claude",
+  "reviewedAt": "2026-12-10T03:00:00.000Z",
+  "source": "grammar",
+  "mappings": [
+    {
+      "familyId": "present-etre-avoir",
+      "topic": "present-indicatif"
+    },
+    {
+      "familyId": "present-er",
+      "topic": "present-indicatif"
+    },
+    {
+      "familyId": "present-irreguliers-a1",
+      "topic": "present-indicatif"
+    },
+    {
+      "familyId": "negation-base",
+      "topic": "negation"
+    },
+    {
+      "familyId": "interrogation-base",
+      "topic": "interrogation"
+    },
+    {
+      "familyId": "noms-genre-nombre",
+      "topic": "articles-noms"
+    },
+    {
+      "familyId": "articles-definis-indefinis",
+      "topic": "articles-noms"
+    },
+    {
+      "familyId": "articles-contractes",
+      "topic": "articles-noms"
+    },
+    {
+      "familyId": "partitifs-quantite",
+      "topic": "quantite"
+    },
+    {
+      "familyId": "c-est-il-est",
+      "topic": "c-est-il-est"
+    },
+    {
+      "familyId": "il-y-a-impersonnels",
+      "topic": "il-y-a-impersonnels"
+    },
+    {
+      "familyId": "adjectif-accord",
+      "topic": "adjectif-accord"
+    },
+    {
+      "familyId": "adjectif-place",
+      "topic": "adjectif-place"
+    },
+    {
+      "familyId": "possessifs-adjectifs",
+      "topic": "possessifs"
+    },
+    {
+      "familyId": "demonstratifs-adjectifs",
+      "topic": "demonstratifs"
+    },
+    {
+      "familyId": "pronoms-demonstratifs",
+      "topic": "demonstratifs"
+    },
+    {
+      "familyId": "prepositions-pays-villes",
+      "topic": "prepositions-lieu"
+    },
+    {
+      "familyId": "prepositions-lieu",
+      "topic": "prepositions-lieu"
+    },
+    {
+      "familyId": "pronoms-toniques",
+      "topic": "pronoms-toniques"
+    },
+    {
+      "familyId": "futur-proche",
+      "topic": "futur-proche"
+    },
+    {
+      "familyId": "passe-recent-en-train-de",
+      "topic": "periphrases-verbales"
+    },
+    {
+      "familyId": "passe-compose-avoir",
+      "topic": "passe-compose"
+    },
+    {
+      "familyId": "passe-compose-etre",
+      "topic": "passe-compose"
+    },
+    {
+      "familyId": "verbes-pronominaux",
+      "topic": "verbes-pronominaux"
+    },
+    {
+      "familyId": "modaux-infinitif",
+      "topic": "infinitif-apres-verbe"
+    },
+    {
+      "familyId": "pronoms-cod-y-a1",
+      "topic": "pronoms-complements"
+    },
+    {
+      "familyId": "comparaison",
+      "topic": "comparaison"
+    },
+    {
+      "familyId": "imperatif",
+      "topic": "imperatif"
+    },
+    {
+      "familyId": "relatifs-qui-que-ou",
+      "topic": "relatifs-simples"
+    },
+    {
+      "familyId": "homophones-grammaticaux",
+      "topic": "homophones-grammaticaux"
+    },
+    {
+      "familyId": "present-irreguliers",
+      "topic": "present-indicatif"
+    },
+    {
+      "familyId": "passe-compose-auxiliaire-accord",
+      "topic": "passe-compose"
+    },
+    {
+      "familyId": "imparfait-formation",
+      "topic": "imparfait"
+    },
+    {
+      "familyId": "futur-simple",
+      "topic": "futur-simple"
+    },
+    {
+      "familyId": "pronoms-complements",
+      "topic": "pronoms-complements"
+    },
+    {
+      "familyId": "infinitif-apres-verbe",
+      "topic": "infinitif-apres-verbe"
+    },
+    {
+      "familyId": "imperatif-pronoms",
+      "topic": "imperatif"
+    },
+    {
+      "familyId": "interrogation-inversion-lequel",
+      "topic": "interrogation"
+    },
+    {
+      "familyId": "negation-complexe",
+      "topic": "negation"
+    },
+    {
+      "familyId": "superlatif",
+      "topic": "comparaison"
+    },
+    {
+      "familyId": "adverbes-ment",
+      "topic": "adverbe"
+    },
+    {
+      "familyId": "indefinis",
+      "topic": "indefinis"
+    },
+    {
+      "familyId": "indicateurs-temps",
+      "topic": "expression-temps"
+    },
+    {
+      "familyId": "cause-consequence-but-a2",
+      "topic": "relations-logiques"
+    },
+    {
+      "familyId": "si-present",
+      "topic": "conditionnel-hypothese"
+    },
+    {
+      "familyId": "conditionnel-politesse",
+      "topic": "conditionnel-hypothese"
+    },
+    {
+      "familyId": "verbes-prepositions",
+      "topic": "verbes-prepositions"
+    },
+    {
+      "familyId": "exclamation",
+      "topic": "exclamation"
+    },
+    {
+      "familyId": "passe-compose-imparfait-recit",
+      "topic": "passe-compose-imparfait"
+    },
+    {
+      "familyId": "plus-que-parfait",
+      "topic": "plus-que-parfait"
+    },
+    {
+      "familyId": "conditionnel-present",
+      "topic": "conditionnel-hypothese"
+    },
+    {
+      "familyId": "subjonctif-present",
+      "topic": "subjonctif-present"
+    },
+    {
+      "familyId": "passif",
+      "topic": "passif"
+    },
+    {
+      "familyId": "gerondif-participe-present",
+      "topic": "gerondif-participe-present"
+    },
+    {
+      "familyId": "relatifs-dont-ce-qui",
+      "topic": "relatifs-simples"
+    },
+    {
+      "familyId": "discours-indirect-present",
+      "topic": "discours-indirect-present"
+    },
+    {
+      "familyId": "relatifs-composes",
+      "topic": "relatifs-composes"
+    },
+    {
+      "familyId": "concordance-discours-indirect-passe",
+      "topic": "concordance-discours-indirect-passe"
+    },
+    {
+      "familyId": "accord-participe-passe-cod",
+      "topic": "passe-compose"
+    },
+    {
+      "familyId": "adjectif-sens-place",
+      "topic": "adjectif-place"
+    },
+    {
+      "familyId": "indefinis-pronoms",
+      "topic": "indefinis"
+    },
+    {
+      "familyId": "cause-consequence-b1",
+      "topic": "relations-logiques"
+    },
+    {
+      "familyId": "opposition-concession-b1",
+      "topic": "relations-logiques"
+    },
+    {
+      "familyId": "mise-en-relief",
+      "topic": "mise-en-relief-nominalisation"
+    },
+    {
+      "familyId": "nominalisation",
+      "topic": "mise-en-relief-nominalisation"
+    },
+    {
+      "familyId": "doubles-pronoms",
+      "topic": "pronoms-complements"
+    },
+    {
+      "familyId": "pronoms-possessifs",
+      "topic": "possessifs"
+    },
+    {
+      "familyId": "infinitif-passe",
+      "topic": "infinitif-passe"
+    },
+    {
+      "familyId": "participe-passe-preposition",
+      "topic": "participe-passe-preposition"
+    },
+    {
+      "familyId": "tournures-impersonnelles",
+      "topic": "tournures-impersonnelles"
+    },
+    {
+      "familyId": "articles-omission",
+      "topic": "articles-noms"
+    },
+    {
+      "familyId": "prepositions-emplois",
+      "topic": "prepositions-emplois"
+    },
+    {
+      "familyId": "conditionnel-passe",
+      "topic": "conditionnel-passe"
+    },
+    {
+      "familyId": "subjonctif-concession-but",
+      "topic": "subjonctif-concession-but"
+    },
+    {
+      "familyId": "futur-anterieur",
+      "topic": "futur-anterieur"
+    },
+    {
+      "familyId": "mise-en-relief-nominalisation",
+      "topic": "mise-en-relief-nominalisation"
+    },
+    {
+      "familyId": "passe-simple-reconnaissance",
+      "topic": "passe-simple-reconnaissance"
+    },
+    {
+      "familyId": "subjonctif-passe",
+      "topic": "subjonctif-passe"
+    },
+    {
+      "familyId": "indicatif-ou-subjonctif",
+      "topic": "subjonctif-concession-but"
+    },
+    {
+      "familyId": "relatives-subjonctif",
+      "topic": "relatives-subjonctif"
+    },
+    {
+      "familyId": "accord-participe-passe-complexe",
+      "topic": "passe-compose"
+    },
+    {
+      "familyId": "pronoms-en-y-le-neutre",
+      "topic": "pronoms-complements"
+    },
+    {
+      "familyId": "reprise-nominale-pronominale",
+      "topic": "reprise-nominale-pronominale"
+    },
+    {
+      "familyId": "adjectif-verbal-participe-present",
+      "topic": "gerondif-participe-present"
+    },
+    {
+      "familyId": "cause-consequence-b2",
+      "topic": "relations-logiques"
+    },
+    {
+      "familyId": "opposition-concession-b2",
+      "topic": "relations-logiques"
+    },
+    {
+      "familyId": "condition-autres-formes",
+      "topic": "conditionnel-hypothese"
+    },
+    {
+      "familyId": "interrogation-formes-b2",
+      "topic": "interrogation"
+    },
+    {
+      "familyId": "negation-restriction",
+      "topic": "negation"
+    },
+    {
+      "familyId": "comparaison-b2",
+      "topic": "comparaison"
+    },
+    {
+      "familyId": "passif-autres-formes",
+      "topic": "passif"
+    },
+    {
+      "familyId": "expressions-temps-b2",
+      "topic": "expression-temps"
+    },
+    {
+      "familyId": "probabilite",
+      "topic": "probabilite"
+    },
+    {
+      "familyId": "connecteurs-argumentation",
+      "topic": "relations-logiques"
+    },
+    {
+      "familyId": "participe-compose",
+      "topic": "gerondif-participe-present"
+    },
+    {
+      "familyId": "faire-laisser-infinitif",
+      "topic": "faire-laisser-infinitif"
+    },
+    {
+      "familyId": "accord-sujet-verbe",
+      "topic": "accord-sujet-verbe"
+    }
+  ]
+}

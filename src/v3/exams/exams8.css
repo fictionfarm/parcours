@@ -1,0 +1,56 @@
+/* 考试分项与模拟考 (Neon's exam.html): the paper in a soft panel on the left, the answer card or
+   the preparation in a white stage on the right. Loaded after exams7.css; `.page3.rd-exam`
+   outweighs its rules. Markup and flow are unchanged. */
+html:root .app3 .main3 .page3.rd-exam { box-sizing: border-box; gap: 0; padding: 14px var(--v8-page-x) 16px; color: var(--ink); font: 400 var(--t-body)/1.5 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-exam > .page5-head { flex: none; align-items: center; min-height: 28px; margin: 0 2px 10px; padding: 0; border: 0; box-shadow: none; gap: 10px; }
+html:root .app3 .main3 .page3.rd-exam > .page5-head .page5-title { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+html:root .app3 .main3 .page3.rd-exam > .page5-head h1 { margin: 0; color: var(--ink); font: 600 var(--t-body)/1.4 var(--font-sans); white-space: nowrap; }
+html:root .app3 .main3 .page3.rd-exam > .page5-head h1:focus { outline: none; box-shadow: none; }
+html:root .app3 .main3 .page3.rd-exam > .page5-head .page5-subtitle { margin: 0; overflow: hidden; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); text-overflow: ellipsis; white-space: nowrap; }
+html:root .app3 .main3 .page3.rd-exam > .page5-head .page5-title > a.btn3 { height: 24px; padding: 0 8px; font-size: var(--t-micro); }
+html:root .app3 .main3 .page3.rd-exam > .page5-head .page5-head-right { flex-wrap: nowrap; align-items: center; gap: 10px; }
+html:root .app3 .main3 .page3.rd-exam > .page5-head :is(.page5-info, label) { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+html:root .app3 .main3 .page3.rd-exam > .page5-head .btn3 { height: 26px; padding: 0 10px; font-size: var(--t-meta); }
+html:root .app3 .main3 .page3.rd-exam > .error3 { flex: none; margin: 0 0 10px; }
+
+html:root .app3 .main3 .page3.rd-exam .exam6-columns { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); grid-template-rows: minmax(0, 1fr); gap: 16px; }
+html:root .app3 .main3 .page3.rd-exam .exam6-columns.is-browse { grid-template-columns: minmax(0, 1fr); }
+/* The paper. */
+html:root .app3 .main3 .page3.rd-exam .panel5.exam6-reader { box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; min-height: 0; padding: 14px 16px; border: 0.5px solid var(--line); border-image: none; border-radius: var(--r-panel); background: var(--surface); box-shadow: none; }
+html:root .app3 .main3 .page3.rd-exam .exam6-reader [role='tablist'] { align-self: flex-start; display: inline-flex; gap: 2px; padding: 2px; border-radius: var(--r-pill); background: rgba(58, 54, 48, 0.06); }
+html:root .app3 .main3 .page3.rd-exam .exam6-reader [role='tab'] { height: 24px; padding: 0 11px; border: 0; border-radius: var(--r-pill); background: transparent; color: var(--muted); box-shadow: none; font: 500 var(--t-meta)/1 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-exam .exam6-reader [role='tab'][aria-selected='true'] { background: #fff; color: var(--ink); box-shadow: 0 0 0 0.5px rgba(58, 54, 48, 0.1), 0 1px 2px rgba(58, 54, 48, 0.08); }
+html:root .app3 .main3 .page3.rd-exam .exam5-material-notes:empty { display: none; }
+html:root .app3 .main3 .page3.rd-exam .exam5-material-notes .note3 { margin: 0; color: var(--muted); font: 400 var(--t-micro)/1.5 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-exam #exam6-pages { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+html:root .app3 .main3 .page3.rd-exam .exam6-viewer { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+html:root .app3 .main3 .page3.rd-exam .exam6-toolbar { flex: none; display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin: 0; color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .page3.rd-exam .exam6-toolbar .btn3 { height: 24px; padding: 0 9px; font-size: var(--t-micro); }
+html:root .app3 .main3 .page3.rd-exam .exam6-image { flex: 1; min-height: 0; border: 0.5px solid var(--line); border-radius: 8px; background: #fffefb; box-shadow: 0 2px 10px rgba(45, 42, 38, 0.06); overflow: auto; }
+html:root .app3 .main3 .page3.rd-exam .exam6-image:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--slate-ring); }
+/* The answer card. */
+html:root .app3 .main3 .page3.rd-exam .panel5.exam6-card { box-sizing: border-box; min-height: 0; padding: 16px 18px; border: 0.5px solid var(--line); border-image: none; border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.7); box-shadow: none; overflow-y: auto; }
+html:root .app3 .main3 .page3.rd-exam .exam6-columns > .panel5.exam6-card.is-idle { align-self: start; }
+html:root .app3 .main3 .page3.rd-exam .exam6-outline { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+html:root .app3 .main3 .page3.rd-exam .exam6-outline li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 7px 0; color: var(--ink-2); font: 400 var(--t-meta)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .page3.rd-exam .exam6-outline li + li { box-shadow: inset 0 0.5px 0 var(--line); }
+html:root .app3 .main3 .page3.rd-exam .exam6-outline li > span:last-child { color: var(--muted); }
+html:root .app3 .main3 .page3.rd-exam .exam6-card :is(h2, > h2) { margin: 0 0 8px; color: var(--ink); font: 600 var(--t-body)/1.4 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-exam .exam6-card h2.exam6-score { font: 600 17px/1.3 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .page3.rd-exam .exam6-card h3 { margin: 12px 0 6px; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+html:root .app3 .main3 .page3.rd-exam .exam6-card h3 > .btn3 { height: 24px; padding: 0 8px; color: var(--ink-2); font: 600 var(--t-meta)/1 var(--font-sans); letter-spacing: 0; }
+html:root .app3 .main3 .page3.rd-exam .exam6-card :is(p, .note3) { margin: 0 0 6px; color: var(--ink-2); font: 400 var(--t-meta)/1.55 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-exam .exam6-card .note3 { color: var(--muted); }
+html:root .app3 .main3 .page3.rd-exam .exam6-answer { margin: 0 0 6px; padding: 10px 12px; border: 0.5px solid var(--line); border-radius: 11px; background: rgba(255, 255, 255, 0.72); box-shadow: none; }
+html:root .app3 .main3 .page3.rd-exam .exam6-answer :is(input:not([type='checkbox'], [type='radio']), textarea) { box-sizing: border-box; border: 1px solid var(--line-strong); border-radius: var(--r-control); background: var(--field-bg, #fff); box-shadow: inset 0 1px 2.5px rgba(58, 54, 48, 0.055); font: 400 15px/1.5 var(--font-serif); }
+html:root .app3 .main3 .page3.rd-exam .exam6-answer :is(input, textarea):focus-visible { outline: none; border-color: rgba(78, 95, 110, 0.5); box-shadow: 0 0 0 3px var(--slate-ring); }
+html:root .app3 .main3 .page3.rd-exam select { height: 28px; padding: 0 26px 0 11px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); background-color: rgba(255, 255, 255, 0.86); color: var(--ink); font: 500 var(--t-meta)/1 var(--font-sans); }
+/* 模拟考: the entry, the pause between parts, the result. */
+html:root .app3 .main3 .page3.rd-exam :is(.mock6-intro, .mock6-paused, .mock6-summary) { box-sizing: border-box; padding: 18px 20px; border: 0.5px solid var(--line); border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.7); box-shadow: none; }
+html:root .app3 .main3 .page3.rd-exam :is(.mock6-intro, .mock6-paused, .mock6-summary) h2 { margin: 0 0 8px; color: var(--ink); font: 600 16px/1.35 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-exam :is(.mock6-intro, .mock6-paused, .mock6-summary) :is(p, li) { color: var(--ink-2); font: 400 var(--t-body)/1.6 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-exam .mock6-durations { font-variant-numeric: tabular-nums; }
+@media (max-width: 1120px) { html:root .app3 .main3 .page3.rd-exam .exam6-columns { gap: 12px; } }
+html:root .app3 .main3 .page3.rd-exam .exam6-reader [role='tab'] { border-bottom: 0; border-image: none; background-image: none; text-decoration: none; }
+html:root .app3 .main3 .page3.rd-exam .exam6-reader [role='tab']::after { content: none; }
+html:root .app3 .main3 .page3.rd-exam .exam6-columns > .panel5 { align-self: stretch; max-height: none; margin: 0; }

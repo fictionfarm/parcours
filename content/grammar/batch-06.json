@@ -1,0 +1,2871 @@
+{
+  "batch": "grammar-06",
+  "title": "A1 第二组：冠词、c’est、il y a、形容词",
+  "createdAt": "2026-12-10",
+  "author": "claude-fable-5-2",
+  "levelBasis": "points.json 的等级（课本 L’atelier 与 CEFR 大纲）",
+  "items": [
+    {
+      "id": "g6-001",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "J’ai ___ sœur et deux frères.",
+      "options": [
+        "une",
+        "un",
+        "la"
+      ],
+      "answer": "une",
+      "accept": [],
+      "explanationZh": "第一次提到、不确指的人或物用不定冠词；sœur 是阴性，用 une。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-002",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu connais ___ Louvre ?",
+      "options": [
+        "un",
+        "le",
+        "la"
+      ],
+      "answer": "le",
+      "accept": [],
+      "explanationZh": "独一无二、大家都知道的事物用定冠词：le Louvre（阳性）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "le",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-003",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "J’adore ___ musique classique.",
+      "options": [
+        "une",
+        "de la",
+        "la"
+      ],
+      "answer": "la",
+      "accept": [],
+      "explanationZh": "aimer、adorer、détester 后面的名词表示一类事物，用定冠词：j’adore la musique。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-004",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il y a ___ librairie près d’ici ?",
+      "options": [
+        "une",
+        "la",
+        "un"
+      ],
+      "answer": "une",
+      "accept": [],
+      "explanationZh": "il y a 引出一个还没提过的事物，用不定冠词；librairie 是阴性，用 une。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-005",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ enfants de Marie sont à l’école.",
+      "options": [
+        "Des",
+        "Les",
+        "Le"
+      ],
+      "answer": "Les",
+      "accept": [],
+      "explanationZh": "名词后面有 de Marie 限定，说的是确定的那些孩子，用定冠词 les。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Les",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-006",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ils ont ___ amis à Montréal.",
+      "options": [
+        "les",
+        "un",
+        "des"
+      ],
+      "answer": "des",
+      "accept": [],
+      "explanationZh": "不确指的复数用 des：des amis（一些朋友）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "des",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-007",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ est en face de la gare.",
+      "options": [
+        "L’hôtel",
+        "Le hôtel",
+        "La hôtel"
+      ],
+      "answer": "L’hôtel",
+      "accept": [],
+      "explanationZh": "hôtel 的 h 不发音，定冠词要省音：l’hôtel。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "L’hôtel",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-008",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ferme ___ porte, s’il te plaît.",
+      "options": [
+        "une",
+        "la",
+        "le"
+      ],
+      "answer": "la",
+      "accept": [],
+      "explanationZh": "说话双方都知道是哪扇门，用定冠词；porte 是阴性，用 la。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-009",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je cherche ___ appartement à Lyon.",
+      "hint": "不定冠词",
+      "answer": "un",
+      "accept": [],
+      "explanationZh": "还不确定是哪一套，用不定冠词；appartement 是阳性，用 un。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-010",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ soleil brille aujourd’hui.",
+      "hint": "定冠词",
+      "answer": "Le",
+      "accept": [],
+      "explanationZh": "太阳是独一无二的，用定冠词；soleil 是阳性，用 le。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Le",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-011",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle a ___ chien et deux chats.",
+      "hint": "不定冠词",
+      "answer": "un",
+      "accept": [],
+      "explanationZh": "第一次提到一只狗，用不定冠词 un；chien 是阳性。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-012",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Nous aimons ___ films français.",
+      "hint": "定冠词",
+      "answer": "les",
+      "accept": [],
+      "explanationZh": "aimer 后面表示整类事物，用定冠词；films 是复数，用 les。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "les",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-013",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "C’est ___ amie de ma sœur.",
+      "hint": "不定冠词",
+      "answer": "une",
+      "accept": [],
+      "explanationZh": "「我姐姐的一个朋友」是不确指的；amie 是阴性，用 une。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-014",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il regarde ___ télévision le soir.",
+      "hint": "定冠词",
+      "answer": "la",
+      "accept": [],
+      "explanationZh": "「看电视」固定说 regarder la télévision，用定冠词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-015",
+      "point": "articles-definis-indefinis",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Vous avez ___ enfants ?",
+      "hint": "不定冠词",
+      "answer": "des",
+      "accept": [],
+      "explanationZh": "不确指的复数用 des。中文没有对应的词，容易漏掉。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "des",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-016",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je vais ___ cinéma.",
+      "options": [
+        "à le",
+        "à la",
+        "au"
+      ],
+      "answer": "au",
+      "accept": [],
+      "explanationZh": "à + le 必须缩合成 au：je vais au cinéma。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "au",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-017",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle parle ___ voisins.",
+      "options": [
+        "aux",
+        "à les",
+        "au"
+      ],
+      "answer": "aux",
+      "accept": [],
+      "explanationZh": "à + les 缩合成 aux：elle parle aux voisins。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-018",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il rentre ___ bureau à dix-huit heures.",
+      "options": [
+        "de le",
+        "du",
+        "de la"
+      ],
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "de + le 缩合成 du：il rentre du bureau。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-019",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est le livre ___ professeur.",
+      "options": [
+        "de le",
+        "des",
+        "du"
+      ],
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "表示所属用 de；de + le 缩合成 du：le livre du professeur。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-020",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous allons ___ à pied.",
+      "options": [
+        "à l’école",
+        "au école",
+        "à la école"
+      ],
+      "answer": "à l’école",
+      "accept": [],
+      "explanationZh": "元音前的定冠词是 l’，à l’ 不缩合：à l’école。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à l’école",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-021",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Voici les photos ___ enfants.",
+      "options": [
+        "de les",
+        "des",
+        "du"
+      ],
+      "answer": "des",
+      "accept": [],
+      "explanationZh": "de + les 缩合成 des：les photos des enfants。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "des",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-022",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Tu vas ___ marché ce matin ?",
+      "hint": "à + 定冠词",
+      "answer": "au",
+      "accept": [],
+      "explanationZh": "marché 是阳性单数，à + le 必须缩合成 au：tu vas au marché。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "au",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-023",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je téléphone ___ parents de Julie.",
+      "hint": "à + 定冠词",
+      "answer": "aux",
+      "accept": [],
+      "explanationZh": "「给某人打电话」是 téléphoner à quelqu’un；à + les 缩合成 aux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-024",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle revient ___ piscine.",
+      "hint": "de + 定冠词",
+      "answer": "de la",
+      "accept": [],
+      "explanationZh": "piscine 是阴性，de la 不缩合：elle revient de la piscine。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-025",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le café est à côté ___ musée.",
+      "hint": "de + 定冠词",
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "à côté de 后面接 le musée，de + le 缩合成 du：à côté du musée。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-026",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "On va ___ plage cet après-midi.",
+      "hint": "à + 定冠词",
+      "answer": "à la",
+      "accept": [],
+      "explanationZh": "plage 是阴性，à la 不缩合：on va à la plage。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-027",
+      "point": "articles-contractes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "La salle ___ professeurs est au premier étage.",
+      "hint": "de + 定冠词",
+      "answer": "des",
+      "accept": [],
+      "explanationZh": "de + les 必须缩合成 des：la salle des professeurs（教师休息室）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "des",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-028",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Le matin, je bois ___ café.",
+      "options": [
+        "de la",
+        "des",
+        "du"
+      ],
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "不可数的东西取一部分，用部分冠词；café 是阳性，用 du。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-029",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu veux ___ ?",
+      "options": [
+        "de l’eau",
+        "du eau",
+        "de la eau"
+      ],
+      "answer": "de l’eau",
+      "accept": [],
+      "explanationZh": "元音开头的名词前，部分冠词是 de l’：de l’eau。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de l’eau",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-030",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle mange ___ salade à midi.",
+      "options": [
+        "du",
+        "de la",
+        "de"
+      ],
+      "answer": "de la",
+      "accept": [],
+      "explanationZh": "salade 是阴性，部分冠词用 de la。肯定句里不能只用 de。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-031",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il achète ___ pommes au marché.",
+      "options": [
+        "du",
+        "de la",
+        "des"
+      ],
+      "answer": "des",
+      "accept": [],
+      "explanationZh": "可数名词的复数、数量不定，用 des：des pommes。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "des",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-032",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je voudrais un kilo ___ tomates.",
+      "options": [
+        "de",
+        "des",
+        "du"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "数量词后面只用 de，不加冠词：un kilo de tomates。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-033",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il y a beaucoup ___ monde ce soir.",
+      "options": [
+        "du",
+        "de",
+        "des"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "beaucoup 后面用 de，不加冠词：beaucoup de monde。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-034",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous n’avons plus ___ pain.",
+      "options": [
+        "du",
+        "des",
+        "de"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "否定后部分冠词变成 de：ne… plus de pain。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-035",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Une bouteille ___, s’il vous plaît.",
+      "options": [
+        "d’eau",
+        "de l’eau",
+        "de eau"
+      ],
+      "answer": "d’eau",
+      "accept": [],
+      "explanationZh": "数量词 une bouteille 后面用 de，在元音前省音：une bouteille d’eau。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "d’eau",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-036",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle met un peu ___ sucre dans son thé.",
+      "options": [
+        "du",
+        "de",
+        "des"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "un peu 后面用 de：un peu de sucre。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-037",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Tu fais du sport ? — Oui, je fais ___ natation.",
+      "options": [
+        "du",
+        "des",
+        "de la"
+      ],
+      "answer": "de la",
+      "accept": [],
+      "explanationZh": "faire + 部分冠词 + 运动；natation 是阴性，用 de la。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-038",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il faut ___ farine pour faire un gâteau.",
+      "hint": "部分冠词",
+      "answer": "de la",
+      "accept": [],
+      "explanationZh": "farine 不可数、阴性，用 de la。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-039",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je prends ___ fromage après le plat.",
+      "hint": "部分冠词",
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "fromage 是阳性，取一部分用 du。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-040",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ils ont ___ courage.",
+      "hint": "部分冠词",
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "抽象名词表示「有一些」也用部分冠词：avoir du courage。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-041",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il écoute ___ musique dans le train.",
+      "hint": "部分冠词",
+      "answer": "de la",
+      "accept": [],
+      "explanationZh": "「听音乐」是 écouter de la musique；musique 是阴性。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de la",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "盲做一致。écouter la musique 也是对的法语，这题靠提示「部分冠词」确定答案，保留。"
+      }
+    },
+    {
+      "id": "g6-042",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "J’achète un paquet ___ pâtes.",
+      "hint": "一个词",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "数量词 un paquet 后面只用 de：un paquet de pâtes。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-043",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il y a trop ___ bruit dans ce café.",
+      "hint": "一个词",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "trop 后面用 de，不加冠词：trop de bruit。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-044",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Tu manges assez ___ légumes ?",
+      "hint": "一个词",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "assez 后面用 de：assez de légumes，不说 assez des。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-045",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "On boit ___ jus d’orange au petit déjeuner.",
+      "hint": "部分冠词",
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "jus 是阳性、不可数，用 du。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-046",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je ne mange pas ___ poisson.",
+      "hint": "冠词或 de",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "肯定句是 je mange du poisson；否定后 du 变成 de。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-047",
+      "point": "partitifs-quantite",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Combien ___ sucres dans ton café ?",
+      "hint": "一个词",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "combien 后面接名词要加 de：combien de sucres。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-048",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ un bon médecin.",
+      "options": [
+        "C’est",
+        "Il est",
+        "Elle est"
+      ],
+      "answer": "C’est",
+      "accept": [],
+      "explanationZh": "名词前有冠词（un bon médecin）时用 c’est，不用 il est。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "C’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-049",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ médecin à Lille.",
+      "options": [
+        "C’est",
+        "Il est",
+        "Ce sont"
+      ],
+      "answer": "Il est",
+      "accept": [],
+      "explanationZh": "职业名词不带冠词时用 il est / elle est：il est médecin。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Il est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-050",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Qui est-ce ? — ___ ma cousine.",
+      "options": [
+        "Elle est",
+        "Il est",
+        "C’est"
+      ],
+      "answer": "C’est",
+      "accept": [],
+      "explanationZh": "介绍一个人、后面是带限定词的名词（ma cousine），用 c’est。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "C’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-051",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Regarde cette actrice : ___ très célèbre.",
+      "options": [
+        "elle est",
+        "c’est",
+        "il est"
+      ],
+      "answer": "elle est",
+      "accept": [],
+      "explanationZh": "后面只有形容词、说的是具体的人，用 il est / elle est；actrice 是阴性。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "elle est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-052",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ mes voisins.",
+      "options": [
+        "Ils sont",
+        "Ce sont",
+        "Il est"
+      ],
+      "answer": "Ce sont",
+      "accept": [],
+      "explanationZh": "复数名词前用 ce sont：ce sont mes voisins。带限定词的名词前不用 ils sont。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ce sont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-053",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Voici Karim. ___ algérien.",
+      "options": [
+        "C’est",
+        "Ce sont",
+        "Il est"
+      ],
+      "answer": "Il est",
+      "accept": [],
+      "explanationZh": "国籍作形容词、不带冠词，用 il est：il est algérien。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Il est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-054",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Paris, ___ magnifique !",
+      "options": [
+        "c’est",
+        "il est",
+        "elle est"
+      ],
+      "answer": "c’est",
+      "accept": [],
+      "explanationZh": "对一个事物或地方作总体评价，用 c’est + 阳性形容词：Paris, c’est magnifique。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "c’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-055",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ une étudiante espagnole.",
+      "hint": "c’est 或 il est / elle est",
+      "answer": "C’est",
+      "accept": [],
+      "explanationZh": "名词前有冠词 une，用 c’est。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "C’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-056",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ma mère ? ___ professeure de piano.",
+      "hint": "c’est 或 il est / elle est",
+      "answer": "Elle est",
+      "accept": [],
+      "explanationZh": "职业名词没有冠词，用 elle est。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Elle est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-057",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ le frère de Léo.",
+      "hint": "c’est 或 il est / elle est",
+      "answer": "C’est",
+      "accept": [],
+      "explanationZh": "后面是带定冠词的名词，用 c’est。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "C’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-058",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Mon voisin est sympa et ___ très drôle.",
+      "hint": "c’est 或 il est / elle est",
+      "answer": "il est",
+      "accept": [],
+      "explanationZh": "后面只有形容词，说的是前面提到的那个人，用 il est。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "il est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-059",
+      "point": "c-est-il-est",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "— C’est qui ? — ___ Monsieur Dupont.",
+      "hint": "c’est 或 il est / elle est",
+      "answer": "C’est",
+      "accept": [],
+      "explanationZh": "用名字指认一个人，用 c’est。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "C’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-060",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ un cinéma dans ta rue ?",
+      "options": [
+        "C’est",
+        "Il y a",
+        "Il est"
+      ],
+      "answer": "Il y a",
+      "accept": [],
+      "explanationZh": "表示「有、存在」用 il y a，单复数都不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Il y a",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-061",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Aujourd’hui, ___ froid.",
+      "options": [
+        "il est",
+        "il y a",
+        "il fait"
+      ],
+      "answer": "il fait",
+      "accept": [],
+      "explanationZh": "说天气冷热用 il fait + 形容词：il fait froid。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "il fait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-062",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ beaucoup en automne ici.",
+      "options": [
+        "Il pleut",
+        "Il fait",
+        "Il y a"
+      ],
+      "answer": "Il pleut",
+      "accept": [],
+      "explanationZh": "「下雨」是无人称动词 pleuvoir：il pleut。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Il pleut",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-063",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ huit heures, on part !",
+      "options": [
+        "Il fait",
+        "Il est",
+        "C’est"
+      ],
+      "answer": "Il est",
+      "accept": [],
+      "explanationZh": "说钟点用 il est：il est huit heures。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Il est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-064",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Pour ce gâteau, ___ trois œufs.",
+      "options": [
+        "il fait",
+        "il est",
+        "il faut"
+      ],
+      "answer": "il faut",
+      "accept": [],
+      "explanationZh": "il faut + 名词表示「需要」：il faut trois œufs。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "il faut",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-065",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Dans ma ville, il ___ a deux théâtres.",
+      "hint": "一个词",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "「有」是 il y a，三个词缺一不可。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-066",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il ___ beau, allons à la plage !",
+      "hint": "faire · 现在时",
+      "answer": "fait",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "说天气用无人称的 il fait：il fait beau。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-067",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il ___ réserver avant samedi.",
+      "hint": "falloir · 现在时",
+      "answer": "faut",
+      "accept": [],
+      "explanationZh": "falloir 只有 il 这一个人称：il faut + 不定式表示「必须」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "faut",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-068",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "En hiver, il ___ souvent à Montréal.",
+      "hint": "neiger · 现在时",
+      "answer": "neige",
+      "accept": [],
+      "explanationZh": "「下雪」是无人称动词 neiger：il neige。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "neige",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-069",
+      "point": "il-y-a-impersonnels",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il n’y ___ pas de métro dans cette ville.",
+      "hint": "avoir · 现在时",
+      "answer": "a",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "il y a 的否定是 il n’y a pas de…，动词还是 a。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "a",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-070",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ma sœur est très ___.",
+      "options": [
+        "grande",
+        "grand",
+        "grands"
+      ],
+      "answer": "grande",
+      "accept": [],
+      "explanationZh": "形容词和名词性数一致；sœur 是阴性单数，加 e：grande。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "grande",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-071",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ces exercices sont ___.",
+      "options": [
+        "facile",
+        "faciles",
+        "facils"
+      ],
+      "answer": "faciles",
+      "accept": [],
+      "explanationZh": "复数加 s；facile 本身以 e 结尾，阴阳性同形：faciles。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "faciles",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-072",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle est ___ : elle vient de Rome.",
+      "options": [
+        "italien",
+        "italiene",
+        "italienne"
+      ],
+      "answer": "italienne",
+      "accept": [],
+      "explanationZh": "以 -ien 结尾的形容词，阴性双写 n 加 e：italienne。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "italienne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-073",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Mes voisines sont ___.",
+      "options": [
+        "gentilles",
+        "gentils",
+        "gentille"
+      ],
+      "answer": "gentilles",
+      "accept": [],
+      "explanationZh": "gentil 的阴性是 gentille（双写 l），阴性复数再加 s：gentilles。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "gentilles",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-074",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est une histoire ___.",
+      "options": [
+        "vrai",
+        "vraie",
+        "vrais"
+      ],
+      "answer": "vraie",
+      "accept": [],
+      "explanationZh": "histoire 是阴性，vrai 加 e：vraie，发音不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vraie",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-075",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Les rues sont ___ ce matin.",
+      "options": [
+        "calme",
+        "calmées",
+        "calmes"
+      ],
+      "answer": "calmes",
+      "accept": [],
+      "explanationZh": "calme 阴阳性同形，复数加 s：calmes。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "calmes",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-076",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Sa fille est ___.",
+      "options": [
+        "sportive",
+        "sportif",
+        "sportives"
+      ],
+      "answer": "sportive",
+      "accept": [],
+      "explanationZh": "以 -f 结尾的形容词，阴性变成 -ve：sportif / sportive。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sportive",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-077",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ils sont ___ d’être ici.",
+      "options": [
+        "heureuse",
+        "heureux",
+        "heureuses"
+      ],
+      "answer": "heureux",
+      "accept": [],
+      "explanationZh": "以 -x 结尾的形容词，阳性复数不变：ils sont heureux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "heureux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-078",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Cette chanson est très ___.",
+      "hint": "beau → 配合",
+      "answer": "belle",
+      "accept": [],
+      "explanationZh": "beau 的阴性不规则：belle。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "belle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-079",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle porte une robe ___.",
+      "hint": "blanc → 配合",
+      "answer": "blanche",
+      "accept": [],
+      "explanationZh": "blanc 的阴性是 blanche。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "blanche",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-080",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Les enfants sont ___.",
+      "hint": "content → 配合",
+      "answer": "contents",
+      "accept": [],
+      "explanationZh": "主语是阳性复数，加 s：contents。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "contents",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-081",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "C’est une ___ idée.",
+      "hint": "bon → 配合",
+      "answer": "bonne",
+      "accept": [],
+      "explanationZh": "bon 的阴性双写 n 加 e：bonne。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "bonne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-082",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ma grand-mère est ___.",
+      "hint": "vieux → 配合",
+      "answer": "vieille",
+      "accept": [],
+      "explanationZh": "vieux 的阴性不规则：vieille。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vieille",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-083",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ses chaussures sont ___.",
+      "hint": "neuf → 配合",
+      "answer": "neuves",
+      "accept": [],
+      "explanationZh": "-f 变 -ve，chaussures 是阴性复数，再加 s：neuves。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "neuves",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-084",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "La soupe est ___.",
+      "hint": "chaud → 配合",
+      "answer": "chaude",
+      "accept": [],
+      "explanationZh": "soupe 是阴性，加 e：chaude，这时 d 要发音。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "chaude",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-085",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Mes amies sont ___.",
+      "hint": "français → 配合",
+      "answer": "françaises",
+      "accept": [],
+      "explanationZh": "amies 是阴性复数：français 加 e 再加 s，françaises。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "françaises",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-086",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "C’est une question ___.",
+      "hint": "sérieux → 配合",
+      "answer": "sérieuse",
+      "accept": [],
+      "explanationZh": "以 -eux 结尾的形容词，阴性变成 -euse：sérieuse。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sérieuse",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-087",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "La porte est ___.",
+      "hint": "ouvert → 配合",
+      "answer": "ouverte",
+      "accept": [],
+      "explanationZh": "porte 是阴性，加 e：ouverte。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ouverte",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-088",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ils sont ___.",
+      "hint": "jeune → 配合",
+      "answer": "jeunes",
+      "accept": [],
+      "explanationZh": "jeune 阴阳性同形，复数加 s：jeunes。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "jeunes",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-089",
+      "point": "adjectif-accord",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle est ___ aujourd’hui.",
+      "hint": "fatigué → 配合",
+      "answer": "fatiguée",
+      "accept": [],
+      "explanationZh": "以 -é 结尾的形容词，阴性再加一个 e：fatiguée，发音不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fatiguée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-090",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle habite dans ___.",
+      "options": [
+        "une maison petite",
+        "une petit maison",
+        "une petite maison"
+      ],
+      "answer": "une petite maison",
+      "accept": [],
+      "explanationZh": "petit 是放在名词前的常用短形容词；maison 是阴性，写 petite。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une petite maison",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-091",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il porte ___.",
+      "options": [
+        "une chemise bleue",
+        "une bleue chemise",
+        "une chemise bleu"
+      ],
+      "answer": "une chemise bleue",
+      "accept": [],
+      "explanationZh": "颜色形容词放在名词后面，并和名词配合：une chemise bleue。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une chemise bleue",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-092",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est ___.",
+      "options": [
+        "un restaurant bon",
+        "un bon restaurant",
+        "un bonne restaurant"
+      ],
+      "answer": "un bon restaurant",
+      "accept": [],
+      "explanationZh": "bon 放在名词前；restaurant 是阳性，用 bon。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un bon restaurant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-093",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "J’ai ___.",
+      "options": [
+        "une japonaise voiture",
+        "une voiture japonais",
+        "une voiture japonaise"
+      ],
+      "answer": "une voiture japonaise",
+      "accept": [],
+      "explanationZh": "国籍形容词放在名词后面，并和名词配合：une voiture japonaise。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une voiture japonaise",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-094",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Regarde ___ !",
+      "options": [
+        "ce beau paysage",
+        "ce paysage beau",
+        "ce bel paysage"
+      ],
+      "answer": "ce beau paysage",
+      "accept": [],
+      "explanationZh": "beau 放在名词前。paysage 以辅音开头，用 beau；bel 只用在元音或哑音 h 前。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ce beau paysage",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-095",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous avons ___ professeur.",
+      "options": [
+        "un nouvel",
+        "un nouveau",
+        "un nouveaux"
+      ],
+      "answer": "un nouveau",
+      "accept": [],
+      "explanationZh": "nouveau 放在名词前；professeur 以辅音开头、阳性，用 nouveau。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un nouveau",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "盲做一致。盲做者指出 une nouvelle（女老师）也成立，干扰项换成不存在的搭配 un nouveaux；题干和答案没改，没有重新盲做。"
+      }
+    },
+    {
+      "id": "g6-096",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est ___ ami de mon père.",
+      "options": [
+        "un vieux",
+        "une vieille",
+        "un vieil"
+      ],
+      "answer": "un vieil",
+      "accept": [],
+      "explanationZh": "vieux 在元音开头的阳性名词前变成 vieil：un vieil ami。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un vieil",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-097",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle lit ___.",
+      "options": [
+        "un livre intéressant",
+        "un intéressant livre",
+        "un livre intéressante"
+      ],
+      "answer": "un livre intéressant",
+      "accept": [],
+      "explanationZh": "多音节的形容词一般放在名词后面；livre 是阳性：un livre intéressant。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un livre intéressant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-098",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ils ont ___.",
+      "options": [
+        "un jardin grand",
+        "un grand jardin",
+        "un grande jardin"
+      ],
+      "answer": "un grand jardin",
+      "accept": [],
+      "explanationZh": "grand 放在名词前；jardin 是阳性：un grand jardin。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un grand jardin",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-099",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je voudrais ___, s’il vous plaît.",
+      "options": [
+        "une ronde table",
+        "une table rond",
+        "une table ronde"
+      ],
+      "answer": "une table ronde",
+      "accept": [],
+      "explanationZh": "表示形状的形容词放在名词后面，并和名词配合：une table ronde。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une table ronde",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-100",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "C’est ___ hôtel.",
+      "options": [
+        "un bel",
+        "un beau",
+        "une belle"
+      ],
+      "answer": "un bel",
+      "accept": [],
+      "explanationZh": "beau 在元音或哑音 h 开头的阳性名词前变成 bel：un bel hôtel。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "un bel",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g6-101",
+      "point": "adjectif-place",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il y a ___ au centre du village.",
+      "options": [
+        "une place jolie",
+        "une jolie place",
+        "un joli place"
+      ],
+      "answer": "une jolie place",
+      "accept": [],
+      "explanationZh": "joli 放在名词前；place 是阴性：une jolie place。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "une jolie place",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

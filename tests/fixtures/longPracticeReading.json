@@ -1,0 +1,30 @@
+[
+  {
+    "id": "q10",
+    "type": "fill-blank",
+    "prompt": "服务部门要说明为什么仍保留现场窗口；论证必须以保留窗口这一决定收束，而不是以线上服务的收益收束。材料：① certains usagers n’ont pas accès à Internet；② le service conserve un guichet sur place；③ les démarches en ligne réduisent les déplacements。自行判断关系和顺序，三个片段各用一次，内部不变；添加 toutefois、par conséquent 各一次，均置于分句开头并紧接逗号。分句之间用分号，不添加其他词。只填写空格内容，不重复已给出的 Certes，也不填写句末句号。\nCertes, ___.",
+    "options": [],
+    "answer": "les démarches en ligne réduisent les déplacements ; toutefois, certains usagers n’ont pas accès à Internet ; par conséquent, le service conserve un guichet sur place",
+    "acceptableAnswers": [],
+    "explanation": "题面限定以保留窗口的决定收束。线上办理的收益与无法联网的限制构成让步关系，接入限制再解释保留窗口的决定，不能把线上收益放在最后。",
+    "conceptKey": "论证组织",
+    "difficulty": 3,
+    "qualityStatus": "validated",
+    "qualityIssues": [],
+    "fingerprint": "q-11izp4r"
+  },
+  {
+    "id": "q25",
+    "type": "rewrite",
+    "prompt": "资料：合作社支持发展本地供应，尚未赞同立即排除所有外地供应商。新方案没有实施，缩短运输距离只是预计收益。现有供货承诺仅覆盖夏季，冬季供货能力尚未调查。合作社需要提出回应全年供应问题的下一步，而不是把夏季承诺直接推广到全年。\n请重构四句声明，保留资料允许的收益，同时修复立场范围、结论适用范围和行动依据。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；自行决定在哪个谓语加入 ne…pas encore。第二句保留运输效果命题，将动词改为条件式现在时并删除与资料冲突的时间副词。第三句合并全年供货判断与承诺范围事实，使用 car，自行确定因果方向；可给判断加入 ne…pas，其他词不变。第四句使用 je propose de，从 exclure immédiatement tous les fournisseurs non locaux / renouveler les engagements d’été avant de généraliser le programme / vérifier les possibilités d’approvisionnement en hiver avant de décider d’un essai annuel 中选择回应尚缺信息的行动。\n使用 toutefois、par conséquent 各一次，自行分配给第三、第四句，均置于句首并紧接逗号。仅作上述变换；mais、car 前用逗号，各句末用句号。\n\n原文：« Je soutiens le développement de l’approvisionnement local. Je soutiens l’exclusion immédiate de tous les fournisseurs non locaux. Le nouveau programme d’achat raccourcit déjà les distances de transport. Les engagements actuels garantissent un approvisionnement toute l’année. Ces engagements couvrent uniquement l’été. Je propose d’exclure immédiatement tous les fournisseurs non locaux. »",
+    "options": [],
+    "answer": "Je soutiens le développement de l’approvisionnement local, mais je ne soutiens pas encore l’exclusion immédiate de tous les fournisseurs non locaux. Le nouveau programme d’achat raccourcirait les distances de transport. Toutefois, les engagements actuels ne garantissent pas un approvisionnement toute l’année, car ces engagements couvrent uniquement l’été. Par conséquent, je propose de vérifier les possibilités d’approvisionnement en hiver avant de décider d’un essai annuel.",
+    "acceptableAnswers": [],
+    "explanation": "支持本地供应不能扩大为已经支持排除外地供应商。raccourcirait 按要求表达未实施方案的预期收益。夏季承诺不足以保证全年供应，但不能据此认定冬季一定无法供货；因此须调查冬季供应，再决定全年试验，而非重复收集夏季承诺或立即排除供应商。",
+    "conceptKey": "论证组织",
+    "difficulty": 5,
+    "qualityStatus": "validated",
+    "qualityIssues": [],
+    "fingerprint": "q-bzmeig"
+  }
+]

@@ -1,0 +1,3063 @@
+{
+  "batch": "grammar-03",
+  "title": "语法进阶 · 第三批",
+  "createdAt": "2026-10-20",
+  "author": "deepseek-flash",
+  "levelBasis": "docs/learning-system-v3.md 3.1（语法进阶表）；词汇等级待 FLELex 接入后复核",
+  "items": [
+    {
+      "id": "g3-001",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · vouloir · 条件式过去时",
+      "answer": "j’aurais voulu",
+      "accept": [],
+      "verb": {
+        "inf": "vouloir",
+        "tense": "conditionnel passé",
+        "person": "je"
+      },
+      "explanationZh": "vouloir 的条件式过去时是 aurais + voulu；主语 je 与助动词 avoir 省音成 j’aurais。不要写成条件式现在时 voudrais。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "j’aurais voulu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-002",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · finir · 条件式过去时",
+      "answer": "nous aurions fini",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "conditionnel passé",
+        "person": "nous"
+      },
+      "explanationZh": "finir 用 avoir 作助动词：aurions + fini。条件式过去时表示过去某个假设下本会完成的动作。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "nous aurions fini",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-003",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elles · rester · 条件式过去时",
+      "answer": "elles seraient restées",
+      "accept": [],
+      "verb": {
+        "inf": "rester",
+        "tense": "conditionnel passé",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "rester 用 être 作助动词，过去分词要与主语 elles 配合：seraient restées。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "elles seraient restées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-004",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "il · prendre · 条件式过去时",
+      "answer": "il aurait pris",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "conditionnel passé",
+        "person": "il"
+      },
+      "explanationZh": "prendre 的过去分词是 pris，不是 prit；条件式过去时是 aurait + pris。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "il aurait pris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-005",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous（几位男性） · venir · 条件式过去时",
+      "answer": "vous seriez venus",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "conditionnel passé",
+        "person": "vous",
+        "gender": "m"
+      },
+      "explanationZh": "venir 用 être 作助动词；这里 vous 指一群男性，过去分词加 s：seriez venus。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "vous seriez venus",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "提示「vous（男性）」分不清是单数尊称还是复数，变位程序只认复数 venus；提示改为「vous（几位男性）」。"
+      }
+    },
+    {
+      "id": "g3-006",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Si nous avions réservé plus tôt, nous ___ une place au premier rang.",
+      "hint": "avoir · 条件式过去时",
+      "answer": "aurions eu",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "conditionnel passé",
+        "person": "nous"
+      },
+      "explanationZh": "si 从句用愈过去时 avions réservé，主句用条件式过去时 aurions + eu。avoir 的过去分词是 eu，不是 avait。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurions eu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-007",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Si tu m’avais dit que tu étais à Lyon, je t’___ l’Institut Lumière.",
+      "hint": "montrer · 条件式过去时",
+      "answer": "aurais montré",
+      "accept": [],
+      "verb": {
+        "inf": "montrer",
+        "tense": "conditionnel passé",
+        "person": "je"
+      },
+      "explanationZh": "主句用条件式过去时表示与过去事实相反：je t’aurais montré l’Institut Lumière。t’ 是间接宾语（montrer quelque chose à quelqu’un），过去分词不配合。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurais montré",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原句 je t’aurais attendu：t’ 是前置直接宾语，过去分词要随「你」的性别配合（attendu / attendue），答案不唯一；改为间接宾语 je t’aurais montré l’Institut Lumière。"
+      }
+    },
+    {
+      "id": "g3-008",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Si elle avait lu le scénario, elle ___ un autre rôle.",
+      "hint": "choisir · 条件式过去时",
+      "answer": "aurait choisi",
+      "accept": [],
+      "verb": {
+        "inf": "choisir",
+        "tense": "conditionnel passé",
+        "person": "il"
+      },
+      "explanationZh": "si + 愈过去时 avait lu 表示过去的假设，主句用条件式过去时 aurait choisi。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurait choisi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-009",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Si vous étiez arrivés plus tôt, vous ___ la fin du film.",
+      "hint": "voir · 条件式过去时",
+      "answer": "auriez vu",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "conditionnel passé",
+        "person": "vous"
+      },
+      "explanationZh": "voir 的过去分词是 vu；主句 auriez + vu，与 si 从句的愈过去时 étiez arrivés 配合。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "auriez vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-010",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "S’il avait su que la projection commençait à vingt heures, il ___ plus tôt.",
+      "hint": "partir · 条件式过去时",
+      "answer": "serait parti",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "conditionnel passé",
+        "person": "il",
+        "gender": "m"
+      },
+      "explanationZh": "partir 用 être 作助动词；主语 il 是男性单数，过去分词不加词尾：serait parti。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "serait parti",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-011",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "J’___ vérifier l’adresse avant de sortir.",
+      "hint": "devoir · 条件式过去时",
+      "answer": "aurais dû",
+      "accept": [],
+      "verb": {
+        "inf": "devoir",
+        "tense": "conditionnel passé",
+        "person": "je"
+      },
+      "explanationZh": "j’aurais dû + 不定式表示“我本应该”，是对过去的遗憾或责备；devoir 的过去分词是 dû。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurais dû",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-012",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Il ___ réserver plus tôt : la salle est complète.",
+      "hint": "falloir · 条件式过去时",
+      "answer": "aurait fallu",
+      "accept": [],
+      "verb": {
+        "inf": "falloir",
+        "tense": "conditionnel passé",
+        "person": "il"
+      },
+      "explanationZh": "falloir 只有 il 一个人称；il aurait fallu + 不定式表示“本来应该”，这里指订得太晚。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurait fallu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-013",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "J’___ visiter le musée hier, mais je n’ai pas eu le temps.",
+      "hint": "aimer · 条件式过去时",
+      "answer": "aurais aimé",
+      "accept": [],
+      "verb": {
+        "inf": "aimer",
+        "tense": "conditionnel passé",
+        "person": "je"
+      },
+      "explanationZh": "j’aurais aimé + 不定式表示“我本来想……”，可惜没做成；aimer 的过去分词是 aimé。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurais aimé",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "j’aurais préféré 没有比较对象，不自然；改为 j’aurais aimé，并把 je n’avais pas le temps 改成 je n’ai pas eu le temps。"
+      }
+    },
+    {
+      "id": "g3-014",
+      "point": "conditionnel-passe",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Tu ___ me prévenir : je serais venu.",
+      "hint": "pouvoir · 条件式过去时",
+      "answer": "aurais pu",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "conditionnel passé",
+        "person": "tu"
+      },
+      "explanationZh": "tu aurais pu + 不定式表示责备“你本可以”；pouvoir 的过去分词是 pu。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurais pu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-015",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je（男性） · partir · 先将来时",
+      "answer": "je serai parti",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "futur antérieur",
+        "person": "je",
+        "gender": "m"
+      },
+      "explanationZh": "partir 用 être；主语 je 在这里是男性，过去分词 parti 不加 e：je serai parti。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "je serai parti",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-016",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · décider · 先将来时",
+      "answer": "nous aurons décidé",
+      "accept": [],
+      "verb": {
+        "inf": "décider",
+        "tense": "futur antérieur",
+        "person": "nous"
+      },
+      "explanationZh": "décider 用 avoir；先将来时是 aurons + 过去分词 décidé。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "nous aurons décidé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-017",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elles · revenir · 先将来时",
+      "answer": "elles seront revenues",
+      "accept": [],
+      "verb": {
+        "inf": "revenir",
+        "tense": "futur antérieur",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "revenir 用 être，过去分词与 elles 配合：seront revenues。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "elles seront revenues",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-018",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · voir · 先将来时",
+      "answer": "tu auras vu",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "futur antérieur",
+        "person": "tu"
+      },
+      "explanationZh": "voir 的过去分词是 vu；先将来时是 auras + vu。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tu auras vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-019",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "il · écrire · 先将来时",
+      "answer": "il aura écrit",
+      "accept": [],
+      "verb": {
+        "inf": "écrire",
+        "tense": "futur antérieur",
+        "person": "il"
+      },
+      "explanationZh": "écrire 的过去分词是 écrit；先将来时是 aura + écrit。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "il aura écrit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-020",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · recevoir · 先将来时",
+      "answer": "vous aurez reçu",
+      "accept": [],
+      "verb": {
+        "inf": "recevoir",
+        "tense": "futur antérieur",
+        "person": "vous"
+      },
+      "explanationZh": "recevoir 的过去分词是 reçu（ç 在 u 前保留软音）；用 avoir，所以不随主语变化。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "vous aurez reçu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-021",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Dès que tu ___ ton billet, préviens-moi.",
+      "hint": "acheter · 先将来时",
+      "answer": "auras acheté",
+      "accept": [],
+      "verb": {
+        "inf": "acheter",
+        "tense": "futur antérieur",
+        "person": "tu"
+      },
+      "explanationZh": "dès que 指将来某刻之前完成的动作，用先将来时 auras acheté；主句 préviens-moi 是命令式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "auras acheté",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-022",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Quand nous ___ le tournage, nous rentrerons à Lyon.",
+      "hint": "finir · 先将来时",
+      "answer": "aurons fini",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "futur antérieur",
+        "person": "nous"
+      },
+      "explanationZh": "quand + 先将来时表示“等……完成之后”，主句用简单将来时 rentrerons。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurons fini",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-023",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Lorsque le réalisateur ___, on pourra commencer.",
+      "hint": "arriver · 先将来时",
+      "answer": "sera arrivé",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "futur antérieur",
+        "person": "il",
+        "gender": "m"
+      },
+      "explanationZh": "arriver 用 être；主语 le réalisateur 是男性单数，所以是 sera arrivé。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "sera arrivé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-024",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Après que vous ___ les consignes de sécurité, vous pourrez entrer sur le plateau.",
+      "hint": "lire · 先将来时",
+      "answer": "aurez lu",
+      "accept": [],
+      "verb": {
+        "inf": "lire",
+        "tense": "futur antérieur",
+        "person": "vous"
+      },
+      "explanationZh": "après que 接直陈式；这里用先将来时 aurez lu，表示进片场之前先读完安全须知。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurez lu",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "「入场前先读完表格」不合情理；改为进片场前先读安全须知（les consignes de sécurité）。"
+      }
+    },
+    {
+      "id": "g3-025",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Dès que j’___ une chambre à Lyon, je te donnerai l’adresse.",
+      "hint": "trouver · 先将来时",
+      "answer": "aurai trouvé",
+      "accept": [],
+      "verb": {
+        "inf": "trouver",
+        "tense": "futur antérieur",
+        "person": "je"
+      },
+      "explanationZh": "dès que 后用先将来时 aurai trouvé，表示找到房间先于给地址；主句 donnerai 是简单将来时。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurai trouvé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-026",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Quand tu ___ tes photos, envoie-les-moi.",
+      "hint": "choisir · 先将来时",
+      "answer": "auras choisi",
+      "accept": [],
+      "verb": {
+        "inf": "choisir",
+        "tense": "futur antérieur",
+        "person": "tu"
+      },
+      "explanationZh": "先将来时 auras choisi 表示先挑好照片，再做下一步；主句 envoie-les-moi 是命令式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "auras choisi",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "「挑完照片后把最好的发给我」逻辑重复；改为 envoie-les-moi。"
+      }
+    },
+    {
+      "id": "g3-027",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Lorsque nous ___ le décor, le tournage pourra commencer.",
+      "hint": "changer · 先将来时",
+      "answer": "aurons changé",
+      "accept": [],
+      "verb": {
+        "inf": "changer",
+        "tense": "futur antérieur",
+        "person": "nous"
+      },
+      "explanationZh": "changer 用 avoir；先将来时 aurons changé 表示换好布景之后才开拍。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aurons changé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-028",
+      "point": "futur-anterieur",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Dès qu’il ___ la nouvelle, il appellera sa sœur.",
+      "hint": "apprendre · 先将来时",
+      "answer": "aura appris",
+      "accept": [],
+      "verb": {
+        "inf": "apprendre",
+        "tense": "futur antérieur",
+        "person": "il"
+      },
+      "explanationZh": "apprendre 的过去分词是 appris；dès que 后用先将来时，主句 appellera 是简单将来时。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aura appris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-029",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Bien que le film ___ deux heures, je n’ai pas vu le temps passer.",
+      "hint": "faire · 虚拟式现在时",
+      "answer": "fasse",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "bien que 后接虚拟式；faire 的 il 形式是 fasse。这里 faire deux heures 表示“持续两小时”。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "fasse",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-030",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Nous avons quitté la salle avant que le débat ne ___ trop long.",
+      "hint": "devenir · 虚拟式现在时",
+      "answer": "devienne",
+      "accept": [],
+      "verb": {
+        "inf": "devenir",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "avant que 后接虚拟式；devenir 的 il 形式是 devienne。avant que 后面常带一个不表示否定的 ne（虚词 ne）。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "devienne",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "commencer 的虚拟式和直陈式同形（commence），考不出虚拟式；改为 devenir → devienne，题干带虚词 ne。"
+      }
+    },
+    {
+      "id": "g3-031",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Le réalisateur parle lentement pour que tout le monde ___.",
+      "hint": "comprendre · 虚拟式现在时",
+      "answer": "comprenne",
+      "accept": [],
+      "verb": {
+        "inf": "comprendre",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "pour que 表目的，后接虚拟式；comprendre 的虚拟式是 comprenne。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "comprenne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-032",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Elle a fermé la fenêtre afin que personne n’___ le bruit.",
+      "hint": "entendre · 虚拟式现在时",
+      "answer": "entende",
+      "accept": [],
+      "verb": {
+        "inf": "entendre",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "afin que 与 pour que 一样接虚拟式；personne ne 省音成 n’，entendre 变 entende。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "entende",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-033",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Je ne pense pas que ce film ___ à mon père.",
+      "hint": "plaire · 虚拟式现在时",
+      "answer": "plaise",
+      "accept": [],
+      "verb": {
+        "inf": "plaire",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "否定看法的 ne pas penser que 后接虚拟式；plaire 的虚拟式是 plaise。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "plaise",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-034",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Je doute que nous ___ finir le montage avant vendredi.",
+      "hint": "pouvoir · 虚拟式现在时",
+      "answer": "puissions",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "subjonctif présent",
+        "person": "nous"
+      },
+      "explanationZh": "douter que 后接虚拟式；pouvoir 的 nous 形式是 puissions。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "puissions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-035",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Attends ici jusqu’à ce que je ___.",
+      "hint": "revenir · 虚拟式现在时",
+      "answer": "revienne",
+      "accept": [],
+      "verb": {
+        "inf": "revenir",
+        "tense": "subjonctif présent",
+        "person": "je"
+      },
+      "explanationZh": "jusqu’à ce que 后接虚拟式；revenir 的 je 形式是 revienne。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "revienne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-036",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "À moins que tu n’___ une meilleure idée, on garde ce plan.",
+      "hint": "avoir · 虚拟式现在时",
+      "answer": "aies",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "subjonctif présent",
+        "person": "tu"
+      },
+      "explanationZh": "à moins que 后接虚拟式，常带虚词 ne（不表示否定）；avoir 的 tu 形式是 aies。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "aies",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "trouver 的虚拟式 trouves 和直陈式同形；改为 avoir → aies，题干带虚词 n’。"
+      }
+    },
+    {
+      "id": "g3-037",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "La scénariste a changé la fin sans que le public ___ la différence.",
+      "hint": "voir · 虚拟式现在时",
+      "answer": "voie",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "sans que 后接虚拟式；voir 的 il 形式是 voie。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "voie",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-038",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ la séance soit terminée, les spectateurs discutent encore dans le hall.",
+      "options": [
+        "Bien que",
+        "Parce que",
+        "Pendant que"
+      ],
+      "answer": "Bien que",
+      "accept": [],
+      "explanationZh": "soit 是虚拟式；三个选项里只有 bien que 接虚拟式，parce que 和 pendant que 后接直陈式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Bien que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-039",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ le tournage sera terminé, l’équipe rangera le matériel.",
+      "options": [
+        "Après que",
+        "Avant que",
+        "Pour que"
+      ],
+      "answer": "Après que",
+      "accept": [],
+      "explanationZh": "sera terminé 是直陈式；après que 接直陈式，avant que、pour que 要求虚拟式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Après que",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "après que + 复合过去时配复合过去时主句，先后关系不严谨；改为将来：Après que le tournage sera terminé, l’équipe rangera le matériel."
+      }
+    },
+    {
+      "id": "g3-040",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ les acteurs répétaient, le réalisateur préparait la scène suivante.",
+      "options": [
+        "Pendant que",
+        "Avant que",
+        "Pour que"
+      ],
+      "answer": "Pendant que",
+      "accept": [],
+      "explanationZh": "répétaient 是未完成过去时直陈式，表示同时进行的背景动作；pendant que 接直陈式，另外两个接虚拟式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Pendant que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-041",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il a annulé la projection ___ une tempête était annoncée.",
+      "options": [
+        "parce qu’",
+        "bien qu’",
+        "pour qu’"
+      ],
+      "answer": "parce qu’",
+      "accept": [],
+      "explanationZh": "était annoncée 是直陈式；parce que 说明原因并接直陈式，bien que 和 pour que 后要用虚拟式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "parce qu’",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-042",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Il est peu probable que le festival ___ lieu en plein air cette année.",
+      "hint": "avoir · 虚拟式现在时",
+      "answer": "ait",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "il est peu probable que 表示可能性很小，后接虚拟式；avoir lieu 的 avoir 变成 ait。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-043",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Je tourne un documentaire sur Chengdu. » → Elle a expliqué qu’elle ___ un documentaire sur Chengdu.",
+      "hint": "tourner · 未完成过去时",
+      "answer": "tournait",
+      "accept": [],
+      "verb": {
+        "inf": "tourner",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "主句 a expliqué 是过去时，直接引语里的现在时 tourne 要变成未完成过去时 tournait。拍纪录片说 tourner un documentaire。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tournait",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "拍纪录片应说 tourner un documentaire，改用 tourner。"
+      }
+    },
+    {
+      "id": "g3-044",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Nous avons filmé cette scène hier. » → Ils ont raconté qu’ils ___ cette scène la veille.",
+      "hint": "filmer · 愈过去时",
+      "answer": "avaient filmé",
+      "accept": [],
+      "verb": {
+        "inf": "filmer",
+        "tense": "plus-que-parfait",
+        "person": "ils"
+      },
+      "explanationZh": "直接引语是复合过去时 avons filmé，主句是过去时时退到愈过去时 avaient filmé；hier 也变成 la veille。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avaient filmé",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "为避免同一语法点里重复动词，和 g3-043 对调，改用 filmer。"
+      }
+    },
+    {
+      "id": "g3-045",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Le festival commencera demain. » → La réalisatrice a annoncé que le festival ___ le lendemain.",
+      "hint": "commencer · 条件式现在时",
+      "answer": "commencerait",
+      "accept": [],
+      "verb": {
+        "inf": "commencer",
+        "tense": "conditionnel présent",
+        "person": "il"
+      },
+      "explanationZh": "直接引语是简单将来时 commencera，转述时变成条件式现在时 commencerait；demain 变成 le lendemain。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "commencerait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-046",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« J’ai regardé ce film la semaine dernière. » → Il a dit qu’il ___ ce film la semaine précédente.",
+      "hint": "regarder · 愈过去时",
+      "answer": "avait regardé",
+      "accept": [],
+      "verb": {
+        "inf": "regarder",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "explanationZh": "复合过去时 j’ai regardé 在主句是过去时时变成愈过去时 avait regardé；la semaine dernière 相应变成 la semaine précédente。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait regardé",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "与 g3-044 都是 hier → la veille；改为 la semaine dernière → la semaine précédente。"
+      }
+    },
+    {
+      "id": "g3-047",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Tu viendras avec nous ? » → Elle m’a demandé si je ___ avec eux.",
+      "hint": "venir · 条件式现在时",
+      "answer": "viendrais",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "conditionnel présent",
+        "person": "je"
+      },
+      "explanationZh": "直接引语用简单将来时 viendras，转述为过去时后变成条件式现在时 viendrais；nous 变成 eux。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "viendrais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-048",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Je ne connais pas cette actrice. » → Il a avoué qu’il ne ___ pas cette actrice.",
+      "hint": "connaître · 未完成过去时",
+      "answer": "connaissait",
+      "accept": [],
+      "verb": {
+        "inf": "connaître",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "主句 a avoué 是过去时，现在时 connais 要变成未完成过去时 connaissait。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "connaissait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-049",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Nous avons découvert Lyon avant-hier. » → Ils ont précisé qu’ils ___ Lyon l’avant-veille.",
+      "hint": "découvrir · 愈过去时",
+      "answer": "avaient découvert",
+      "accept": [],
+      "verb": {
+        "inf": "découvrir",
+        "tense": "plus-que-parfait",
+        "person": "ils"
+      },
+      "explanationZh": "复合过去时 avons découvert 变成愈过去时 avaient découvert；avant-hier 在转述中变成 l’avant-veille。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avaient découvert",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "avant-hier 的标准转述是 l’avant-veille，替换 deux jours plus tôt。"
+      }
+    },
+    {
+      "id": "g3-050",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "« Je partirai quand le tournage sera fini. » → Il a promis qu’il ___ quand le tournage serait fini.",
+      "options": [
+        "partirait",
+        "partira",
+        "partait"
+      ],
+      "answer": "partirait",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "conditionnel présent",
+        "person": "il"
+      },
+      "explanationZh": "直接引语里的简单将来时 partirai 在主句为过去时后变成条件式现在时 partirait；从句 sera 也已变成 serait。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "partirait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-051",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "« Aujourd’hui, je travaille au montage. » → Elle a ajouté que, ___, elle travaillait au montage.",
+      "options": [
+        "ce jour-là",
+        "le lendemain",
+        "la veille"
+      ],
+      "answer": "ce jour-là",
+      "accept": [],
+      "explanationZh": "直接引语里的 aujourd’hui 在转述中变成 ce jour-là；le lendemain 对应 demain，la veille 对应 hier。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce jour-là",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-052",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "« Je te rendrai le livre demain. » → Il m’a assuré qu’il me rendrait le livre ___.",
+      "options": [
+        "le lendemain",
+        "la veille",
+        "ce jour-là"
+      ],
+      "answer": "le lendemain",
+      "accept": [],
+      "explanationZh": "demain 在间接引语里变成 le lendemain；la veille 是 hier，ce jour-là 是 aujourd’hui。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "le lendemain",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-053",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "« J’ai acheté ce tableau hier. » → Elle nous a confié qu’elle avait acheté ce tableau ___.",
+      "options": [
+        "la veille",
+        "le lendemain",
+        "ce jour-là"
+      ],
+      "answer": "la veille",
+      "accept": [],
+      "explanationZh": "hier 在转述中变成 la veille；le lendemain 是 demain，ce jour-là 是 aujourd’hui。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "la veille",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-054",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Je peux rester jusqu’à la fin. » → Elle a affirmé qu’elle ___ rester jusqu’à la fin.",
+      "hint": "pouvoir · 未完成过去时",
+      "answer": "pouvait",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "主句 a affirmé 是过去时，现在时 peux 变成未完成过去时 pouvait。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "pouvait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-055",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Nous avons vu cette rétrospective en mai. » → Ils ont répondu qu’ils ___ cette rétrospective en mai.",
+      "hint": "voir · 愈过去时",
+      "answer": "avaient vu",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "plus-que-parfait",
+        "person": "ils"
+      },
+      "explanationZh": "直接引语是复合过去时 avons vu，转述时变成愈过去时 avaient vu。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avaient vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-056",
+      "point": "concordance-discours-indirect-passe",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "« Le musée ouvre à dix heures. » → Le guide nous a rappelé que le musée ___ à dix heures.",
+      "hint": "ouvrir · 未完成过去时",
+      "answer": "ouvrait",
+      "accept": [],
+      "verb": {
+        "inf": "ouvrir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "主句 nous a rappelé 是过去时，现在时 ouvre 变成未完成过去时 ouvrait。如果说的是现在仍然成立的事实，也可以保留现在时 ouvre；这里按提示用未完成过去时。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ouvrait",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释补充：现在仍然成立的事实也可以保留现在时。"
+      }
+    },
+    {
+      "id": "g3-057",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "La salle ___ nous avons tourné est au troisième étage.",
+      "options": [
+        "dans laquelle",
+        "dans lequel",
+        "dans lesquels"
+      ],
+      "answer": "dans laquelle",
+      "accept": [],
+      "explanationZh": "先行词 la salle 是阴性单数，介词 dans 后用 laquelle；lequel 是阳性，lesquels 是复数。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dans laquelle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-058",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les films ___ je pense sont tous des documentaires.",
+      "options": [
+        "auxquels",
+        "lesquels",
+        "desquels"
+      ],
+      "answer": "auxquels",
+      "accept": [],
+      "explanationZh": "penser à 用 à + lequel；先行词 les films 是阳性复数，à + lesquels 缩合成 auxquels。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "auxquels",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-059",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "La réalisatrice ___ je dois ce succès est originaire de Lyon.",
+      "options": [
+        "à qui",
+        "auquel",
+        "duquel"
+      ],
+      "answer": "à qui",
+      "accept": [],
+      "explanationZh": "先行词是人，devoir quelque chose à quelqu’un 用 à qui；这里 auquel 与阴性先行词不配合，duquel 表示 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-060",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "L’acteur ___ j’ai partagé la scène est très timide.",
+      "options": [
+        "avec qui",
+        "auquel",
+        "duquel"
+      ],
+      "answer": "avec qui",
+      "accept": [],
+      "explanationZh": "partager quelque chose avec quelqu’un，先行词是人，用 avec qui；auquel 表示 à，duquel 表示 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avec qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-061",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Le stage ___ elle s’intéresse depuis un an commence en mai.",
+      "options": [
+        "auquel",
+        "lequel",
+        "duquel"
+      ],
+      "answer": "auquel",
+      "accept": [],
+      "explanationZh": "s’intéresser à un stage，先行词 le stage 是阳性单数，à + lequel 缩合成 auquel。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "auquel",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-062",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le festival ___ nous avons assisté était consacré au cinéma chinois.",
+      "hint": "复合关系代词（assister à）",
+      "answer": "auquel",
+      "accept": [],
+      "explanationZh": "assister à 用 à + lequel；先行词 le festival 是阳性单数，缩合成 auquel。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "auquel",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-063",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "L’hôtel à côté ___ se trouve le cinéma appartient à un ami.",
+      "hint": "复合关系代词（à côté de）",
+      "answer": "duquel",
+      "accept": [],
+      "explanationZh": "à côté de 后接 duquel；先行词 l’hôtel 是阳性单数，de + lequel 缩合成 duquel。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "duquel",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-064",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La librairie près ___ j’ai garé ma voiture ferme à dix-neuf heures.",
+      "hint": "复合关系代词（près de）",
+      "answer": "de laquelle",
+      "accept": [],
+      "explanationZh": "près de 后接 de laquelle；先行词 la librairie 是阴性单数。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "de laquelle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-065",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le lac au bord ___ le festival a lieu est très calme le matin.",
+      "hint": "复合关系代词（au bord de）",
+      "answer": "duquel",
+      "accept": [],
+      "explanationZh": "au bord de 后接 duquel；先行词 le lac 是阳性单数，de + lequel 缩合成 duquel。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "duquel",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-066",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les collègues ___ je parle souvent de ce projet sont au montage.",
+      "options": [
+        "à qui",
+        "de qui",
+        "dont"
+      ],
+      "answer": "à qui",
+      "accept": [],
+      "explanationZh": "parler à quelqu’un de quelque chose，先行词是人，用 à qui；de qui 和 dont 都不能再带 de ce projet。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-067",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "La question ___ il réfléchit depuis des semaines est au cœur du film.",
+      "options": [
+        "à laquelle",
+        "auquel",
+        "de laquelle"
+      ],
+      "answer": "à laquelle",
+      "accept": [],
+      "explanationZh": "réfléchir à une question，先行词 la question 是阴性单数，用 à laquelle；auquel 是阳性，de laquelle 的介词不对。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à laquelle",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "本批 auquel 已有三题；改为阴性 à laquelle（la question），选项相应调整。"
+      }
+    },
+    {
+      "id": "g3-068",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "La caméra ___ il filme appartient à l’école.",
+      "options": [
+        "avec laquelle",
+        "avec lequel",
+        "avec lesquelles"
+      ],
+      "answer": "avec laquelle",
+      "accept": [],
+      "explanationZh": "filmer avec une caméra，先行词 la caméra 是阴性单数，用 avec laquelle。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avec laquelle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-069",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les photos ___ il a travaillé toute la nuit sont magnifiques.",
+      "options": [
+        "sur lesquelles",
+        "sur lesquels",
+        "desquelles"
+      ],
+      "answer": "sur lesquelles",
+      "accept": [],
+      "explanationZh": "travailler sur des photos，先行词 les photos 是阴性复数，用 sur lesquelles。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "sur lesquelles",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-070",
+      "point": "relatifs-composes",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le chemin par ___ nous sommes passés pour aller au festival était fermé.",
+      "hint": "复合关系代词（passer par）",
+      "answer": "lequel",
+      "accept": [],
+      "explanationZh": "先行词 le chemin 是阳性单数，所以用 lequel；空格前已经有 par，不能再用 où。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "lequel",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-071",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "C’est à Chengdu ___ le documentaire a été tourné.",
+      "options": [
+        "que",
+        "qui",
+        "dont"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "强调地点状语 à Chengdu 用 c’est … que；qui 只能代替主语，dont 代替 de + 名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-072",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "C’est la réalisatrice ___ a choisi ce lieu.",
+      "options": [
+        "qui",
+        "que",
+        "dont"
+      ],
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "被强调的是主语 la réalisatrice，用 c’est … qui；que 代替宾语，dont 代替 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-073",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ce ___ me frappe dans cette exposition, c’est la taille des tableaux.",
+      "options": [
+        "qui",
+        "que",
+        "dont"
+      ],
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "ce qui 在从句里作主语，me frappe 的主语就是“这一点”；ce que 作宾语，dont 代替 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "与第二批 g2-071 的结尾都是 c’est la lumière；改为 c’est la taille des tableaux。"
+      }
+    },
+    {
+      "id": "g3-074",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ce ___ j’aime dans ce film, c’est le silence.",
+      "options": [
+        "que",
+        "qui",
+        "dont"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "ce que 在从句里作 aimer 的直接宾语；ce qui 作主语，dont 代替 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-075",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Ce qui me touche dans ce roman, ___ la simplicité des dialogues.",
+      "hint": "强调结构（ce qui 作主语）",
+      "answer": "c’est",
+      "accept": [],
+      "explanationZh": "ce qui 引出被强调的主语内容，后面用 c’est + 名词；这里中心词 la simplicité 是单数。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "c’est",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "la simplicité du dialogue 改为更自然的 la simplicité des dialogues。"
+      }
+    },
+    {
+      "id": "g3-076",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Ce que j’admire chez cette actrice, ___ sa sobriété.",
+      "hint": "强调结构（ce que 作宾语）",
+      "answer": "c’est",
+      "accept": [],
+      "explanationZh": "ce que 引出宾语从句，后面用 c’est + 名词 sa sobriété；不能用 ce sont，因为中心词是单数。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "c’est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-077",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "La ___ de reporter le tournage a été prise hier.",
+      "options": [
+        "décision",
+        "décider",
+        "décidé"
+      ],
+      "answer": "décision",
+      "accept": [],
+      "explanationZh": "décider 的阴性名词是 la décision；décider 是动词，décidé 是过去分词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "décision",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-078",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "L’___ du musée est prévue pour juin.",
+      "hint": "ouvrir 的名词化",
+      "answer": "ouverture",
+      "accept": [],
+      "explanationZh": "ouvrir 的名词是 l’ouverture；这里作主语，不能用动词 ouvrir 或过去分词 ouvert。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ouverture",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-079",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Son ___ en scène a impressionné le public.",
+      "options": [
+        "entrée",
+        "entrer",
+        "entré"
+      ],
+      "answer": "entrée",
+      "accept": [],
+      "explanationZh": "entrer 的阴性名词是 l’entrée；entrée en scène 是“登场”，entrer 和 entré 都不是名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "entrée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-080",
+      "point": "mise-en-relief-nominalisation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "La ___ de ce film a demandé deux ans.",
+      "options": [
+        "réalisation",
+        "réaliser",
+        "réalisé"
+      ],
+      "answer": "réalisation",
+      "accept": [],
+      "explanationZh": "réaliser 的阴性名词是 la réalisation；réalisé 是过去分词，不能放在 la 后面作名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "réalisation",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-081",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Il fit une courte sieste avant le tournage. » 句中 fit 的原形是 ___ 。",
+      "options": [
+        "faire",
+        "finir",
+        "falloir"
+      ],
+      "answer": "faire",
+      "accept": [],
+      "explanationZh": "fit 是 faire 的简单过去时（il fit）；finir 的简单过去时是 finit，falloir 是 fallut，形式都不同。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "faire",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-082",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Ce soir-là, la séance finit à minuit. » 句中 finit 的原形是 ___ 。",
+      "options": [
+        "finir",
+        "faire",
+        "falloir"
+      ],
+      "answer": "finir",
+      "accept": [],
+      "explanationZh": "finit 是 finir 的简单过去时（il finit）；faire 是 fit，falloir 是 fallut。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "finir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-083",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Il vit le réalisateur entrer dans la salle. » 句中 vit 的原形是 ___ 。",
+      "options": [
+        "voir",
+        "venir",
+        "vêtir"
+      ],
+      "answer": "voir",
+      "accept": [],
+      "explanationZh": "vit 是 voir 的简单过去时（il vit）；venir 是 vint，vêtir 是 vêtit。vit 也可以是 vivre 的现在时，但后面接 le réalisateur entrer，只能是“看见”。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "voir",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释补充：vit 也可以是 vivre 的现在时，这里后面接 le réalisateur entrer，只能是 voir。"
+      }
+    },
+    {
+      "id": "g3-084",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Ce jour-là, les acteurs vinrent au festival dès le matin. » 句中 vinrent 的原形是 ___ 。",
+      "options": [
+        "venir",
+        "tenir",
+        "voir"
+      ],
+      "answer": "venir",
+      "accept": [],
+      "explanationZh": "vinrent 是 venir 的简单过去时（ils vinrent）；tenir 是 tinrent，voir 是 virent。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "venir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-085",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Ce fut une année difficile pour l’équipe. » 句中 fut 的原形是 ___ 。",
+      "options": [
+        "être",
+        "faire",
+        "falloir"
+      ],
+      "answer": "être",
+      "accept": [],
+      "explanationZh": "fut 是 être 的简单过去时（il fut）；faire 是 fit，falloir 是 fallut。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "être",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-086",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Elle eut du mal à retenir ses larmes. » 句中 eut 的原形是 ___ 。",
+      "options": [
+        "avoir",
+        "être",
+        "falloir"
+      ],
+      "answer": "avoir",
+      "accept": [],
+      "explanationZh": "eut 是 avoir 的简单过去时（il eut）；être 是 fut，falloir 是 fallut。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avoir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-087",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Le photographe prit trois cents clichés. » 句中 prit 的原形是 ___ 。",
+      "options": [
+        "prendre",
+        "apprendre",
+        "comprendre"
+      ],
+      "answer": "prendre",
+      "accept": [],
+      "explanationZh": "prit 是 prendre 的简单过去时（il prit）；apprendre 是 apprit，comprendre 是 comprit。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "prendre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-088",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Il put enfin terminer son film. » 句中 put 的原形是 ___ 。",
+      "options": [
+        "pouvoir",
+        "plaire",
+        "prendre"
+      ],
+      "answer": "pouvoir",
+      "accept": [],
+      "explanationZh": "put 是 pouvoir 的简单过去时（il put）；plaire 是 plut，prendre 是 prit。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "pouvoir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-089",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Elle sut garder son calme. » 句中 sut 的原形是 ___ 。",
+      "options": [
+        "savoir",
+        "être",
+        "suivre"
+      ],
+      "answer": "savoir",
+      "accept": [],
+      "explanationZh": "sut 是 savoir 的简单过去时（il sut）；être 是 fut，suivre 是 suivit。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "savoir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-090",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Le public attendit la fin du générique. » 句中 attendit 的原形是 ___ 。",
+      "options": [
+        "attendre",
+        "entendre",
+        "atteindre"
+      ],
+      "answer": "attendre",
+      "accept": [],
+      "explanationZh": "attendit 是 attendre 的简单过去时（il attendit）；entendre 是 entendit，atteindre 是 atteignit。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "attendre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-091",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · faire · 虚拟式现在时",
+      "answer": "tu fasses",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "subjonctif présent",
+        "person": "tu"
+      },
+      "explanationZh": "faire 的虚拟式是 que je fasse, que tu fasses；不要用直陈式 tu fais。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tu fasses",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-092",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · écrire · 虚拟式现在时",
+      "answer": "nous écrivions",
+      "accept": [],
+      "verb": {
+        "inf": "écrire",
+        "tense": "subjonctif présent",
+        "person": "nous"
+      },
+      "explanationZh": "écrire 的虚拟式 nous 形式是 écrivions，和未完成过去时同形，只能靠语境区分。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "nous écrivions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-093",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · vouloir · 虚拟式现在时",
+      "answer": "ils veuillent",
+      "accept": [],
+      "verb": {
+        "inf": "vouloir",
+        "tense": "subjonctif présent",
+        "person": "ils"
+      },
+      "explanationZh": "vouloir 的虚拟式词干是 veuill-：que je veuille, que nous voulions, qu’ils veuillent。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ils veuillent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-094",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il faut que tu ___ ce formulaire avant lundi.",
+      "hint": "envoyer · 虚拟式现在时",
+      "answer": "envoies",
+      "accept": [],
+      "verb": {
+        "inf": "envoyer",
+        "tense": "subjonctif présent",
+        "person": "tu"
+      },
+      "explanationZh": "il faut que 后接虚拟式；envoyer 的 tu 形式是 envoies。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "envoies",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-095",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le réalisateur souhaite que nous ___ la scène demain matin.",
+      "hint": "tourner · 虚拟式现在时",
+      "answer": "tournions",
+      "accept": [],
+      "verb": {
+        "inf": "tourner",
+        "tense": "subjonctif présent",
+        "person": "nous"
+      },
+      "explanationZh": "souhaiter que 后接虚拟式；tourner 的 nous 形式是 tournions。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tournions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-096",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "J’ai peur que tu ___ la vérité.",
+      "hint": "savoir · 虚拟式现在时",
+      "answer": "saches",
+      "accept": [],
+      "verb": {
+        "inf": "savoir",
+        "tense": "subjonctif présent",
+        "person": "tu"
+      },
+      "explanationZh": "avoir peur que 后接虚拟式；savoir 的 tu 形式是 saches，不是 sais。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "saches",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-097",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle est contente que son frère ___ là.",
+      "hint": "être · 虚拟式现在时",
+      "answer": "soit",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "être content que 后接虚拟式；être 的 il 形式是 soit。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "soit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-098",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il est nécessaire que nous ___ le matériel avant midi.",
+      "hint": "monter · 虚拟式现在时",
+      "answer": "montions",
+      "accept": [],
+      "verb": {
+        "inf": "monter",
+        "tense": "subjonctif présent",
+        "person": "nous"
+      },
+      "explanationZh": "il est nécessaire que 后接虚拟式；monter 的 nous 形式是 montions。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "montions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-099",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je veux que vous ___ la réponse avant ce soir.",
+      "hint": "connaître · 虚拟式现在时",
+      "answer": "connaissiez",
+      "accept": [],
+      "verb": {
+        "inf": "connaître",
+        "tense": "subjonctif présent",
+        "person": "vous"
+      },
+      "explanationZh": "vouloir que 后接虚拟式；connaître 的 vous 形式是 connaissiez。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "connaissiez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g3-100",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je suis ravi que vous ___ mieux.",
+      "hint": "aller · 虚拟式现在时",
+      "answer": "alliez",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "subjonctif présent",
+        "person": "vous"
+      },
+      "explanationZh": "être ravi que 后接虚拟式；aller 的 vous 形式是 alliez，不是 allez。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "alliez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

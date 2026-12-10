@@ -1,0 +1,118 @@
+{
+  "batch": "grammar-15",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 18,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g15-001",
+      "key": "Vu",
+      "answer": "Vu",
+      "agree": true
+    },
+    {
+      "id": "g15-002",
+      "key": "excepté",
+      "answer": "excepté",
+      "agree": true
+    },
+    {
+      "id": "g15-003",
+      "key": "exceptées",
+      "answer": "exceptées",
+      "agree": true
+    },
+    {
+      "id": "g15-004",
+      "key": "comprises",
+      "answer": "comprises",
+      "agree": true
+    },
+    {
+      "id": "g15-005",
+      "key": "compris",
+      "answer": "compris",
+      "agree": true
+    },
+    {
+      "id": "g15-006",
+      "key": "Ci-joint",
+      "answer": "Ci-joint",
+      "agree": true
+    },
+    {
+      "id": "g15-007",
+      "key": "ci-jointe",
+      "answer": "ci-jointe",
+      "agree": true
+    },
+    {
+      "id": "g15-008",
+      "key": "fermées",
+      "answer": "fermées",
+      "agree": true
+    },
+    {
+      "id": "g15-009",
+      "key": "ci-joints",
+      "answer": "ci-joints",
+      "agree": true
+    },
+    {
+      "id": "g15-010",
+      "key": "Vu",
+      "answer": "Vu",
+      "agree": true
+    },
+    {
+      "id": "g15-011",
+      "key": "Mis",
+      "answer": "Mis",
+      "agree": true
+    },
+    {
+      "id": "g15-012",
+      "key": "mises",
+      "answer": "mises",
+      "agree": true
+    },
+    {
+      "id": "g15-013",
+      "key": "fermée",
+      "answer": "fermée",
+      "agree": true
+    },
+    {
+      "id": "g15-014",
+      "key": "donné",
+      "answer": "donné",
+      "agree": true
+    },
+    {
+      "id": "g15-015",
+      "key": "finies",
+      "answer": "finies",
+      "agree": true
+    },
+    {
+      "id": "g15-016",
+      "key": "jointes",
+      "answer": "jointes",
+      "agree": true
+    },
+    {
+      "id": "g15-017",
+      "key": "exceptées",
+      "answer": "exceptées",
+      "agree": true
+    },
+    {
+      "id": "g15-018",
+      "key": "compris",
+      "answer": "compris",
+      "agree": true
+    }
+  ]
+}

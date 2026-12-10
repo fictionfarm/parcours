@@ -1,0 +1,2975 @@
+{
+  "batch": "grammar-07",
+  "title": "A1 第三组：主有、指示、介词、重读代词、最近将来时与最近过去时",
+  "createdAt": "2026-12-10",
+  "author": "claude-fable-5-2",
+  "levelBasis": "points.json 的等级（课本 L’atelier 与 CEFR 大纲）",
+  "items": [
+    {
+      "id": "g7-001",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je te présente Paul : c’est ___ frère.",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": "mon",
+      "accept": [],
+      "explanationZh": "主有形容词跟后面名词的性数走，不看所有者的性别：frère 是阳性单数，用 mon。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mon",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-002",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Léa cherche ___ clés.",
+      "options": [
+        "sa",
+        "ses",
+        "son"
+      ],
+      "answer": "ses",
+      "accept": [],
+      "explanationZh": "clés 是复数，所有者是一个人（Léa），用 ses。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ses",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-003",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ amie Clara habite à Lyon.",
+      "options": [
+        "Ma",
+        "Mes",
+        "Mon"
+      ],
+      "answer": "Mon",
+      "accept": [],
+      "explanationZh": "元音开头的阴性名词前，ma 要换成 mon，方便连读：mon amie。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Mon",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-004",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous aimons beaucoup ___ quartier.",
+      "options": [
+        "notre",
+        "nos",
+        "nôtre"
+      ],
+      "answer": "notre",
+      "accept": [],
+      "explanationZh": "所有者是 nous、名词是单数，用 notre。带长音符的 nôtre 只用在 le nôtre 里。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "notre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-005",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Les enfants, écoutez ___ professeur !",
+      "options": [
+        "vos",
+        "votre",
+        "leur"
+      ],
+      "answer": "votre",
+      "accept": [],
+      "explanationZh": "对着孩子们说话，所有者是 vous；professeur 是单数，用 votre。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "votre",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题干「Les enfants, rangez ___ chambre !」有 vos chambres 的歧义，改成「Les enfants, écoutez ___ professeur !」，重新盲做，答 votre，一致。"
+      }
+    },
+    {
+      "id": "g7-006",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Paul et Marie invitent ___ parents.",
+      "options": [
+        "leur",
+        "ses",
+        "leurs"
+      ],
+      "answer": "leurs",
+      "accept": [],
+      "explanationZh": "所有者是几个人、名词是复数，用 leurs。ses 的所有者只能是一个人。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "leurs",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-007",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu as ___ passeport ?",
+      "options": [
+        "ton",
+        "ta",
+        "tes"
+      ],
+      "answer": "ton",
+      "accept": [],
+      "explanationZh": "passeport 是阳性单数，所有者是 tu，用 ton。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ton",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-008",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle téléphone à ___ mère tous les soirs.",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": "sa",
+      "accept": [],
+      "explanationZh": "mère 是阴性单数，用 sa。sa 既可以是「他的」也可以是「她的」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sa",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-009",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je cherche ___ téléphone.",
+      "hint": "je 的主有形容词",
+      "answer": "mon",
+      "accept": [],
+      "explanationZh": "téléphone 是阳性单数，「我的」用 mon。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mon",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-010",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Tu viens avec ___ sœur ?",
+      "hint": "tu 的主有形容词",
+      "answer": "ta",
+      "accept": [],
+      "explanationZh": "sœur 是阴性单数，以辅音开头，「你的」用 ta。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ta",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-011",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il adore ___ école.",
+      "hint": "il 的主有形容词",
+      "answer": "son",
+      "accept": [],
+      "explanationZh": "école 是阴性，但以元音开头，sa 要换成 son：son école。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "son",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-012",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Vous avez ___ billets ?",
+      "hint": "vous 的主有形容词",
+      "answer": "vos",
+      "accept": [],
+      "explanationZh": "billets 是复数，所有者是 vous，用 vos。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vos",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-013",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ils vendent ___ maison.",
+      "hint": "ils 的主有形容词",
+      "answer": "leur",
+      "accept": [],
+      "explanationZh": "几个人共有一栋房子：所有者是复数、名词是单数，用 leur，不加 s。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "leur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-014",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Nous partons avec ___ enfants.",
+      "hint": "nous 的主有形容词",
+      "answer": "nos",
+      "accept": [],
+      "explanationZh": "enfants 是复数，所有者是 nous，用 nos。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nos",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-015",
+      "point": "possessifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle range ___ affaires.",
+      "hint": "elle 的主有形容词",
+      "answer": "ses",
+      "accept": [],
+      "explanationZh": "affaires 是复数，所有者是一个人，用 ses。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ses",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-016",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ film est très long.",
+      "options": [
+        "Cet",
+        "Cette",
+        "Ce"
+      ],
+      "answer": "Ce",
+      "accept": [],
+      "explanationZh": "辅音开头的阳性单数名词前用 ce：ce film。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ce",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-017",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ homme est mon voisin.",
+      "options": [
+        "Cet",
+        "Ce",
+        "Cette"
+      ],
+      "answer": "Cet",
+      "accept": [],
+      "explanationZh": "元音或哑音 h 开头的阳性单数名词前用 cet：cet homme。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Cet",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-018",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "J’aime bien ___ chanson.",
+      "options": [
+        "ce",
+        "cette",
+        "cet"
+      ],
+      "answer": "cette",
+      "accept": [],
+      "explanationZh": "chanson 是阴性单数，用 cette。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "cette",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-019",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___ chaussures sont trop petites.",
+      "options": [
+        "Cette",
+        "Ce",
+        "Ces"
+      ],
+      "answer": "Ces",
+      "accept": [],
+      "explanationZh": "复数不分阴阳性，都用 ces。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ces",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-020",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu connais ___ acteur ?",
+      "options": [
+        "cet",
+        "ce",
+        "ces"
+      ],
+      "answer": "cet",
+      "accept": [],
+      "explanationZh": "acteur 是阳性单数、以元音开头，用 cet。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "cet",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-021",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ été, nous allons en Bretagne.",
+      "hint": "指示形容词",
+      "answer": "Cet",
+      "accept": [],
+      "explanationZh": "été 是阳性、以元音开头，用 cet：cet été（今年夏天）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Cet",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-022",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je prends ___ livre.",
+      "hint": "指示形容词",
+      "answer": "ce",
+      "accept": [],
+      "explanationZh": "livre 是阳性单数、以辅音开头，用 ce。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ce",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-023",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ enfants sont très calmes.",
+      "hint": "指示形容词",
+      "answer": "Ces",
+      "accept": [],
+      "explanationZh": "复数名词前用 ces。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ces",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-024",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Qu’est-ce que tu fais ___ semaine ?",
+      "hint": "指示形容词",
+      "answer": "cette",
+      "accept": [],
+      "explanationZh": "semaine 是阴性单数，用 cette：cette semaine（这个星期）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "cette",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-025",
+      "point": "demonstratifs-adjectifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "___ hôtel est complet.",
+      "hint": "指示形容词",
+      "answer": "Cet",
+      "accept": [],
+      "explanationZh": "hôtel 是阳性，h 不发音，用 cet：cet hôtel。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Cet",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-026",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Je préfère ce pull à ___ de Marc.",
+      "options": [
+        "celle",
+        "celui",
+        "ceux"
+      ],
+      "answer": "celui",
+      "accept": [],
+      "explanationZh": "指示代词代替前面的名词，性数跟它一致：pull 是阳性单数，用 celui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "celui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-027",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Cette robe est jolie, mais je préfère ___ de la vitrine.",
+      "options": [
+        "celui",
+        "celles",
+        "celle"
+      ],
+      "answer": "celle",
+      "accept": [],
+      "explanationZh": "代替 la robe（阴性单数），用 celle。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "celle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-028",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Tes chaussures sont neuves ? — Non, ce sont ___ de ma sœur.",
+      "options": [
+        "celles",
+        "ceux",
+        "celle"
+      ],
+      "answer": "celles",
+      "accept": [],
+      "explanationZh": "代替 les chaussures（阴性复数），用 celles。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "celles",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-029",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ces gâteaux sont bons, mais ___ de ma grand-mère sont meilleurs.",
+      "options": [
+        "celles",
+        "ceux",
+        "celui"
+      ],
+      "answer": "ceux",
+      "accept": [],
+      "explanationZh": "代替 les gâteaux（阳性复数），用 ceux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ceux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-030",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Quel stylo veux-tu ? ___ ou celui-là ?",
+      "options": [
+        "Celle-ci",
+        "Ceux-ci",
+        "Celui-ci"
+      ],
+      "answer": "Celui-ci",
+      "accept": [],
+      "explanationZh": "在两个东西里选，用 celui-ci（这个）和 celui-là（那个）；stylo 是阳性单数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Celui-ci",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-031",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Quelle table préférez-vous ? ___, près de la fenêtre ?",
+      "options": [
+        "Celle-ci",
+        "Celui-ci",
+        "Celles-ci"
+      ],
+      "answer": "Celle-ci",
+      "accept": [],
+      "explanationZh": "代替 la table（阴性单数），用 celle-ci。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Celle-ci",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-032",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Mon vélo est vieux ; ___ de Hugo est neuf.",
+      "options": [
+        "celle",
+        "celui",
+        "ceux"
+      ],
+      "answer": "celui",
+      "accept": [],
+      "explanationZh": "代替 le vélo（阳性单数），用 celui；后面接 de + 人表示所属。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "celui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-033",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ta voiture est rouge, ___ de Paul est noire.",
+      "hint": "指示代词",
+      "answer": "celle",
+      "accept": [],
+      "explanationZh": "代替 la voiture（阴性单数），用 celle。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "celle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-034",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "J’aime ces photos, surtout ___ de Paris.",
+      "hint": "指示代词",
+      "answer": "celles",
+      "accept": [],
+      "explanationZh": "代替 les photos（阴性复数），用 celles。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "celles",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-035",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ce film est bien, mais je préfère ___ de Truffaut.",
+      "hint": "指示代词",
+      "answer": "celui",
+      "accept": [],
+      "explanationZh": "代替 le film（阳性单数），用 celui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "celui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-036",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Nos voisins sont calmes ; ___ de Léa sont bruyants.",
+      "hint": "指示代词",
+      "answer": "ceux",
+      "accept": [],
+      "explanationZh": "代替 les voisins（阳性复数），用 ceux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ceux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-037",
+      "point": "pronoms-demonstratifs",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Quelle veste préfères-tu ? ___-ci ou l’autre ?",
+      "hint": "指示代词",
+      "answer": "Celle",
+      "accept": [],
+      "explanationZh": "代替 la veste（阴性单数）：celle-ci。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Celle",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题干里的 celle-là 泄露答案，改成「___-ci ou l’autre」；重新盲做答 Celle，一致。"
+      }
+    },
+    {
+      "id": "g7-038",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "J’habite ___ Paris.",
+      "options": [
+        "en",
+        "au",
+        "à"
+      ],
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "城市名前用 à：à Paris。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-039",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle travaille ___ France.",
+      "options": [
+        "en",
+        "au",
+        "à"
+      ],
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "阴性国名（大多以 e 结尾）前用 en：en France。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-040",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ils vont ___ Japon cet été.",
+      "options": [
+        "en",
+        "au",
+        "à"
+      ],
+      "answer": "au",
+      "accept": [],
+      "explanationZh": "辅音开头的阳性国名前用 au：au Japon。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "au",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-041",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Mon frère vit ___ États-Unis.",
+      "options": [
+        "au",
+        "en",
+        "aux"
+      ],
+      "answer": "aux",
+      "accept": [],
+      "explanationZh": "复数国名前用 aux：aux États-Unis。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-042",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous allons ___ Italie en mai.",
+      "options": [
+        "en",
+        "au",
+        "à l’"
+      ],
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "Italie 是阴性国名，用 en，不加冠词：en Italie。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-043",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Elle vient ___ Canada.",
+      "options": [
+        "de",
+        "du",
+        "de la"
+      ],
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "「来自」阳性国家用 du：elle vient du Canada。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-044",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ils arrivent ___.",
+      "options": [
+        "de l’Espagne",
+        "du Espagne",
+        "d’Espagne"
+      ],
+      "answer": "d’Espagne",
+      "accept": [],
+      "explanationZh": "「来自」阴性国家用 de，不加冠词，在元音前省音：d’Espagne。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "d’Espagne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-045",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu viens ___ Tokyo ?",
+      "options": [
+        "de",
+        "du",
+        "en"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "「来自」某个城市用 de：de Tokyo。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-046",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il étudie ___ Allemagne.",
+      "hint": "介词",
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "Allemagne 是阴性国名，用 en。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-047",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "On passe le week-end ___ Londres.",
+      "hint": "介词",
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "城市名前用 à：à Londres。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-048",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle habite ___ Portugal.",
+      "hint": "介词（可带冠词）",
+      "answer": "au",
+      "accept": [],
+      "explanationZh": "Portugal 是阳性国名，à + le 缩合成 au。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "au",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-049",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Mes cousins vivent ___ Pays-Bas.",
+      "hint": "介词（可带冠词）",
+      "answer": "aux",
+      "accept": [],
+      "explanationZh": "les Pays-Bas 是复数国名，用 aux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-050",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je viens ___ Chine.",
+      "hint": "介词",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "「来自」阴性国家用 de，不加冠词：de Chine。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-051",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il revient ___ Maroc demain.",
+      "hint": "介词（可带冠词）",
+      "answer": "du",
+      "accept": [],
+      "explanationZh": "Maroc 是阳性国名，de + le 缩合成 du。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "du",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-052",
+      "point": "prepositions-pays-villes",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ils habitent ___ Suisse.",
+      "hint": "介词",
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "la Suisse 是阴性国名，用 en：en Suisse。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-053",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Le chat dort ___ le canapé.",
+      "options": [
+        "dans",
+        "sur",
+        "entre"
+      ],
+      "answer": "sur",
+      "accept": [],
+      "explanationZh": "在某物表面上用 sur：sur le canapé。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-054",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Les clés sont ___ mon sac.",
+      "options": [
+        "sur",
+        "chez",
+        "dans"
+      ],
+      "answer": "dans",
+      "accept": [],
+      "explanationZh": "在某物里面用 dans：dans mon sac。chez 后面只接人。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "dans",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-055",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "La pharmacie est ___ la banque et la poste.",
+      "options": [
+        "entre",
+        "devant",
+        "sous"
+      ],
+      "answer": "entre",
+      "accept": [],
+      "explanationZh": "在两者之间用 entre… et…。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "entre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-056",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ce soir, on dîne ___ Sophie.",
+      "options": [
+        "à",
+        "chez",
+        "dans"
+      ],
+      "answer": "chez",
+      "accept": [],
+      "explanationZh": "「在某人家」用 chez + 人：chez Sophie。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "chez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-057",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Le parking est ___ l’immeuble, au sous-sol.",
+      "options": [
+        "sur",
+        "entre",
+        "sous"
+      ],
+      "answer": "sous",
+      "accept": [],
+      "explanationZh": "地下一层在楼的下面，用 sous。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sous",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-058",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "La boulangerie est ___ du cinéma.",
+      "options": [
+        "à côté",
+        "devant",
+        "chez"
+      ],
+      "answer": "à côté",
+      "accept": [],
+      "explanationZh": "「在……旁边」是 à côté de；de + le 缩合成 du。devant 后面不加 de。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à côté",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-059",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Il y a un jardin ___ la maison, côté rue.",
+      "options": [
+        "derrière",
+        "devant",
+        "entre"
+      ],
+      "answer": "devant",
+      "accept": [],
+      "explanationZh": "朝街的一面是房子的前面，用 devant。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "devant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-060",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Le musée est ___ de la gare, de l’autre côté de la rue.",
+      "options": [
+        "au milieu",
+        "au-dessus",
+        "en face"
+      ],
+      "answer": "en face",
+      "accept": [],
+      "explanationZh": "「在……对面」是 en face de。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en face",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-061",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le livre est ___ la table.",
+      "hint": "在……上面",
+      "answer": "sur",
+      "accept": [],
+      "explanationZh": "在表面上用 sur。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-062",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle habite ___ ses parents.",
+      "hint": "在某人家",
+      "answer": "chez",
+      "accept": [],
+      "explanationZh": "「住在父母家」是 habiter chez ses parents。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "chez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-063",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le chien est ___ la porte.",
+      "hint": "在……后面",
+      "answer": "derrière",
+      "accept": [],
+      "explanationZh": "「在……后面」是 derrière，后面直接接名词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "derrière",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-064",
+      "point": "prepositions-lieu",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il y a du lait ___ le frigo.",
+      "hint": "在……里面",
+      "answer": "dans",
+      "accept": [],
+      "explanationZh": "在容器或空间里面用 dans。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "dans",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-065",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "___, j’adore le cinéma.",
+      "options": [
+        "Moi",
+        "Je",
+        "Me"
+      ],
+      "answer": "Moi",
+      "accept": [],
+      "explanationZh": "强调主语时，在句首加重读代词：Moi, j’adore…。je 不能单独使用。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Moi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-066",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Tu viens avec ___ ?",
+      "options": [
+        "on",
+        "nous",
+        "je"
+      ],
+      "answer": "nous",
+      "accept": [],
+      "explanationZh": "介词后面用重读代词；nous 的重读形式还是 nous。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nous",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-067",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ce cadeau est pour ___ ?",
+      "options": [
+        "tu",
+        "te",
+        "toi"
+      ],
+      "answer": "toi",
+      "accept": [],
+      "explanationZh": "介词 pour 后面用重读代词：pour toi。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "toi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-068",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Paul ? Je travaille avec ___.",
+      "options": [
+        "lui",
+        "il",
+        "le"
+      ],
+      "answer": "lui",
+      "accept": [],
+      "explanationZh": "介词 avec 后面用重读代词；il 的重读形式是 lui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "lui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-069",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Mes parents ? Je dîne chez ___ ce soir.",
+      "options": [
+        "ils",
+        "eux",
+        "leur"
+      ],
+      "answer": "eux",
+      "accept": [],
+      "explanationZh": "ils 的重读形式是 eux：chez eux。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "eux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-070",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Qui veut du café ? — ___ !",
+      "options": [
+        "Je",
+        "Me",
+        "Moi"
+      ],
+      "answer": "Moi",
+      "accept": [],
+      "explanationZh": "不带动词单独回答时用重读代词：Moi !",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Moi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-071",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Moi, je suis belge. Et ___, tu es français ?",
+      "hint": "重读人称代词",
+      "answer": "toi",
+      "accept": [],
+      "explanationZh": "和 tu 对应的重读代词是 toi：Et toi ?",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "toi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-072",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elle, elle aime le thé ; ___, il préfère le café.",
+      "hint": "重读人称代词",
+      "answer": "lui",
+      "accept": [],
+      "explanationZh": "和 il 对应的重读代词是 lui，用来对比两个人。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "lui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-073",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Marie et Julie ? Je pars avec ___.",
+      "hint": "重读人称代词",
+      "answer": "elles",
+      "accept": [],
+      "explanationZh": "两个女性，重读代词是 elles，和主语代词同形。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "elles",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-074",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "— C’est toi, Léo ? — Oui, c’est ___.",
+      "hint": "重读人称代词",
+      "answer": "moi",
+      "accept": [],
+      "explanationZh": "c’est 后面用重读代词：c’est moi。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "moi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-075",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Nous, on reste ici. Et ___, vous partez ?",
+      "hint": "重读人称代词",
+      "answer": "vous",
+      "accept": [],
+      "explanationZh": "vous 的重读形式还是 vous。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vous",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-076",
+      "point": "pronoms-toniques",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Sophie est chez ___ : elle ne sort pas ce soir.",
+      "hint": "重读人称代词",
+      "answer": "elle",
+      "accept": [],
+      "explanationZh": "「在她自己家」是 chez elle；elle 的重读形式还是 elle。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "elle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-077",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · partir · 最近将来时",
+      "answer": "je vais partir",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "futur proche",
+        "person": "je"
+      },
+      "explanationZh": "最近将来时是 aller 的现在时 + 不定式：je vais partir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "je vais partir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-078",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · faire · 最近将来时",
+      "answer": "tu vas faire",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "futur proche",
+        "person": "tu"
+      },
+      "explanationZh": "aller 变位，后面的动词保持不定式：tu vas faire。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "tu vas faire",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-079",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · manger · 最近将来时",
+      "answer": "nous allons manger",
+      "accept": [],
+      "verb": {
+        "inf": "manger",
+        "tense": "futur proche",
+        "person": "nous"
+      },
+      "explanationZh": "nous allons + 不定式：nous allons manger。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nous allons manger",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-080",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · arriver · 最近将来时",
+      "answer": "ils vont arriver",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "futur proche",
+        "person": "ils"
+      },
+      "explanationZh": "ils vont + 不定式：ils vont arriver。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ils vont arriver",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-081",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · voir · 最近将来时",
+      "answer": "vous allez voir",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "futur proche",
+        "person": "vous"
+      },
+      "explanationZh": "vous allez + 不定式：vous allez voir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vous allez voir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-082",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Attention, tu ___ !",
+      "hint": "tomber · 最近将来时",
+      "answer": "vas tomber",
+      "accept": [],
+      "verb": {
+        "inf": "tomber",
+        "tense": "futur proche",
+        "person": "tu"
+      },
+      "explanationZh": "马上要发生的事用最近将来时：tu vas tomber（你要摔倒了）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vas tomber",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-083",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Ce soir, nous ___ un film.",
+      "hint": "regarder · 最近将来时",
+      "answer": "allons regarder",
+      "accept": [],
+      "verb": {
+        "inf": "regarder",
+        "tense": "futur proche",
+        "person": "nous"
+      },
+      "explanationZh": "已经打算好的事：nous allons regarder。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "allons regarder",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-084",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le train ___ dans cinq minutes.",
+      "hint": "partir · 最近将来时",
+      "answer": "va partir",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "futur proche",
+        "person": "il"
+      },
+      "explanationZh": "主语 le train 是第三人称单数：va partir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "va partir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-085",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je ___ mes parents ce week-end.",
+      "hint": "voir · 最近将来时",
+      "answer": "vais voir",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "futur proche",
+        "person": "je"
+      },
+      "explanationZh": "je vais + 不定式：je vais voir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vais voir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-086",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Vous ___ le bus ou le métro ?",
+      "hint": "prendre · 最近将来时",
+      "answer": "allez prendre",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "futur proche",
+        "person": "vous"
+      },
+      "explanationZh": "vous allez + 不定式：allez prendre。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "allez prendre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-087",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elles ___ leurs amis demain.",
+      "hint": "inviter · 最近将来时",
+      "answer": "vont inviter",
+      "accept": [],
+      "verb": {
+        "inf": "inviter",
+        "tense": "futur proche",
+        "person": "ils"
+      },
+      "explanationZh": "主语是复数，aller 变成 vont，后面是不定式：elles vont inviter。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vont inviter",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题「Elles ___ à Lyon demain（aller）」答案 vont aller 不自然，改成「Elles ___ leurs amis demain（inviter）」，重新盲做，答 vont inviter，一致。"
+      }
+    },
+    {
+      "id": "g7-088",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "On ___ une pizza ce soir.",
+      "hint": "commander · 最近将来时",
+      "answer": "va commander",
+      "accept": [],
+      "verb": {
+        "inf": "commander",
+        "tense": "futur proche",
+        "person": "il"
+      },
+      "explanationZh": "on 后面用第三人称单数：on va commander。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "va commander",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-089",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Mes amis ___ demain matin.",
+      "hint": "venir · 最近将来时",
+      "answer": "vont venir",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "futur proche",
+        "person": "ils"
+      },
+      "explanationZh": "主语是复数：vont venir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vont venir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-090",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Demain, je ___ tôt.",
+      "options": [
+        "vais me lever",
+        "me vais lever",
+        "vais lever"
+      ],
+      "answer": "vais me lever",
+      "accept": [],
+      "explanationZh": "代词式动词的最近将来时，代词放在不定式前面：je vais me lever。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vais me lever",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-091",
+      "point": "futur-proche",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous n’___ pas sortir ce soir.",
+      "options": [
+        "allez",
+        "allons",
+        "vont"
+      ],
+      "answer": "allons",
+      "accept": [],
+      "explanationZh": "否定时 ne… pas 夹住 aller：nous n’allons pas sortir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "allons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-092",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · finir · 最近过去时",
+      "answer": "je viens de finir",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "passé récent",
+        "person": "je"
+      },
+      "explanationZh": "最近过去时是 venir 的现在时 + de + 不定式：je viens de finir（我刚做完）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "je viens de finir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-093",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · partir · 最近过去时",
+      "answer": "ils viennent de partir",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "passé récent",
+        "person": "ils"
+      },
+      "explanationZh": "venir 变位成 viennent，后面是 de + 不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ils viennent de partir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-094",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · arriver · 最近过去时",
+      "answer": "nous venons d’arriver",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "passé récent",
+        "person": "nous"
+      },
+      "explanationZh": "de 在元音前省音：nous venons d’arriver。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "nous venons d’arriver",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-095",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Le film ___ : tu as raté le début.",
+      "hint": "commencer · 最近过去时",
+      "answer": "vient de commencer",
+      "accept": [],
+      "verb": {
+        "inf": "commencer",
+        "tense": "passé récent",
+        "person": "il"
+      },
+      "explanationZh": "刚刚发生的事：le film vient de commencer。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vient de commencer",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-096",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je ___ Paul dans la rue.",
+      "hint": "voir · 最近过去时",
+      "answer": "viens de voir",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "passé récent",
+        "person": "je"
+      },
+      "explanationZh": "「我刚看见」：je viens de voir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "viens de voir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-097",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Elles ___ du marché.",
+      "hint": "rentrer · 最近过去时",
+      "answer": "viennent de rentrer",
+      "accept": [],
+      "verb": {
+        "inf": "rentrer",
+        "tense": "passé récent",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "主语是复数：viennent de rentrer。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "viennent de rentrer",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，变位记录补上阴性（verb.gender = f）；本库的人称写法里 ils 兼指 elles，所以 person 仍是 ils。题目没变。"
+      }
+    },
+    {
+      "id": "g7-098",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Chut ! Le bébé est en ___ de dormir.",
+      "hint": "一个词",
+      "answer": "train",
+      "accept": [],
+      "explanationZh": "「正在做」是 être en train de + 不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "train",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-099",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Je ne peux pas répondre, je suis ___ de conduire.",
+      "hint": "两个词",
+      "answer": "en train",
+      "accept": [],
+      "explanationZh": "être en train de + 不定式：je suis en train de conduire（我正在开车）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en train",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-100",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "cloze",
+      "prompt": "Il vient ___ téléphoner.",
+      "hint": "一个词",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "最近过去时不能少 de：il vient de téléphoner。没有 de 的 il vient téléphoner 是「他来打电话」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-101",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Ne le dérange pas, il ___ travailler.",
+      "options": [
+        "est en train",
+        "en train de",
+        "est en train de"
+      ],
+      "answer": "est en train de",
+      "accept": [],
+      "explanationZh": "être en train de 三部分都要有：变位的 être、en train、de。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est en train de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-102",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "— Tu veux un sandwich ? — Non merci, je ___ déjeuner.",
+      "options": [
+        "viens de",
+        "viens",
+        "vient de"
+      ],
+      "answer": "viens de",
+      "accept": [],
+      "explanationZh": "「我刚吃过午饭」：je viens de déjeuner。主语 je 用 viens，后面要有 de。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "viens de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g7-103",
+      "point": "passe-recent-en-train-de",
+      "level": "A1",
+      "type": "choice",
+      "prompt": "Nous ___ d’arriver à la gare.",
+      "options": [
+        "allons",
+        "venons",
+        "sommes"
+      ],
+      "answer": "venons",
+      "accept": [],
+      "explanationZh": "后面有 d’ + 不定式，是最近过去时：nous venons d’arriver。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "venons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

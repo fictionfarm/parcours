@@ -1,0 +1,23 @@
+{
+  "batch": "grammar-08",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "A1 第四组 129 题，Claude Fable 5.2 起草。规则检查 0 问题（初稿 1 题和第 1 批重复、2 题触发省音规则，改写后通过）。Opus 5.5（medium，子代理，只看到题目）第一轮盲做 128/129 一致；它指出命令式的 10 道填空（g8-088 至 g8-097）提示里没写人称，tu / nous / vous 分不出，其中 g8-094 答了 Prends（标准答案 Prenez）。这 10 题的提示加上人称后重新盲做，10/10 一致；盲做记录里这 10 题是第二轮的答案。起草者和审核者是同一个模型，独立性只来自盲做。 2026-12-10 抽查后修订 1 题，见各题的结论。",
+  "items": [
+    {
+      "id": "g8-094",
+      "decision": "accept",
+      "note": "第一轮盲做答 Prends：原提示「prendre · 命令式」没写人称，Prends 和 Prenez 都对。提示改成「prendre · 命令式（vous）」后重新盲做，答 Prenez，一致。"
+    },
+    {
+      "id": "g8-088",
+      "decision": "accept",
+      "note": "提示加上人称（tu）后重新盲做，一致。g8-089 至 g8-097 同样处理。"
+    },
+    {
+      "id": "g8-069",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，问句的 appelles 和答句的 rappelle 不一致，问句改成 rappelles；重新盲做答 la，一致。"
+    }
+  ]
+}

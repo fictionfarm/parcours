@@ -1,0 +1,173 @@
+.menu1-surface {
+  position: fixed;
+  z-index: 10020;
+  left: 8px;
+  top: 8px;
+  min-width: 190px;
+  max-width: calc(100vw - 16px);
+  max-height: calc(100vh - 16px);
+  overflow: auto;
+  padding: 4px;
+  border: 0.5px solid var(--ui-line);
+  border-radius: 9px;
+  background: var(--ui-glass);
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  color: var(--ui-ink);
+  font:
+    13px/1.35 -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    sans-serif;
+  box-shadow: var(--ui-glass-shadow), var(--ui-glass-control-light-edge);
+}
+/* The demo's glass layer draws its own edge; keep its original hairline. */
+.menu1-surface[data-ui-glass] {
+  border-color: rgb(255 255 255 / 0.4);
+}
+.menu1-surface.is-panel {
+  width: 360px;
+  padding: 14px;
+}
+.menu1-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 26px;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  text-align: start;
+  font: inherit;
+  cursor: default;
+}
+.menu1-item svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.menu1-item[aria-disabled='true'] {
+  opacity: 0.45;
+}
+.menu1-item[data-danger] {
+  color: var(--v-bad, #7f4f4b);
+}
+.menu1-highlight {
+  position: absolute;
+  top: 0;
+  left: 4px;
+  right: 4px;
+  height: 1px;
+  border-radius: 5px;
+  background: var(--skin-control-hover);
+  transform-origin: top;
+  transition: transform calc(var(--duration-sm) * 0.8) var(--ease-in-out);
+  pointer-events: none;
+}
+/* On glass the moving highlight is a brighter pane of the glass itself. */
+.menu1-surface[data-ui-glass] .menu1-highlight {
+  background: rgb(255 255 255 / 0.42);
+  backdrop-filter: brightness(1.14) blur(5px);
+}
+.menu1-item:focus-visible {
+  outline: none;
+  box-shadow: var(--skin-focus-inset);
+}
+.menu1-item:hover {
+  background: transparent !important;
+}
+.menu1-separator {
+  height: 0.5px;
+  margin: 4px 8px;
+  background: var(--ui-line);
+}
+.menu1-status:empty {
+  display: none;
+}
+.menu1-status,
+.menu1-error {
+  margin: 6px;
+  font-size: 13px;
+}
+.menu1-surface .selection-translate.menu1-embedded {
+  position: static;
+  width: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  backdrop-filter: none;
+}
+/* Reduced motion, from the system or from 设置 (data-reduced-motion, shell/appearance.ts). */
+html[data-reduced-motion="on"] .menu1-highlight {
+  transition: none !important;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .menu1-surface {
+    background: var(--ui-bg);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .menu1-highlight,
+  .menu1-surface[data-ui-glass] .menu1-highlight {
+    backdrop-filter: none;
+  }
+}
+@media (forced-colors: active) {
+  .menu1-surface {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+    box-shadow: none;
+  }
+  .menu1-highlight,
+  .menu1-surface[data-ui-glass] .menu1-highlight {
+    background: Highlight;
+  }
+  .menu1-item:focus {
+    color: HighlightText;
+  }
+}
+.menu1-surface[data-ui-glass-ink='light']
+  .menu1-item[data-danger] {
+  color: color-mix(in srgb, var(--v-bad, #7f4f4b) 40%, var(--ui-glass-ink));
+}
+.menu1-surface .menu1-embedded {
+  animation: menu1-content calc(var(--duration-sm) * 0.7) var(--ease-out-strong)
+    calc(var(--duration-sm) * 0.2) both;
+}
+@keyframes menu1-content {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+@keyframes menu1-content-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* Reduced motion: the content still fades in, in 150 ms, without the blur. */
+html[data-reduced-motion="on"] .menu1-surface .menu1-embedded {
+  animation: menu1-content-fade 150ms var(--ease-out-strong) both !important;
+}
+.menu1-surface[data-ui-glass] {
+  --ui-glass-edge: var(--ui-glass-control-light-edge);
+}
+.menu1-surface[data-ui-glass-ink='light'] {
+  --ui-glass-edge: var(--ui-glass-control-dark-edge);
+}

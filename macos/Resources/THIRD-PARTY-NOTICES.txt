@@ -1,0 +1,51 @@
+Parcours third-party notices
+=============================
+
+Node.js
+-------
+
+Parcours embeds an unmodified Node.js executable as a local runtime helper.
+
+Copyright Node.js contributors. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to
+deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+Bundled JavaScript and native dependencies
+------------------------------------------
+
+The production dependency tree is embedded under
+Contents/Resources/RuntimeApp/node_modules. Package-specific license and
+notice files remain beside their packages. This includes the licenses
+shipped by transcribe-cpp, ggml, Koffi, React, Dexie, Zod, Readability,
+the Anthropic TypeScript SDK, the IBM Plex fonts, Newsreader, and their
+transitive dependencies.
+
+Offline learning library
+------------------------
+
+Parcours bundles Français interactif (COERLL, CC BY 4.0), French OER 3
+(CC BY-NC 4.0 with page-level exceptions), and Project Gutenberg eBook
+#4791. Attribution and exact checksums are stored beside the library files.
+
+Whisper model files and FFmpeg are not bundled in this application package.
+On macOS, Parcours uses the operating system's Audio File Convert utility
+instead of FFmpeg. Model licenses remain separate from this notice.
+
+French speech (0.8.0): Qwen3-TTS 1.7B Base, Qwen Team, Apache 2.0; MLX model conversion by mlx-community. The fixed reference voice is synthetic, designed with Qwen3-TTS VoiceDesign, and does not identify a real person. Full model attribution and asset hashes: RuntimeApp/models/tts/qwen3-tts-1.7b-fr/ATTRIBUTION.md and parcours-voice.json.
+Speech runtime: CPython (PSF license), MLX (MIT), mlx-audio (MIT), and dependencies. Pinned versions are in RuntimeApp/SpeechRuntime/requirements.txt; corresponding license files are retained in the Python distribution and package metadata.

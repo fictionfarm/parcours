@@ -1,0 +1,759 @@
+{
+  "batch": "grammar-14",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 122,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g14-001",
+      "key": "à condition que",
+      "answer": "à condition que",
+      "agree": true
+    },
+    {
+      "id": "g14-002",
+      "key": "à moins qu’il",
+      "answer": "à moins qu’il",
+      "agree": true
+    },
+    {
+      "id": "g14-003",
+      "key": "au cas où il",
+      "answer": "au cas où il",
+      "agree": true
+    },
+    {
+      "id": "g14-004",
+      "key": "Pourvu",
+      "answer": "Pourvu",
+      "agree": true
+    },
+    {
+      "id": "g14-005",
+      "key": "sinon",
+      "answer": "sinon",
+      "agree": true
+    },
+    {
+      "id": "g14-006",
+      "key": "comme s’il",
+      "answer": "comme s’il",
+      "agree": true
+    },
+    {
+      "id": "g14-007",
+      "key": "En cas de",
+      "answer": "En cas de",
+      "agree": true
+    },
+    {
+      "id": "g14-008",
+      "key": "à condition de",
+      "answer": "à condition de",
+      "agree": true
+    },
+    {
+      "id": "g14-009",
+      "key": "cas",
+      "answer": "cas",
+      "agree": true
+    },
+    {
+      "id": "g14-010",
+      "key": "moins",
+      "answer": "moins",
+      "agree": true
+    },
+    {
+      "id": "g14-011",
+      "key": "Pourvu",
+      "answer": "Pourvu",
+      "agree": true
+    },
+    {
+      "id": "g14-012",
+      "key": "si",
+      "answer": "si",
+      "agree": true
+    },
+    {
+      "id": "g14-013",
+      "key": "ce que",
+      "answer": "ce que",
+      "agree": true
+    },
+    {
+      "id": "g14-014",
+      "key": "ce qui",
+      "answer": "ce qui",
+      "agree": true
+    },
+    {
+      "id": "g14-015",
+      "key": "vient-il",
+      "answer": "vient-il",
+      "agree": true
+    },
+    {
+      "id": "g14-016",
+      "key": "où il habite",
+      "answer": "où il habite",
+      "agree": true
+    },
+    {
+      "id": "g14-017",
+      "key": "De quoi",
+      "answer": "De quoi",
+      "agree": true
+    },
+    {
+      "id": "g14-018",
+      "key": "quoi",
+      "answer": "quoi",
+      "agree": true
+    },
+    {
+      "id": "g14-019",
+      "key": "arrivent-ils",
+      "answer": "arrivent-ils",
+      "agree": true
+    },
+    {
+      "id": "g14-020",
+      "key": "si",
+      "answer": "si",
+      "agree": true
+    },
+    {
+      "id": "g14-021",
+      "key": "dont",
+      "answer": "dont",
+      "agree": true
+    },
+    {
+      "id": "g14-022",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g14-023",
+      "key": "ni vin ni bière",
+      "answer": "ni vin ni bière",
+      "agree": true
+    },
+    {
+      "id": "g14-024",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g14-025",
+      "key": "guère",
+      "answer": "guère",
+      "agree": true
+    },
+    {
+      "id": "g14-026",
+      "key": "rien",
+      "answer": "rien",
+      "agree": true
+    },
+    {
+      "id": "g14-027",
+      "key": "jamais",
+      "answer": "jamais",
+      "agree": true
+    },
+    {
+      "id": "g14-028",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g14-029",
+      "key": "Ni",
+      "answer": "Ni",
+      "agree": true
+    },
+    {
+      "id": "g14-030",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g14-031",
+      "key": "ni",
+      "answer": "ni",
+      "agree": true
+    },
+    {
+      "id": "g14-032",
+      "key": "rien",
+      "answer": "rien",
+      "agree": true
+    },
+    {
+      "id": "g14-033",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g14-034",
+      "key": "aucun",
+      "answer": "aucun",
+      "agree": true
+    },
+    {
+      "id": "g14-035",
+      "key": "de plus en plus",
+      "answer": "de plus en plus",
+      "agree": true
+    },
+    {
+      "id": "g14-036",
+      "key": "Plus",
+      "answer": "Plus",
+      "agree": true
+    },
+    {
+      "id": "g14-037",
+      "key": "qu’il",
+      "answer": "qu’il",
+      "agree": true
+    },
+    {
+      "id": "g14-038",
+      "key": "davantage",
+      "answer": "davantage",
+      "agree": true
+    },
+    {
+      "id": "g14-039",
+      "key": "moindre",
+      "answer": "moindre",
+      "agree": true
+    },
+    {
+      "id": "g14-040",
+      "key": "pire",
+      "answer": "pire",
+      "agree": true
+    },
+    {
+      "id": "g14-041",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g14-042",
+      "key": "moins",
+      "answer": "moins",
+      "agree": true
+    },
+    {
+      "id": "g14-043",
+      "key": "autant",
+      "answer": "autant",
+      "agree": true
+    },
+    {
+      "id": "g14-044",
+      "key": "mal",
+      "answer": "mal",
+      "agree": true
+    },
+    {
+      "id": "g14-045",
+      "key": "voler",
+      "answer": "voler",
+      "agree": true
+    },
+    {
+      "id": "g14-046",
+      "key": "se boit",
+      "answer": "se boit",
+      "agree": true
+    },
+    {
+      "id": "g14-047",
+      "key": "On parle",
+      "answer": "On parle",
+      "agree": true
+    },
+    {
+      "id": "g14-048",
+      "key": "refuser",
+      "answer": "refuser",
+      "agree": true
+    },
+    {
+      "id": "g14-049",
+      "key": "ne s’emploie",
+      "answer": "ne s’emploie",
+      "agree": true
+    },
+    {
+      "id": "g14-050",
+      "key": "se vendent",
+      "answer": "se vendent",
+      "agree": true
+    },
+    {
+      "id": "g14-051",
+      "key": "convaincre",
+      "answer": "convaincre",
+      "agree": true
+    },
+    {
+      "id": "g14-052",
+      "key": "s’est ouverte",
+      "answer": "s’est ouverte",
+      "agree": true
+    },
+    {
+      "id": "g14-053",
+      "key": "fait",
+      "answer": "fait",
+      "agree": true
+    },
+    {
+      "id": "g14-054",
+      "key": "fait",
+      "answer": "fait",
+      "agree": true
+    },
+    {
+      "id": "g14-055",
+      "key": "On",
+      "answer": "On",
+      "agree": true
+    },
+    {
+      "id": "g14-056",
+      "key": "mange",
+      "answer": "mange",
+      "agree": true
+    },
+    {
+      "id": "g14-057",
+      "key": "fasse",
+      "answer": "fasse",
+      "agree": true
+    },
+    {
+      "id": "g14-058",
+      "key": "avoir",
+      "answer": "avoir",
+      "agree": true
+    },
+    {
+      "id": "g14-059",
+      "key": "reviennes",
+      "answer": "reviennes",
+      "agree": true
+    },
+    {
+      "id": "g14-060",
+      "key": "Dès qu’il",
+      "answer": "Dès qu’il",
+      "agree": true
+    },
+    {
+      "id": "g14-061",
+      "key": "Tant que",
+      "answer": "Tant que",
+      "agree": true
+    },
+    {
+      "id": "g14-062",
+      "key": "pendant qu’elle",
+      "answer": "pendant qu’elle",
+      "agree": true
+    },
+    {
+      "id": "g14-063",
+      "key": "Avant",
+      "answer": "Avant",
+      "agree": true
+    },
+    {
+      "id": "g14-064",
+      "key": "terminé",
+      "answer": "terminé",
+      "agree": true
+    },
+    {
+      "id": "g14-065",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g14-066",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g14-067",
+      "key": "moment",
+      "answer": "moment",
+      "agree": true
+    },
+    {
+      "id": "g14-068",
+      "key": "ce",
+      "answer": "ce",
+      "agree": true
+    },
+    {
+      "id": "g14-069",
+      "key": "soit",
+      "answer": "soit",
+      "agree": true
+    },
+    {
+      "id": "g14-070",
+      "key": "doit",
+      "answer": "doit",
+      "agree": true
+    },
+    {
+      "id": "g14-071",
+      "key": "aurait",
+      "answer": "aurait",
+      "agree": true
+    },
+    {
+      "id": "g14-072",
+      "key": "sans doute",
+      "answer": "sans doute",
+      "agree": true
+    },
+    {
+      "id": "g14-073",
+      "key": "Peut-être",
+      "answer": "Peut-être",
+      "agree": true
+    },
+    {
+      "id": "g14-074",
+      "key": "possible",
+      "answer": "possible",
+      "agree": true
+    },
+    {
+      "id": "g14-075",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g14-076",
+      "key": "doit",
+      "answer": "doit",
+      "agree": true
+    },
+    {
+      "id": "g14-077",
+      "key": "peut",
+      "answer": "peut",
+      "agree": true
+    },
+    {
+      "id": "g14-078",
+      "key": "doute",
+      "answer": "doute",
+      "agree": true
+    },
+    {
+      "id": "g14-079",
+      "key": "en outre",
+      "answer": "en outre",
+      "agree": true
+    },
+    {
+      "id": "g14-080",
+      "key": "Certes",
+      "answer": "Certes",
+      "agree": true
+    },
+    {
+      "id": "g14-081",
+      "key": "mais aussi",
+      "answer": "mais aussi",
+      "agree": true
+    },
+    {
+      "id": "g14-082",
+      "key": "d’ailleurs",
+      "answer": "d’ailleurs",
+      "agree": true
+    },
+    {
+      "id": "g14-083",
+      "key": "d’autre part",
+      "answer": "d’autre part",
+      "agree": true
+    },
+    {
+      "id": "g14-084",
+      "key": "en effet",
+      "answer": "en effet",
+      "agree": true
+    },
+    {
+      "id": "g14-085",
+      "key": "En somme",
+      "answer": "En somme",
+      "agree": true
+    },
+    {
+      "id": "g14-086",
+      "key": "deuxièmement",
+      "answer": "deuxièmement",
+      "agree": true
+    },
+    {
+      "id": "g14-087",
+      "key": "seulement",
+      "answer": "seulement",
+      "agree": true
+    },
+    {
+      "id": "g14-088",
+      "key": "part",
+      "answer": "part",
+      "agree": true
+    },
+    {
+      "id": "g14-089",
+      "key": "conclusion",
+      "answer": "conclusion",
+      "agree": true
+    },
+    {
+      "id": "g14-090",
+      "key": "ailleurs",
+      "answer": "ailleurs",
+      "agree": true
+    },
+    {
+      "id": "g14-091",
+      "key": "Ayant fini",
+      "answer": "Ayant fini",
+      "agree": true
+    },
+    {
+      "id": "g14-092",
+      "key": "Étant arrivée",
+      "answer": "Étant arrivée",
+      "agree": true
+    },
+    {
+      "id": "g14-093",
+      "key": "ayant",
+      "answer": "ayant",
+      "agree": true
+    },
+    {
+      "id": "g14-094",
+      "key": "étant",
+      "answer": "étant",
+      "agree": true
+    },
+    {
+      "id": "g14-095",
+      "key": "étant",
+      "answer": "étant",
+      "agree": true
+    },
+    {
+      "id": "g14-096",
+      "key": "Ayant",
+      "answer": "Ayant",
+      "agree": true
+    },
+    {
+      "id": "g14-097",
+      "key": "vu",
+      "answer": "vu",
+      "agree": true
+    },
+    {
+      "id": "g14-098",
+      "key": "allées",
+      "answer": "allées",
+      "agree": true
+    },
+    {
+      "id": "g14-099",
+      "key": "Ayant",
+      "answer": "Ayant",
+      "agree": true
+    },
+    {
+      "id": "g14-100",
+      "key": "Étant",
+      "answer": "Étant",
+      "agree": true
+    },
+    {
+      "id": "g14-101",
+      "key": "l’ai fait réparer",
+      "answer": "l’ai fait réparer",
+      "agree": true
+    },
+    {
+      "id": "g14-102",
+      "key": "les laisse jouer",
+      "answer": "les laisse jouer",
+      "agree": true
+    },
+    {
+      "id": "g14-103",
+      "key": "les fait",
+      "answer": "les fait",
+      "agree": true
+    },
+    {
+      "id": "g14-104",
+      "key": "aux",
+      "answer": "aux",
+      "agree": true
+    },
+    {
+      "id": "g14-105",
+      "key": "fait",
+      "answer": "fait",
+      "agree": true
+    },
+    {
+      "id": "g14-106",
+      "key": "fais-le envoyer",
+      "answer": "fais-le envoyer",
+      "agree": true
+    },
+    {
+      "id": "g14-107",
+      "key": "le laisserai",
+      "answer": "le laisserai",
+      "agree": true
+    },
+    {
+      "id": "g14-108",
+      "key": "leur",
+      "answer": "leur",
+      "agree": true
+    },
+    {
+      "id": "g14-109",
+      "key": "fait",
+      "answer": "fait",
+      "agree": true
+    },
+    {
+      "id": "g14-110",
+      "key": "laisse",
+      "answer": "laisse",
+      "agree": true
+    },
+    {
+      "id": "g14-111",
+      "key": "envoyer",
+      "answer": "envoyer",
+      "agree": true
+    },
+    {
+      "id": "g14-112",
+      "key": "fais",
+      "answer": "fais",
+      "agree": true
+    },
+    {
+      "id": "g14-113",
+      "key": "ont",
+      "answer": "ont",
+      "agree": true
+    },
+    {
+      "id": "g14-114",
+      "key": "ai",
+      "answer": "ai",
+      "agree": true
+    },
+    {
+      "id": "g14-115",
+      "key": "allons",
+      "answer": "allons",
+      "agree": true
+    },
+    {
+      "id": "g14-116",
+      "key": "est",
+      "answer": "est",
+      "agree": true
+    },
+    {
+      "id": "g14-117",
+      "key": "êtes",
+      "answer": "êtes",
+      "agree": true
+    },
+    {
+      "id": "g14-118",
+      "key": "pensent",
+      "answer": "pensent",
+      "agree": true
+    },
+    {
+      "id": "g14-119",
+      "key": "doit",
+      "answer": "doit",
+      "agree": true
+    },
+    {
+      "id": "g14-120",
+      "key": "est",
+      "answer": "est",
+      "agree": true
+    },
+    {
+      "id": "g14-121",
+      "key": "sont",
+      "answer": "sont",
+      "agree": true
+    },
+    {
+      "id": "g14-122",
+      "key": "avons",
+      "answer": "avons",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g14-112",
+      "g14-101",
+      "g14-102",
+      "g14-103",
+      "g14-104",
+      "g14-105",
+      "g14-106",
+      "g14-107",
+      "g14-108"
+    ],
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "date": "2026-12-10",
+    "reason": "抽查后改了这些题的题干、提示或选项，按新题重新盲做（Opus 5.5 子代理，只看到题目）。"
+  }
+}

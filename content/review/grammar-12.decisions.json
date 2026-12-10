@@ -1,0 +1,33 @@
+{
+  "batch": "grammar-12",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "B1 第二组 98 题，Claude Fable 5.2 起草。规则检查 0 问题。Opus 5.5（medium，子代理，只看到题目）盲做 98/98 一致，指出几题有第二个答案：g12-093（passer à）和 g12-094（merci de）加进了可接受答案；g12-095 靠提示定为 en，g12-081 保留规范写法 de。起草者和审核者是同一个模型，独立性只来自盲做。 2026-12-10 抽查后修订 1 题，见各题的结论。",
+  "items": [
+    {
+      "id": "g12-093",
+      "decision": "accept",
+      "note": "盲做一致。passer à la boulangerie 也自然，à 加进可接受答案。"
+    },
+    {
+      "id": "g12-094",
+      "decision": "accept",
+      "note": "盲做一致。merci de votre aide 也对，de 加进可接受答案。"
+    },
+    {
+      "id": "g12-095",
+      "decision": "accept",
+      "note": "盲做一致。pendant 语法上也成立，提示「花了多长时间」指向 en，保留。"
+    },
+    {
+      "id": "g12-081",
+      "decision": "accept",
+      "note": "盲做一致。口语里有人说 des jolis yeux，这里只收规范写法 de。"
+    },
+    {
+      "id": "g12-055",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，解释补上 partir 用 être 作助动词。题目没变。"
+    }
+  ]
+}

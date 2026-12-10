@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "bookId": "latelier-a1",
+  "units": {
+    "0": [
+      { "id": "smile", "fr": "Avec le sourire", "zh": "带着微笑", "exampleFr": "Avec le sourire, Nora ouvre la porte.", "page": 2 },
+      { "id": "near", "fr": "Près d’ici", "zh": "就在附近", "exampleFr": "Lina travaille près d'ici.", "page": 2 },
+      { "id": "steps", "fr": "À petits pas", "zh": "迈着小步", "exampleFr": "À petits pas, Hugo traverse le jardin.", "page": 2 },
+      { "id": "softly", "fr": "Tout doucement", "zh": "轻轻地", "exampleFr": "Mila ferme la boîte tout doucement.", "page": 3 },
+      { "id": "hesitate", "fr": "Sans hésiter", "zh": "毫不犹豫地", "exampleFr": "Sans hésiter, Noé choisit le vélo.", "page": 3 },
+      { "id": "together", "fr": "Tous ensemble", "zh": "大家一起", "exampleFr": "Tous ensemble, nous rangeons les livres.", "page": 3 }
+    ]
+  }
+}

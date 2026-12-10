@@ -1,0 +1,30 @@
+.number5 { font-family: var(--v-mono); font-variant-numeric: tabular-nums; }
+/* The step hint and save alerts also occupy main: give the page the remaining height. */
+.main3:has(> .page5-fixed) { display: flex; flex-direction: column; }
+.main3:has(> .page5-fixed) > :not(.page5-fixed) { flex: none; }
+.page5-fixed { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.page5-fixed > .page5-head { flex: none; }
+.page5-head { display: flex; justify-content: space-between; align-items: center; gap: 24px; border-bottom: 1px solid var(--v-line); padding-bottom: 20px; margin-bottom: 28px; }
+.page5-title { min-width: 0; }
+.page5-head h1 { margin: 0; }
+.page5-subtitle { margin: 0; font: italic 19px/1.5 var(--v-serif); color: var(--v-ink-2); }
+.page5-head-right { display: flex; align-items: center; justify-content: flex-end; gap: 24px; flex-shrink: 0; }
+.page5-info { font-size: 13px; color: var(--v-dim); }
+.page5-info .number5 { margin-left: 8px; color: var(--v-ink); font-size: 17px; white-space: nowrap; }
+.panel5 { padding: 24px; border-radius: 16px; min-width: 0; --panel5-selected: var(--v-paper-2); }
+.panel5-paper { background: var(--v-paper-2); }
+.panel5-sage { background: var(--v-sage-2); --panel5-selected: var(--v-sage); }
+.panel5-oat { background: var(--v-oat-2); --panel5-selected: var(--v-oat); }
+.panel5-rose { background: var(--v-rose-2); --panel5-selected: var(--v-rose); }
+.panel5 > h2 { font: 600 17px/1.5 var(--v-sans); margin: 0 0 24px; }
+.filter5 { display: flex; gap: 24px; }
+.filter5 button { border: 0; border-bottom: 2px solid transparent; padding: 8px 0; background: transparent; color: var(--v-dim); font-size: 17px; }
+.filter5 [aria-selected='true'] { color: var(--v-ink); border-bottom-color: var(--v-ink); }
+.pager5 { display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 13px; }
+.list5 { list-style: none; margin: 0; padding: 0; }
+.list5 > li { min-height: 48px; border-bottom: 1px solid var(--v-line); }
+.list5 > li[aria-selected='true'] { background: var(--panel5-selected, var(--v-paper-2)); }
+.more5 { position: relative; flex: none; }
+.more5-tools:not([hidden]) { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+.more5-tools { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; width: max-content; min-width: 220px; max-width: min(350px, 70vw); max-height: 50vh; overflow: auto; padding: 16px; border: 1px solid var(--v-line); border-radius: 8px; background: var(--v-paper); box-shadow: var(--v-shadow); }
+.more5-tools .btn3 { justify-content: flex-start; }

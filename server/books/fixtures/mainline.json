@@ -1,0 +1,17 @@
+[
+  {
+    "id": "book:gp-intermediaire:p10:e1:1",
+    "type": "cloze",
+    "prompt": "Mina prépare un ___ pour son ami.",
+    "instruction": "Complétez la phrase avec un nom.",
+    "context": ["Mina aime offrir des objets qu'elle fabrique.", "1. Mina prépare un ___ pour son ami.", "2. Nora prépare un ___ demain."],
+    "examples": ["Exemple inventé : Elle écrit une lettre."],
+    "answers": ["cadeau", "présent"],
+    "chapter": { "number": 1, "title": "Un cadeau inventé" },
+    "page": 10,
+    "sourceRef": { "kind": "book", "id": "gp-intermediaire", "label": "练习书 · 自编夹具", "page": 10 },
+    "bookLevel": "A1",
+    "accuracy": "blind-agreed",
+    "blindCheck": { "batch": "authored-fixture", "model": "authored-stub", "status": "agree" }
+  }
+]

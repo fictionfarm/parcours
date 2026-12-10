@@ -1,0 +1,16 @@
+{
+  "source": "Claude 2026-10-29，按 L'atelier A1 课本「Tableau des contenus」（印刷 p.6–11）的语法、变位两栏整理。第 0、1 单元在目录里合在一栏，按单元内容拆开；拿不准的放在前一单元。只列语法和变位，词汇、语音不列。",
+  "book": "latelier-a1",
+  "units": {
+    "0": { "title": "Bienvenue !", "grammar": ["s'appeler au présent (1)", "les pronoms sujets et toniques (1) : je, tu, moi, toi…"], "verbs": ["s'appeler"] },
+    "1": { "title": "C'est qui ?", "grammar": ["la négation (1) : ne… pas", "les articles définis devant les noms de pays : le, la, les", "l'accord des adjectifs de nationalité", "les questions (1) avec quel"], "verbs": ["s'appeler", "être", "avoir"] },
+    "2": { "title": "On fait quoi ce week-end ?", "grammar": ["la négation (2) : ne… plus", "les articles indéfinis : un, une, des", "les adjectifs possessifs (1)", "l'article contracté et les prépositions à et de"], "verbs": ["faire", "vouloir", "aller"] },
+    "3": { "title": "On va où cet été ?", "grammar": ["les prépositions devant les villes et les pays", "les questions (2) : est-ce que…, qu'est-ce que…", "l'accord des adjectifs (1)", "l'article contracté avec les prépositions de lieu", "le pronom y"], "verbs": ["venir", "prendre"] },
+    "4": { "title": "On mange quoi cette semaine ?", "grammar": ["les articles partitifs", "la place des adverbes de fréquence", "l'expression de la quantité", "le futur proche", "les adjectifs démonstratifs : ce, cet, cette, ces"], "verbs": ["boire", "manger"] },
+    "5": { "title": "C'est arrivé quand ?", "grammar": ["le passé composé (1) avec avoir", "c'était, il y avait, il faisait", "le passé composé (2) et la forme négative", "le passé composé (3) avec être"], "verbs": ["mettre"] },
+    "6": { "title": "Alors, ton nouveau travail ?", "grammar": ["les questions (3) : comment, où, pourquoi", "l'obligation et la possibilité avec devoir et pouvoir", "les verbes pronominaux", "l'accord des adjectifs (2)"], "verbs": ["devoir", "pouvoir", "se coucher"] },
+    "7": { "title": "Pourquoi déménager ?", "grammar": ["les adjectifs possessifs (2)", "le passé récent", "les pronoms compléments directs : le, la, les", "la comparaison", "les pronoms toniques (2) et les prépositions", "le passé composé (4) avec être"], "verbs": [] },
+    "8": { "title": "Il y a un problème ?", "grammar": ["l'impératif", "les pronoms démonstratifs : celui-ci, celle-ci", "les pronoms relatifs qui et que", "la durée avec pendant et depuis", "la place des adjectifs"], "verbs": [] }
+  },
+  "tensesByUnit": { "0": ["présent"], "4": ["présent", "futur proche"], "5": ["présent", "futur proche", "passé composé"], "7": ["présent", "futur proche", "passé composé", "passé récent"], "8": ["présent", "futur proche", "passé composé", "passé récent", "impératif"] }
+}

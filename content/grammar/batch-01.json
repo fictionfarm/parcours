@@ -1,0 +1,3180 @@
+{
+  "batch": "grammar-01",
+  "title": "时态与变位 · 第一批",
+  "createdAt": "2026-10-16",
+  "author": "opus-5.5",
+  "levelBasis": "docs/learning-system-v3.md 3.1（语法进阶表）；词汇等级待 FLELex 接入后复核",
+  "items": [
+    {
+      "id": "g1-001",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "On ne peut pas ___ un réalisateur par une machine.",
+      "options": [
+        "remplace",
+        "remplacer",
+        "remplacé"
+      ],
+      "answer": "remplacer",
+      "accept": [],
+      "verb": {
+        "inf": "remplacer",
+        "tense": "infinitif"
+      },
+      "explanationZh": "pouvoir（能够）后面直接接动词原形：peut… remplacer。remplace 是变位形式，remplacé 是过去分词；remplacer 和 remplacé 读音相同，只能靠语法判断。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "remplacer",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-002",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Les acteurs doivent ___ à un nouveau rythme de tournage.",
+      "options": [
+        "s’adaptent",
+        "s’adapter",
+        "adaptés"
+      ],
+      "answer": "s’adapter",
+      "accept": [],
+      "verb": {
+        "inf": "s’adapter",
+        "tense": "infinitif"
+      },
+      "explanationZh": "devoir 后面接不定式。代词式动词的不定式要带 se，主语是 les acteurs，所以是 s’adapter。s’adaptent 是变位形式，不能紧跟在 doivent 后面。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "s’adapter",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-003",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Je voudrais ___ ce film en version originale.",
+      "options": [
+        "vois",
+        "voir",
+        "vu"
+      ],
+      "answer": "voir",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "infinitif"
+      },
+      "explanationZh": "vouloir 的条件式 voudrais 后面仍然接不定式 voir。vois 是现在时变位，vu 是过去分词。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "voir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-004",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Elle est partie sans ___ au revoir.",
+      "options": [
+        "dit",
+        "dis",
+        "dire"
+      ],
+      "answer": "dire",
+      "accept": [],
+      "verb": {
+        "inf": "dire",
+        "tense": "infinitif"
+      },
+      "explanationZh": "sans（没有……）是介词，介词后面接不定式：sans dire au revoir。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "dire",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-005",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Avant de ___ la scène, l’équipe vérifie la lumière.",
+      "options": [
+        "tourne",
+        "tourné",
+        "tourner"
+      ],
+      "answer": "tourner",
+      "accept": [],
+      "verb": {
+        "inf": "tourner",
+        "tense": "infinitif"
+      },
+      "explanationZh": "avant de + 不定式，表示「在……之前」：avant de tourner la scène。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "tourner",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-006",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Ils ont décidé de ___ le tournage à Lyon.",
+      "options": [
+        "commencent",
+        "commencer",
+        "commencé"
+      ],
+      "answer": "commencer",
+      "accept": [],
+      "verb": {
+        "inf": "commencer",
+        "tense": "infinitif"
+      },
+      "explanationZh": "décider de + 不定式。ont décidé 已经是复合过去时，后面的动词仍然用原形 commencer。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "commencer",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-007",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Tu sais ___ ce logiciel de montage ?",
+      "options": [
+        "utiliser",
+        "utilises",
+        "utilisé"
+      ],
+      "answer": "utiliser",
+      "accept": [],
+      "verb": {
+        "inf": "utiliser",
+        "tense": "infinitif"
+      },
+      "explanationZh": "savoir + 不定式，表示「会做某事」：tu sais utiliser ce logiciel。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "utiliser",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-008",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Nous allons ___ les photos demain.",
+      "options": [
+        "envoyons",
+        "envoyé",
+        "envoyer"
+      ],
+      "answer": "envoyer",
+      "accept": [],
+      "verb": {
+        "inf": "envoyer",
+        "tense": "infinitif"
+      },
+      "explanationZh": "aller + 不定式是最近将来时：nous allons envoyer。aller 已经变位成 allons，后面的动词保持原形。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "envoyer",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-009",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Il faut ___ les sous-titres avant la projection.",
+      "options": [
+        "change",
+        "changer",
+        "changé"
+      ],
+      "answer": "changer",
+      "accept": [],
+      "verb": {
+        "inf": "changer",
+        "tense": "infinitif"
+      },
+      "explanationZh": "il faut + 不定式，表示「必须、需要做某事」：il faut changer les sous-titres。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "changer",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-010",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Elle aime ___ la ville la nuit.",
+      "options": [
+        "filmer",
+        "filme",
+        "filmé"
+      ],
+      "answer": "filmer",
+      "accept": [],
+      "verb": {
+        "inf": "filmer",
+        "tense": "infinitif"
+      },
+      "explanationZh": "aimer + 不定式：elle aime filmer。aime 已经是变位动词，后面不能再接一个变位形式。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "filmer",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-011",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "J’ai oublié d’___ la fenêtre.",
+      "options": [
+        "ouvert",
+        "ouvrir",
+        "ouvre"
+      ],
+      "answer": "ouvrir",
+      "accept": [],
+      "verb": {
+        "inf": "ouvrir",
+        "tense": "infinitif"
+      },
+      "explanationZh": "oublier de + 不定式。ouvrir 以元音开头，de 省音成 d’：j’ai oublié d’ouvrir la fenêtre。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ouvrir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-012",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Chaque matin, elle ___ ses messages avant de partir.",
+      "options": [
+        "lire",
+        "lit",
+        "lu"
+      ],
+      "answer": "lit",
+      "accept": [],
+      "verb": {
+        "inf": "lire",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "主语 elle 后面需要一个变位动词，这里是现在时第三人称单数 lit。avant de partir 里的 partir 才是不定式。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "lit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-013",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Hier, le réalisateur a ___ l’actrice principale.",
+      "options": [
+        "remplacer",
+        "remplace",
+        "remplacé"
+      ],
+      "answer": "remplacé",
+      "accept": [],
+      "verb": {
+        "inf": "remplacer",
+        "tense": "participe passé"
+      },
+      "explanationZh": "a remplacé 是复合过去时：助动词 avoir 加过去分词。avoir 后面不用不定式。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "remplacé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-014",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Mon frère ___ toujours la même chose.",
+      "options": [
+        "dire",
+        "dis",
+        "dit"
+      ],
+      "answer": "dit",
+      "accept": [],
+      "verb": {
+        "inf": "dire",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "主语 mon frère 是第三人称单数，dire 的现在时是 il dit。dis 是 je 和 tu 的形式。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "dit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-015",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Nous avons ___ un café après la séance.",
+      "options": [
+        "prendre",
+        "pris",
+        "prenons"
+      ],
+      "answer": "pris",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "participe passé"
+      },
+      "explanationZh": "avons pris：复合过去时由 avoir 加过去分词构成，prendre 的过去分词是 pris。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "pris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-016",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Elle ___ de Chengdu demain matin.",
+      "options": [
+        "partir",
+        "part",
+        "parti"
+      ],
+      "answer": "part",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "这里需要变位动词：elle part（现在时也可以表示很快就要发生的事）。parti 是过去分词，要和助动词一起用：elle est partie。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "part",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-017",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · faire · 现在时",
+      "answer": "vous faites",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "présent",
+        "person": "vous"
+      },
+      "explanationZh": "faire 的 vous 形式不规则：vous faites，不是 faisez。dire 也一样：vous dites。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "vous faites",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-018",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · aller · 现在时",
+      "answer": "ils vont",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "aller 的现在时：je vais, tu vas, il va, nous allons, vous allez, ils vont。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils vont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-019",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · pouvoir · 现在时",
+      "answer": "je peux",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "présent",
+        "person": "je"
+      },
+      "explanationZh": "pouvoir 的单数三种形式都用 -eu-：je peux, tu peux, il peut。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "je peux",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-020",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · vouloir · 现在时",
+      "answer": "ils veulent",
+      "accept": [],
+      "verb": {
+        "inf": "vouloir",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "vouloir：nous voulons、vous voulez 用 voul-，ils veulent 又回到 veul-。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils veulent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-021",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · prendre · 现在时",
+      "answer": "nous prenons",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "présent",
+        "person": "nous"
+      },
+      "explanationZh": "prendre：nous prenons 只有一个 n，ils prennent 才双写 n。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous prenons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-022",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · prendre · 现在时",
+      "answer": "ils prennent",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "ils prennent 双写 n，用来和 nous prenons 区分。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils prennent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-023",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · venir · 现在时",
+      "answer": "tu viens",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "présent",
+        "person": "tu"
+      },
+      "explanationZh": "venir 的单数：je viens, tu viens, il vient。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "tu viens",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-024",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · venir · 现在时",
+      "answer": "ils viennent",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "ils viennent 双写 n；nous venons、vous venez 用 ven-。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils viennent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-025",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · dire · 现在时",
+      "answer": "vous dites",
+      "accept": [],
+      "verb": {
+        "inf": "dire",
+        "tense": "présent",
+        "person": "vous"
+      },
+      "explanationZh": "dire 的 vous 形式是 dites，和 faites 一样不规则。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "vous dites",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-026",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · devoir · 现在时",
+      "answer": "ils doivent",
+      "accept": [],
+      "verb": {
+        "inf": "devoir",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "devoir：nous devons、vous devez，但 ils doivent。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils doivent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-027",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "il · mettre · 现在时",
+      "answer": "il met",
+      "accept": [],
+      "verb": {
+        "inf": "mettre",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "mettre：je mets, tu mets, il met。第三人称只写一个 t。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "il met",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-028",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · boire · 现在时",
+      "answer": "nous buvons",
+      "accept": [],
+      "verb": {
+        "inf": "boire",
+        "tense": "présent",
+        "person": "nous"
+      },
+      "explanationZh": "boire 的 nous 和 vous 形式变成 buv-：nous buvons, vous buvez；ils boivent。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous buvons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-029",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · savoir · 现在时",
+      "answer": "je sais",
+      "accept": [],
+      "verb": {
+        "inf": "savoir",
+        "tense": "présent",
+        "person": "je"
+      },
+      "explanationZh": "savoir 的单数：je sais, tu sais, il sait。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "je sais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-030",
+      "point": "present-irreguliers",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · être · 现在时",
+      "answer": "ils sont",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "présent",
+        "person": "ils"
+      },
+      "explanationZh": "être 的现在时：ils sont。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils sont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-031",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elle · partir · 复合过去时",
+      "answer": "elle est partie",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "partir 用 être 作助动词，过去分词和主语配合：elle est partie（阴性加 e）。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "elle est partie",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-032",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · prendre · 复合过去时",
+      "answer": "nous avons pris",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "passé composé",
+        "person": "nous"
+      },
+      "explanationZh": "prendre 用 avoir 作助动词，过去分词 pris 不随主语变化。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous avons pris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-033",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · venir · 复合过去时",
+      "answer": "ils sont venus",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "passé composé",
+        "person": "ils",
+        "gender": "m"
+      },
+      "explanationZh": "venir 用 être，主语 ils 是阳性复数，所以是 venus。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils sont venus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-034",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · faire · 复合过去时",
+      "answer": "j’ai fait",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "passé composé",
+        "person": "je"
+      },
+      "explanationZh": "faire 用 avoir：j’ai fait。je 在元音前省音成 j’。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "j’ai fait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-035",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elles · arriver · 复合过去时",
+      "answer": "elles sont arrivées",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "passé composé",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "arriver 用 être；主语 elles 是阴性复数，过去分词加 es：arrivées。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "elles sont arrivées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-036",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · voir · 复合过去时",
+      "answer": "tu as vu",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "passé composé",
+        "person": "tu"
+      },
+      "explanationZh": "voir 用 avoir：tu as vu。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "tu as vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-037",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elle · se lever · 复合过去时",
+      "answer": "elle s’est levée",
+      "accept": [],
+      "verb": {
+        "inf": "se lever",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "代词式动词一律用 être 作助动词：elle s’est levée。过去分词和主语配合（阴性加 e）。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "elle s’est levée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-038",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous（男性） · rester · 复合过去时",
+      "answer": "nous sommes restés",
+      "accept": [],
+      "verb": {
+        "inf": "rester",
+        "tense": "passé composé",
+        "person": "nous",
+        "gender": "m"
+      },
+      "explanationZh": "rester 用 être；这里的 nous 是阳性复数，所以是 restés。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous sommes restés",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-039",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "il · naître · 复合过去时",
+      "answer": "il est né",
+      "accept": [],
+      "verb": {
+        "inf": "naître",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "m"
+      },
+      "explanationZh": "naître 用 être：il est né。过去分词 né 是不规则的。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "il est né",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-040",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · dire · 复合过去时",
+      "answer": "vous avez dit",
+      "accept": [],
+      "verb": {
+        "inf": "dire",
+        "tense": "passé composé",
+        "person": "vous"
+      },
+      "explanationZh": "dire 用 avoir，过去分词是 dit：vous avez dit。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "vous avez dit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-041",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Hier soir, Léa ___ au cinéma avec sa sœur.",
+      "hint": "aller · 复合过去时",
+      "answer": "est allée",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "aller 用 être 作助动词；主语 Léa 是女性单数，所以 allé 要加 e：est allée。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "est allée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-042",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Les techniciens ___ très tôt ce matin.",
+      "hint": "arriver · 复合过去时",
+      "answer": "sont arrivés",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "passé composé",
+        "person": "ils",
+        "gender": "m"
+      },
+      "explanationZh": "arriver 用 être；les techniciens 是阳性复数，所以是 arrivés。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "sont arrivés",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-043",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Nous ___ trois scènes avant midi.",
+      "hint": "tourner · 复合过去时",
+      "answer": "avons tourné",
+      "accept": [],
+      "verb": {
+        "inf": "tourner",
+        "tense": "passé composé",
+        "person": "nous"
+      },
+      "explanationZh": "tourner（拍摄）带宾语 trois scènes，用 avoir 作助动词，过去分词不和主语配合：avons tourné。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "avons tourné",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-044",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Ma mère ___ en 1965.",
+      "hint": "naître · 复合过去时",
+      "answer": "est née",
+      "accept": [],
+      "verb": {
+        "inf": "naître",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "naître 用 être；主语 ma mère 是阴性单数，所以是 née。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "est née",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-045",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Elles ___ du studio à minuit.",
+      "hint": "sortir · 复合过去时",
+      "answer": "sont sorties",
+      "accept": [],
+      "verb": {
+        "inf": "sortir",
+        "tense": "passé composé",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "sortir 不带宾语（从某处出来）时用 être；elles 是阴性复数，所以是 sorties。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "sont sorties",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-046",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Il ___ le chien avant de dîner.",
+      "hint": "sortir · 复合过去时",
+      "answer": "a sorti",
+      "accept": [],
+      "verb": {
+        "inf": "sortir",
+        "tense": "passé composé",
+        "person": "il",
+        "transitive": true
+      },
+      "explanationZh": "这里 sortir 带宾语 le chien（把狗带出去），要用 avoir：il a sorti le chien。sortir 不带宾语时才用 être（il est sorti）。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "a sorti",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-047",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Les acteurs ___ très vite.",
+      "hint": "s’habiller · 复合过去时",
+      "answer": "se sont habillés",
+      "accept": [],
+      "verb": {
+        "inf": "s’habiller",
+        "tense": "passé composé",
+        "person": "ils",
+        "gender": "m"
+      },
+      "explanationZh": "代词式动词一律用 être：ils se sont habillés，过去分词和主语配合（阳性复数）。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "se sont habillés",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-048",
+      "point": "passe-compose-auxiliaire-accord",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Tu ___ ton appareil photo ?",
+      "hint": "prendre · 复合过去时",
+      "answer": "as pris",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "passé composé",
+        "person": "tu"
+      },
+      "explanationZh": "prendre 用 avoir 作助动词：tu as pris。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "as pris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-049",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · faire · 未完成过去时",
+      "answer": "nous faisions",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "imparfait",
+        "person": "nous"
+      },
+      "explanationZh": "未完成过去时用 nous 现在时的词干：nous faisons → fais- → nous faisions。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous faisions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-050",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · être · 未完成过去时",
+      "answer": "ils étaient",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "imparfait",
+        "person": "ils"
+      },
+      "explanationZh": "être 是唯一的例外，词干是 ét-：j’étais, ils étaient。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils étaient",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-051",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · manger · 未完成过去时",
+      "answer": "je mangeais",
+      "accept": [],
+      "verb": {
+        "inf": "manger",
+        "tense": "imparfait",
+        "person": "je"
+      },
+      "explanationZh": "manger 在 a、o 前保留 e：je mangeais；在 i 前不要 e：nous mangions。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "je mangeais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-052",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · commencer · 未完成过去时",
+      "answer": "nous commencions",
+      "accept": [],
+      "verb": {
+        "inf": "commencer",
+        "tense": "imparfait",
+        "person": "nous"
+      },
+      "explanationZh": "commencer 在 i 前不用 ç：nous commencions；在 a 前要用 ç：je commençais。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous commencions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-053",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · avoir · 未完成过去时",
+      "answer": "tu avais",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "imparfait",
+        "person": "tu"
+      },
+      "explanationZh": "未完成过去时的词干来自 nous 的现在时：nous avons → av- → tu avais。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "tu avais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-054",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "il · prendre · 未完成过去时",
+      "answer": "il prenait",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "未完成过去时的词干来自 nous 的现在时：nous prenons → pren- → il prenait。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "il prenait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-055",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · dire · 未完成过去时",
+      "answer": "vous disiez",
+      "accept": [],
+      "verb": {
+        "inf": "dire",
+        "tense": "imparfait",
+        "person": "vous"
+      },
+      "explanationZh": "未完成过去时的词干来自 nous 的现在时：nous disons → dis- → vous disiez。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "vous disiez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-056",
+      "point": "imparfait-formation",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elles · voir · 未完成过去时",
+      "answer": "elles voyaient",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "imparfait",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "未完成过去时的词干来自 nous 的现在时：nous voyons → voy- → elles voyaient。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "elles voyaient",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-057",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand j’étais petite, j’___ souvent au cinéma avec mon père.",
+      "hint": "aller",
+      "answer": "allais",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "imparfait",
+        "person": "je"
+      },
+      "explanationZh": "souvent（经常）和 quand j’étais petite（小时候）表示过去的习惯，用未完成过去时：j’allais。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "allais",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "规则检查发现题干写成 je ___，而答案 allais 以元音开头；已改为 j’___ 后重新检查。"
+      }
+    },
+    {
+      "id": "g1-058",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Hier, nous ___ un film de Bresson.",
+      "hint": "voir",
+      "answer": "avons vu",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "passé composé",
+        "person": "nous"
+      },
+      "explanationZh": "hier（昨天）加上一次完成的动作（看了一部电影），用复合过去时 avons vu。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "avons vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-059",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il ___ déjà quand nous sommes sortis du cinéma.",
+      "hint": "pleuvoir",
+      "answer": "pleuvait",
+      "accept": [],
+      "verb": {
+        "inf": "pleuvoir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "déjà（已经）说明我们出来时雨已经在下，是持续的背景，用未完成过去时 pleuvait；sommes sortis 是在这个背景上发生的一次动作。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "pleuvait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-060",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La salle ___ pleine et tout le monde attendait le réalisateur.",
+      "hint": "être",
+      "answer": "était",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "这是对当时场景的描写（大厅坐满了人），用未完成过去时 était，和后面的 attendait 一样。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "était",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-061",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Soudain, le projecteur ___ en panne.",
+      "hint": "tomber",
+      "answer": "est tombé",
+      "accept": [],
+      "verb": {
+        "inf": "tomber",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "m"
+      },
+      "explanationZh": "soudain（突然）引出一次性的事件，用复合过去时；tomber 用 être 作助动词：le projecteur est tombé en panne。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "est tombé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-062",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Pendant que je ___, mon téléphone a sonné.",
+      "hint": "travailler",
+      "answer": "travaillais",
+      "accept": [],
+      "verb": {
+        "inf": "travailler",
+        "tense": "imparfait",
+        "person": "je"
+      },
+      "explanationZh": "pendant que（正当……的时候）引出正在进行的背景动作，用未完成过去时 travaillais；a sonné 是打断它的一次动作。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "travaillais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-063",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "En 2019, elle ___ six mois à Lyon, puis elle est rentrée en Chine.",
+      "hint": "passer",
+      "answer": "a passé",
+      "accept": [],
+      "verb": {
+        "inf": "passer",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "f",
+        "transitive": true
+      },
+      "explanationZh": "有明确起止的一段时间（six mois，之后回国）被看成一个完整的事件，用复合过去时。passer + 时间是及物用法，用 avoir：elle a passé six mois。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "a passé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-064",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le dimanche, mes parents ___ toujours au marché.",
+      "hint": "aller",
+      "answer": "allaient",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "imparfait",
+        "person": "ils"
+      },
+      "explanationZh": "le dimanche（每逢周日）加上 toujours 表示过去的习惯，用未完成过去时 allaient。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "allaient",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-065",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Ce jour-là, j’___ mon premier appareil photo.",
+      "hint": "acheter",
+      "answer": "ai acheté",
+      "accept": [],
+      "verb": {
+        "inf": "acheter",
+        "tense": "passé composé",
+        "person": "je"
+      },
+      "explanationZh": "ce jour-là（那一天）指一次具体的事件，用复合过去时：j’ai acheté。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ai acheté",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-066",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Comme il ___ beau, nous avons marché jusqu’au fleuve.",
+      "hint": "faire",
+      "answer": "faisait",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "explanationZh": "comme（因为）引出当时的情况（天气好），这是背景，用未完成过去时 faisait；avons marché 是在这个背景下做的事。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "faisait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-067",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand le film a commencé, nous ___ encore dans le métro.",
+      "hint": "être",
+      "answer": "étions",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "imparfait",
+        "person": "nous"
+      },
+      "explanationZh": "电影开始时我们「还在地铁里」，这是持续的状态，用未完成过去时 étions。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "étions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-068",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle ___ trois fois la même scène avant de trouver le bon cadre.",
+      "hint": "tourner",
+      "answer": "a tourné",
+      "accept": [],
+      "verb": {
+        "inf": "tourner",
+        "tense": "passé composé",
+        "person": "il"
+      },
+      "explanationZh": "trois fois（三次）是可以计数、已经完成的动作，用复合过去时 a tourné。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "a tourné",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-069",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "À cette époque, je ne ___ pas encore le français.",
+      "hint": "parler",
+      "answer": "parlais",
+      "accept": [],
+      "verb": {
+        "inf": "parler",
+        "tense": "imparfait",
+        "person": "je"
+      },
+      "explanationZh": "à cette époque（那时候）描述当时的状态，用未完成过去时：je ne parlais pas encore le français。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "parlais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-070",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Tout à coup, mon ami ___ dans la salle.",
+      "hint": "entrer",
+      "answer": "est entré",
+      "accept": [],
+      "verb": {
+        "inf": "entrer",
+        "tense": "passé composé",
+        "person": "il",
+        "gender": "m"
+      },
+      "explanationZh": "tout à coup（突然）引出一次性的动作；entrer 用 être 作助动词：mon ami est entré（阳性单数）。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "est entré",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-071",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · aller · 简单将来时",
+      "answer": "nous irons",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "futur simple",
+        "person": "nous"
+      },
+      "explanationZh": "aller 的将来时词干是 ir-：nous irons。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous irons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-072",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · être · 简单将来时",
+      "answer": "je serai",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "futur simple",
+        "person": "je"
+      },
+      "explanationZh": "être 的将来时词干是 ser-：je serai。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "je serai",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-073",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · avoir · 简单将来时",
+      "answer": "tu auras",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "futur simple",
+        "person": "tu"
+      },
+      "explanationZh": "avoir 的将来时词干是 aur-：tu auras。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "tu auras",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-074",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · faire · 简单将来时",
+      "answer": "ils feront",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "futur simple",
+        "person": "ils"
+      },
+      "explanationZh": "faire 的将来时词干是 fer-：ils feront。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils feront",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-075",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "vous · pouvoir · 简单将来时",
+      "answer": "vous pourrez",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "futur simple",
+        "person": "vous"
+      },
+      "explanationZh": "pouvoir 的将来时词干是 pourr-（两个 r）：vous pourrez。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "vous pourrez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-076",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elle · venir · 简单将来时",
+      "answer": "elle viendra",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "futur simple",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "venir 的将来时词干是 viendr-：elle viendra。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "elle viendra",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-077",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous · voir · 简单将来时",
+      "answer": "nous verrons",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "futur simple",
+        "person": "nous"
+      },
+      "explanationZh": "voir 的将来时词干是 verr-（两个 r）：nous verrons。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "nous verrons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-078",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · finir · 简单将来时",
+      "answer": "je finirai",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "futur simple",
+        "person": "je"
+      },
+      "explanationZh": "-ir 规则动词直接在不定式后加词尾：finir → je finirai。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "je finirai",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-079",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · prendre · 简单将来时",
+      "answer": "ils prendront",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "futur simple",
+        "person": "ils"
+      },
+      "explanationZh": "-re 动词去掉词尾的 e 再加词尾：prendr- → ils prendront。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ils prendront",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-080",
+      "point": "futur-simple",
+      "level": "A2",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · acheter · 简单将来时",
+      "answer": "tu achèteras",
+      "accept": [],
+      "verb": {
+        "inf": "acheter",
+        "tense": "futur simple",
+        "person": "tu"
+      },
+      "explanationZh": "acheter 的将来时写成 achèter-：tu achèteras，和 j’achète 一样带 è。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "tu achèteras",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-081",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je ___ un café, s’il vous plaît.",
+      "hint": "vouloir · 条件式现在时",
+      "answer": "voudrais",
+      "accept": [],
+      "verb": {
+        "inf": "vouloir",
+        "tense": "conditionnel présent",
+        "person": "je"
+      },
+      "explanationZh": "点单或请求时用条件式表示礼貌：je voudrais，比 je veux 客气。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "voudrais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-082",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Si j’avais plus de temps, je ___ plus souvent.",
+      "hint": "lire · 条件式现在时",
+      "answer": "lirais",
+      "accept": [],
+      "verb": {
+        "inf": "lire",
+        "tense": "conditionnel présent",
+        "person": "je"
+      },
+      "explanationZh": "si 加未完成过去时（j’avais）表示和现在事实相反的假设，主句用条件式现在时：je lirais。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "lirais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-083",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Vous ___ m’aider à porter ce matériel ?",
+      "hint": "pouvoir · 条件式现在时",
+      "answer": "pourriez",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "conditionnel présent",
+        "person": "vous"
+      },
+      "explanationZh": "请别人帮忙时用条件式更礼貌：vous pourriez… ?",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "pourriez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-084",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "À ta place, je ___ le train.",
+      "hint": "prendre · 条件式现在时",
+      "answer": "prendrais",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "conditionnel présent",
+        "person": "je"
+      },
+      "explanationZh": "à ta place（如果我是你）引出建议，用条件式：je prendrais le train。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "prendrais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-085",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Si elle habitait à Paris, elle ___ à la Cinémathèque chaque semaine.",
+      "hint": "aller · 条件式现在时",
+      "answer": "irait",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "conditionnel présent",
+        "person": "il"
+      },
+      "explanationZh": "si 加未完成过去时 habitait，主句用条件式；aller 的条件式词干是 ir-：elle irait。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "irait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-086",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Nous ___ partir plus tôt, mais il pleut.",
+      "hint": "aimer · 条件式现在时",
+      "answer": "aimerions",
+      "accept": [],
+      "verb": {
+        "inf": "aimer",
+        "tense": "conditionnel présent",
+        "person": "nous"
+      },
+      "explanationZh": "aimer 的条件式 nous aimerions 表示「我们本来想……」，后面的 mais 说明做不到。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "aimerions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-087",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Tu ___ voir ce documentaire, il est passionnant.",
+      "hint": "devoir · 条件式现在时",
+      "answer": "devrais",
+      "accept": [],
+      "verb": {
+        "inf": "devoir",
+        "tense": "conditionnel présent",
+        "person": "tu"
+      },
+      "explanationZh": "devoir 的条件式 tu devrais 用来给建议：「你应该……」。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "devrais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-088",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Si nous avions une voiture, nous ___ visiter la campagne.",
+      "hint": "pouvoir · 条件式现在时",
+      "answer": "pourrions",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "conditionnel présent",
+        "person": "nous"
+      },
+      "explanationZh": "si 加未完成过去时 avions，主句用条件式：nous pourrions。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "pourrions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-089",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Ils ___ heureux de vous rencontrer.",
+      "hint": "être · 条件式现在时",
+      "answer": "seraient",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "conditionnel présent",
+        "person": "ils"
+      },
+      "explanationZh": "条件式可以表达委婉的推测或愿望：ils seraient heureux de vous rencontrer（他们会很高兴认识您）。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "seraient",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-090",
+      "point": "conditionnel-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il ___ mieux attendre la fin du festival.",
+      "hint": "valoir · 条件式现在时",
+      "answer": "vaudrait",
+      "accept": [],
+      "verb": {
+        "inf": "valoir",
+        "tense": "conditionnel présent",
+        "person": "il"
+      },
+      "explanationZh": "il vaudrait mieux + 不定式（最好……），用 valoir 的条件式 vaudrait 委婉地提建议。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "vaudrait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-091",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il faut que tu ___ ce dossier avant lundi.",
+      "hint": "finir · 虚拟式现在时",
+      "answer": "finisses",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "subjonctif présent",
+        "person": "tu"
+      },
+      "explanationZh": "il faut que 后面用虚拟式：que tu finisses。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "finisses",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-092",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je veux que vous ___ à l’heure.",
+      "hint": "être · 虚拟式现在时",
+      "answer": "soyez",
+      "accept": [],
+      "verb": {
+        "inf": "être",
+        "tense": "subjonctif présent",
+        "person": "vous"
+      },
+      "explanationZh": "vouloir que 后面用虚拟式；être 的虚拟式是 que vous soyez。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "soyez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-093",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il faut qu’elle ___ son passeport.",
+      "hint": "prendre · 虚拟式现在时",
+      "answer": "prenne",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "il faut que 加虚拟式；prendre 的虚拟式用 ils prennent 的词干：qu’elle prenne。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "prenne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-094",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Mes parents veulent que je ___ médecin.",
+      "hint": "devenir · 虚拟式现在时",
+      "answer": "devienne",
+      "accept": [],
+      "verb": {
+        "inf": "devenir",
+        "tense": "subjonctif présent",
+        "person": "je"
+      },
+      "explanationZh": "vouloir que 加虚拟式；devenir 用 ils deviennent 的词干：que je devienne。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "devienne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-095",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il faut que nous ___ ensemble.",
+      "hint": "partir · 虚拟式现在时",
+      "answer": "partions",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "subjonctif présent",
+        "person": "nous"
+      },
+      "explanationZh": "大多数动词虚拟式的 nous 形式和未完成过去时相同：que nous partions（faire、pouvoir、savoir 等例外，如 que nous fassions）。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "partions",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "审核时修正解释：大多数动词虚拟式的 nous 形式与未完成过去时相同，faire、pouvoir、savoir 等例外。"
+      }
+    },
+    {
+      "id": "g1-096",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je suis contente que tu ___ venir.",
+      "hint": "pouvoir · 虚拟式现在时",
+      "answer": "puisses",
+      "accept": [],
+      "verb": {
+        "inf": "pouvoir",
+        "tense": "subjonctif présent",
+        "person": "tu"
+      },
+      "explanationZh": "表达情感（être content que）后面用虚拟式；pouvoir 的虚拟式不规则：que tu puisses。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "puisses",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-097",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il faut que vous ___ la vérité.",
+      "hint": "dire · 虚拟式现在时",
+      "answer": "disiez",
+      "accept": [],
+      "verb": {
+        "inf": "dire",
+        "tense": "subjonctif présent",
+        "person": "vous"
+      },
+      "explanationZh": "il faut que 加虚拟式；dire 的 vous 形式：que vous disiez。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "disiez",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-098",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle aimerait que nous ___ plus souvent.",
+      "hint": "venir · 虚拟式现在时",
+      "answer": "venions",
+      "accept": [],
+      "verb": {
+        "inf": "venir",
+        "tense": "subjonctif présent",
+        "person": "nous"
+      },
+      "explanationZh": "aimer que 加虚拟式；venir 的 nous 形式：que nous venions。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "venions",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-099",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il faut que j’___ à la banque.",
+      "hint": "aller · 虚拟式现在时",
+      "answer": "aille",
+      "accept": [],
+      "verb": {
+        "inf": "aller",
+        "tense": "subjonctif présent",
+        "person": "je"
+      },
+      "explanationZh": "aller 的虚拟式不规则：que j’aille, que tu ailles, qu’il aille；但 que nous allions。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "aille",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g1-100",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je ne pense pas qu’il ___ raison.",
+      "hint": "avoir · 虚拟式现在时",
+      "answer": "ait",
+      "accept": [],
+      "verb": {
+        "inf": "avoir",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "explanationZh": "ne pas penser que 表示怀疑，后面用虚拟式；avoir 的虚拟式是 qu’il ait。",
+      "source": "original",
+      "author": "opus-5.5",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-16",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "medium",
+          "answer": "ait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

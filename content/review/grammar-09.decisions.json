@@ -1,0 +1,33 @@
+{
+  "batch": "grammar-09",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "A2 第一组 87 题，Claude Fable 5.2 起草。规则检查 0 问题（初稿 2 题中文解释太短，补写）。Opus 5.5（medium，子代理，只看到题目）盲做 86/87 一致，1 题不一致（g9-056），另指出 3 题可能多解，其中两题改了：g9-025 的干扰项 a plu 换成 pleuvra；g9-060 增加可接受答案 Lesquels。起草者和审核者是同一个模型，独立性只来自盲做。 2026-12-10 抽查后修订 2 题，见各题的结论。",
+  "items": [
+    {
+      "id": "g9-025",
+      "decision": "accept",
+      "note": "盲做一致。盲做者指出 a plu 也说得通，干扰项换成 pleuvra；题干和答案没改。"
+    },
+    {
+      "id": "g9-060",
+      "decision": "accept",
+      "note": "盲做一致。问「哪几班」时 Lesquels 也对，加进可接受答案。"
+    },
+    {
+      "id": "g9-071",
+      "decision": "accept",
+      "note": "盲做一致。盲做者提到 pas 在语法上也成立；提示要的是和 souvent 相对的否定词，保留 jamais。"
+    },
+    {
+      "id": "g9-028",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，解释原来说 partir 是规则动词，改成「将来时词干就是不定式」。题目没变。"
+    },
+    {
+      "id": "g9-056",
+      "decision": "accept",
+      "note": "第一轮盲做答 laquelle，和答案 lesquelles 不一致，把干扰项 laquelle 换成 lequel。抽查指出换干扰项后没有重新盲做；重做时盲做者说「le plus」读起来更像问一首，题干改成「___ connais-tu déjà ?」，再次盲做答 lesquelles，一致。"
+    }
+  ]
+}

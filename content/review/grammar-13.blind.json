@@ -1,0 +1,750 @@
+{
+  "batch": "grammar-13",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 121,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g13-001",
+      "key": "aurais pris",
+      "answer": "aurais pris",
+      "agree": true
+    },
+    {
+      "id": "g13-002",
+      "key": "aurais aidé",
+      "answer": "aurais aidé",
+      "agree": true
+    },
+    {
+      "id": "g13-003",
+      "key": "aurions annulé",
+      "answer": "aurions annulé",
+      "agree": true
+    },
+    {
+      "id": "g13-004",
+      "key": "auriez eu",
+      "answer": "auriez eu",
+      "agree": true
+    },
+    {
+      "id": "g13-005",
+      "key": "était partie",
+      "answer": "était partie",
+      "agree": true
+    },
+    {
+      "id": "g13-006",
+      "key": "aurais pu",
+      "answer": "aurais pu",
+      "agree": true
+    },
+    {
+      "id": "g13-007",
+      "key": "ait",
+      "answer": "ait",
+      "agree": true
+    },
+    {
+      "id": "g13-008",
+      "key": "comprennes",
+      "answer": "comprennes",
+      "agree": true
+    },
+    {
+      "id": "g13-009",
+      "key": "pleuve",
+      "answer": "pleuve",
+      "agree": true
+    },
+    {
+      "id": "g13-010",
+      "key": "soit",
+      "answer": "soit",
+      "agree": true
+    },
+    {
+      "id": "g13-011",
+      "key": "auras fini",
+      "answer": "auras fini",
+      "agree": true
+    },
+    {
+      "id": "g13-012",
+      "key": "aurons mangé",
+      "answer": "aurons mangé",
+      "agree": true
+    },
+    {
+      "id": "g13-013",
+      "key": "aurai terminé",
+      "answer": "aurai terminé",
+      "agree": true
+    },
+    {
+      "id": "g13-014",
+      "key": "aura lu",
+      "answer": "aura lu",
+      "agree": true
+    },
+    {
+      "id": "g13-015",
+      "key": "seras arrivé",
+      "answer": "seras arrivé",
+      "agree": true
+    },
+    {
+      "id": "g13-016",
+      "key": "auront trouvé",
+      "answer": "auront trouvé",
+      "agree": true
+    },
+    {
+      "id": "g13-017",
+      "key": "aies réussi",
+      "answer": "aies réussi",
+      "agree": true
+    },
+    {
+      "id": "g13-018",
+      "key": "soit rentrée",
+      "answer": "soit rentrée",
+      "agree": true
+    },
+    {
+      "id": "g13-019",
+      "key": "aient travaillé",
+      "answer": "aient travaillé",
+      "agree": true
+    },
+    {
+      "id": "g13-020",
+      "key": "ayez manqué",
+      "answer": "ayez manqué",
+      "agree": true
+    },
+    {
+      "id": "g13-021",
+      "key": "ait dit",
+      "answer": "ait dit",
+      "agree": true
+    },
+    {
+      "id": "g13-022",
+      "key": "ayons pu",
+      "answer": "ayons pu",
+      "agree": true
+    },
+    {
+      "id": "g13-023",
+      "key": "aient lu",
+      "answer": "aient lu",
+      "agree": true
+    },
+    {
+      "id": "g13-024",
+      "key": "aie oublié",
+      "answer": "aie oublié",
+      "agree": true
+    },
+    {
+      "id": "g13-025",
+      "key": "soit parti",
+      "answer": "soit parti",
+      "agree": true
+    },
+    {
+      "id": "g13-026",
+      "key": "aie vu",
+      "answer": "aie vu",
+      "agree": true
+    },
+    {
+      "id": "g13-027",
+      "key": "ait été",
+      "answer": "ait été",
+      "agree": true
+    },
+    {
+      "id": "g13-028",
+      "key": "se soient",
+      "answer": "se soient",
+      "agree": true
+    },
+    {
+      "id": "g13-029",
+      "key": "a",
+      "answer": "a",
+      "agree": true
+    },
+    {
+      "id": "g13-030",
+      "key": "soit",
+      "answer": "soit",
+      "agree": true
+    },
+    {
+      "id": "g13-031",
+      "key": "viendra",
+      "answer": "viendra",
+      "agree": true
+    },
+    {
+      "id": "g13-032",
+      "key": "vienne",
+      "answer": "vienne",
+      "agree": true
+    },
+    {
+      "id": "g13-033",
+      "key": "vas",
+      "answer": "vas",
+      "agree": true
+    },
+    {
+      "id": "g13-034",
+      "key": "ailles",
+      "answer": "ailles",
+      "agree": true
+    },
+    {
+      "id": "g13-035",
+      "key": "avez",
+      "answer": "avez",
+      "agree": true
+    },
+    {
+      "id": "g13-036",
+      "key": "ayez",
+      "answer": "ayez",
+      "agree": true
+    },
+    {
+      "id": "g13-037",
+      "key": "est",
+      "answer": "est",
+      "agree": true
+    },
+    {
+      "id": "g13-038",
+      "key": "viendra",
+      "answer": "viendra",
+      "agree": true
+    },
+    {
+      "id": "g13-039",
+      "key": "soit",
+      "answer": "soit",
+      "agree": true
+    },
+    {
+      "id": "g13-040",
+      "key": "as",
+      "answer": "as",
+      "agree": true
+    },
+    {
+      "id": "g13-041",
+      "key": "ayons",
+      "answer": "ayons",
+      "agree": true
+    },
+    {
+      "id": "g13-042",
+      "key": "savent",
+      "answer": "savent",
+      "agree": true
+    },
+    {
+      "id": "g13-043",
+      "key": "puissiez",
+      "answer": "puissiez",
+      "agree": true
+    },
+    {
+      "id": "g13-044",
+      "key": "sache",
+      "answer": "sache",
+      "agree": true
+    },
+    {
+      "id": "g13-045",
+      "key": "sait",
+      "answer": "sait",
+      "agree": true
+    },
+    {
+      "id": "g13-046",
+      "key": "comprenne",
+      "answer": "comprenne",
+      "agree": true
+    },
+    {
+      "id": "g13-047",
+      "key": "puisse",
+      "answer": "puisse",
+      "agree": true
+    },
+    {
+      "id": "g13-048",
+      "key": "connaisse",
+      "answer": "connaisse",
+      "agree": true
+    },
+    {
+      "id": "g13-049",
+      "key": "est",
+      "answer": "est",
+      "agree": true
+    },
+    {
+      "id": "g13-050",
+      "key": "ait",
+      "answer": "ait",
+      "agree": true
+    },
+    {
+      "id": "g13-051",
+      "key": "puisse",
+      "answer": "puisse",
+      "agree": true
+    },
+    {
+      "id": "g13-052",
+      "key": "soit",
+      "answer": "soit",
+      "agree": true
+    },
+    {
+      "id": "g13-053",
+      "key": "fasse",
+      "answer": "fasse",
+      "agree": true
+    },
+    {
+      "id": "g13-054",
+      "key": "lavé",
+      "answer": "lavé",
+      "agree": true
+    },
+    {
+      "id": "g13-055",
+      "key": "lavées",
+      "answer": "lavées",
+      "agree": true
+    },
+    {
+      "id": "g13-056",
+      "key": "parlé",
+      "answer": "parlé",
+      "agree": true
+    },
+    {
+      "id": "g13-057",
+      "key": "mangé",
+      "answer": "mangé",
+      "agree": true
+    },
+    {
+      "id": "g13-058",
+      "key": "vus",
+      "answer": "vus",
+      "agree": true
+    },
+    {
+      "id": "g13-059",
+      "key": "fait",
+      "answer": "fait",
+      "agree": true
+    },
+    {
+      "id": "g13-060",
+      "key": "cassé",
+      "answer": "cassé",
+      "agree": true
+    },
+    {
+      "id": "g13-061",
+      "key": "rencontrés",
+      "answer": "rencontrés",
+      "agree": true
+    },
+    {
+      "id": "g13-062",
+      "key": "écrit",
+      "answer": "écrit",
+      "agree": true
+    },
+    {
+      "id": "g13-063",
+      "key": "réveillée",
+      "answer": "réveillée",
+      "agree": true
+    },
+    {
+      "id": "g13-064",
+      "key": "téléphoné",
+      "answer": "téléphoné",
+      "agree": true
+    },
+    {
+      "id": "g13-065",
+      "key": "rendu",
+      "answer": "rendu",
+      "agree": true
+    },
+    {
+      "id": "g13-066",
+      "key": "j’y pense",
+      "answer": "j’y pense",
+      "agree": true
+    },
+    {
+      "id": "g13-067",
+      "key": "j’en ai",
+      "answer": "j’en ai",
+      "agree": true
+    },
+    {
+      "id": "g13-068",
+      "key": "l’est",
+      "answer": "l’est",
+      "agree": true
+    },
+    {
+      "id": "g13-069",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g13-070",
+      "key": "nous en",
+      "answer": "nous en",
+      "agree": true
+    },
+    {
+      "id": "g13-071",
+      "key": "m’y intéresse",
+      "answer": "m’y intéresse",
+      "agree": true
+    },
+    {
+      "id": "g13-072",
+      "key": "à elle",
+      "answer": "à elle",
+      "agree": true
+    },
+    {
+      "id": "g13-073",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g13-074",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g13-075",
+      "key": "y",
+      "answer": "y",
+      "agree": true
+    },
+    {
+      "id": "g13-076",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g13-077",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g13-078",
+      "key": "Cet ouvrage",
+      "answer": "Cet ouvrage",
+      "agree": true
+    },
+    {
+      "id": "g13-079",
+      "key": "Cette physicienne",
+      "answer": "Cette physicienne",
+      "agree": true
+    },
+    {
+      "id": "g13-080",
+      "key": "Ces dernières",
+      "answer": "Ces dernières",
+      "agree": true
+    },
+    {
+      "id": "g13-081",
+      "key": "Cette hausse",
+      "answer": "Cette hausse",
+      "agree": true
+    },
+    {
+      "id": "g13-082",
+      "key": "Celle-ci",
+      "answer": "Celle-ci",
+      "agree": true
+    },
+    {
+      "id": "g13-083",
+      "key": "L’un",
+      "answer": "L’un",
+      "agree": true
+    },
+    {
+      "id": "g13-084",
+      "key": "Tous deux",
+      "answer": "Tous deux",
+      "agree": true
+    },
+    {
+      "id": "g13-085",
+      "key": "Ces pluies continuelles",
+      "answer": "Ces pluies continuelles",
+      "agree": true
+    },
+    {
+      "id": "g13-086",
+      "key": "la seconde",
+      "answer": "la seconde",
+      "agree": true
+    },
+    {
+      "id": "g13-087",
+      "key": "Ce refus",
+      "answer": "Ce refus",
+      "agree": true
+    },
+    {
+      "id": "g13-088",
+      "key": "fatigant",
+      "answer": "fatigant",
+      "agree": true
+    },
+    {
+      "id": "g13-089",
+      "key": "fatiguant",
+      "answer": "fatiguant",
+      "agree": true
+    },
+    {
+      "id": "g13-090",
+      "key": "convaincant",
+      "answer": "convaincant",
+      "agree": true
+    },
+    {
+      "id": "g13-091",
+      "key": "Convainquant",
+      "answer": "Convainquant",
+      "agree": true
+    },
+    {
+      "id": "g13-092",
+      "key": "obéissant",
+      "answer": "obéissant",
+      "agree": true
+    },
+    {
+      "id": "g13-093",
+      "key": "obéissants",
+      "answer": "obéissants",
+      "agree": true
+    },
+    {
+      "id": "g13-094",
+      "key": "parlant",
+      "answer": "parlant",
+      "agree": true
+    },
+    {
+      "id": "g13-095",
+      "key": "navigant",
+      "answer": "navigant",
+      "agree": true
+    },
+    {
+      "id": "g13-096",
+      "key": "négligent",
+      "answer": "négligent",
+      "agree": true
+    },
+    {
+      "id": "g13-097",
+      "key": "Négligeant",
+      "answer": "Négligeant",
+      "agree": true
+    },
+    {
+      "id": "g13-098",
+      "key": "sous prétexte qu’il",
+      "answer": "sous prétexte qu’il",
+      "agree": true
+    },
+    {
+      "id": "g13-099",
+      "key": "Faute de",
+      "answer": "Faute de",
+      "agree": true
+    },
+    {
+      "id": "g13-100",
+      "key": "À force de",
+      "answer": "À force de",
+      "agree": true
+    },
+    {
+      "id": "g13-101",
+      "key": "qu’il",
+      "answer": "qu’il",
+      "agree": true
+    },
+    {
+      "id": "g13-102",
+      "key": "de sorte que",
+      "answer": "de sorte que",
+      "agree": true
+    },
+    {
+      "id": "g13-103",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g13-104",
+      "key": "Vu qu’il",
+      "answer": "Vu qu’il",
+      "agree": true
+    },
+    {
+      "id": "g13-105",
+      "key": "qu’il",
+      "answer": "qu’il",
+      "agree": true
+    },
+    {
+      "id": "g13-106",
+      "key": "Faute",
+      "answer": "Faute",
+      "agree": true
+    },
+    {
+      "id": "g13-107",
+      "key": "force",
+      "answer": "force",
+      "agree": true
+    },
+    {
+      "id": "g13-108",
+      "key": "sorte",
+      "answer": "sorte",
+      "agree": true
+    },
+    {
+      "id": "g13-109",
+      "key": "prétexte",
+      "answer": "prétexte",
+      "agree": true
+    },
+    {
+      "id": "g13-110",
+      "key": "Quoiqu’il",
+      "answer": "Quoiqu’il",
+      "agree": true
+    },
+    {
+      "id": "g13-111",
+      "key": "beau",
+      "answer": "beau",
+      "agree": true
+    },
+    {
+      "id": "g13-112",
+      "key": "en revanche",
+      "answer": "en revanche",
+      "agree": true
+    },
+    {
+      "id": "g13-113",
+      "key": "néanmoins",
+      "answer": "néanmoins",
+      "agree": true
+    },
+    {
+      "id": "g13-114",
+      "key": "Quand bien",
+      "answer": "Quand bien",
+      "agree": true
+    },
+    {
+      "id": "g13-115",
+      "key": "or",
+      "answer": "or",
+      "agree": true
+    },
+    {
+      "id": "g13-116",
+      "key": "Quoi",
+      "answer": "Quoi",
+      "agree": true
+    },
+    {
+      "id": "g13-117",
+      "key": "Quelle",
+      "answer": "Quelle",
+      "agree": true
+    },
+    {
+      "id": "g13-118",
+      "key": "beau",
+      "answer": "beau",
+      "agree": true
+    },
+    {
+      "id": "g13-119",
+      "key": "autant",
+      "answer": "autant",
+      "agree": true
+    },
+    {
+      "id": "g13-120",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g13-121",
+      "key": "dépit",
+      "answer": "dépit",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g13-030",
+      "g13-078",
+      "g13-080",
+      "g13-085",
+      "g13-086",
+      "g13-119"
+    ],
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "date": "2026-12-10",
+    "reason": "抽查后改了这些题的题干、提示或选项，按新题重新盲做（Opus 5.5 子代理，只看到题目）。"
+  }
+}

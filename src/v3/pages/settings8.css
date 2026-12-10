@@ -1,0 +1,25 @@
+/* 设置 as Neon's sheet: two columns of soft white cards, each headed by its name in small type,
+   rows under hairlines with the control on the right. Loaded after pages7.css. */
+.v8-sheet:has(.rd-settings) { width: min(780px, calc(100vw - 40px)); }
+html:root .app3 .v8-sheet .page3.rd-settings { height: auto; margin: 0; padding: 16px 18px 20px; max-width: none; color: var(--ink); font: 400 var(--t-meta)/1.45 var(--font-sans); }
+.v8-sheet .rd-settings-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; overflow: visible; }
+.v8-sheet .rd-settings-columns > div { min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.v8-sheet .rd-settings-group { margin: 0; padding: 12px 14px; border: 0.5px solid var(--line); border-radius: 12px; background: rgba(255, 255, 255, 0.62); }
+html:root .app3 .v8-sheet .rd-settings-group > h2 { margin: 0 0 6px; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+.v8-sheet .rd-settings-rows { padding: 0; border: 0; border-image: none; border-radius: 0; background: none; box-shadow: none; }
+.v8-sheet .rd-settings-row, .v8-sheet .rd-settings .rd-settings-rows fieldset > div, .v8-sheet .rd-settings .rd-settings-rows fieldset > .row3 { min-height: 0; gap: 10px; padding: 7px 0; font: 400 var(--t-meta)/1.45 var(--font-sans); }
+.v8-sheet .rd-settings-row + .rd-settings-row, .v8-sheet .rd-settings-rows > * + *, .v8-sheet .rd-settings .rd-settings-rows fieldset > * + :is(div, .row3) { box-shadow: 0 -0.5px 0 var(--line); }
+.v8-sheet .rd-settings-row > div > span { color: var(--ink); font-weight: 500; }
+.v8-sheet .rd-settings-row small, .v8-sheet .rd-settings .rd-settings-rows fieldset .note3 { color: var(--faint); font: 400 var(--t-micro)/1.45 var(--font-sans); }
+.v8-sheet .rd-settings-row small.error3 { color: var(--rose); }
+.v8-sheet .rd-settings-row small.rd-settings-warn { display: block; margin-top: 2px; color: var(--rose); overflow-wrap: anywhere; }
+.v8-sheet .rd-settings-value { color: var(--muted); font-variant-numeric: tabular-nums; }
+html:root .app3 .v8-sheet .rd-settings .btn3 { min-height: 26px; height: 26px; padding: 0 11px; font-size: var(--t-meta); }
+html:root .app3 .v8-sheet .rd-settings select { height: 28px; padding: 0 26px 0 11px; border-radius: var(--r-pill); font-size: var(--t-meta); }
+.v8-sheet .rd-settings .rd-settings-rows fieldset { padding: 2px 0; }
+html:root .app3 .v8-sheet .rd-settings .rd-settings-rows fieldset legend { color: var(--ink); font: 500 var(--t-meta)/1.45 var(--font-sans); }
+html:root .app3 .v8-sheet .rd-settings .rd-settings-rows fieldset p { font: 400 var(--t-meta)/1.45 var(--font-sans); }
+.v8-sheet .rd-settings-more { padding: 7px 0 2px; color: var(--muted); font: 400 var(--t-micro)/1.6 var(--font-sans); }
+.v8-sheet .rd-settings-more summary { font-size: var(--t-meta); }
+.v8-sheet .rd-settings-restore { margin-top: 4px; padding: 10px 12px; border-radius: 10px; background: var(--surface); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+@media (max-width: 720px) { .v8-sheet .rd-settings-columns { grid-template-columns: minmax(0, 1fr); } }

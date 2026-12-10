@@ -1,0 +1,54 @@
+[
+  {
+    "id": "q01",
+    "type": "multiple-choice",
+    "prompt": "在PC与IMP之间选择：从场景内部呈现技术员当时正在检查线路，把灯光熄灭作为新发生的事件。Au théâtre, ___ quand les lumières se sont éteintes.",
+    "options": [
+      "le technicien vérifiait les câbles",
+      "le technicien a vérifié les câbles",
+      "le technicien vérifie les câbles",
+      "le technicien avait vérifié les câbles"
+    ],
+    "answer": "le technicien vérifiait les câbles",
+    "acceptableAnswers": [],
+    "explanation": "vérifiait与固定分句se sont éteintes形成正在进行的背景与新事件的关系。a vérifié把检查作为整体事件，不符合指定视角；vérifie是现在时；avait vérifié是愈过去时，既超出本题范围，也转为回看此前的检查。灯灭不自动证明检查活动停止。",
+    "conceptKey": "叙事视角",
+    "difficulty": 3,
+    "qualityStatus": "validated",
+    "qualityIssues": [],
+    "fingerprint": "q-qoh8ps"
+  },
+  {
+    "id": "q03",
+    "type": "multiple-choice",
+    "prompt": "在复合过去时（PC）与未完成过去时（IMP）之间选择，同时落实两层叙述视角：每晚查账从当时生活内部展开为习惯背景，不概括整段查账经历；某天发现错误则从外部作为一个已完成的事件整体报告，不采用叙事性未完成过去时来制造现场感。选择符合这两层视角的片段。À cette époque, ___.",
+    "options": [
+      "je relisais les comptes chaque soir, mais un jour, je découvrais une erreur",
+      "j'ai relu les comptes chaque soir, mais un jour, j'ai découvert une erreur",
+      "j'ai relu les comptes chaque soir, mais un jour, je découvrais une erreur",
+      "je relisais les comptes chaque soir, mais un jour, j'ai découvert une erreur"
+    ],
+    "answer": "je relisais les comptes chaque soir, mais un jour, j'ai découvert une erreur",
+    "acceptableAnswers": [],
+    "explanation": "relisais从内部展开每晚查账的习惯；ai découvert将发现错误作为已完成事件整体报告，符合题干指定的外部视角。ai relu可以整体总结重复经历，但不符合本题的习惯背景视角；découvrais可用于叙事性未完成过去时，并非本身错误，但题干已明确不采用这种呈现方式。",
+    "conceptKey": "叙事视角",
+    "difficulty": 3,
+    "qualityStatus": "validated",
+    "qualityIssues": [],
+    "fingerprint": "q-obsimj"
+  },
+  {
+    "id": "q20",
+    "type": "rewrite",
+    "prompt": "将现在时原句改为过去叙述，仅使用复合过去时（PC）与未完成过去时（IMP）：整体总结已经结束的整个夏天每天上塔、拿出相机的经历；天气则从当时场景内部呈现为原因背景，不总结晴天持续的完整期限。同时将主语Les garçons改为Les filles，将ils改为elles，注意助动词选择及必要配合。把Cet été改为Cet été-là；除此之外，只改变指定主语和各谓语的动词形式，保留其余词语、词序、连接词及标点。提交整句。原句：“Cet été, les garçons montent à la tour chaque matin et ils sortent leurs appareils photo parce qu'il fait beau.”",
+    "options": [],
+    "answer": "Cet été-là, les filles sont montées à la tour chaque matin et elles ont sorti leurs appareils photo parce qu'il faisait beau.",
+    "acceptableAnswers": [],
+    "explanation": "上塔和拿出相机作为整个夏天已完成的重复经历，用PC；天气作为当时的原因背景，用IMP faisait。monter à la tour不带直接宾语，用être，主语改为女性复数后写成sont montées；sortir带直接宾语leurs appareils photo，用avoir，宾语后置，写成ont sorti。天气表达中的il是无人称主语，不改为elle。",
+    "conceptKey": "叙事视角",
+    "difficulty": 4,
+    "qualityStatus": "validated",
+    "qualityIssues": [],
+    "fingerprint": "q-603bmb"
+  }
+]

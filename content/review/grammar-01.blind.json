@@ -1,0 +1,609 @@
+{
+  "batch": "grammar-01",
+  "model": "gpt-6-astra",
+  "effort": "medium",
+  "items": 100,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g1-001",
+      "key": "remplacer",
+      "codex": "remplacer",
+      "agree": true
+    },
+    {
+      "id": "g1-002",
+      "key": "s’adapter",
+      "codex": "s’adapter",
+      "agree": true
+    },
+    {
+      "id": "g1-003",
+      "key": "voir",
+      "codex": "voir",
+      "agree": true
+    },
+    {
+      "id": "g1-004",
+      "key": "dire",
+      "codex": "dire",
+      "agree": true
+    },
+    {
+      "id": "g1-005",
+      "key": "tourner",
+      "codex": "tourner",
+      "agree": true
+    },
+    {
+      "id": "g1-006",
+      "key": "commencer",
+      "codex": "commencer",
+      "agree": true
+    },
+    {
+      "id": "g1-007",
+      "key": "utiliser",
+      "codex": "utiliser",
+      "agree": true
+    },
+    {
+      "id": "g1-008",
+      "key": "envoyer",
+      "codex": "envoyer",
+      "agree": true
+    },
+    {
+      "id": "g1-009",
+      "key": "changer",
+      "codex": "changer",
+      "agree": true
+    },
+    {
+      "id": "g1-010",
+      "key": "filmer",
+      "codex": "filmer",
+      "agree": true
+    },
+    {
+      "id": "g1-011",
+      "key": "ouvrir",
+      "codex": "ouvrir",
+      "agree": true
+    },
+    {
+      "id": "g1-012",
+      "key": "lit",
+      "codex": "lit",
+      "agree": true
+    },
+    {
+      "id": "g1-013",
+      "key": "remplacé",
+      "codex": "remplacé",
+      "agree": true
+    },
+    {
+      "id": "g1-014",
+      "key": "dit",
+      "codex": "dit",
+      "agree": true
+    },
+    {
+      "id": "g1-015",
+      "key": "pris",
+      "codex": "pris",
+      "agree": true
+    },
+    {
+      "id": "g1-016",
+      "key": "part",
+      "codex": "part",
+      "agree": true
+    },
+    {
+      "id": "g1-017",
+      "key": "vous faites",
+      "codex": "vous faites",
+      "agree": true
+    },
+    {
+      "id": "g1-018",
+      "key": "ils vont",
+      "codex": "ils vont",
+      "agree": true
+    },
+    {
+      "id": "g1-019",
+      "key": "je peux",
+      "codex": "je peux",
+      "agree": true
+    },
+    {
+      "id": "g1-020",
+      "key": "ils veulent",
+      "codex": "ils veulent",
+      "agree": true
+    },
+    {
+      "id": "g1-021",
+      "key": "nous prenons",
+      "codex": "nous prenons",
+      "agree": true
+    },
+    {
+      "id": "g1-022",
+      "key": "ils prennent",
+      "codex": "ils prennent",
+      "agree": true
+    },
+    {
+      "id": "g1-023",
+      "key": "tu viens",
+      "codex": "tu viens",
+      "agree": true
+    },
+    {
+      "id": "g1-024",
+      "key": "ils viennent",
+      "codex": "ils viennent",
+      "agree": true
+    },
+    {
+      "id": "g1-025",
+      "key": "vous dites",
+      "codex": "vous dites",
+      "agree": true
+    },
+    {
+      "id": "g1-026",
+      "key": "ils doivent",
+      "codex": "ils doivent",
+      "agree": true
+    },
+    {
+      "id": "g1-027",
+      "key": "il met",
+      "codex": "il met",
+      "agree": true
+    },
+    {
+      "id": "g1-028",
+      "key": "nous buvons",
+      "codex": "nous buvons",
+      "agree": true
+    },
+    {
+      "id": "g1-029",
+      "key": "je sais",
+      "codex": "je sais",
+      "agree": true
+    },
+    {
+      "id": "g1-030",
+      "key": "ils sont",
+      "codex": "ils sont",
+      "agree": true
+    },
+    {
+      "id": "g1-031",
+      "key": "elle est partie",
+      "codex": "elle est partie",
+      "agree": true
+    },
+    {
+      "id": "g1-032",
+      "key": "nous avons pris",
+      "codex": "nous avons pris",
+      "agree": true
+    },
+    {
+      "id": "g1-033",
+      "key": "ils sont venus",
+      "codex": "ils sont venus",
+      "agree": true
+    },
+    {
+      "id": "g1-034",
+      "key": "j’ai fait",
+      "codex": "j’ai fait",
+      "agree": true
+    },
+    {
+      "id": "g1-035",
+      "key": "elles sont arrivées",
+      "codex": "elles sont arrivées",
+      "agree": true
+    },
+    {
+      "id": "g1-036",
+      "key": "tu as vu",
+      "codex": "tu as vu",
+      "agree": true
+    },
+    {
+      "id": "g1-037",
+      "key": "elle s’est levée",
+      "codex": "elle s’est levée",
+      "agree": true
+    },
+    {
+      "id": "g1-038",
+      "key": "nous sommes restés",
+      "codex": "nous sommes restés",
+      "agree": true
+    },
+    {
+      "id": "g1-039",
+      "key": "il est né",
+      "codex": "il est né",
+      "agree": true
+    },
+    {
+      "id": "g1-040",
+      "key": "vous avez dit",
+      "codex": "vous avez dit",
+      "agree": true
+    },
+    {
+      "id": "g1-041",
+      "key": "est allée",
+      "codex": "est allée",
+      "agree": true
+    },
+    {
+      "id": "g1-042",
+      "key": "sont arrivés",
+      "codex": "sont arrivés",
+      "agree": true
+    },
+    {
+      "id": "g1-043",
+      "key": "avons tourné",
+      "codex": "avons tourné",
+      "agree": true
+    },
+    {
+      "id": "g1-044",
+      "key": "est née",
+      "codex": "est née",
+      "agree": true
+    },
+    {
+      "id": "g1-045",
+      "key": "sont sorties",
+      "codex": "sont sorties",
+      "agree": true
+    },
+    {
+      "id": "g1-046",
+      "key": "a sorti",
+      "codex": "a sorti",
+      "agree": true
+    },
+    {
+      "id": "g1-047",
+      "key": "se sont habillés",
+      "codex": "se sont habillés",
+      "agree": true
+    },
+    {
+      "id": "g1-048",
+      "key": "as pris",
+      "codex": "as pris",
+      "agree": true
+    },
+    {
+      "id": "g1-049",
+      "key": "nous faisions",
+      "codex": "nous faisions",
+      "agree": true
+    },
+    {
+      "id": "g1-050",
+      "key": "ils étaient",
+      "codex": "ils étaient",
+      "agree": true
+    },
+    {
+      "id": "g1-051",
+      "key": "je mangeais",
+      "codex": "je mangeais",
+      "agree": true
+    },
+    {
+      "id": "g1-052",
+      "key": "nous commencions",
+      "codex": "nous commencions",
+      "agree": true
+    },
+    {
+      "id": "g1-053",
+      "key": "tu avais",
+      "codex": "tu avais",
+      "agree": true
+    },
+    {
+      "id": "g1-054",
+      "key": "il prenait",
+      "codex": "il prenait",
+      "agree": true
+    },
+    {
+      "id": "g1-055",
+      "key": "vous disiez",
+      "codex": "vous disiez",
+      "agree": true
+    },
+    {
+      "id": "g1-056",
+      "key": "elles voyaient",
+      "codex": "elles voyaient",
+      "agree": true
+    },
+    {
+      "id": "g1-057",
+      "key": "allais",
+      "codex": "allais",
+      "agree": true
+    },
+    {
+      "id": "g1-058",
+      "key": "avons vu",
+      "codex": "avons vu",
+      "agree": true
+    },
+    {
+      "id": "g1-059",
+      "key": "pleuvait",
+      "codex": "pleuvait",
+      "agree": true
+    },
+    {
+      "id": "g1-060",
+      "key": "était",
+      "codex": "était",
+      "agree": true
+    },
+    {
+      "id": "g1-061",
+      "key": "est tombé",
+      "codex": "est tombé",
+      "agree": true
+    },
+    {
+      "id": "g1-062",
+      "key": "travaillais",
+      "codex": "travaillais",
+      "agree": true
+    },
+    {
+      "id": "g1-063",
+      "key": "a passé",
+      "codex": "a passé",
+      "agree": true
+    },
+    {
+      "id": "g1-064",
+      "key": "allaient",
+      "codex": "allaient",
+      "agree": true
+    },
+    {
+      "id": "g1-065",
+      "key": "ai acheté",
+      "codex": "ai acheté",
+      "agree": true
+    },
+    {
+      "id": "g1-066",
+      "key": "faisait",
+      "codex": "faisait",
+      "agree": true
+    },
+    {
+      "id": "g1-067",
+      "key": "étions",
+      "codex": "étions",
+      "agree": true
+    },
+    {
+      "id": "g1-068",
+      "key": "a tourné",
+      "codex": "a tourné",
+      "agree": true
+    },
+    {
+      "id": "g1-069",
+      "key": "parlais",
+      "codex": "parlais",
+      "agree": true
+    },
+    {
+      "id": "g1-070",
+      "key": "est entré",
+      "codex": "est entré",
+      "agree": true
+    },
+    {
+      "id": "g1-071",
+      "key": "nous irons",
+      "codex": "nous irons",
+      "agree": true
+    },
+    {
+      "id": "g1-072",
+      "key": "je serai",
+      "codex": "je serai",
+      "agree": true
+    },
+    {
+      "id": "g1-073",
+      "key": "tu auras",
+      "codex": "tu auras",
+      "agree": true
+    },
+    {
+      "id": "g1-074",
+      "key": "ils feront",
+      "codex": "ils feront",
+      "agree": true
+    },
+    {
+      "id": "g1-075",
+      "key": "vous pourrez",
+      "codex": "vous pourrez",
+      "agree": true
+    },
+    {
+      "id": "g1-076",
+      "key": "elle viendra",
+      "codex": "elle viendra",
+      "agree": true
+    },
+    {
+      "id": "g1-077",
+      "key": "nous verrons",
+      "codex": "nous verrons",
+      "agree": true
+    },
+    {
+      "id": "g1-078",
+      "key": "je finirai",
+      "codex": "je finirai",
+      "agree": true
+    },
+    {
+      "id": "g1-079",
+      "key": "ils prendront",
+      "codex": "ils prendront",
+      "agree": true
+    },
+    {
+      "id": "g1-080",
+      "key": "tu achèteras",
+      "codex": "tu achèteras",
+      "agree": true
+    },
+    {
+      "id": "g1-081",
+      "key": "voudrais",
+      "codex": "voudrais",
+      "agree": true
+    },
+    {
+      "id": "g1-082",
+      "key": "lirais",
+      "codex": "lirais",
+      "agree": true
+    },
+    {
+      "id": "g1-083",
+      "key": "pourriez",
+      "codex": "pourriez",
+      "agree": true
+    },
+    {
+      "id": "g1-084",
+      "key": "prendrais",
+      "codex": "prendrais",
+      "agree": true
+    },
+    {
+      "id": "g1-085",
+      "key": "irait",
+      "codex": "irait",
+      "agree": true
+    },
+    {
+      "id": "g1-086",
+      "key": "aimerions",
+      "codex": "aimerions",
+      "agree": true
+    },
+    {
+      "id": "g1-087",
+      "key": "devrais",
+      "codex": "devrais",
+      "agree": true
+    },
+    {
+      "id": "g1-088",
+      "key": "pourrions",
+      "codex": "pourrions",
+      "agree": true
+    },
+    {
+      "id": "g1-089",
+      "key": "seraient",
+      "codex": "seraient",
+      "agree": true
+    },
+    {
+      "id": "g1-090",
+      "key": "vaudrait",
+      "codex": "vaudrait",
+      "agree": true
+    },
+    {
+      "id": "g1-091",
+      "key": "finisses",
+      "codex": "finisses",
+      "agree": true
+    },
+    {
+      "id": "g1-092",
+      "key": "soyez",
+      "codex": "soyez",
+      "agree": true
+    },
+    {
+      "id": "g1-093",
+      "key": "prenne",
+      "codex": "prenne",
+      "agree": true
+    },
+    {
+      "id": "g1-094",
+      "key": "devienne",
+      "codex": "devienne",
+      "agree": true
+    },
+    {
+      "id": "g1-095",
+      "key": "partions",
+      "codex": "partions",
+      "agree": true
+    },
+    {
+      "id": "g1-096",
+      "key": "puisses",
+      "codex": "puisses",
+      "agree": true
+    },
+    {
+      "id": "g1-097",
+      "key": "disiez",
+      "codex": "disiez",
+      "agree": true
+    },
+    {
+      "id": "g1-098",
+      "key": "venions",
+      "codex": "venions",
+      "agree": true
+    },
+    {
+      "id": "g1-099",
+      "key": "aille",
+      "codex": "aille",
+      "agree": true
+    },
+    {
+      "id": "g1-100",
+      "key": "ait",
+      "codex": "ait",
+      "agree": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+/* Tool pages: 工具, 盲听, 考试样题, 动词, 时态 share one frame.
+
+   ┌ .rd-bar ─ filters or search on the left ───────── the one action on the right ┐
+   ├ .rd-index ──────┬ .rd-detail (a surface) ──────────────────────────────────────┤
+   │ rows you scroll │ what the selected row is                                     │
+   └─────────────────┴──────────────────────────────────────────────────────────────┘
+
+   No page title: the sidebar says where you are. No pagers: an index scrolls.
+   The index is 220px on every page, so the dividing line stays put as you move between them.
+   Two control heights: 28 in the top row, 24 inside a row.
+   Sizes come from src/v3/ui/foundation.css; a skin changes only the --skin-* values. */
+.main3 .rd-tool { --rd-index: 220px; gap: var(--s-3); color: var(--ui-ink); font: var(--type-body); }
+
+/* The top row: 28px high on every tool page, so filters and actions sit on one line. */
+.rd-bar { flex: none; display: flex; align-items: center; gap: var(--s-3); min-height: 28px; }
+.rd-bar-space { flex: 1; }
+.rd-bar-note { color: var(--ui-muted); font: var(--type-small); white-space: nowrap; }
+.rd-tool .rd-bar .rd-seg button { height: 24px; line-height: 24px; }
+/* Secondary buttons are filled like the other controls of the row, not outlined. */
+.rd-search { box-sizing: border-box; display: flex; align-items: center; gap: 6px; width: var(--rd-index); height: 28px; padding: 0 var(--s-2); border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-muted); }
+html:root .app3 .main3 .rd-tool .rd-search input { all: unset; flex: 1; min-width: 0; color: var(--ui-ink); font: var(--type-body); }
+.rd-search input::placeholder { color: var(--ui-muted); }
+.rd-search input::-webkit-search-cancel-button { display: none; }
+.rd-search:focus-within { box-shadow: var(--skin-focus); }
+html:root .app3 .main3 .rd-tool select { background-color: var(--skin-control-bg); }
+
+/* Index and detail. Neither shows a scrollbar: both scroll with the trackpad, as the sidebar does. */
+.rd-split { flex: 1; min-height: 0; display: grid; grid-template-columns: var(--rd-index) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: var(--s-3); }
+.rd-index { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.rd-index ul { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; margin: 0; padding: 0; list-style: none; }
+.rd-index li { min-width: 0; }
+.main3 .rd-row { all: unset; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); width: 100%; min-height: 30px; padding: 3px 10px; border-radius: var(--r-control); color: var(--ui-ink); font: var(--type-body); cursor: default; }
+.rd-row > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* Only verbs are French words to read; every other index is navigation, in the interface face. */
+.rd-verbs .rd-row[lang="fr"] > span { font-family: var(--ui-serif); font-size: var(--t-read); line-height: 1.3; }
+.rd-row small { flex: none; color: var(--ui-muted); font: var(--type-caption); font-variant-numeric: tabular-nums; }
+.rd-row:hover { background: var(--skin-row-hover); }
+.rd-row:is([aria-current="page"], [aria-pressed="true"]) { background: var(--skin-surface-hover); font-weight: 600; }
+.rd-row:focus-visible { box-shadow: var(--skin-focus-inset); }
+.rd-empty { margin: 0; padding: var(--s-2) 10px; color: var(--ui-muted); font: var(--type-body); }
+/* The detail runs the full height beside its index, as a pane does, so the two columns end
+   together; it scrolls only past the bottom of the window. */
+.main3 .rd-detail { align-self: stretch; box-sizing: border-box; min-width: 0; max-height: 100%; padding: calc(var(--skin-surface-pad) + var(--s-2)); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+/* 时态's detail has screen-reader-only words (错： / 对：) and the table's hidden speaker labels far down
+   its scrolling text. Positioned absolutely with no positioned ancestor, they are placed against the
+   window and stretched the whole page past 900px; the index and the detail hold them instead. */
+.rd-tenses :is(.rd-index, .rd-detail) { position: relative; }
+.rd-detail-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--s-1) var(--s-2); margin-bottom: var(--s-4); }
+.rd-detail-head > .speak5 { align-self: center; }
+html:root .main3 .rd-detail h2 { margin: 0; color: var(--ui-ink); font: 600 var(--t-title)/1.3 var(--ui-font); }
+html:root .main3 .rd-detail h2[lang="fr"] { font: var(--type-title); }
+.rd-detail h2:focus { outline: none; }
+html:root .main3 .rd-detail h3 { margin: var(--s-5) 0 var(--s-2); color: var(--ui-muted); font: 500 var(--t-small)/1.4 var(--ui-font); }
+/* The note's text starts on the same line as the heading above; its hover fill reaches past it. */
+html:root .main3 .rd-detail .notes7c .notes7c-trigger { width: calc(100% + 9px); min-height: 28px; margin-inline-start: -9px; }
+html:root .main3 .rd-detail .notes7c .notes7c-trigger:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+.rd-facts { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-4); margin: 0; color: var(--ui-muted); font: var(--type-small); }
+.rd-facts div { display: flex; align-items: baseline; gap: 6px; }
+.rd-facts dd { margin: 0; color: var(--ui-ink); font: 400 var(--t-read)/1.4 var(--ui-serif); }
+.rd-facts dd:not([lang]) { font: var(--type-small); }
+/* A quiet speaker beside what it reads. */
+.main3 .rd-tool .speak5-button { min-width: 22px; min-height: 22px; padding: 0 2px; border-radius: 6px; color: var(--ui-faint); }
+.main3 .rd-tool .speak5-button:hover { color: var(--ui-ink); }
+.rd-tool .speak5-button svg { width: 14px; height: 14px; }
+
+/* Conjugations: persons down the side, tenses or verbs across, always three columns (about 128px
+   each at the smallest window, room for the longest single form). A form of several words wraps
+   onto a second line rather than being cut off. */
+.rd-conj { width: 100%; margin-top: var(--s-4); border-collapse: collapse; table-layout: fixed; }
+.rd-conj thead td:first-child { width: 76px; }
+.rd-conj th[scope="col"] { padding: 0 var(--s-2) var(--s-1) 0; color: var(--ui-muted); font: var(--type-small); text-align: left; white-space: nowrap; }
+.rd-conj th[scope="col"] .speak5-button > span:not(.speak5-status) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.rd-conj th[scope="row"] { padding: 6px 0; color: var(--ui-muted); font: 400 var(--t-body)/20px var(--ui-serif); text-align: left; white-space: nowrap; vertical-align: baseline; }
+.rd-conj td { padding: 6px var(--s-2) 6px 0; color: var(--ui-ink); font: 400 var(--t-read)/20px var(--ui-serif); overflow-wrap: break-word; vertical-align: baseline; }
+.rd-conj tbody tr > * { box-shadow: inset 0 .5px 0 var(--ui-line); }
+/* Each form reads itself aloud; the hover says so without an icon on every cell. */
+.rd-conj [data-menu-form] { margin-inline: -4px; padding: 2px 4px; border-radius: var(--r-mark); outline: none; cursor: default; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.rd-conj [data-menu-form]:hover { background: var(--skin-row-hover); }
+.rd-conj [data-menu-form]:focus-visible { box-shadow: var(--skin-focus-inset); }
+
+/* A reading pane: explanations in Chinese, French set in the reading serif. */
+.rd-prose { font: var(--type-body); line-height: 1.6; }
+.rd-prose p { margin: 0 0 var(--s-1); }
+.rd-prose [lang="fr"] { font: 400 var(--t-read)/1.5 var(--ui-serif); }
+.rd-prose del { color: var(--ui-muted); }
+.rd-gloss { color: var(--ui-muted); font: var(--type-small); }
+.rd-examples { display: grid; gap: 2px; margin: var(--s-2) 0 0; padding: 0; list-style: none; }
+.rd-use { padding: var(--s-2) 0; }
+.rd-use + .rd-use { box-shadow: inset 0 .5px 0 var(--ui-line); }
+.rd-links { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-4); margin: 0; padding: 0; list-style: none; }
+.rd-links a { color: var(--ui-ink); text-underline-offset: 3px; }
+
+/* ---------- Rows that start something: 工具's grammar points, 盲听's tracks ---------- */
+.rd-split-wide-first { grid-template-columns: minmax(0, 1fr) var(--rd-index); }
+/* A row and, beside it, the link to its last result: plain underlined text, as links are here. */
+.rd-row-pair { display: flex; align-items: center; gap: 2px; }
+.rd-row-pair > .rd-row { flex: 1; width: auto; min-width: 0; }
+.main3 .rd-tool .rd-row-pair > :is(.btn3, .rd-result) { flex: none; display: inline-flex; align-items: center; min-height: 24px; padding: 0 6px; border: 0; border-radius: var(--r-mark); background: none; color: var(--ui-ink); font: var(--type-small); font-variant-numeric: tabular-nums; text-decoration: underline; text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+.rd-row-pair > :is(.btn3, .rd-result):focus-visible { outline: none; box-shadow: var(--skin-focus); }
+
+/* ---------- 考试样题: the selected paper's sections as one table ---------- */
+.rd-sections { width: 100%; border-collapse: collapse; }
+.rd-sections th { width: 56px; padding: 0; color: var(--ui-ink); font: var(--type-label); text-align: left; }
+.rd-sections td { padding: 0 var(--s-3) 0 0; height: 44px; color: var(--ui-muted); font: var(--type-small); }
+.rd-sections tr + tr > * { box-shadow: inset 0 .5px 0 var(--ui-line); }
+.rd-sections .rd-score span { display: block; font-variant-numeric: tabular-nums; }
+.rd-sections .rd-score a { color: var(--ui-ink); text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+.rd-sections .rd-cell-actions { padding-right: 0; text-align: right; white-space: nowrap; }
+.main3 .rd-tool .rd-sections .btn3 { display: inline-flex; min-height: 24px; margin-left: var(--s-1); padding: 0 10px; vertical-align: middle; }
+.rd-line a { color: var(--ui-ink); text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+

@@ -1,0 +1,21 @@
+{
+  "source": "Claude 2026-10-29，按 L'atelier A2 课本「Tableau des contenus」（印刷 p.6–11，Grammaire 与 Conjugaison 两栏）整理。只列语法和变位；第 0 单元是复习单元，目录写作 Révisions。verbs 只放变位引擎已支持的动词（nettoyer、se battre、s'asseoir 已于 10-29 补进引擎）。drillTenses 是本单元练习集里变位题用的时态（按目录的变位栏，例如只练过去分词的单元只出复合过去时）；流利度仍按 tensesByUnit 的已学时态。points 是对应的 Parcours 语法题库语法点（题库里 A2 等级的才会出）。",
+  "book": "latelier-a2",
+  "units": {
+    "0": { "title": "Nouveau départ", "grammar": ["révision : le passé récent", "révision : le futur proche", "révision : les pronoms interrogatifs où, qui, quoi, comment, quand, pourquoi", "révision : le pronom on"], "verbs": ["voyager"], "drillTenses": ["présent", "passé composé", "futur proche", "passé récent"], "points": ["present-irreguliers"] },
+    "1": { "title": "J'ai une idée !", "grammar": ["les pronoms directs le, la, les, me, te, nous, vous", "la quantité avec le pronom en", "le futur simple"], "verbs": ["nettoyer"], "drillTenses": ["présent", "futur simple"], "points": ["pronoms-complements", "futur-simple"] },
+    "2": { "title": "Vous avez deux minutes ?", "grammar": ["les pronoms relatifs qui, que, où", "le passé composé", "l'imparfait de description"], "verbs": ["conduire"], "drillTenses": ["présent", "passé composé", "imparfait"], "points": ["passe-compose-auxiliaire-accord", "imparfait-formation"] },
+    "3": { "title": "Ça fait le buzz !", "grammar": ["la comparaison", "l'impératif et les pronoms directs", "les questions inversées"], "verbs": ["recevoir"], "drillTenses": ["présent", "passé composé", "imparfait", "futur simple"], "points": [] },
+    "4": { "title": "On change tout !", "grammar": ["les indicateurs de temps pendant, il y a, depuis", "les pronoms indirects", "l'obligation : il faut, il est indispensable de, devoir…"], "verbs": ["devoir", "obtenir", "apprendre"], "drillTenses": ["passé composé"], "points": ["infinitif-apres-verbe"] },
+    "5": { "title": "Ensemble, c'est mieux !", "grammar": ["la place des adjectifs", "les pronoms en et y", "la négation"], "verbs": ["se battre"], "drillTenses": ["présent", "passé composé"], "points": ["pronoms-complements"] },
+    "6": { "title": "C'est trop beau !", "grammar": ["le superlatif", "les pronoms interrogatifs lequel, laquelle, lesquels, lesquelles", "les adverbes en -ment, -amment et -emment"], "verbs": ["s'asseoir"], "drillTenses": ["présent", "passé composé", "impératif"], "points": [] },
+    "7": { "title": "Comme disait mon grand-père…", "grammar": ["passé composé et imparfait dans un récit au passé", "la cause et la conséquence", "les indéfinis de quantité quelques, chaque, tous, plusieurs"], "verbs": ["connaître", "grandir", "offrir"], "drillTenses": ["passé composé"], "points": [] },
+    "8": { "title": "Si vous voulez bien…", "grammar": ["l'impératif et les pronoms indirects", "le but avec afin de, pour", "la condition et le conditionnel avec si"], "verbs": ["rendre"], "drillTenses": ["présent", "impératif", "conditionnel présent"], "points": [] }
+  },
+  "tensesByUnit": {
+    "0": ["présent", "futur proche", "passé composé", "passé récent", "impératif"],
+    "1": ["présent", "futur proche", "passé composé", "passé récent", "impératif", "futur simple"],
+    "2": ["présent", "futur proche", "passé composé", "passé récent", "impératif", "futur simple", "imparfait"],
+    "8": ["présent", "futur proche", "passé composé", "passé récent", "impératif", "futur simple", "imparfait", "conditionnel présent"]
+  }
+}

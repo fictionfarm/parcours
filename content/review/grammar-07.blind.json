@@ -1,0 +1,637 @@
+{
+  "batch": "grammar-07",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 103,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g7-001",
+      "key": "mon",
+      "answer": "mon",
+      "agree": true
+    },
+    {
+      "id": "g7-002",
+      "key": "ses",
+      "answer": "ses",
+      "agree": true
+    },
+    {
+      "id": "g7-003",
+      "key": "Mon",
+      "answer": "Mon",
+      "agree": true
+    },
+    {
+      "id": "g7-004",
+      "key": "notre",
+      "answer": "notre",
+      "agree": true
+    },
+    {
+      "id": "g7-005",
+      "key": "votre",
+      "answer": "votre",
+      "agree": true
+    },
+    {
+      "id": "g7-006",
+      "key": "leurs",
+      "answer": "leurs",
+      "agree": true
+    },
+    {
+      "id": "g7-007",
+      "key": "ton",
+      "answer": "ton",
+      "agree": true
+    },
+    {
+      "id": "g7-008",
+      "key": "sa",
+      "answer": "sa",
+      "agree": true
+    },
+    {
+      "id": "g7-009",
+      "key": "mon",
+      "answer": "mon",
+      "agree": true
+    },
+    {
+      "id": "g7-010",
+      "key": "ta",
+      "answer": "ta",
+      "agree": true
+    },
+    {
+      "id": "g7-011",
+      "key": "son",
+      "answer": "son",
+      "agree": true
+    },
+    {
+      "id": "g7-012",
+      "key": "vos",
+      "answer": "vos",
+      "agree": true
+    },
+    {
+      "id": "g7-013",
+      "key": "leur",
+      "answer": "leur",
+      "agree": true
+    },
+    {
+      "id": "g7-014",
+      "key": "nos",
+      "answer": "nos",
+      "agree": true
+    },
+    {
+      "id": "g7-015",
+      "key": "ses",
+      "answer": "ses",
+      "agree": true
+    },
+    {
+      "id": "g7-016",
+      "key": "Ce",
+      "answer": "Ce",
+      "agree": true
+    },
+    {
+      "id": "g7-017",
+      "key": "Cet",
+      "answer": "Cet",
+      "agree": true
+    },
+    {
+      "id": "g7-018",
+      "key": "cette",
+      "answer": "cette",
+      "agree": true
+    },
+    {
+      "id": "g7-019",
+      "key": "Ces",
+      "answer": "Ces",
+      "agree": true
+    },
+    {
+      "id": "g7-020",
+      "key": "cet",
+      "answer": "cet",
+      "agree": true
+    },
+    {
+      "id": "g7-021",
+      "key": "Cet",
+      "answer": "Cet",
+      "agree": true
+    },
+    {
+      "id": "g7-022",
+      "key": "ce",
+      "answer": "ce",
+      "agree": true
+    },
+    {
+      "id": "g7-023",
+      "key": "Ces",
+      "answer": "Ces",
+      "agree": true
+    },
+    {
+      "id": "g7-024",
+      "key": "cette",
+      "answer": "cette",
+      "agree": true
+    },
+    {
+      "id": "g7-025",
+      "key": "Cet",
+      "answer": "Cet",
+      "agree": true
+    },
+    {
+      "id": "g7-026",
+      "key": "celui",
+      "answer": "celui",
+      "agree": true
+    },
+    {
+      "id": "g7-027",
+      "key": "celle",
+      "answer": "celle",
+      "agree": true
+    },
+    {
+      "id": "g7-028",
+      "key": "celles",
+      "answer": "celles",
+      "agree": true
+    },
+    {
+      "id": "g7-029",
+      "key": "ceux",
+      "answer": "ceux",
+      "agree": true
+    },
+    {
+      "id": "g7-030",
+      "key": "Celui-ci",
+      "answer": "Celui-ci",
+      "agree": true
+    },
+    {
+      "id": "g7-031",
+      "key": "Celle-ci",
+      "answer": "Celle-ci",
+      "agree": true
+    },
+    {
+      "id": "g7-032",
+      "key": "celui",
+      "answer": "celui",
+      "agree": true
+    },
+    {
+      "id": "g7-033",
+      "key": "celle",
+      "answer": "celle",
+      "agree": true
+    },
+    {
+      "id": "g7-034",
+      "key": "celles",
+      "answer": "celles",
+      "agree": true
+    },
+    {
+      "id": "g7-035",
+      "key": "celui",
+      "answer": "celui",
+      "agree": true
+    },
+    {
+      "id": "g7-036",
+      "key": "ceux",
+      "answer": "ceux",
+      "agree": true
+    },
+    {
+      "id": "g7-037",
+      "key": "Celle",
+      "answer": "Celle",
+      "agree": true
+    },
+    {
+      "id": "g7-038",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g7-039",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g7-040",
+      "key": "au",
+      "answer": "au",
+      "agree": true
+    },
+    {
+      "id": "g7-041",
+      "key": "aux",
+      "answer": "aux",
+      "agree": true
+    },
+    {
+      "id": "g7-042",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g7-043",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g7-044",
+      "key": "d’Espagne",
+      "answer": "d’Espagne",
+      "agree": true
+    },
+    {
+      "id": "g7-045",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g7-046",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g7-047",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g7-048",
+      "key": "au",
+      "answer": "au",
+      "agree": true
+    },
+    {
+      "id": "g7-049",
+      "key": "aux",
+      "answer": "aux",
+      "agree": true
+    },
+    {
+      "id": "g7-050",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g7-051",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g7-052",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g7-053",
+      "key": "sur",
+      "answer": "sur",
+      "agree": true
+    },
+    {
+      "id": "g7-054",
+      "key": "dans",
+      "answer": "dans",
+      "agree": true
+    },
+    {
+      "id": "g7-055",
+      "key": "entre",
+      "answer": "entre",
+      "agree": true
+    },
+    {
+      "id": "g7-056",
+      "key": "chez",
+      "answer": "chez",
+      "agree": true
+    },
+    {
+      "id": "g7-057",
+      "key": "sous",
+      "answer": "sous",
+      "agree": true
+    },
+    {
+      "id": "g7-058",
+      "key": "à côté",
+      "answer": "à côté",
+      "agree": true
+    },
+    {
+      "id": "g7-059",
+      "key": "devant",
+      "answer": "devant",
+      "agree": true
+    },
+    {
+      "id": "g7-060",
+      "key": "en face",
+      "answer": "en face",
+      "agree": true
+    },
+    {
+      "id": "g7-061",
+      "key": "sur",
+      "answer": "sur",
+      "agree": true
+    },
+    {
+      "id": "g7-062",
+      "key": "chez",
+      "answer": "chez",
+      "agree": true
+    },
+    {
+      "id": "g7-063",
+      "key": "derrière",
+      "answer": "derrière",
+      "agree": true
+    },
+    {
+      "id": "g7-064",
+      "key": "dans",
+      "answer": "dans",
+      "agree": true
+    },
+    {
+      "id": "g7-065",
+      "key": "Moi",
+      "answer": "Moi",
+      "agree": true
+    },
+    {
+      "id": "g7-066",
+      "key": "nous",
+      "answer": "nous",
+      "agree": true
+    },
+    {
+      "id": "g7-067",
+      "key": "toi",
+      "answer": "toi",
+      "agree": true
+    },
+    {
+      "id": "g7-068",
+      "key": "lui",
+      "answer": "lui",
+      "agree": true
+    },
+    {
+      "id": "g7-069",
+      "key": "eux",
+      "answer": "eux",
+      "agree": true
+    },
+    {
+      "id": "g7-070",
+      "key": "Moi",
+      "answer": "Moi",
+      "agree": true
+    },
+    {
+      "id": "g7-071",
+      "key": "toi",
+      "answer": "toi",
+      "agree": true
+    },
+    {
+      "id": "g7-072",
+      "key": "lui",
+      "answer": "lui",
+      "agree": true
+    },
+    {
+      "id": "g7-073",
+      "key": "elles",
+      "answer": "elles",
+      "agree": true
+    },
+    {
+      "id": "g7-074",
+      "key": "moi",
+      "answer": "moi",
+      "agree": true
+    },
+    {
+      "id": "g7-075",
+      "key": "vous",
+      "answer": "vous",
+      "agree": true
+    },
+    {
+      "id": "g7-076",
+      "key": "elle",
+      "answer": "elle",
+      "agree": true
+    },
+    {
+      "id": "g7-077",
+      "key": "je vais partir",
+      "answer": "je vais partir",
+      "agree": true
+    },
+    {
+      "id": "g7-078",
+      "key": "tu vas faire",
+      "answer": "tu vas faire",
+      "agree": true
+    },
+    {
+      "id": "g7-079",
+      "key": "nous allons manger",
+      "answer": "nous allons manger",
+      "agree": true
+    },
+    {
+      "id": "g7-080",
+      "key": "ils vont arriver",
+      "answer": "ils vont arriver",
+      "agree": true
+    },
+    {
+      "id": "g7-081",
+      "key": "vous allez voir",
+      "answer": "vous allez voir",
+      "agree": true
+    },
+    {
+      "id": "g7-082",
+      "key": "vas tomber",
+      "answer": "vas tomber",
+      "agree": true
+    },
+    {
+      "id": "g7-083",
+      "key": "allons regarder",
+      "answer": "allons regarder",
+      "agree": true
+    },
+    {
+      "id": "g7-084",
+      "key": "va partir",
+      "answer": "va partir",
+      "agree": true
+    },
+    {
+      "id": "g7-085",
+      "key": "vais voir",
+      "answer": "vais voir",
+      "agree": true
+    },
+    {
+      "id": "g7-086",
+      "key": "allez prendre",
+      "answer": "allez prendre",
+      "agree": true
+    },
+    {
+      "id": "g7-087",
+      "key": "vont inviter",
+      "answer": "vont inviter",
+      "agree": true
+    },
+    {
+      "id": "g7-088",
+      "key": "va commander",
+      "answer": "va commander",
+      "agree": true
+    },
+    {
+      "id": "g7-089",
+      "key": "vont venir",
+      "answer": "vont venir",
+      "agree": true
+    },
+    {
+      "id": "g7-090",
+      "key": "vais me lever",
+      "answer": "vais me lever",
+      "agree": true
+    },
+    {
+      "id": "g7-091",
+      "key": "allons",
+      "answer": "allons",
+      "agree": true
+    },
+    {
+      "id": "g7-092",
+      "key": "je viens de finir",
+      "answer": "je viens de finir",
+      "agree": true
+    },
+    {
+      "id": "g7-093",
+      "key": "ils viennent de partir",
+      "answer": "ils viennent de partir",
+      "agree": true
+    },
+    {
+      "id": "g7-094",
+      "key": "nous venons d’arriver",
+      "answer": "nous venons d’arriver",
+      "agree": true
+    },
+    {
+      "id": "g7-095",
+      "key": "vient de commencer",
+      "answer": "vient de commencer",
+      "agree": true
+    },
+    {
+      "id": "g7-096",
+      "key": "viens de voir",
+      "answer": "viens de voir",
+      "agree": true
+    },
+    {
+      "id": "g7-097",
+      "key": "viennent de rentrer",
+      "answer": "viennent de rentrer",
+      "agree": true
+    },
+    {
+      "id": "g7-098",
+      "key": "train",
+      "answer": "train",
+      "agree": true
+    },
+    {
+      "id": "g7-099",
+      "key": "en train",
+      "answer": "en train",
+      "agree": true
+    },
+    {
+      "id": "g7-100",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g7-101",
+      "key": "est en train de",
+      "answer": "est en train de",
+      "agree": true
+    },
+    {
+      "id": "g7-102",
+      "key": "viens de",
+      "answer": "viens de",
+      "agree": true
+    },
+    {
+      "id": "g7-103",
+      "key": "venons",
+      "answer": "venons",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g7-037"
+    ],
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "date": "2026-12-10",
+    "reason": "抽查后改了这些题的题干、提示或选项，按新题重新盲做（Opus 5.5 子代理，只看到题目）。"
+  }
+}

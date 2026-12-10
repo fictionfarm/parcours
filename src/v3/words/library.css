@@ -1,0 +1,38 @@
+.word5-columns { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); grid-template-rows: minmax(0, 1fr); gap: 28px; }
+.word5-index { display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+.word5-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; flex: none; }
+.word5-controls label { display: grid; min-width: 0; gap: 4px; font-size: 13px; }
+.word5-search { grid-column: 1 / -1; }
+.word5-controls :is(input, select) { width: 100%; min-width: 0; min-height: 40px; padding: 6px 8px; font: 17px/1.5 var(--v-sans); }
+.word5-list-space { flex: 1; min-height: 0; contain: size; }
+.word5-list { height: 100%; }
+.word5-list > li { height: 64px; }
+.word5-row { display: block; width: 100%; height: 100%; text-align: left; padding: 6px 8px; border: 0; background: transparent; border-radius: 8px; }
+.word5-row[aria-pressed='true'] { background: var(--v-sage); }
+.word5-row:focus-visible { outline-offset: -2px; }
+.word5-row-title { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 19px; }
+.word5-row-title > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.word5-row .note3 { display: block; margin: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.word5-range { flex: none; margin: 6px 0 0; }
+.word5-detail-panel { min-height: 0; overflow: auto; overscroll-behavior: contain; }
+.word5-detail-panel:focus-visible { outline-offset: -3px; }
+.word5-detail-panel .word3-detail { padding: 0; }
+.word5-detail-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.word5-detail-top h2, .word5-detail-top .note3 { margin: 0; }
+.word5-detail-panel .word5-lemma { font: 36px/1.5 var(--v-serif); margin: 16px 0 0; overflow-wrap: anywhere; }
+.word5-meaning { font-size: 17px; margin: 20px 0 28px; }
+.word5-detail-panel h3 { font-size: 17px; margin: 24px 0 12px; }
+.word5-forms [lang='fr'] { font-size: 19px; }
+/* Revealing the analysis must not move its own hover target onto another line. */
+.word5-forms .word3-analysis { flex-basis: 100%; }
+.word5-forms blockquote { font-style: italic; margin: 12px 0; }
+.word5-edit { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--v-line); }
+.word5-detail-panel .word3-controls { margin-top: 24px; }
+.word5-detail-panel .word3-controls label { min-width: 0; width: 100%; }
+.word5-detail-panel input[type='file'] { width: 100%; font-size: 13px; }
+.words5 .pager5 { gap: 8px; flex: none; }
+@media (max-width: 1199px) {
+  .app3:not(.is-collapsed) .word5-columns { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .app3:not(.is-collapsed) .words5 .pager5 { gap: 4px; }
+  .app3:not(.is-collapsed) .words5 .pager5 .btn3 { padding-inline: 4px; }
+}

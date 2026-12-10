@@ -1,0 +1,22 @@
+[
+  {
+    "row": { "word": "cours", "definition": "动词变位提示：cours可能是动词courir的变位形式 n. m. 1. 课程 2. 水流（测试词条）", "ipa": "kuʁ", "starred": true },
+    "result": { "word": "cours", "kind": "word", "lemma": "cours", "partOfSpeech": "阳性名词", "gender": "m", "meaningZh": "课程；水流", "alsoVerbFormOf": "courir" }
+  },
+  {
+    "row": { "word": "étudié", "definition": "动词变位提示：étudié可能是动词étudier的变位形式 étudié, e adj. 经深思熟虑的；刻意的（测试词条）", "ipa": "etydje", "starred": false },
+    "result": { "word": "étudié", "kind": "word", "lemma": "étudié", "partOfSpeech": "形容词", "gender": "", "meaningZh": "深思熟虑的；刻意的", "alsoVerbFormOf": "étudier" }
+  },
+  {
+    "row": { "word": "bondissant", "definition": "动词变位提示：bondissant可能是动词bondir的变位形式 bondissant, e adj. 跳跃的；充满活力的（测试词条）", "ipa": "bɔ̃disɑ̃", "starred": false },
+    "result": { "word": "bondissant", "kind": "word", "lemma": "bondissant", "partOfSpeech": "形容词", "gender": "", "meaningZh": "跳跃的；充满活力的", "alsoVerbFormOf": "bondir" }
+  },
+  {
+    "row": { "word": "tandis que", "definition": "loc. conj. tandis que 当……时；然而（测试词条）", "ipa": "tɑ̃di kə", "starred": false },
+    "result": { "word": "tandis que", "kind": "phrase", "lemma": "tandis que", "partOfSpeech": "连词短语", "gender": "", "meaningZh": "当……时；然而", "alsoVerbFormOf": null }
+  },
+  {
+    "row": { "word": "本科", "definition": "běn kē 名 大学本科阶段；études de licence（测试词条）", "ipa": "", "starred": true },
+    "result": { "word": "本科", "kind": "zh", "lemma": "études de licence", "partOfSpeech": "名词", "gender": "f", "meaningZh": "本科", "alsoVerbFormOf": null }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "batch": "grammar-10",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "A2 第二组 107 题，Claude Fable 5.2 起草。规则检查 0 问题（初稿 1 题和第 1 批重复，换了题干）。Opus 5.5（medium，子代理，只看到题目）盲做 107/107 一致，指出两题多解：g10-032 的干扰项 depuis 也说得通，换成 en；g10-056 的 alors 已在可接受答案里。起草者和审核者是同一个模型，独立性只来自盲做。 2026-12-10 抽查后修订 1 题，见各题的结论。",
+  "items": [
+    {
+      "id": "g10-032",
+      "decision": "accept",
+      "note": "盲做一致。「Il est parti depuis deux heures」也是对的法语，干扰项 depuis 换成 en；题干和答案没改。"
+    },
+    {
+      "id": "g10-056",
+      "decision": "accept",
+      "note": "盲做一致。alors 同样正确，已列为可接受答案。"
+    },
+    {
+      "id": "g10-081",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，和 g1-084 题干重复，换成「À ta place, je ___ à un médecin.」；重新盲做答 parlerais，一致。"
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "batch": "grammar-09",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 87,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g9-001",
+      "key": "disons",
+      "answer": "disons",
+      "agree": true
+    },
+    {
+      "id": "g9-002",
+      "key": "savez",
+      "answer": "savez",
+      "agree": true
+    },
+    {
+      "id": "g9-003",
+      "key": "lisent",
+      "answer": "lisent",
+      "agree": true
+    },
+    {
+      "id": "g9-004",
+      "key": "écris",
+      "answer": "écris",
+      "agree": true
+    },
+    {
+      "id": "g9-005",
+      "key": "connais",
+      "answer": "connais",
+      "agree": true
+    },
+    {
+      "id": "g9-006",
+      "key": "voyons",
+      "answer": "voyons",
+      "agree": true
+    },
+    {
+      "id": "g9-007",
+      "key": "a monté",
+      "answer": "a monté",
+      "agree": true
+    },
+    {
+      "id": "g9-008",
+      "key": "sont sortis",
+      "answer": "sont sortis",
+      "agree": true
+    },
+    {
+      "id": "g9-009",
+      "key": "ai sorti",
+      "answer": "ai sorti",
+      "agree": true
+    },
+    {
+      "id": "g9-010",
+      "key": "levée",
+      "answer": "levée",
+      "agree": true
+    },
+    {
+      "id": "g9-011",
+      "key": "retrouvées",
+      "answer": "retrouvées",
+      "agree": true
+    },
+    {
+      "id": "g9-012",
+      "key": "allions",
+      "answer": "allions",
+      "agree": true
+    },
+    {
+      "id": "g9-013",
+      "key": "faisait",
+      "answer": "faisait",
+      "agree": true
+    },
+    {
+      "id": "g9-014",
+      "key": "habitait",
+      "answer": "habitait",
+      "agree": true
+    },
+    {
+      "id": "g9-015",
+      "key": "préparait",
+      "answer": "préparait",
+      "agree": true
+    },
+    {
+      "id": "g9-016",
+      "key": "étais",
+      "answer": "étais",
+      "agree": true
+    },
+    {
+      "id": "g9-017",
+      "key": "avaient",
+      "answer": "avaient",
+      "agree": true
+    },
+    {
+      "id": "g9-018",
+      "key": "prenions",
+      "answer": "prenions",
+      "agree": true
+    },
+    {
+      "id": "g9-019",
+      "key": "mangiez",
+      "answer": "mangiez",
+      "agree": true
+    },
+    {
+      "id": "g9-020",
+      "key": "lisais",
+      "answer": "lisais",
+      "agree": true
+    },
+    {
+      "id": "g9-021",
+      "key": "faisaient",
+      "answer": "faisaient",
+      "agree": true
+    },
+    {
+      "id": "g9-022",
+      "key": "était",
+      "answer": "était",
+      "agree": true
+    },
+    {
+      "id": "g9-023",
+      "key": "finissait",
+      "answer": "finissait",
+      "agree": true
+    },
+    {
+      "id": "g9-024",
+      "key": "jouais",
+      "answer": "jouais",
+      "agree": true
+    },
+    {
+      "id": "g9-025",
+      "key": "pleuvait",
+      "answer": "pleuvait",
+      "agree": true
+    },
+    {
+      "id": "g9-026",
+      "key": "habitions",
+      "answer": "habitions",
+      "agree": true
+    },
+    {
+      "id": "g9-027",
+      "key": "fera",
+      "answer": "fera",
+      "agree": true
+    },
+    {
+      "id": "g9-028",
+      "key": "partirons",
+      "answer": "partirons",
+      "agree": true
+    },
+    {
+      "id": "g9-029",
+      "key": "comprendras",
+      "answer": "comprendras",
+      "agree": true
+    },
+    {
+      "id": "g9-030",
+      "key": "appellerai",
+      "answer": "appellerai",
+      "agree": true
+    },
+    {
+      "id": "g9-031",
+      "key": "aurez",
+      "answer": "aurez",
+      "agree": true
+    },
+    {
+      "id": "g9-032",
+      "key": "iront",
+      "answer": "iront",
+      "agree": true
+    },
+    {
+      "id": "g9-033",
+      "key": "sera",
+      "answer": "sera",
+      "agree": true
+    },
+    {
+      "id": "g9-034",
+      "key": "verra",
+      "answer": "verra",
+      "agree": true
+    },
+    {
+      "id": "g9-035",
+      "key": "viendront",
+      "answer": "viendront",
+      "agree": true
+    },
+    {
+      "id": "g9-036",
+      "key": "pourrai",
+      "answer": "pourrai",
+      "agree": true
+    },
+    {
+      "id": "g9-037",
+      "key": "lis-le",
+      "answer": "lis-le",
+      "agree": true
+    },
+    {
+      "id": "g9-038",
+      "key": "téléphone-lui",
+      "answer": "téléphone-lui",
+      "agree": true
+    },
+    {
+      "id": "g9-039",
+      "key": "le mange",
+      "answer": "le mange",
+      "agree": true
+    },
+    {
+      "id": "g9-040",
+      "key": "Dis-moi",
+      "answer": "Dis-moi",
+      "agree": true
+    },
+    {
+      "id": "g9-041",
+      "key": "couvre-toi",
+      "answer": "couvre-toi",
+      "agree": true
+    },
+    {
+      "id": "g9-042",
+      "key": "Vas-y",
+      "answer": "Vas-y",
+      "agree": true
+    },
+    {
+      "id": "g9-043",
+      "key": "prends-en",
+      "answer": "prends-en",
+      "agree": true
+    },
+    {
+      "id": "g9-044",
+      "key": "les",
+      "answer": "les",
+      "agree": true
+    },
+    {
+      "id": "g9-045",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g9-046",
+      "key": "moi",
+      "answer": "moi",
+      "agree": true
+    },
+    {
+      "id": "g9-047",
+      "key": "leur",
+      "answer": "leur",
+      "agree": true
+    },
+    {
+      "id": "g9-048",
+      "key": "toi",
+      "answer": "toi",
+      "agree": true
+    },
+    {
+      "id": "g9-049",
+      "key": "Allez-vous",
+      "answer": "Allez-vous",
+      "agree": true
+    },
+    {
+      "id": "g9-050",
+      "key": "habite-t-il",
+      "answer": "habite-t-il",
+      "agree": true
+    },
+    {
+      "id": "g9-051",
+      "key": "Lequel",
+      "answer": "Lequel",
+      "agree": true
+    },
+    {
+      "id": "g9-052",
+      "key": "Laquelle",
+      "answer": "Laquelle",
+      "agree": true
+    },
+    {
+      "id": "g9-053",
+      "key": "Lesquels",
+      "answer": "Lesquels",
+      "agree": true
+    },
+    {
+      "id": "g9-054",
+      "key": "est-elle",
+      "answer": "est-elle",
+      "agree": true
+    },
+    {
+      "id": "g9-055",
+      "key": "part-on",
+      "answer": "part-on",
+      "agree": true
+    },
+    {
+      "id": "g9-056",
+      "key": "lesquelles",
+      "answer": "lesquelles",
+      "agree": true
+    },
+    {
+      "id": "g9-057",
+      "key": "tu",
+      "answer": "tu",
+      "agree": true
+    },
+    {
+      "id": "g9-058",
+      "key": "elle",
+      "answer": "elle",
+      "agree": true
+    },
+    {
+      "id": "g9-059",
+      "key": "Laquelle",
+      "answer": "Laquelle",
+      "agree": true
+    },
+    {
+      "id": "g9-060",
+      "key": "Lequel",
+      "answer": "Lequel",
+      "agree": true
+    },
+    {
+      "id": "g9-061",
+      "key": "jamais",
+      "answer": "jamais",
+      "agree": true
+    },
+    {
+      "id": "g9-062",
+      "key": "rien",
+      "answer": "rien",
+      "agree": true
+    },
+    {
+      "id": "g9-063",
+      "key": "personne",
+      "answer": "personne",
+      "agree": true
+    },
+    {
+      "id": "g9-064",
+      "key": "Personne",
+      "answer": "Personne",
+      "agree": true
+    },
+    {
+      "id": "g9-065",
+      "key": "aucune",
+      "answer": "aucune",
+      "agree": true
+    },
+    {
+      "id": "g9-066",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g9-067",
+      "key": "jamais",
+      "answer": "jamais",
+      "agree": true
+    },
+    {
+      "id": "g9-068",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g9-069",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g9-070",
+      "key": "rien",
+      "answer": "rien",
+      "agree": true
+    },
+    {
+      "id": "g9-071",
+      "key": "jamais",
+      "answer": "jamais",
+      "agree": true
+    },
+    {
+      "id": "g9-072",
+      "key": "personne",
+      "answer": "personne",
+      "agree": true
+    },
+    {
+      "id": "g9-073",
+      "key": "aucun",
+      "answer": "aucun",
+      "agree": true
+    },
+    {
+      "id": "g9-074",
+      "key": "encore",
+      "answer": "encore",
+      "agree": true
+    },
+    {
+      "id": "g9-075",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g9-076",
+      "key": "la plus",
+      "answer": "la plus",
+      "agree": true
+    },
+    {
+      "id": "g9-077",
+      "key": "le plus",
+      "answer": "le plus",
+      "agree": true
+    },
+    {
+      "id": "g9-078",
+      "key": "le meilleur",
+      "answer": "le meilleur",
+      "agree": true
+    },
+    {
+      "id": "g9-079",
+      "key": "le mieux",
+      "answer": "le mieux",
+      "agree": true
+    },
+    {
+      "id": "g9-080",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g9-081",
+      "key": "les plus",
+      "answer": "les plus",
+      "agree": true
+    },
+    {
+      "id": "g9-082",
+      "key": "la moins",
+      "answer": "la moins",
+      "agree": true
+    },
+    {
+      "id": "g9-083",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g9-084",
+      "key": "moins",
+      "answer": "moins",
+      "agree": true
+    },
+    {
+      "id": "g9-085",
+      "key": "les",
+      "answer": "les",
+      "agree": true
+    },
+    {
+      "id": "g9-086",
+      "key": "meilleure",
+      "answer": "meilleure",
+      "agree": true
+    },
+    {
+      "id": "g9-087",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g9-056"
+    ],
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "date": "2026-12-10",
+    "reason": "抽查后改了这些题的题干、提示或选项，按新题重新盲做（Opus 5.5 子代理，只看到题目）。"
+  }
+}

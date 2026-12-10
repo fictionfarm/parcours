@@ -1,0 +1,2729 @@
+{
+  "title": "提出立场，也处理限制",
+  "instructions": "根据每题资料判断立场、限制与因果关系。选择题选出唯一合适的片段；填空题严格使用指定材料。所有情境均为虚构。",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "prompt": "作者支持减少包装，但反对立即禁止所有包装。选择准确表达这一立场的片段：À propos des emballages, ___",
+      "options": [
+        "je rejette cet objectif et toute autre solution.",
+        "je soutiens cet objectif, mais pas cette interdiction immédiate.",
+        "j’approuve cette interdiction immédiate sans réserve.",
+        "je refuse de réduire les emballages, mais j’approuve cet objectif."
+      ],
+      "answer": "je soutiens cet objectif, mais pas cette interdiction immédiate.",
+      "acceptableAnswers": [],
+      "explanation": "正确项把赞同的目标与反对的实施方式分开。第一项否定目标，第三项无保留支持禁令，第四项在同一目标上自相矛盾。",
+      "conceptKey": "表达同意与反对",
+      "fingerprint": "q-21o0zm",
+      "difficulty": 2,
+      "qualityStatus": "validated",
+      "qualityIssues": []
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "prompt": "用让步结构先承认修理服务的好处，再保留价格方面的意见：___, cet atelier prolongerait la durée de vie des appareils ; toutefois, ses tarifs restent trop élevés pour certains ménages.",
+      "options": [
+        "Par conséquent",
+        "Parce que",
+        "Certes",
+        "Puis"
+      ],
+      "answer": "Certes",
+      "acceptableAnswers": [],
+      "explanation": "Certes 与 toutefois 配合，先承认收益再提出限制。Par conséquent 表结果；Parce que 在这里不能形成完整主从结构；Puis 表示先后，不完成指定的让步组织。",
+      "conceptKey": "论证组织",
+      "fingerprint": "q-wprn5l",
+      "difficulty": 2,
+      "qualityStatus": "validated",
+      "qualityIssues": []
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "prompt": "资料明确指出：容器无人清空，导致收集服务暂停。选择直接说明暂停原因的片段：La collecte est suspendue ___",
+      "options": [
+        "parce que personne ne vide les conteneurs.",
+        "par conséquent, personne ne vide les conteneurs.",
+        "toutefois, quelqu’un vide les conteneurs.",
+        "parce que les conteneurs sont vidés régulièrement."
+      ],
+      "answer": "parce que personne ne vide les conteneurs.",
+      "acceptableAnswers": [],
+      "explanation": "暂停是结果，无人清空是原因，因此用 parce que 引出原因。第二项倒置因果方向；第三项既未解释原因又改变事实；第四项把无人清空改成定期清空。",
+      "conceptKey": "原因与结果深化",
+      "fingerprint": "q-7h1wnh",
+      "difficulty": 2,
+      "qualityStatus": "validated",
+      "qualityIssues": []
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "prompt": "项目尚未实施。本题要求用条件式表达预计收益，不得宣称效果已经发生：Selon ses défenseurs, le prêt gratuit d’outils ___",
+      "options": [
+        "a déjà évité des achats inutiles.",
+        "permet d’éviter des achats inutiles.",
+        "permettra d’éviter des achats inutiles.",
+        "permettrait d’éviter des achats inutiles."
+      ],
+      "answer": "permettrait d’éviter des achats inutiles.",
+      "acceptableAnswers": [],
+      "explanation": "permettrait 用条件式表达预期，符合明确的语式要求。第一项声称效果已经发生；第二、三项分别用现在时和将来时，不符合本题要求。将来时也能表达预测，并非天然表示已证实。",
+      "conceptKey": "论证组织",
+      "fingerprint": "q-bfzfli",
+      "difficulty": 2,
+      "qualityStatus": "validated",
+      "qualityIssues": []
+    },
+    {
+      "id": "q5",
+      "type": "multiple-choice",
+      "prompt": "居民已明确赞同增设饮水台的提议，现在要用正式表达确认赞同，而不是提出反对或暂缓决定。选择合适的完整片段：Concernant les nouvelles fontaines publiques, ___",
+      "options": [
+        "je souscris à cette proposition.",
+        "je m’oppose à cette proposition.",
+        "je refuse de soutenir cette proposition.",
+        "je préfère reporter ma décision."
+      ],
+      "answer": "je souscris à cette proposition.",
+      "acceptableAnswers": [],
+      "explanation": "Je souscris à cette proposition 表示正式赞同该提议，符合居民已经确定的立场；其他选项分别表示反对、拒绝支持或推迟决定。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 2,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-18yvs5p"
+    },
+    {
+      "id": "q6",
+      "type": "multiple-choice",
+      "prompt": "食堂记录：每天闭餐后仍有大量面包剩余；目前每份套餐都自动配面包；食堂决定改为按需提供。选择能合理组织这三个事实的说明：À la cantine, ___",
+      "options": [
+        "le pain accompagne automatiquement chaque repas ; toutefois, beaucoup de pain reste après le service ; la cantine décide donc de le proposer sur demande.",
+        "le pain accompagne automatiquement chaque repas parce que la cantine le propose déjà uniquement sur demande ; beaucoup de pain reste donc après le service.",
+        "beaucoup de pain reste après le service ; par conséquent, chaque repas doit obligatoirement en contenir ; la cantine renonce donc au service sur demande.",
+        "la cantine décide de proposer le pain sur demande ; cette décision explique donc pourquoi le pain accompagnait automatiquement chaque repas."
+      ],
+      "answer": "le pain accompagne automatiquement chaque repas ; toutefois, beaucoup de pain reste après le service ; la cantine décide donc de le proposer sur demande.",
+      "acceptableAnswers": [],
+      "explanation": "自动配发与大量剩余之间形成需要处理的问题，剩余情况又为改成按需提供提供理由。其他选项改变现有做法或颠倒决定与既有情况的因果方向。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-fkok1f"
+    },
+    {
+      "id": "q7",
+      "type": "multiple-choice",
+      "prompt": "协会记录：可重复使用的餐具每次使用后必须清洗；协会尚无清洗设备；全面更换餐具的日期已推迟。选择合理组织这些事实的片段：L’association explique que ___",
+      "options": [
+        "le remplacement complet est reporté ; par conséquent, la vaisselle réutilisable doit être lavée après chaque usage.",
+        "la vaisselle réutilisable doit être lavée après chaque usage, mais le matériel manque encore ; le remplacement complet est donc reporté.",
+        "le matériel manque encore parce que la vaisselle réutilisable ne nécessite aucun lavage ; le remplacement est donc immédiat.",
+        "le remplacement complet est reporté, mais le matériel manque encore parce que le remplacement a déjà été achevé."
+      ],
+      "answer": "la vaisselle réutilisable doit être lavée après chaque usage, mais le matériel manque encore ; le remplacement complet est donc reporté.",
+      "acceptableAnswers": [],
+      "explanation": "清洗要求与设备缺失构成实施上的矛盾，两者共同解释延期。延期不会造成餐具本身的清洗要求，也不等于已经完成更换。",
+      "conceptKey": "论证组织",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-123tc9g"
+    },
+    {
+      "id": "q8",
+      "type": "multiple-choice",
+      "prompt": "博物馆资料：新保温层能减少热量流失；安装期间必须关闭展厅；原定下月的展览无法延期，馆方已将施工移到展览结束后。选择推理连贯的说明：Pour le musée, ___",
+      "options": [
+        "l’isolation réduit les pertes de chaleur ; par conséquent, l’exposition ne peut pas être reportée ; les travaux commencent donc pendant l’exposition.",
+        "les travaux sont reportés après l’exposition parce que l’isolation augmente les pertes de chaleur ; la fermeture des salles est donc inutile.",
+        "l’isolation réduit les pertes de chaleur ; toutefois, les travaux exigent une fermeture incompatible avec l’exposition maintenue ; ils sont donc reportés après celle-ci.",
+        "l’exposition est maintenue parce que les travaux réduisent les pertes de chaleur ; toutefois, les salles restent ouvertes pendant toute l’installation."
+      ],
+      "answer": "l’isolation réduit les pertes de chaleur ; toutefois, les travaux exigent une fermeture incompatible avec l’exposition maintenue ; ils sont donc reportés après celle-ci.",
+      "acceptableAnswers": [],
+      "explanation": "节能收益并不消除施工闭馆与展览安排的冲突；这一冲突解释施工延期。此题只需组织收益、限制和既定结果，不需另拟建议或判断实验归因。",
+      "conceptKey": "论证组织",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1fa72qi"
+    },
+    {
+      "id": "q9",
+      "type": "multiple-choice",
+      "prompt": "居民讨论种树方案：现有大树现在就能提供树荫；幼树多年后才能提供相当的树荫。居民认为街道需要降温，并投票反对先砍大树再种幼树。选择能合理解释其投票的发言：Ce résident déclare : « ___ »",
+      "options": [
+        "Je refuse de rafraîchir la rue, car les grands arbres donnent déjà de l’ombre.",
+        "Je soutiens le remplacement immédiat des grands arbres, car les jeunes arbres donnent déjà autant d’ombre.",
+        "Je partage l’objectif de rafraîchir la rue ; les jeunes arbres remplacent donc immédiatement l’ombre actuelle.",
+        "Je partage l’objectif de rafraîchir la rue, mais je refuse l’abattage préalable, car les jeunes arbres ne donnent pas encore autant d’ombre."
+      ],
+      "answer": "Je partage l’objectif de rafraîchir la rue, mais je refuse l’abattage préalable, car les jeunes arbres ne donnent pas encore autant d’ombre.",
+      "acceptableAnswers": [],
+      "explanation": "应从投票和树荫情况判断：居民认同降温目标，反对的是先砍大树的做法；幼树暂时不能提供同等树荫解释这一反对。题目不再要求处理后续建议范围。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-uy0mw9"
+    },
+    {
+      "id": "q10",
+      "type": "fill-blank",
+      "prompt": "服务部门要说明为什么仍保留现场窗口；论证必须以保留窗口这一决定收束，而不是以线上服务的收益收束。材料：① certains usagers n’ont pas accès à Internet；② le service conserve un guichet sur place；③ les démarches en ligne réduisent les déplacements。自行判断关系和顺序，三个片段各用一次，内部不变；添加 toutefois、par conséquent 各一次，均置于分句开头并紧接逗号。分句之间用分号，不添加其他词。只填写空格内容，不重复已给出的 Certes，也不填写句末句号。\nCertes, ___.",
+      "options": [],
+      "answer": "les démarches en ligne réduisent les déplacements ; toutefois, certains usagers n’ont pas accès à Internet ; par conséquent, le service conserve un guichet sur place",
+      "acceptableAnswers": [],
+      "explanation": "题面限定以保留窗口的决定收束。线上办理的收益与无法联网的限制构成让步关系，接入限制再解释保留窗口的决定，不能把线上收益放在最后。",
+      "conceptKey": "论证组织",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-11izp4r"
+    },
+    {
+      "id": "q11",
+      "type": "fill-blank",
+      "prompt": "委员会要解释本次不延长维修站开放时间的决定；论证必须以目前无法延时这一结论收束。材料：① une ouverture plus longue n’est pas encore possible；② l’atelier attire beaucoup d’habitants；③ un seul technicien assure toutes les réparations。自行判断关系与顺序，三个片段各用一次，内部不变；添加 toutefois、par conséquent 各一次，均置于分句开头并紧接逗号。分句之间用分号，不添加其他词。只填写空格内容，不重复已给出的 Certes，也不填写句末句号。\nCertes, ___.",
+      "options": [],
+      "answer": "l’atelier attire beaucoup d’habitants ; toutefois, un seul technicien assure toutes les réparations ; par conséquent, une ouverture plus longue n’est pas encore possible",
+      "acceptableAnswers": [],
+      "explanation": "受欢迎构成延长开放时间的正面考量，但只有一名技师形成限制，进而解释目前无法延时。可见任务明确要求以不延时的结论结束。",
+      "conceptKey": "论证组织",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-sb9mqr"
+    },
+    {
+      "id": "q12",
+      "type": "fill-blank",
+      "prompt": "将三个片段组成一条连贯发言，自行判断哪一事实解释哪一立场：① les emballages jetables remplissent inutilement nos poubelles；② je conteste la facturation d’un montant identique pour tous les achats；③ je partage l’objectif de réduire les emballages jetables。三个片段各用一次，内部文字不变，仅添加 car 和 mais 各一次。以片段③开头；每个连接词前用逗号，句末用句号，句首字母大写，不添加其他词或标点。发言：___",
+      "options": [],
+      "answer": "Je partage l’objectif de réduire les emballages jetables, car les emballages jetables remplissent inutilement nos poubelles, mais je conteste la facturation d’un montant identique pour tous les achats.",
+      "acceptableAnswers": [],
+      "explanation": "垃圾桶被一次性包装占满，解释的是支持减包装，而不是反对统一收费。应先把理由接到其支持的立场上，再用 mais 引出对收费方式的异议；题干没有预先标明这两种关系。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1cszf1b"
+    },
+    {
+      "id": "q13",
+      "type": "fill-blank",
+      "prompt": "项目记录包含三个事实片段：① le budget n’est pas encore approuvé；② la mairie prévoit de les remplacer；③ les anciens appareils consomment beaucoup d’électricité。自行判断它们的关系，将三个片段各用一次组成一个连贯句子，以③开头。仅添加 toutefois、par conséquent 各一次，分别置于所连接分句的开头并紧接逗号；不得插入分句内部。片段内部不变，分句之间用分号，句末用句号，句首字母大写。空格填写整个句子：___",
+      "options": [],
+      "answer": "Les anciens appareils consomment beaucoup d’électricité ; par conséquent, la mairie prévoit de les remplacer ; toutefois, le budget n’est pas encore approuvé.",
+      "acceptableAnswers": [],
+      "explanation": "高耗电为更换计划提供理由；预算未获批则限制计划的实施，并不是高耗电的结果。需要自行确定两个关系及分句次序。本题明确把连接表达限定在分句开头。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 3,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-114rnza"
+    },
+    {
+      "id": "q14",
+      "type": "fill-blank",
+      "prompt": "协会会议记录：成员投票要求降低公园耗水量；一项立即拔除全部树木的提案未获通过。记录另有两条事实：现有浇灌方式浪费水；成熟树木在夏季提供树荫。请用第一人称把投票立场与各自相关的理由组织成两句，不把对某项措施的否决扩大为否决节水目标。\n词汇材料：立场名词组 l’objectif d’économiser l’eau / l’arrachage immédiat de tous les arbres；理由分句 les arbres adultes donnent de l’ombre en été / l’arrosage actuel gaspille de l’eau。\n两句的主句分别使用 je partage、je conteste，各搭配一个名词组；每句用 car 接入一个理由，理由各用一次。自行匹配立场对象与理由。认同句在前；第二句以 Toutefois, 开头。仅使用上述材料和连接词，不增加其他词；car 前用逗号，句末用句号。空格填写两句完整声明：___",
+      "options": [],
+      "answer": "Je partage l’objectif d’économiser l’eau, car l’arrosage actuel gaspille de l’eau. Toutefois, je conteste l’arrachage immédiat de tous les arbres, car les arbres adultes donnent de l’ombre en été.",
+      "acceptableAnswers": [],
+      "explanation": "须分别处理赞同与反对的对象，以及两条理由的论证范围。浇灌浪费支持节水目标；成熟树木提供树荫解释对全部拔树的反对。不能把两条理由互换，也不能将反对拔树理解成反对节水。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-reahp8"
+    },
+    {
+      "id": "q15",
+      "type": "fill-blank",
+      "prompt": "资料：小餐盘试用期间厨余减少，但菜单也同时改变；没有菜单相同的对照记录。下一轮只能资助一项试验，需要评估餐盘本身的作用。请续写报告，独立判断归因结论是否成立，并让后续试验真正回应证据缺口。\n判断材料：cette diminution prouve l’efficacité des petites assiettes。理由材料：le menu a également changé。行动二选一：répéter l’essai en changeant encore le menu / comparer les deux tailles d’assiettes avec un menu identique。\n空格内写两个分号分隔的部分：第一部分合并判断与理由，使用 car，自行安排两者顺序，并在有必要时给 prouve 加 ne…pas；第二部分用 il serait préférable de 接自行选择的行动。另用 toutefois、par conséquent 各一次，自行分配到两个部分开头并紧接逗号。除必要否定、省音及上述连接表达外，不增删材料中的词；car 前用逗号。不重复空格外文字，不填写句末句号。\nLes déchets ont diminué pendant l’essai ; ___.",
+      "options": [],
+      "answer": "toutefois, cette diminution ne prouve pas l’efficacité des petites assiettes, car le menu a également changé ; par conséquent, il serait préférable de comparer les deux tailles d’assiettes avec un menu identique",
+      "acceptableAnswers": [],
+      "explanation": "厨余下降不能独立证明餐盘有效，因为菜单同时改变。还须判断怎样的后续比较才能隔离餐盘因素：固定菜单、比较餐盘大小，而不是再次同时改变菜单。两项任务分别涉及证据边界和取证行动的因果针对性。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1m48h9y"
+    },
+    {
+      "id": "q16",
+      "type": "fill-blank",
+      "prompt": "会议记录：代表通过了增加素食选择的目标，否决了下周取消全部其他餐食的提案。部分学生有特殊饮食需求，但具体需求尚未调查；投票没有撤回增加选择的目标。请准确表达立场范围，并从信息缺口推导下一步。\n立场材料：partage / conteste；l’objectif de diversifier les repas végétariens / la suppression immédiate de tous les autres repas。理由材料：les besoins alimentaires particuliers ne sont pas encore connus。行动三选一：étudier les besoins alimentaires particuliers / supprimer tous les autres repas / abandonner toute diversification。\n空格内先完成一个立场句：两个动词与两个名词组各用一次，自行搭配，用 mais 连接两个完整主句，认同在前。随后写建议句：用 il serait préférable de 接所选行动，再用 car 接理由。另将 toutefois 或 par conséquent 中适合跨句推理的一个放在建议句开头，后接逗号。只可增加第二个主句所需的 je 及规定连接表达，处理必要省音；mais、car 前用逗号。填写空格内容，不重复开头 Je，不填写最后的句号。\nJe ___.",
+      "options": [],
+      "answer": "partage l’objectif de diversifier les repas végétariens, mais je conteste la suppression immédiate de tous les autres repas. Par conséquent, il serait préférable d’étudier les besoins alimentaires particuliers, car les besoins alimentaires particuliers ne sont pas encore connus",
+      "acceptableAnswers": [],
+      "explanation": "否决的是立即取消其他餐食，不是增加素食选择的目标。建议还须与尚未调查的需求对应；调查能补足信息，立即取消或放弃多样化都不能回应该缺口。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-b16vgn"
+    },
+    {
+      "id": "q17",
+      "type": "fill-blank",
+      "prompt": "住宅楼会议记录：住户通过了降低能耗的目标，但没有批准未经比价立即安装集中控制系统。现有报价超出预算，可调整的补助尚未核实；不能由这一报价推断所有节能方案都不可行。请续写声明，既准确界定未获赞同的对象，也让建议回应当前决策障碍。\n两个立场对象：l’objectif de réduire la consommation / l’installation immédiate du système sans comparaison des devis。两个立场谓语：je souscris à / je ne souscris pas à。理由片段：le devis actuel dépasse le budget。建议使用 il serait préférable de，行动三选一：comparer les devis et vérifier les aides disponibles / renoncer à toute économie d’énergie / accepter immédiatement le devis actuel。\n空格内写立场和建议两部分，以分号分隔。立场部分将两个对象分别搭配一个谓语，认同在前，用 mais 连接；建议部分须包含所选行动及理由，用 car 连接，自行确定因果方向。再从 toutefois、par conséquent 中选择一个放在建议部分开头，后接逗号。仅使用所列材料和规定连接词，处理必要省音；mais、car 前用逗号。不要重复引号或填写句末句号。\nLe représentant déclare : « ___. »",
+      "options": [],
+      "answer": "Je souscris à l’objectif de réduire la consommation, mais je ne souscris pas à l’installation immédiate du système sans comparaison des devis ; par conséquent, il serait préférable de comparer les devis et vérifier les aides disponibles, car le devis actuel dépasse le budget",
+      "acceptableAnswers": [],
+      "explanation": "需要独立处理两项约束：把保留意见限定于未经比价立即安装，而非节能目标；再把超预算这一理由连接到比价、核实补助的建议，不能扩大为放弃全部节能方案。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1i49at5"
+    },
+    {
+      "id": "q18",
+      "type": "rewrite",
+      "prompt": "资料：学校会议通过了减少周边交通的目标，否决了立即封闭所有通道的提案。应急车辆仍需进入校园；会议没有讨论撤回减交通目标。原声明的立场范围和风险归因均有错误，请据此重建两句论证。\n第一句由原文两个立场主句组成，目标在前，用 mais 连接；自行决定是否以及在哪个主句加入 ne…pas。第二句保留应急车辆需求分句，并以原文两个立场对象中的一个作为风险主语；风险谓语改用原动词的条件式现在时，删除表示结果已经发生的副词。用 car 连接风险判断与需求事实，自行确定因果方向。第二句以 En effet, 开头。保留其他词汇，不加建议或新事实；mais、car 前用逗号，各句末用句号。\n\n原文：« Je soutiens l’objectif de réduire la circulation autour de l’école. Je soutiens la fermeture immédiate de tous les accès. L’objectif de réduire la circulation autour de l’école a déjà empêché l’accès des secours. Les véhicules de secours doivent encore entrer dans l’école. »",
+      "options": [],
+      "answer": "Je soutiens l’objectif de réduire la circulation autour de l’école, mais je ne soutiens pas la fermeture immédiate de tous les accès. En effet, la fermeture immédiate de tous les accès empêcherait l’accès des secours, car les véhicules de secours doivent encore entrer dans l’école.",
+      "acceptableAnswers": [],
+      "explanation": "第一项修复是区分获支持的目标和未获支持的实施方式；第二项是判断造成应急通行风险的究竟是哪一个对象，并让通行需求解释风险。尚未实施的封闭措施不能写成已经造成结果。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1egvl1f"
+    },
+    {
+      "id": "q19",
+      "type": "rewrite",
+      "prompt": "资料：四天试行中用水量下降，同期气温也下降，没有温度相当的对照记录。经费只够进行一次后续比较，负责人需要判断装置是否有作用，而不是判断气温是否影响用水。请修复声明的证据结论与后续取证方案；不能把未证明有效写成已证明无效。\n改写为三句。第一句保留用水量观察。第二句合并原文的归因判断与气温事实，使用 car，自行确定因果方向，并决定是否给归因判断加入 ne…pas；其余词不变。第三句将原建议改为 il serait préférable de 引导的建议，从三个行动中选择一个：installer immédiatement ce dispositif partout / comparer des périodes avec et sans dispositif à température comparable / comparer des températures différentes en gardant toujours le dispositif。\n使用 toutefois、par conséquent 各一次，自行分配到第二、第三句句首，后接逗号。除规定合句、必要否定及替换建议外，不改变词汇；car 前用逗号，各句末用句号。\n\n原文：« La consommation d’eau a diminué pendant les quatre jours d’essai. Cette baisse démontre l’efficacité du dispositif. La température a également baissé. Il faut installer immédiatement ce dispositif partout. »",
+      "options": [],
+      "answer": "La consommation d’eau a diminué pendant les quatre jours d’essai. Toutefois, cette baisse ne démontre pas l’efficacité du dispositif, car la température a également baissé. Par conséquent, il serait préférable de comparer des périodes avec et sans dispositif à température comparable.",
+      "acceptableAnswers": [],
+      "explanation": "须自行否定超出证据的证明判断，而不是否定用水下降的事实。还要区分两类比较：在相近温度下比较有无装置，才能针对装置作用取证；一直保留装置而改变温度，回答的是另一个问题。",
+      "conceptKey": "论证组织",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1e5dwuo"
+    },
+    {
+      "id": "q20",
+      "type": "rewrite",
+      "prompt": "资料：商户表决支持减少货车配送，但否决货运自行车项目未经准备立即全面上线。现有车辆足够初期试行，安全车道仍不足。商户愿意在障碍得到处理后开展有限试行，并未反对共享运输本身。\n请重写为两句，准确限定立场范围，并组织能回应实施障碍的行动顺序。第一句合并原文两个立场主句，目标在前，用 mais 连接；自行决定哪个谓语改为 je conteste，另一个保持不变。第二句保留车道事实，用 par conséquent 连接事实与建议，自行确定顺序；建议改用 il serait préférable de，选取两个行动，用 d’abord、puis 排列：agrandir la flotte / aménager des pistes sécurisées / tester le service à petite échelle。不得用同一行动两次。\n为统一作答形式，两个行动的不定式前都须分别写出介词 de，并作必要省音；puis 后必须重复 de，不采用共用介词的写法。d’abord 可放在 préférable 后、首个行动的不定式后或首个行动的宾语后。\n仅作上述变换，不添加其他内容；mais 前用逗号，第二句的两个分句以分号分隔，par conséquent 放在后一分句开头并紧接逗号，puis 前用逗号；各句末用句号。\n\n原文：« Je soutiens l’objectif de réduire les livraisons en camionnette. Je soutiens le lancement immédiat du service de vélos-cargos à grande échelle. Les pistes sécurisées restent insuffisantes. Il faut agrandir la flotte. »",
+      "options": [],
+      "answer": "Je soutiens l’objectif de réduire les livraisons en camionnette, mais je conteste le lancement immédiat du service de vélos-cargos à grande échelle. Les pistes sécurisées restent insuffisantes ; par conséquent, il serait préférable d’abord d’aménager des pistes sécurisées, puis de tester le service à petite échelle.",
+      "acceptableAnswers": [
+        "Je soutiens l’objectif de réduire les livraisons en camionnette, mais je conteste le lancement immédiat du service de vélos-cargos à grande échelle. Les pistes sécurisées restent insuffisantes ; par conséquent, il serait préférable d’aménager d’abord des pistes sécurisées, puis de tester le service à petite échelle.",
+        "Je soutiens l’objectif de réduire les livraisons en camionnette, mais je conteste le lancement immédiat du service de vélos-cargos à grande échelle. Les pistes sécurisées restent insuffisantes ; par conséquent, il serait préférable d’aménager des pistes sécurisées d’abord, puis de tester le service à petite échelle."
+      ],
+      "explanation": "反对的是未经准备立即全面上线，而非减少货车配送的目标。建议须回应安全车道不足：先完善车道，再有限试行；扩充已够用的车队不能解决这一障碍。并列不定式可以共用介词，但本题已明确要求分别写出 de，因此须写 puis de tester；这属于作答形式限制，不是否定省略写法的语法合法性。接受题干列出的三种 d’abord 位置。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1ydwz7g"
+    },
+    {
+      "id": "q21",
+      "type": "rewrite",
+      "prompt": "资料：居民代表明确赞成保护夜间生物，不赞成整夜关闭所有路灯。夜班行人仍依赖路灯；整夜熄灯尚未实施，给这些行人造成困难只是预计风险。\n请以居民代表的身份改写为两句，修复赞同对象与风险归属，不提出建议。\n第一句保留原文两个立场对象，用 Je souscris à 和 mais pas 表达立场，认同对象在前，两个对象前均保留 à。第二句合并行人需求与风险判断：保留需求分句，从两个立场对象中选取风险的主语，将 mettre 改为条件式现在时，保留 ces piétons en difficulté；用 car 连接，自行确定因果方向。\n除调整立场对象、替换风险主语、改变指定谓语及合句外，不改变词汇。mais pas、car 前用逗号，各句末用句号。\n\n原文：« Je souscris à l’extinction de tous les lampadaires pendant toute la nuit, mais pas à la protection de la faune nocturne. Les piétons qui travaillent la nuit dépendent encore des lampadaires. La protection de la faune nocturne a mis ces piétons en difficulté. »",
+      "options": [],
+      "answer": "Je souscris à la protection de la faune nocturne, mais pas à l’extinction de tous les lampadaires pendant toute la nuit. L’extinction de tous les lampadaires pendant toute la nuit mettrait ces piétons en difficulté, car les piétons qui travaillent la nuit dépendent encore des lampadaires.",
+      "acceptableAnswers": [],
+      "explanation": "本题处理两项约束：区分认同的保护目标与不赞同的熄灯方式；把具体措施的风险与行人需求组织为合理因果。行人依赖路灯是风险判断的理由，不能把保护目标本身说成造成困难的原因。mettrait 按题意表达尚未实施措施的预计风险，不宣称困难已经发生。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 4,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-1m0ehfv"
+    },
+    {
+      "id": "q22",
+      "type": "rewrite",
+      "prompt": "资料：协会已通过节水目标，购置机器的议案尚未表决。发言者本人明确支持节水目标，但表示在取得可比记录前，尚不支持购买新机器。试用记录显示用水量和洗衣量同时下降；没有洗衣量相当的对照记录。下一轮经费只能用于购机、重复同样的非对照观察，或开展洗衣量相当的比较。\n请以该发言者的身份把原文改为四句，依据资料修正立场范围，判断证据能支持什么结论，并选择真正补足证据的行动。不得把“未证明有效”改写成“已证明无效”。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；仅可在需要的位置加入 ne…pas encore。第二句保留用水量的观察句。第三句合并原文的证明判断与洗衣量事实，用 car 连接，自行确定因果方向；可在需要的位置加入 ne…pas，不得改变 prouver 或两个命题的其他词。第四句使用 je propose de，从 acheter immédiatement les machines / répéter l’essai sans contrôler le volume de linge / comparer des périodes avec des volumes de linge équivalents avant de décider de l’achat 中选一个行动。\n另须使用 toutefois、par conséquent 各一次，自行分配给第三、第四句，均置于句首并紧接逗号。除合句、选择行动、添加规定连接词及必要否定外，不增删词语，按句子位置调整首字母大小写并处理必要省音。mais、car 前用逗号，各句末用句号。\n\n原文：« Je soutiens l’objectif d’économiser l’eau. Je soutiens l’achat des nouvelles machines. La consommation d’eau a diminué pendant l’essai. Cette baisse prouve l’efficacité des machines. Le volume de linge a aussi diminué. Je propose d’acheter immédiatement les machines. »",
+      "options": [],
+      "answer": "Je soutiens l’objectif d’économiser l’eau, mais je ne soutiens pas encore l’achat des nouvelles machines. La consommation d’eau a diminué pendant l’essai. Toutefois, cette baisse ne prouve pas l’efficacité des machines, car le volume de linge a aussi diminué. Par conséquent, je propose de comparer des périodes avec des volumes de linge équivalents avant de décider de l’achat.",
+      "acceptableAnswers": [],
+      "explanation": "尚不支持购买是题干明确给出的个人立场，不能仅凭议案尚未表决推断。用水量下降是观察事实，但洗衣量也下降，因此现有记录不足以证明机器有效；这不等于证明机器无效。Toutefois 引出证据限制，Par conséquent 将这一限制与补足证据的比较方案连接起来。",
+      "conceptKey": "论证组织",
+      "difficulty": 5,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-ax6p6h"
+    },
+    {
+      "id": "q23",
+      "type": "rewrite",
+      "prompt": "资料：剧院通过了减少服装浪费的目标，但否决未经检查立即使用二手服装的提议。方案尚未实施；工程说明仅预计它能减少新服装采购。服装的防火性能尚未核验，预计节约采购不能代替安全依据。负责人必须提出不会预先承诺试用的下一步。\n请重建四句声明，同时处理目标与方法、预期与事实、安全理由与行动的关系。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；从原文两个 soutiens 中自行选择一个改为 conteste。第二句保留效果命题，将其谓语改为同一动词的条件式现在时，删去与资料冲突的时间副词。第三句合并安全判断与防火事实，用 car 连接，自行判断因果方向及是否须给判断加入 ne…pas；其他词不变。第四句保留 je propose de，从 tester immédiatement ces costumes / vérifier leur résistance au feu avant de décider d’un essai / vérifier leur résistance au feu après un premier essai 中选择一个行动。\n使用 toutefois、par conséquent 各一次，自行分配给第三、第四句，均置于句首并紧接逗号。仅作上述变换；mais、car 前用逗号，各句末用句号。\n\n原文：« Je soutiens l’objectif de réduire le gaspillage des costumes. Je soutiens l’utilisation immédiate de costumes d’occasion sans contrôle préalable. Cette solution a déjà limité l’achat de costumes neufs. Le bénéfice attendu suffit à justifier un essai immédiat. La résistance au feu de ces costumes n’a pas encore été vérifiée. Je propose de tester immédiatement ces costumes. »",
+      "options": [],
+      "answer": "Je soutiens l’objectif de réduire le gaspillage des costumes, mais je conteste l’utilisation immédiate de costumes d’occasion sans contrôle préalable. Cette solution limiterait l’achat de costumes neufs. Toutefois, le bénéfice attendu ne suffit pas à justifier un essai immédiat, car la résistance au feu de ces costumes n’a pas encore été vérifiée. Par conséquent, je propose de vérifier leur résistance au feu avant de décider d’un essai.",
+      "acceptableAnswers": [],
+      "explanation": "反对的是未经检查的实施方式，不是减废目标。limiterait 将收益恢复为预期。安全信息缺失意味着预期收益不足以支持立即试用，但不等于已证明服装不安全。建议应先取得核验结果，再决定是否试用，不能预先承诺核验后一定试用。",
+      "conceptKey": "论证组织",
+      "difficulty": 5,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-d75s04"
+    },
+    {
+      "id": "q24",
+      "type": "rewrite",
+      "prompt": "资料：体育中心批准节能目标，没有批准立即停用通风设备。测试期间耗电量下降，开放时间也缩短；现有记录没有把两项变化的影响分开。负责人仍需选择通风设置，可再做比较，但不能把测试记录当作停用设备的充分依据。\n请重写为四句，修复立场范围、因果结论与后续取证方案。不要断言设置完全没有作用。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；按资料决定在哪个 souscris 前后加入 ne…pas，保留两个 à 及其宾语。第二句保留耗电观察。第三句合并原文的归因判断与开放时间事实，使用 car，自行确定因果方向；只可给需要修正的谓语加入 ne…pas，命题中的其他词不变。第四句使用 je propose de，从 arrêter immédiatement les équipements de ventilation / comparer les réglages à horaires d’ouverture identiques avant de choisir un réglage / comparer les horaires avec un seul réglage avant de choisir un réglage 中选择与待解决问题相符的行动。\n再使用 toutefois、par conséquent 各一次，自行分配给第三、第四句，均放句首并紧接逗号。除上述操作外不添加词语；mais、car 前用逗号，各句末用句号。\n\n原文：« Je souscris à l’objectif de réduire la consommation énergétique du bâtiment. Je souscris à l’arrêt immédiat des équipements de ventilation. La consommation d’électricité a diminué pendant le test. Ces données permettent d’attribuer cette baisse au seul réglage de la ventilation. Les horaires d’ouverture ont aussi été raccourcis. Je propose d’arrêter immédiatement les équipements de ventilation. »",
+      "options": [],
+      "answer": "Je souscris à l’objectif de réduire la consommation énergétique du bâtiment, mais je ne souscris pas à l’arrêt immédiat des équipements de ventilation. La consommation d’électricité a diminué pendant le test. Toutefois, ces données ne permettent pas d’attribuer cette baisse au seul réglage de la ventilation, car les horaires d’ouverture ont aussi été raccourcis. Par conséquent, je propose de comparer les réglages à horaires d’ouverture identiques avant de choisir un réglage.",
+      "acceptableAnswers": [],
+      "explanation": "立场只支持节能目标；数据只支持耗电下降的观察，不能支持单独归因于通风设置。要选择设置，应固定开放时间并比较不同设置；固定设置而比较开放时间，不能直接回答哪种设置更合适。否定归因依据，并不否定设置可能具有作用。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 5,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-cw8ftv"
+    },
+    {
+      "id": "q25",
+      "type": "rewrite",
+      "prompt": "资料：合作社支持发展本地供应，尚未赞同立即排除所有外地供应商。新方案没有实施，缩短运输距离只是预计收益。现有供货承诺仅覆盖夏季，冬季供货能力尚未调查。合作社需要提出回应全年供应问题的下一步，而不是把夏季承诺直接推广到全年。\n请重构四句声明，保留资料允许的收益，同时修复立场范围、结论适用范围和行动依据。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；自行决定在哪个谓语加入 ne…pas encore。第二句保留运输效果命题，将动词改为条件式现在时并删除与资料冲突的时间副词。第三句合并全年供货判断与承诺范围事实，使用 car，自行确定因果方向；可给判断加入 ne…pas，其他词不变。第四句使用 je propose de，从 exclure immédiatement tous les fournisseurs non locaux / renouveler les engagements d’été avant de généraliser le programme / vérifier les possibilités d’approvisionnement en hiver avant de décider d’un essai annuel 中选择回应尚缺信息的行动。\n使用 toutefois、par conséquent 各一次，自行分配给第三、第四句，均置于句首并紧接逗号。仅作上述变换；mais、car 前用逗号，各句末用句号。\n\n原文：« Je soutiens le développement de l’approvisionnement local. Je soutiens l’exclusion immédiate de tous les fournisseurs non locaux. Le nouveau programme d’achat raccourcit déjà les distances de transport. Les engagements actuels garantissent un approvisionnement toute l’année. Ces engagements couvrent uniquement l’été. Je propose d’exclure immédiatement tous les fournisseurs non locaux. »",
+      "options": [],
+      "answer": "Je soutiens le développement de l’approvisionnement local, mais je ne soutiens pas encore l’exclusion immédiate de tous les fournisseurs non locaux. Le nouveau programme d’achat raccourcirait les distances de transport. Toutefois, les engagements actuels ne garantissent pas un approvisionnement toute l’année, car ces engagements couvrent uniquement l’été. Par conséquent, je propose de vérifier les possibilités d’approvisionnement en hiver avant de décider d’un essai annuel.",
+      "acceptableAnswers": [],
+      "explanation": "支持本地供应不能扩大为已经支持排除外地供应商。raccourcirait 按要求表达未实施方案的预期收益。夏季承诺不足以保证全年供应，但不能据此认定冬季一定无法供货；因此须调查冬季供应，再决定全年试验，而非重复收集夏季承诺或立即排除供应商。",
+      "conceptKey": "论证组织",
+      "difficulty": 5,
+      "qualityStatus": "validated",
+      "qualityIssues": [],
+      "fingerprint": "q-bzmeig"
+    }
+  ],
+  "pedagogyReview": {
+    "schemaVersion": 1,
+    "rubric": "b2-grammar-v1",
+    "model": "gpt-6-astra",
+    "reviewedAt": "2026-09-18T07:04:07.480Z",
+    "items": [
+      {
+        "slot": {
+          "id": "q1",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 2
+        },
+        "origin": "generated",
+        "repairCount": 0,
+        "audit": {
+          "questionId": "q1",
+          "candidateHash": "5301a7b071dd095883963e7d942b36b73ec32045d5d7290466096347c9e9db4c",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 21,
+                "quote": "作者支持减少包装，但反对立即禁止所有包装。"
+              }
+            ],
+            "counterReading": {
+              "answer": "j’approuve cette interdiction immédiate sans réserve.",
+              "compatibleWithVisibleTask": false,
+              "reason": "无保留支持立即禁令，违反题干明确保留的反对立场；其余选项也不能同时保留目标与方法的区别。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "否定减少包装的目标，与作者支持该目标相反。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "supported",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "支持减少包装的目标，同时反对立即禁令；回填语法和指代成立。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "无保留赞同立即禁令，与题干反对该实施方式相反。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "拒绝减少包装，违反支持目标的条件；又赞同同一目标，立场不一致。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 2,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 21,
+                  "quote": "作者支持减少包装，但反对立即禁止所有包装。"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 24,
+                  "quote": "je soutiens cet objectif"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q2",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 2
+        },
+        "origin": "generated",
+        "repairCount": 0,
+        "audit": {
+          "questionId": "q2",
+          "candidateHash": "e8926b45da22d9854ca545fc34294eb52032cbb2a10739c620f9ebf845139eeb",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 27,
+                "quote": "用让步结构先承认修理服务的好处，再保留价格方面的意见："
+              }
+            ],
+            "counterReading": {
+              "answer": "Par conséquent",
+              "compatibleWithVisibleTask": false,
+              "reason": "虽可在其他上下文引出结果，但本题要求空位承担先承认好处的让步标记，且没有提供该结果的前提。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "引出结果而非指定的让步承认，题干也未给出可供推导的前提。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "Parce que 后直接接逗号并留下原因从句，不能形成所需完整让步结构。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "supported",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "Certes 与现有 toutefois 配合，先承认延长使用寿命的好处，再保留价格意见。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "Puis 表示时间或列举顺序，不承担题干指定的让步承认功能。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 2,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 27,
+                  "quote": "用让步结构先承认修理服务的好处，再保留价格方面的意见："
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 6,
+                  "quote": "Certes"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q3",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 2
+        },
+        "origin": "generated",
+        "repairCount": 0,
+        "audit": {
+          "questionId": "q3",
+          "candidateHash": "39a971f64f8e728cf8ff9b099361ce5dda08748b47fed6eb927f3950529d255c",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 23,
+                "quote": "资料明确指出：容器无人清空，导致收集服务暂停。"
+              },
+              {
+                "start": 23,
+                "end": 37,
+                "quote": "选择直接说明暂停原因的片段："
+              }
+            ],
+            "counterReading": {
+              "answer": "par conséquent, personne ne vide les conteneurs.",
+              "compatibleWithVisibleTask": false,
+              "reason": "将无人清空呈现为暂停的结果，倒置明确给定的因果方向；回填还缺少连接两独立分句的适当标点。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1
+              ],
+              "reason": "parce que 引出无人清空这一明确原因，与主句暂停结果正确衔接。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "contradicted",
+              "cueIndexes": [
+                0,
+                1
+              ],
+              "reason": "将无人清空写成暂停的结果，倒置因果；空格前还缺少分句分隔标点。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "contradicted",
+              "cueIndexes": [
+                0,
+                1
+              ],
+              "reason": "改成有人清空，违反事实；toutefois 不直接解释原因，且回填缺少分句分隔标点。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "contradicted",
+              "cueIndexes": [
+                0,
+                1
+              ],
+              "reason": "原因从句语法成立，但定期清空与题干无人清空相反。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 2,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 23,
+                  "quote": "资料明确指出：容器无人清空，导致收集服务暂停。"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 9,
+                  "quote": "parce que"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q4",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 2
+        },
+        "origin": "generated",
+        "repairCount": 0,
+        "audit": {
+          "questionId": "q4",
+          "candidateHash": "4e7504e8925b638c299b91189ad88f4a63d57cb2dcebacb5cbfa02842caebca2",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 7,
+                "quote": "项目尚未实施。"
+              },
+              {
+                "start": 7,
+                "end": 32,
+                "quote": "本题要求用条件式表达预计收益，不得宣称效果已经发生"
+              }
+            ],
+            "counterReading": {
+              "answer": "permettra d’éviter des achats inutiles.",
+              "compatibleWithVisibleTask": false,
+              "reason": "将来时可以表达预测，但不满足本题明确指定的条件式；排除理由并非将来时意味着效果已被证实。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "contradicted",
+              "cueIndexes": [
+                0,
+                1
+              ],
+              "reason": "a déjà évité 宣称已经产生效果，违反尚未实施的事实和条件式要求。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "contradicted",
+              "cueIndexes": [
+                1
+              ],
+              "reason": "现在时形式语法成立，但不满足明确的条件式要求。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "contradicted",
+              "cueIndexes": [
+                1
+              ],
+              "reason": "将来时可表达预计收益，但本题明确要求条件式。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1
+              ],
+              "reason": "permettrait 为条件式，与单数主语配合，表达尚未实施项目的预计收益。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 2,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "mood-selection",
+                "promptSpan": {
+                  "start": 7,
+                  "end": 21,
+                  "quote": "本题要求用条件式表达预计收益"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 11,
+                  "quote": "permettrait"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q5",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 2
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q5",
+          "candidateHash": "fda0fbc47cd91d923a282c78d8b0515781f4f0febb2d78351116f3b6755c5981",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 97,
+                "quote": "居民已明确赞同增设饮水台的提议，现在要用正式表达确认赞同，而不是提出反对或暂缓决定。选择合适的完整片段：Concernant les nouvelles fontaines publiques,"
+              }
+            ],
+            "counterReading": {
+              "answer": "je préfère reporter ma décision.",
+              "compatibleWithVisibleTask": false,
+              "reason": "暂缓决定与明确要求确认赞同相冲突；其余反对表达也不符合。选择题不要求收录选项外的同义表达。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "souscrire à 正式表达赞同；介词 à 正确，cette proposition 指增设饮水台的提议。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "语法成立，但 m’opposer à 表示反对，违反确认赞同的要求。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "语法成立，但拒绝支持与已明确赞同的立场矛盾。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "语法成立，但推迟决定正是题干明确排除的立场。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 2,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "register-choice",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 97,
+                  "quote": "居民已明确赞同增设饮水台的提议，现在要用正式表达确认赞同，而不是提出反对或暂缓决定。选择合适的完整片段：Concernant les nouvelles fontaines publiques,"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 11,
+                  "quote": "je souscris"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q6",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q6",
+          "candidateHash": "bf3b5c85f96ad1f1763788ef8d7590fd4bcfca89337600f95427679b57079815",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 76,
+                "quote": "食堂记录：每天闭餐后仍有大量面包剩余；目前每份套餐都自动配面包；食堂决定改为按需提供。选择能合理组织这三个事实的说明：À la cantine, ___"
+              }
+            ],
+            "counterReading": {
+              "answer": "la cantine décide de proposer le pain sur demande ; cette décision explique donc pourquoi le pain accompagnait automatiquement chaque repas.",
+              "compatibleWithVisibleTask": false,
+              "reason": "新决定不能据这些资料解释此前自动配发的原因，且没有组织剩余这一事实。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "保留自动配发、仍有剩余及改为按需提供三项事实；toutefois 引出未解决的问题，donc 连接应对决定，le 指面包。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "déjà uniquement sur demande 把尚待改变的做法写成现状，与目前自动配发矛盾，所列因果也不成立。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "从剩余推出必须配面包缺乏依据；renonce au service sur demande 更直接反转了既定决定。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "用改为按需提供的新决定解释此前自动配发，倒置推理方向，并遗漏剩余事实。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 76,
+                  "quote": "食堂记录：每天闭餐后仍有大量面包剩余；目前每份套餐都自动配面包；食堂决定改为按需提供。选择能合理组织这三个事实的说明：À la cantine, ___"
+                },
+                "answerSpan": {
+                  "start": 50,
+                  "end": 59,
+                  "quote": "toutefois"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q7",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q7",
+          "candidateHash": "62dd7653cde21e1c24e57bd673368eeb1d4bb0be25e26781ab88801dbe7a1af4",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 89,
+                "quote": "协会记录：可重复使用的餐具每次使用后必须清洗；协会尚无清洗设备；全面更换餐具的日期已推迟。选择合理组织这些事实的片段：L’association explique que ___"
+              }
+            ],
+            "counterReading": {
+              "answer": "le remplacement complet est reporté ; par conséquent, la vaisselle réutilisable doit être lavée après chaque usage.",
+              "compatibleWithVisibleTask": false,
+              "reason": "延期与清洗要求虽各自符合资料，但前者不能推出餐具固有的清洗要求，且未处理设备缺失。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "par conséquent 错把清洗要求说成延期的结果，无法合理组织给定事实。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "supported",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "清洗要求与设备缺失形成实施限制，共同支持延期；que 后接直陈式成立，分号后的结果分句也成立。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "无需清洗与立即更换均直接违反题干事实；设备缺失的解释也不获支持。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "把更换写成已经完成，违反全面更换日期已推迟的事实，也不能据此解释设备缺失。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 89,
+                  "quote": "协会记录：可重复使用的餐具每次使用后必须清洗；协会尚无清洗设备；全面更换餐具的日期已推迟。选择合理组织这些事实的片段：L’association explique que ___"
+                },
+                "answerSpan": {
+                  "start": 62,
+                  "end": 66,
+                  "quote": "mais"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q8",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q8",
+          "candidateHash": "d77debe49aebd2d68250db6fe46bf059556be387563e8adab4d09a7c846fdf3a",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 83,
+                "quote": "博物馆资料：新保温层能减少热量流失；安装期间必须关闭展厅；原定下月的展览无法延期，馆方已将施工移到展览结束后。选择推理连贯的说明：Pour le musée, ___"
+              }
+            ],
+            "counterReading": {
+              "answer": "l’exposition est maintenue parce que les travaux réduisent les pertes de chaleur ; toutefois, les salles restent ouvertes pendant toute l’installation.",
+              "compatibleWithVisibleTask": false,
+              "reason": "节能效果不能解释展览无法延期；施工全程开放又违反必须关闭展厅的条件。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "节能不推出展览不可延期；展览期间开工与已将施工移至展览结束后的事实矛盾。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "增加热量流失和无需闭馆均反转了给定事实，即使保留延期安排也不成立。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "supported",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "正确连接收益、闭馆限制与施工延期；ils 指 travaux，celle-ci 指 exposition，配合和指代成立。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "无依据地以节能解释展览维持原期，并将必须闭馆改为全程开放。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 83,
+                  "quote": "博物馆资料：新保温层能减少热量流失；安装期间必须关闭展厅；原定下月的展览无法延期，馆方已将施工移到展览结束后。选择推理连贯的说明：Pour le musée, ___"
+                },
+                "answerSpan": {
+                  "start": 43,
+                  "end": 52,
+                  "quote": "toutefois"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q9",
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q9",
+          "candidateHash": "a817f09d543907d8ef610e20b45a6881c6c946e53b8fe730933a8513d2c26732",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 99,
+                "quote": "居民讨论种树方案：现有大树现在就能提供树荫；幼树多年后才能提供相当的树荫。居民认为街道需要降温，并投票反对先砍大树再种幼树。选择能合理解释其投票的发言：Ce résident déclare : «"
+              }
+            ],
+            "counterReading": {
+              "answer": "Je partage l’objectif de rafraîchir la rue ; les jeunes arbres remplacent donc immédiatement l’ombre actuelle.",
+              "compatibleWithVisibleTask": false,
+              "reason": "赞同目标并不推出幼树立即替代树荫；该说法违反多年后才能提供同等树荫的事实。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "把反对先砍大树扩大成反对降温目标，与居民认为街道需要降温矛盾。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "支持立即更换违背投票立场；幼树已有同等树荫也违反资料。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "contradicted",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "虽认同降温目标，却错误断言幼树能立即替代现有树荫，不能解释反对票。"
+            },
+            {
+              "candidateIndex": 3,
+              "status": "supported",
+              "cueIndexes": [
+                0
+              ],
+              "reason": "区分认同降温目标与反对先砍大树的方法，并以幼树暂不能提供同等树荫解释反对，语法成立。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 99,
+                  "quote": "居民讨论种树方案：现有大树现在就能提供树荫；幼树多年后才能提供相当的树荫。居民认为街道需要降温，并投票反对先砍大树再种幼树。选择能合理解释其投票的发言：Ce résident déclare : «"
+                },
+                "answerSpan": {
+                  "start": 44,
+                  "end": 48,
+                  "quote": "mais"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q10",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q10",
+          "candidateHash": "2da618c6d0c2c20165ec0a4e2eb4fbf301249bca551aee1c12a4349a9359f3cd",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 48,
+                "quote": "服务部门要说明为什么仍保留现场窗口；论证必须以保留窗口这一决定收束，而不是以线上服务的收益收束。"
+              },
+              {
+                "start": 178,
+                "end": 243,
+                "quote": " déplacements。自行判断关系和顺序，三个片段各用一次，内部不变；添加 toutefois、par conséquent"
+              },
+              {
+                "start": 243,
+                "end": 321,
+                "quote": " 各一次，均置于分句开头并紧接逗号。分句之间用分号，不添加其他词。只填写空格内容，不重复已给出的 Certes，也不填写句末句号。\nCertes, ___."
+              }
+            ],
+            "counterReading": {
+              "answer": "certains usagers n’ont pas accès à Internet ; par conséquent, le service conserve un guichet sur place ; toutefois, les démarches en ligne réduisent les déplacements",
+              "compatibleWithVisibleTask": false,
+              "reason": "这种需求—决定—收益的排列本可成立，但明确违反以保留窗口决定收束的要求；未发现其他满足全部限制的遗漏答案。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "完整句以 Certes 承认线上收益，以 toutefois 提出联网限制，再推导保留窗口；片段、位置、标点与答案单位均符合要求。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 178,
+                  "end": 243,
+                  "quote": " déplacements。自行判断关系和顺序，三个片段各用一次，内部不变；添加 toutefois、par conséquent"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 97,
+                  "quote": "les démarches en ligne réduisent les déplacements ; toutefois, certains usagers n’ont pas accès à"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 243,
+                  "end": 321,
+                  "quote": " 各一次，均置于分句开头并紧接逗号。分句之间用分号，不添加其他词。只填写空格内容，不重复已给出的 Certes，也不填写句末句号。\nCertes, ___."
+                },
+                "answerSpan": {
+                  "start": 97,
+                  "end": 165,
+                  "quote": " Internet ; par conséquent, le service conserve un guichet sur place"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q11",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q11",
+          "candidateHash": "7b6f7086d587114086e5ceb854cafee12e70b0b84d39d4530c15b522e31d8698",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 40,
+                "quote": "委员会要解释本次不延长维修站开放时间的决定；论证必须以目前无法延时这一结论收束。"
+              },
+              {
+                "start": 175,
+                "end": 239,
+                "quote": " réparations。自行判断关系与顺序，三个片段各用一次，内部不变；添加 toutefois、par conséquent"
+              },
+              {
+                "start": 239,
+                "end": 317,
+                "quote": " 各一次，均置于分句开头并紧接逗号。分句之间用分号，不添加其他词。只填写空格内容，不重复已给出的 Certes，也不填写句末句号。\nCertes, ___."
+              }
+            ],
+            "counterReading": {
+              "answer": "un seul technicien assure toutes les réparations ; toutefois, l’atelier attire beaucoup d’habitants ; par conséquent, une ouverture plus longue n’est pas encore possible",
+              "compatibleWithVisibleTask": false,
+              "reason": "这样把受欢迎而非人员限制直接作为无法延时的推论前提，须补入题干没有的客流与工时条件；不满足可见解释任务。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "先承认受欢迎，再提出单一技师的人力限制，最后得出无法延时的结论；完整回填句语法及限定格式成立。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 175,
+                  "end": 239,
+                  "quote": " réparations。自行判断关系与顺序，三个片段各用一次，内部不变；添加 toutefois、par conséquent"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 99,
+                  "quote": "l’atelier attire beaucoup d’habitants ; toutefois, un seul technicien assure toutes les réparations"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 239,
+                  "end": 317,
+                  "quote": " 各一次，均置于分句开头并紧接逗号。分句之间用分号，不添加其他词。只填写空格内容，不重复已给出的 Certes，也不填写句末句号。\nCertes, ___."
+                },
+                "answerSpan": {
+                  "start": 99,
+                  "end": 169,
+                  "quote": " ; par conséquent, une ouverture plus longue n’est pas encore possible"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q12",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q12",
+          "candidateHash": "6d59d149384a932cb7a3584bf4be2ebbf6f2a9d0e8f1ad38e7f0bf2ecd806cd4",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 97,
+                "quote": "将三个片段组成一条连贯发言，自行判断哪一事实解释哪一立场：① les emballages jetables remplissent inutilement nos poubelles；② je"
+              },
+              {
+                "start": 192,
+                "end": 255,
+                "quote": " réduire les emballages jetables。三个片段各用一次，内部文字不变，仅添加 car 和 mais"
+              },
+              {
+                "start": 255,
+                "end": 306,
+                "quote": " 各一次。以片段③开头；每个连接词前用逗号，句末用句号，句首字母大写，不添加其他词或标点。发言：___"
+              }
+            ],
+            "counterReading": {
+              "answer": "Je partage l’objectif de réduire les emballages jetables, mais je conteste la facturation d’un montant identique pour tous les achats, car les emballages jetables remplissent inutilement nos poubelles.",
+              "compatibleWithVisibleTask": false,
+              "reason": "该顺序把包装造成垃圾直接作为反对统一收费的理由；可见事实支持减包装目标，却未提供收费差异或公平性前提来支持这一因果关系。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "car 将垃圾问题接到减包装目标，mais 区分目标认同与收费方式异议；词序、材料使用、大小写及标点符合要求。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 97,
+                  "quote": "将三个片段组成一条连贯发言，自行判断哪一事实解释哪一立场：① les emballages jetables remplissent inutilement nos poubelles；② je"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 97,
+                  "quote": "Je partage l’objectif de réduire les emballages jetables, car les emballages jetables remplissent"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q13",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q13",
+          "candidateHash": "07304b1a926411b8ce68283e787bc75e62d43de29bec38ca4653977cdc037a53",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 93,
+                "quote": "项目记录包含三个事实片段：① le budget n’est pas encore approuvé；② la mairie prévoit de les remplacer；③ les"
+              },
+              {
+                "start": 93,
+                "end": 182,
+                "quote": " anciens appareils consomment beaucoup d’électricité。自行判断它们的关系，将三个片段各用一次组成一个连贯句子，以③开头。仅添加"
+              },
+              {
+                "start": 182,
+                "end": 279,
+                "quote": " toutefois、par conséquent 各一次，分别置于所连接分句的开头并紧接逗号；不得插入分句内部。片段内部不变，分句之间用分号，句末用句号，句首字母大写。空格填写整个句子：___"
+              }
+            ],
+            "counterReading": {
+              "answer": "Les anciens appareils consomment beaucoup d’électricité ; toutefois, le budget n’est pas encore approuvé ; par conséquent, la mairie prévoit de les remplacer.",
+              "compatibleWithVisibleTask": false,
+              "reason": "此顺序让预算未批成为计划更换的原因，题干没有支持这一推导；高耗电才提供更换理由，预算状态是实施限制。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "高耗电解释更换计划，预算未批限制实施；les 指代前文 appareils，语法及指定连接位置、标点均成立。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 3,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 93,
+                  "end": 182,
+                  "quote": " anciens appareils consomment beaucoup d’électricité。自行判断它们的关系，将三个片段各用一次组成一个连贯句子，以③开头。仅添加"
+                },
+                "answerSpan": {
+                  "start": 98,
+                  "end": 158,
+                  "quote": " remplacer ; toutefois, le budget n’est pas encore approuvé."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q14",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q14",
+          "candidateHash": "476755ddbb1a3e5add62daa8fdb844a3d4834da2c2da2ce554b28512e9b0dca5",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 100,
+                "quote": "协会会议记录：成员投票要求降低公园耗水量；一项立即拔除全部树木的提案未获通过。记录另有两条事实：现有浇灌方式浪费水；成熟树木在夏季提供树荫。请用第一人称把投票立场与各自相关的理由组织成两句，不把对某项"
+              },
+              {
+                "start": 100,
+                "end": 115,
+                "quote": "措施的否决扩大为否决节水目标。"
+              },
+              {
+                "start": 287,
+                "end": 385,
+                "quote": "\n两句的主句分别使用 je partage、je conteste，各搭配一个名词组；每句用 car 接入一个理由，理由各用一次。自行匹配立场对象与理由。认同句在前；第二句以 Toutefois,"
+              },
+              {
+                "start": 385,
+                "end": 437,
+                "quote": " 开头。仅使用上述材料和连接词，不增加其他词；car 前用逗号，句末用句号。空格填写两句完整声明：___"
+              }
+            ],
+            "counterReading": {
+              "answer": "Je partage l’objectif d’économiser l’eau, car les arbres adultes donnent de l’ombre en été. Toutefois, je conteste l’arrachage immédiat de tous les arbres, car l’arrosage actuel gaspille de l’eau.",
+              "compatibleWithVisibleTask": false,
+              "reason": "互换理由后，树荫不能直接解释节水立场，浇灌浪费也不能直接解释反对拔树；需要添加题干未提供的因果前提。其他连接位置已被明确排除。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "正确限定支持节水目标、反对全部拔树，并将浪费水与树荫分别匹配到对应立场；两句形式、词汇和连接位置均符合要求。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 100,
+                  "quote": "协会会议记录：成员投票要求降低公园耗水量；一项立即拔除全部树木的提案未获通过。记录另有两条事实：现有浇灌方式浪费水；成熟树木在夏季提供树荫。请用第一人称把投票立场与各自相关的理由组织成两句，不把对某项"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 96,
+                  "quote": "Je partage l’objectif d’économiser l’eau, car l’arrosage actuel gaspille de l’eau. Toutefois, je"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 287,
+                  "end": 385,
+                  "quote": "\n两句的主句分别使用 je partage、je conteste，各搭配一个名词组；每句用 car 接入一个理由，理由各用一次。自行匹配立场对象与理由。认同句在前；第二句以 Toutefois,"
+                },
+                "answerSpan": {
+                  "start": 96,
+                  "end": 196,
+                  "quote": " conteste l’arrachage immédiat de tous les arbres, car les arbres adultes donnent de l’ombre en été."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q15",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q15",
+          "candidateHash": "56c27558cc411166099398d96c5980de5de429d94fd66e2a6cc1372fa8e8f727",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 94,
+                "quote": "资料：小餐盘试用期间厨余减少，但菜单也同时改变；没有菜单相同的对照记录。下一轮只能资助一项试验，需要评估餐盘本身的作用。请续写报告，独立判断归因结论是否成立，并让后续试验真正回应证据缺口。"
+              },
+              {
+                "start": 280,
+                "end": 379,
+                "quote": " avec un menu identique。\n空格内写两个分号分隔的部分：第一部分合并判断与理由，使用 car，自行安排两者顺序，并在有必要时给 prouve 加 ne…pas；第二部分用 il"
+              },
+              {
+                "start": 379,
+                "end": 437,
+                "quote": " serait préférable de 接自行选择的行动。另用 toutefois、par conséquent"
+              },
+              {
+                "start": 437,
+                "end": 535,
+                "quote": " 各一次，自行分配到两个部分开头并紧接逗号。除必要否定、省音及上述连接表达外，不增删材料中的词；car 前用逗号。不重复空格外文字，不填写句末句号。\nLes déchets ont diminué"
+              }
+            ],
+            "counterReading": {
+              "answer": "toutefois, le menu a également changé, car cette diminution ne prouve pas l’efficacité des petites assiettes",
+              "compatibleWithVisibleTask": false,
+              "reason": "倒置 car 两侧会把不能证明疗效当成菜单改变的原因，不能解释题设证据缺口；再次改变菜单也不能隔离餐盘作用。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "保留厨余下降事实而否定单独归因，以菜单改变解释证据限制，并选择同菜单比较；连接词分配、否定及回填单位均正确。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 94,
+                  "quote": "资料：小餐盘试用期间厨余减少，但菜单也同时改变；没有菜单相同的对照记录。下一轮只能资助一项试验，需要评估餐盘本身的作用。请续写报告，独立判断归因结论是否成立，并让后续试验真正回应证据缺口。"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 91,
+                  "quote": "toutefois, cette diminution ne prouve pas l’efficacité des petites assiettes, car le menu a"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 183,
+                  "end": 280,
+                  "quote": " changé。行动二选一：répéter l’essai en changeant encore le menu / comparer les deux tailles d’assiettes"
+                },
+                "answerSpan": {
+                  "start": 91,
+                  "end": 188,
+                  "quote": " également changé ; par conséquent, il serait préférable de comparer les deux tailles d’assiettes"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q16",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q16",
+          "candidateHash": "ec6d31f01c08798a8e4616071d1e5bf3d3b0c003a1a6fac6a4a43ca47c2f77d4",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 95,
+                "quote": "会议记录：代表通过了增加素食选择的目标，否决了下周取消全部其他餐食的提案。部分学生有特殊饮食需求，但具体需求尚未调查；投票没有撤回增加选择的目标。请准确表达立场范围，并从信息缺口推导下一步。"
+              },
+              {
+                "start": 376,
+                "end": 475,
+                "quote": " abandonner toute diversification。\n空格内先完成一个立场句：两个动词与两个名词组各用一次，自行搭配，用 mais 连接两个完整主句，认同在前。随后写建议句：用 il"
+              },
+              {
+                "start": 475,
+                "end": 543,
+                "quote": " serait préférable de 接所选行动，再用 car 接理由。另将 toutefois 或 par conséquent"
+              },
+              {
+                "start": 543,
+                "end": 640,
+                "quote": " 中适合跨句推理的一个放在建议句开头，后接逗号。只可增加第二个主句所需的 je 及规定连接表达，处理必要省音；mais、car 前用逗号。填写空格内容，不重复开头 Je，不填写最后的句号。\nJe"
+              }
+            ],
+            "counterReading": {
+              "answer": "Toutefois, il serait préférable d’étudier les besoins alimentaires particuliers, car les besoins alimentaires particuliers ne sont pas encore connus",
+              "compatibleWithVisibleTask": false,
+              "reason": "调查需求是在给定限制下推进决策，并非对前句立场的反向限制；使用 Toutefois 须另补隐含预期，不符合题目要求的信息缺口推导。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "认同目标而反对立即取消其他餐食，选择调查回应未知需求；Je 衔接、d’étudier 省音及两句结构均正确。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 95,
+                  "quote": "会议记录：代表通过了增加素食选择的目标，否决了下周取消全部其他餐食的提案。部分学生有特殊饮食需求，但具体需求尚未调查；投票没有撤回增加选择的目标。请准确表达立场范围，并从信息缺口推导下一步。"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 98,
+                  "quote": "partage l’objectif de diversifier les repas végétariens, mais je conteste la suppression immédiate"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 281,
+                  "end": 376,
+                  "quote": " connus。行动三选一：étudier les besoins alimentaires particuliers / supprimer tous les autres repas /"
+                },
+                "answerSpan": {
+                  "start": 98,
+                  "end": 196,
+                  "quote": " de tous les autres repas. Par conséquent, il serait préférable d’étudier les besoins alimentaires"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q17",
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q17",
+          "candidateHash": "ed67826338fcdc0479876c2bc3ffb79923c4866769fa6571de8687157972610f",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 100,
+                "quote": "住宅楼会议记录：住户通过了降低能耗的目标，但没有批准未经比价立即安装集中控制系统。现有报价超出预算，可调整的补助尚未核实；不能由这一报价推断所有节能方案都不可行。请续写声明，既准确界定未获赞同的对象，"
+              },
+              {
+                "start": 100,
+                "end": 196,
+                "quote": "也让建议回应当前决策障碍。\n两个立场对象：l’objectif de réduire la consommation / l’installation immédiate du système"
+              },
+              {
+                "start": 474,
+                "end": 562,
+                "quote": "\n空格内写立场和建议两部分，以分号分隔。立场部分将两个对象分别搭配一个谓语，认同在前，用 mais 连接；建议部分须包含所选行动及理由，用 car 连接，自行确定因果方向。再从"
+              },
+              {
+                "start": 562,
+                "end": 659,
+                "quote": " toutefois、par conséquent 中选择一个放在建议部分开头，后接逗号。仅使用所列材料和规定连接词，处理必要省音；mais、car 前用逗号。不要重复引号或填写句末句号。\nLe"
+              }
+            ],
+            "counterReading": {
+              "answer": "par conséquent, le devis actuel dépasse le budget, car il serait préférable de comparer les devis et vérifier les aides disponibles",
+              "compatibleWithVisibleTask": false,
+              "reason": "倒置理由与建议会把建议当作超预算的原因；放弃节能或立即接受报价也违反事实边界。未发现符合全部条件的遗漏变体。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "souscrire à 的介词保留正确；反对对象限定于未经比价立即安装，并以超预算解释比价、核实补助的建议，未扩大否定范围。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 100,
+                  "quote": "住宅楼会议记录：住户通过了降低能耗的目标，但没有批准未经比价立即安装集中控制系统。现有报价超出预算，可调整的补助尚未核实；不能由这一报价推断所有节能方案都不可行。请续写声明，既准确界定未获赞同的对象，"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 93,
+                  "quote": "Je souscris à l’objectif de réduire la consommation, mais je ne souscris pas à l’installation"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 474,
+                  "end": 562,
+                  "quote": "\n空格内写立场和建议两部分，以分号分隔。立场部分将两个对象分别搭配一个谓语，认同在前，用 mais 连接；建议部分须包含所选行动及理由，用 car 连接，自行确定因果方向。再从"
+                },
+                "answerSpan": {
+                  "start": 192,
+                  "end": 275,
+                  "quote": " les devis et vérifier les aides disponibles, car le devis actuel dépasse le budget"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q18",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q18",
+          "candidateHash": "a46785f4369dd08732c79f909b8efefa3db4692e5e257defefed98c3854ab696",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 88,
+                "quote": "资料：学校会议通过了减少周边交通的目标，否决了立即封闭所有通道的提案。应急车辆仍需进入校园；会议没有讨论撤回减交通目标。原声明的立场范围和风险归因均有错误，请据此重建两句论证。"
+              },
+              {
+                "start": 188,
+                "end": 277,
+                "quote": "件式现在时，删除表示结果已经发生的副词。用 car 连接风险判断与需求事实，自行确定因果方向。第二句以 En effet, 开头。保留其他词汇，不加建议或新事实；mais、car"
+              }
+            ],
+            "counterReading": {
+              "answer": "Les véhicules de secours doivent encore entrer dans l’école, car la fermeture immédiate de tous les accès empêcherait l’accès des secours.",
+              "compatibleWithVisibleTask": false,
+              "reason": "该顺序把封闭风险作为应急车辆需要进入学校的原因，未保留资料中的合理因果方向；也缺少规定的句首表达。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1
+              ],
+              "reason": "支持目标、否定立即封闭方式；以具体措施承担风险，用条件式并以应急通行需求解释风险，符合两句重建要求。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 88,
+                  "quote": "资料：学校会议通过了减少周边交通的目标，否决了立即封闭所有通道的提案。应急车辆仍需进入校园；会议没有讨论撤回减交通目标。原声明的立场范围和风险归因均有错误，请据此重建两句论证。"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 94,
+                  "quote": "Je soutiens l’objectif de réduire la circulation autour de l’école, mais je ne soutiens pas la"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 188,
+                  "end": 277,
+                  "quote": "件式现在时，删除表示结果已经发生的副词。用 car 连接风险判断与需求事实，自行确定因果方向。第二句以 En effet, 开头。保留其他词汇，不加建议或新事实；mais、car"
+                },
+                "answerSpan": {
+                  "start": 184,
+                  "end": 282,
+                  "quote": " empêcherait l’accès des secours, car les véhicules de secours doivent encore entrer dans l’école."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q19",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q19",
+          "candidateHash": "6f71f56cd6310c41606eddf1bb2475d6d4c7b7c8c5ffb4a3431aaff7c9c21e86",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 100,
+                "quote": "资料：四天试行中用水量下降，同期气温也下降，没有温度相当的对照记录。经费只够进行一次后续比较，负责人需要判断装置是否有作用，而不是判断气温是否影响用水。请修复声明的证据结论与后续取证方案；不能把未证明"
+              },
+              {
+                "start": 100,
+                "end": 197,
+                "quote": "有效写成已证明无效。\n改写为三句。第一句保留用水量观察。第二句合并原文的归因判断与气温事实，使用 car，自行确定因果方向，并决定是否给归因判断加入 ne…pas；其余词不变。第三句将原建议改为"
+              },
+              {
+                "start": 460,
+                "end": 553,
+                "quote": " 各一次，自行分配到第二、第三句句首，后接逗号。除规定合句、必要否定及替换建议外，不改变词汇；car 前用逗号，各句末用句号。\n\n原文：« La consommation d’eau a"
+              }
+            ],
+            "counterReading": {
+              "answer": "comparer des températures différentes en gardant toujours le dispositif",
+              "compatibleWithVisibleTask": false,
+              "reason": "保留装置而改变温度不能针对装置有无的作用补足证据，不满足明确限定的取证目标。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "保留观察结果，否定证明力度而非否定有效性；气温变化解释证据限制，后续比较针对装置作用，连接方向成立。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 100,
+                  "end": 197,
+                  "quote": "有效写成已证明无效。\n改写为三句。第一句保留用水量观察。第二句合并原文的归因判断与气温事实，使用 car，自行确定因果方向，并决定是否给归因判断加入 ne…pas；其余词不变。第三句将原建议改为"
+                },
+                "answerSpan": {
+                  "start": 92,
+                  "end": 191,
+                  "quote": " démontre pas l’efficacité du dispositif, car la température a également baissé. Par conséquent, il"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 100,
+                  "quote": "资料：四天试行中用水量下降，同期气温也下降，没有温度相当的对照记录。经费只够进行一次后续比较，负责人需要判断装置是否有作用，而不是判断气温是否影响用水。请修复声明的证据结论与后续取证方案；不能把未证明"
+                },
+                "answerSpan": {
+                  "start": 191,
+                  "end": 284,
+                  "quote": " serait préférable de comparer des périodes avec et sans dispositif à température comparable."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q20",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 3,
+        "audit": {
+          "questionId": "q20",
+          "candidateHash": "5552478fb644fc06bdaf845337e0b95f151aad3998a7c5a4e90d0836f40cb7db",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 86,
+                "quote": "资料：商户表决支持减少货车配送，但否决货运自行车项目未经准备立即全面上线。现有车辆足够初期试行，安全车道仍不足。商户愿意在障碍得到处理后开展有限试行，并未反对共享运输本身。"
+              },
+              {
+                "start": 161,
+                "end": 258,
+                "quote": " conteste，另一个保持不变。第二句保留车道事实，用 par conséquent 连接事实与建议，自行确定顺序；建议改用 il serait préférable de，选取两个行动，用"
+              },
+              {
+                "start": 355,
+                "end": 447,
+                "quote": " échelle。不得用同一行动两次。\n为统一作答形式，两个行动的不定式前都须分别写出介词 de，并作必要省音；puis 后必须重复 de，不采用共用介词的写法。d’abord 可放在"
+              },
+              {
+                "start": 447,
+                "end": 534,
+                "quote": " préférable 后、首个行动的不定式后或首个行动的宾语后。\n仅作上述变换，不添加其他内容；mais 前用逗号，第二句的两个分句以分号分隔，par conséquent"
+              }
+            ],
+            "counterReading": {
+              "answer": "Il serait préférable d’abord d’aménager des pistes sécurisées, puis tester le service à petite échelle.",
+              "compatibleWithVisibleTask": false,
+              "reason": "共用介词的表达可以成立，但题干明确要求 puis 后重复 de，故不能作为遗漏答案；三种获准的 d’abord 位置均已覆盖。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "认同减配送目标而反对立即全面上线；先完善车道再有限试行回应障碍。d’abord 位于 préférable 后，省音及重复 de 均合要求。"
+            },
+            {
+              "candidateIndex": 1,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "立场范围、事实与建议的因果关系及行动顺序符合资料；d’abord 位于首个不定式后，是明确允许的变体，介词与省音正确。"
+            },
+            {
+              "candidateIndex": 2,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "保留车道不足的事实，并以先修车道后试行回应；d’abord 位于首个行动宾语后，符合允许位置，立场、介词及分句组织均成立。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 86,
+                  "quote": "资料：商户表决支持减少货车配送，但否决货运自行车项目未经准备立即全面上线。现有车辆足够初期试行，安全车道仍不足。商户愿意在障碍得到处理后开展有限试行，并未反对共享运输本身。"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 94,
+                  "quote": "Je soutiens l’objectif de réduire les livraisons en camionnette, mais je conteste le lancement"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 161,
+                  "end": 258,
+                  "quote": " conteste，另一个保持不变。第二句保留车道事实，用 par conséquent 连接事实与建议，自行确定顺序；建议改用 il serait préférable de，选取两个行动，用"
+                },
+                "answerSpan": {
+                  "start": 192,
+                  "end": 291,
+                  "quote": " ; par conséquent, il serait préférable d’abord d’aménager des pistes sécurisées, puis de tester le"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q21",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q21",
+          "candidateHash": "2feef16e8fd0ae189099df40eb2caed9775cfd8df6d5bbfa304d959f9acd25b3",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 99,
+                "quote": "资料：居民代表明确赞成保护夜间生物，不赞成整夜关闭所有路灯。夜班行人仍依赖路灯；整夜熄灯尚未实施，给这些行人造成困难只是预计风险。\n请以居民代表的身份改写为两句，修复赞同对象与风险归属，不提出建议。"
+              },
+              {
+                "start": 161,
+                "end": 254,
+                "quote": " à。第二句合并行人需求与风险判断：保留需求分句，从两个立场对象中选取风险的主语，将 mettre 改为条件式现在时，保留 ces piétons en difficulté；用 car"
+              },
+              {
+                "start": 254,
+                "end": 345,
+                "quote": " 连接，自行确定因果方向。\n除调整立场对象、替换风险主语、改变指定谓语及合句外，不改变词汇。mais pas、car 前用逗号，各句末用句号。\n\n原文：« Je souscris à"
+              }
+            ],
+            "counterReading": {
+              "answer": "La protection de la faune nocturne mettrait ces piétons en difficulté.",
+              "compatibleWithVisibleTask": false,
+              "reason": "把风险归给保护目标而非整夜熄灯措施，违反明确的立场与风险范围。将需求置于 car 前也会倒置题中解释关系。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "两处 à 均保留，赞同范围正确；mettrait 符合指定语式，ces piétons 可由后文具体说明，需求合理解释熄灯风险。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 4,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "syntactic-transformation",
+                "promptSpan": {
+                  "start": 99,
+                  "end": 161,
+                  "quote": "\n第一句保留原文两个立场对象，用 Je souscris à 和 mais pas 表达立场，认同对象在前，两个对象前均保留"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 97,
+                  "quote": "Je souscris à la protection de la faune nocturne, mais pas à l’extinction de tous les lampadaires"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 161,
+                  "end": 254,
+                  "quote": " à。第二句合并行人需求与风险判断：保留需求分句，从两个立场对象中选取风险的主语，将 mettre 改为条件式现在时，保留 ces piétons en difficulté；用 car"
+                },
+                "answerSpan": {
+                  "start": 192,
+                  "end": 289,
+                  "quote": " piétons en difficulté, car les piétons qui travaillent la nuit dépendent encore des lampadaires."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q22",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 5
+        },
+        "origin": "repaired",
+        "repairCount": 2,
+        "audit": {
+          "questionId": "q22",
+          "candidateHash": "e851de1c036ccc67ae05a4b34aa16697987e35689008224c70150fc6824ef550",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 100,
+                "quote": "资料：协会已通过节水目标，购置机器的议案尚未表决。发言者本人明确支持节水目标，但表示在取得可比记录前，尚不支持购买新机器。试用记录显示用水量和洗衣量同时下降；没有洗衣量相当的对照记录。下一轮经费只能用"
+              },
+              {
+                "start": 100,
+                "end": 200,
+                "quote": "于购机、重复同样的非对照观察，或开展洗衣量相当的比较。\n请以该发言者的身份把原文改为四句，依据资料修正立场范围，判断证据能支持什么结论，并选择真正补足证据的行动。不得把“未证明有效”改写成“已证明无效"
+              },
+              {
+                "start": 296,
+                "end": 392,
+                "quote": " 连接，自行确定因果方向；可在需要的位置加入 ne…pas，不得改变 prouver 或两个命题的其他词。第四句使用 je propose de，从 acheter immédiatement"
+              },
+              {
+                "start": 585,
+                "end": 684,
+                "quote": " 各一次，自行分配给第三、第四句，均置于句首并紧接逗号。除合句、选择行动、添加规定连接词及必要否定外，不增删词语，按句子位置调整首字母大小写并处理必要省音。mais、car 前用逗号，各句末用句号。"
+              }
+            ],
+            "counterReading": {
+              "answer": "Je propose de répéter l’essai sans contrôler le volume de linge.",
+              "compatibleWithVisibleTask": false,
+              "reason": "重复非对照观察没有补足洗衣量不可比的证据缺口；否定支持节水目标或把未证明有效写成无效也都违反明确资料。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "准确保留个人暂缓购机立场及用水下降事实；否定证明力度，以洗衣量变化说明限制，并选择可比记录回应限制。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 5,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 100,
+                  "quote": "资料：协会已通过节水目标，购置机器的议案尚未表决。发言者本人明确支持节水目标，但表示在取得可比记录前，尚不支持购买新机器。试用记录显示用水量和洗衣量同时下降；没有洗衣量相当的对照记录。下一轮经费只能用"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 95,
+                  "quote": "Je soutiens l’objectif d’économiser l’eau, mais je ne soutiens pas encore l’achat des nouvelles"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 296,
+                  "end": 392,
+                  "quote": " 连接，自行确定因果方向；可在需要的位置加入 ne…pas，不得改变 prouver 或两个命题的其他词。第四句使用 je propose de，从 acheter immédiatement"
+                },
+                "answerSpan": {
+                  "start": 192,
+                  "end": 289,
+                  "quote": " l’efficacité des machines, car le volume de linge a aussi diminué. Par conséquent, je propose de"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 100,
+                  "end": 200,
+                  "quote": "于购机、重复同样的非对照观察，或开展洗衣量相当的比较。\n请以该发言者的身份把原文改为四句，依据资料修正立场范围，判断证据能支持什么结论，并选择真正补足证据的行动。不得把“未证明有效”改写成“已证明无效"
+                },
+                "answerSpan": {
+                  "start": 289,
+                  "end": 378,
+                  "quote": " comparer des périodes avec des volumes de linge équivalents avant de décider de l’achat."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q23",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 5
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q23",
+          "candidateHash": "66e74a01180b7a9b9fb705b15f0b1d76fa368a93f979700e3744ed900a109f7e",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 100,
+                "quote": "资料：剧院通过了减少服装浪费的目标，但否决未经检查立即使用二手服装的提议。方案尚未实施；工程说明仅预计它能减少新服装采购。服装的防火性能尚未核验，预计节约采购不能代替安全依据。负责人必须提出不会预先承"
+              },
+              {
+                "start": 100,
+                "end": 190,
+                "quote": "诺试用的下一步。\n请重建四句声明，同时处理目标与方法、预期与事实、安全理由与行动的关系。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；从原文两个 soutiens"
+              },
+              {
+                "start": 190,
+                "end": 271,
+                "quote": " 中自行选择一个改为 conteste。第二句保留效果命题，将其谓语改为同一动词的条件式现在时，删去与资料冲突的时间副词。第三句合并安全判断与防火事实，用 car"
+              },
+              {
+                "start": 271,
+                "end": 363,
+                "quote": " 连接，自行判断因果方向及是否须给判断加入 ne…pas；其他词不变。第四句保留 je propose de，从 tester immédiatement ces costumes /"
+              }
+            ],
+            "counterReading": {
+              "answer": "Je propose de vérifier leur résistance au feu après un premier essai.",
+              "compatibleWithVisibleTask": false,
+              "reason": "先试用再核验违背不得预先承诺试用的条件；保留 déjà 或采用直陈式也违反明确的时间与语式要求。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "reason": "正确限定反对对象，以 limiterait 表示预期；安全事实解释收益不足，核验后再决定试用，没有预设安全或不安全。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 5,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 100,
+                  "end": 190,
+                  "quote": "诺试用的下一步。\n请重建四句声明，同时处理目标与方法、预期与事实、安全理由与行动的关系。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；从原文两个 soutiens"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 92,
+                  "quote": "Je soutiens l’objectif de réduire le gaspillage des costumes, mais je conteste l’utilisation"
+                }
+              },
+              {
+                "kind": "verb-form-production",
+                "promptSpan": {
+                  "start": 190,
+                  "end": 271,
+                  "quote": " 中自行选择一个改为 conteste。第二句保留效果命题，将其谓语改为同一动词的条件式现在时，删去与资料冲突的时间副词。第三句合并安全判断与防火事实，用 car"
+                },
+                "answerSpan": {
+                  "start": 92,
+                  "end": 187,
+                  "quote": " immédiate de costumes d’occasion sans contrôle préalable. Cette solution limiterait l’achat de"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 271,
+                  "end": 363,
+                  "quote": " 连接，自行判断因果方向及是否须给判断加入 ne…pas；其他词不变。第四句保留 je propose de，从 tester immédiatement ces costumes /"
+                },
+                "answerSpan": {
+                  "start": 187,
+                  "end": 286,
+                  "quote": " costumes neufs. Toutefois, le bénéfice attendu ne suffit pas à justifier un essai immédiat, car la"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 100,
+                  "quote": "资料：剧院通过了减少服装浪费的目标，但否决未经检查立即使用二手服装的提议。方案尚未实施；工程说明仅预计它能减少新服装采购。服装的防火性能尚未核验，预计节约采购不能代替安全依据。负责人必须提出不会预先承"
+                },
+                "answerSpan": {
+                  "start": 379,
+                  "end": 440,
+                  "quote": " vérifier leur résistance au feu avant de décider d’un essai."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q24",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 5
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q24",
+          "candidateHash": "36e93ff769d8eea808ce63ecbb0482208f0f9810e19ad5a35fb8d0aecda49bd9",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 100,
+                "quote": "资料：体育中心批准节能目标，没有批准立即停用通风设备。测试期间耗电量下降，开放时间也缩短；现有记录没有把两项变化的影响分开。负责人仍需选择通风设置，可再做比较，但不能把测试记录当作停用设备的充分依据。"
+              },
+              {
+                "start": 100,
+                "end": 194,
+                "quote": "\n请重写为四句，修复立场范围、因果结论与后续取证方案。不要断言设置完全没有作用。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；按资料决定在哪个 souscris 前后加入"
+              },
+              {
+                "start": 194,
+                "end": 272,
+                "quote": " ne…pas，保留两个 à 及其宾语。第二句保留耗电观察。第三句合并原文的归因判断与开放时间事实，使用 car，自行确定因果方向；只可给需要修正的谓语加入"
+              }
+            ],
+            "counterReading": {
+              "answer": "Je propose de comparer les horaires avec un seul réglage avant de choisir un réglage.",
+              "compatibleWithVisibleTask": false,
+              "reason": "这能比较开放时间的影响，却未比较待选择的通风设置，不能直接完成题干要求的取证任务。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "souscrire à 搭配及否定位置正确；保留耗电观察而否定单独归因，car 说明混杂因素，后续比较对应设置选择。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 5,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 100,
+                  "end": 194,
+                  "quote": "\n请重写为四句，修复立场范围、因果结论与后续取证方案。不要断言设置完全没有作用。\n第一句合并两个立场，目标在前，用 mais 连接两个完整主句；按资料决定在哪个 souscris 前后加入"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 96,
+                  "quote": "Je souscris à l’objectif de réduire la consommation énergétique du bâtiment, mais je ne souscris"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 194,
+                  "end": 272,
+                  "quote": " ne…pas，保留两个 à 及其宾语。第二句保留耗电观察。第三句合并原文的归因判断与开放时间事实，使用 car，自行确定因果方向；只可给需要修正的谓语加入"
+                },
+                "answerSpan": {
+                  "start": 290,
+                  "end": 383,
+                  "quote": " de la ventilation, car les horaires d’ouverture ont aussi été raccourcis. Par conséquent, je"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 100,
+                  "quote": "资料：体育中心批准节能目标，没有批准立即停用通风设备。测试期间耗电量下降，开放时间也缩短；现有记录没有把两项变化的影响分开。负责人仍需选择通风设置，可再做比较，但不能把测试记录当作停用设备的充分依据。"
+                },
+                "answerSpan": {
+                  "start": 383,
+                  "end": 479,
+                  "quote": " propose de comparer les réglages à horaires d’ouverture identiques avant de choisir un réglage."
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      },
+      {
+        "slot": {
+          "id": "q25",
+          "requiredType": "rewrite",
+          "requiredDifficulty": 5
+        },
+        "origin": "repaired",
+        "repairCount": 1,
+        "audit": {
+          "questionId": "q25",
+          "candidateHash": "4d5044faa3e1078dfaaf92925c6c682960d4ccd9d5e6641b3a01a556785e593b",
+          "verdict": "pass",
+          "perspective": {
+            "status": "explicit",
+            "cueSpans": [
+              {
+                "start": 0,
+                "end": 100,
+                "quote": "资料：合作社支持发展本地供应，尚未赞同立即排除所有外地供应商。新方案没有实施，缩短运输距离只是预计收益。现有供货承诺仅覆盖夏季，冬季供货能力尚未调查。合作社需要提出回应全年供应问题的下一步，而不是把夏"
+              },
+              {
+                "start": 194,
+                "end": 287,
+                "quote": " ne…pas encore。第二句保留运输效果命题，将动词改为条件式现在时并删除与资料冲突的时间副词。第三句合并全年供货判断与承诺范围事实，使用 car，自行确定因果方向；可给判断加入"
+              },
+              {
+                "start": 287,
+                "end": 379,
+                "quote": " ne…pas，其他词不变。第四句使用 je propose de，从 exclure immédiatement tous les fournisseurs non locaux /"
+              }
+            ],
+            "counterReading": {
+              "answer": "Je propose de renouveler les engagements d’été avant de généraliser le programme.",
+              "compatibleWithVisibleTask": false,
+              "reason": "续订夏季承诺不补足冬季供应信息；否定全年保证不等于断言冬季无法供货，不能将二者互换。"
+            }
+          },
+          "alternatives": [
+            {
+              "candidateIndex": 0,
+              "status": "supported",
+              "cueIndexes": [
+                0,
+                1,
+                2
+              ],
+              "reason": "尚未赞同的对象和条件式均正确；ne garantissent pas un approvisionnement toute l’année 否定全年保证，未否定一切供货。"
+            }
+          ],
+          "demand": {
+            "assessedBand": 5,
+            "scopeFit": "supported",
+            "operations": [
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 0,
+                  "end": 100,
+                  "quote": "资料：合作社支持发展本地供应，尚未赞同立即排除所有外地供应商。新方案没有实施，缩短运输距离只是预计收益。现有供货承诺仅覆盖夏季，冬季供货能力尚未调查。合作社需要提出回应全年供应问题的下一步，而不是把夏"
+                },
+                "answerSpan": {
+                  "start": 0,
+                  "end": 89,
+                  "quote": "Je soutiens le développement de l’approvisionnement local, mais je ne soutiens pas encore"
+                }
+              },
+              {
+                "kind": "verb-form-production",
+                "promptSpan": {
+                  "start": 194,
+                  "end": 287,
+                  "quote": " ne…pas encore。第二句保留运输效果命题，将动词改为条件式现在时并删除与资料冲突的时间副词。第三句合并全年供货判断与承诺范围事实，使用 car，自行确定因果方向；可给判断加入"
+                },
+                "answerSpan": {
+                  "start": 177,
+                  "end": 274,
+                  "quote": " raccourcirait les distances de transport. Toutefois, les engagements actuels ne garantissent pas"
+                }
+              },
+              {
+                "kind": "clause-integration",
+                "promptSpan": {
+                  "start": 194,
+                  "end": 287,
+                  "quote": " ne…pas encore。第二句保留运输效果命题，将动词改为条件式现在时并删除与资料冲突的时间副词。第三句合并全年供货判断与承诺范围事实，使用 car，自行确定因果方向；可给判断加入"
+                },
+                "answerSpan": {
+                  "start": 274,
+                  "end": 373,
+                  "quote": " un approvisionnement toute l’année, car ces engagements couvrent uniquement l’été. Par conséquent,"
+                }
+              },
+              {
+                "kind": "logical-relation",
+                "promptSpan": {
+                  "start": 474,
+                  "end": 569,
+                  "quote": " d’approvisionnement en hiver avant de décider d’un essai annuel 中选择回应尚缺信息的行动。\n使用 toutefois、par"
+                },
+                "answerSpan": {
+                  "start": 373,
+                  "end": 470,
+                  "quote": " je propose de vérifier les possibilités d’approvisionnement en hiver avant de décider d’un essai"
+                }
+              }
+            ]
+          },
+          "explanationSupport": {
+            "status": "supported",
+            "unsupportedClaim": null
+          },
+          "issueCodes": []
+        }
+      }
+    ]
+  }
+}

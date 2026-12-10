@@ -1,0 +1,462 @@
+html[data-motion="on"] {
+  --ease-out: cubic-bezier(0, 0, 0.58, 1);
+  --ease-out-strong: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.42, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+  --ease-overshoot: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-spring: var(--ease-out-strong);
+  --duration-sm: 200ms;
+  --duration-md: 300ms;
+  --duration-lg: 400ms;
+  --duration-press: 120ms;
+  --duration-content: 140ms;
+  /* The sidebar's width and its toggle move together: 240ms on the shell curve (v8.css --dur-slide, --ease-shell). */
+  --shell-ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --shell-duration: 240ms;
+}
+@supports (animation-timing-function: linear(0, 1)) {
+  html[data-motion="on"] {
+    --ease-spring: linear(
+      0,
+      0.32,
+      0.78,
+      1.04,
+      1.09,
+      1.06,
+      1.02,
+      1,
+      0.99,
+      0.99,
+      1
+    );
+  }
+}
+html[data-motion="on"]
+  :is(
+    button,
+    a[href],
+    summary,
+    select,
+    input:is(
+      [type="button"],
+      [type="submit"],
+      [type="checkbox"],
+      [type="radio"],
+      [type="file"]
+    ),
+    [role="button"],
+    [role="tab"],
+    [role="switch"],
+    [role="menuitem"],
+    label:has(input:is([type="checkbox"], [type="radio"], [type="file"]))
+  ) {
+  scale: 1;
+  transition:
+    scale calc(var(--duration-sm) * 1.5) var(--ease-spring),
+    opacity var(--duration-sm) var(--ease-out);
+}
+html[data-motion="on"]
+  :is(
+    button,
+    a[href],
+    summary,
+    select,
+    [role="button"],
+    [role="tab"],
+    [role="switch"],
+    [role="menuitem"],
+    label:has(input:is([type="checkbox"], [type="radio"], [type="file"]))
+  ):hover:not(:disabled):not([aria-disabled="true"]):not([data-ui-glass]):not(
+    .onboarding-method
+  ):not([data-motion-measure]) {
+  background-color: var(--motion-hover, rgb(255 255 255 / 0.14)) !important;
+}
+html[data-motion="on"]
+  [data-ui-glass]:not(.menu1-surface):hover:not(:disabled) {
+  --ui-glass-alpha-used: min(
+    1,
+    calc(var(--ui-glass-alpha) + var(--ui-glass-control-emphasis, 0))
+  );
+  --ui-glass-tint-color: color-mix(
+    in srgb,
+    rgb(var(--ui-glass-tint-rgb)) 86%,
+    white 14%
+  ) !important;
+}
+html[data-motion="on"]
+  [data-motion-pressed="true"]:not(:disabled):not([aria-disabled="true"]) {
+  scale: 0.96;
+  transition-duration: var(--duration-press);
+  transition-timing-function: var(--ease-out);
+}
+html[data-motion="on"]
+  [data-motion-icon="true"][data-motion-pressed="true"]:not(:disabled) {
+  scale: 0.92;
+}
+/* Inline text links cannot scale without changing their line-box layout. */
+html[data-motion="on"]
+  a:not(.btn3):not([class])[data-motion-pressed="true"] {
+  opacity: 0.7;
+}
+/* The sidebar's width keeps its own transition (shell.css): scaling the sidebar as a whole slid
+   its icons sideways while it opened and closed.
+   Sidebar groups open as one motion: the group's height, the rows below it and the
+   chevron share one curve, and the entries fade down into place one after another.
+   Closing runs the same way, faster, with the entries leaving first. */
+html[data-motion="on"] .sidebar {
+  --nav-ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --nav-open: 340ms;
+  --nav-close: 260ms;
+}
+html[data-motion="on"] .nav-children {
+  opacity: 1;
+}
+html[data-motion="on"] .nav-child-list > li {
+  opacity: 0;
+}
+html[data-motion="on"]
+  .nav-children[data-expanded="true"]
+  .nav-child-list
+  > li {
+  opacity: 1;
+}
+/* The sidebar's counter-scale pins icons to their left edge; the chevron turns on its centre. */
+html[data-motion="on"] .sidebar .nav-group-toggle .nav-chevron {
+  transform-origin: 50% 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion="on"] .nav-children {
+    transition:
+      grid-template-rows var(--nav-close) var(--nav-ease),
+      visibility 0s var(--nav-close);
+  }
+  html[data-motion="on"] .nav-children[data-expanded="true"] {
+    transition:
+      grid-template-rows var(--nav-open) var(--nav-ease),
+      visibility 0s;
+  }
+  html[data-motion="on"] .nav-child-list > li {
+    translate: 0 -6px;
+    transition:
+      opacity 120ms var(--ease-out),
+      translate var(--nav-close) var(--nav-ease);
+  }
+  html[data-motion="on"]
+    .nav-children[data-expanded="true"]
+    .nav-child-list
+    > li {
+    --nav-delay: calc(var(--nav-index, 0) * 30ms);
+    translate: 0 0;
+    transition:
+      opacity 220ms var(--ease-out) calc(60ms + var(--nav-delay)),
+      translate var(--nav-open) var(--nav-ease) var(--nav-delay);
+  }
+  html[data-motion="on"] .nav-child-list > li:nth-child(2) {
+    --nav-index: 1;
+  }
+  html[data-motion="on"] .nav-child-list > li:nth-child(3) {
+    --nav-index: 2;
+  }
+  html[data-motion="on"] .nav-child-list > li:nth-child(4) {
+    --nav-index: 3;
+  }
+  html[data-motion="on"] .nav-child-list > li:nth-child(n + 5) {
+    --nav-index: 4;
+  }
+  html[data-motion="on"] .sidebar .nav-chevron {
+    transition: transform var(--nav-close) var(--nav-ease);
+  }
+  html[data-motion="on"]
+    .nav-group-toggle[aria-expanded="true"]
+    .nav-chevron {
+    transition-duration: var(--nav-open);
+  }
+}
+/* The sidebar labels' fade is timed with the sidebar's width in ui/v8.css; it is not set here. */
+html[data-motion="on"] [hidden][data-motion-exiting="true"] {
+  display: var(--motion-display, block) !important;
+  pointer-events: none;
+}
+html[data-motion="on"] [data-motion-play] {
+  position: relative;
+}
+html[data-motion="on"] [data-motion-play] > svg:not(.motion-play) {
+  opacity: 0;
+}
+.motion-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  translate: -50% -50%;
+  fill: currentColor;
+  pointer-events: none;
+}
+/* The original layout slot and React-owned children stay in place during a state chain. */
+html[data-motion="on"] button[data-motion-chain="on"] {
+  position: relative;
+  color: transparent !important;
+  transform: translateX(var(--motion-shift, 0px)) scaleX(var(--motion-shape, 1));
+  overflow: hidden;
+}
+html[data-motion="on"] button[data-motion-chain="on"] > :is(svg, span) {
+  opacity: 0;
+}
+html[data-motion="on"] button[data-motion-chain="on"]::before {
+  content: attr(data-motion-copy) / "";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--motion-ink);
+  font: inherit;
+  pointer-events: none;
+  transform: scaleX(calc(1 / var(--motion-shape, 1)));
+  opacity: 1;
+  filter: blur(0);
+  transition:
+    opacity var(--duration-content) var(--ease-out-strong) 80ms,
+    filter var(--duration-content) var(--ease-out-strong) 80ms;
+}
+html[data-motion="on"] button[data-motion-chain="on"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin: -8px;
+  color: var(--motion-ink);
+  border: 2px solid color-mix(in srgb, var(--motion-ink) 22%, transparent);
+  border-top-color: var(--motion-ink);
+  border-radius: 50%;
+  box-sizing: border-box;
+  opacity: 0;
+  scale: calc(1 / var(--motion-shape, 1)) 1;
+  pointer-events: none;
+  transition: opacity var(--duration-content) var(--ease-out-strong);
+}
+/* Phase rules carry the chain selector too: the base ::before/::after rules above
+   are more specific, and without it the label never fades and the loader never shows. */
+html[data-motion="on"]
+  button[data-motion-chain="on"]:is(
+    [data-motion-phase="busy"],
+    [data-motion-phase="success"]
+  )::before {
+  opacity: 0;
+  filter: blur(2px);
+  transition-delay: 0s;
+}
+/* The glyph outlives the phase: when a loader or tick hands back to the label it keeps
+   its own look (and keeps spinning) while it fades, instead of flashing an empty ring. */
+html[data-motion="on"]
+  button[data-motion-chain="on"]:is(
+    [data-motion-phase="busy"],
+    [data-motion-phase="success"]
+  )::after {
+  opacity: 1;
+}
+html[data-motion="on"]
+  button[data-motion-chain="on"][data-motion-glyph="busy"]::after {
+  /* Spin inside transform: it applies before the counter-scale, so the ring stays
+     round while the button narrows (rotate would apply after it and turn it into an ellipse). */
+  animation: motion-loader-spin 900ms linear infinite;
+}
+html[data-motion="on"]
+  button[data-motion-chain="on"][data-motion-glyph="success"]::after {
+  content: "✓" / "";
+  display: grid;
+  place-items: center;
+  font: inherit;
+  border: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* The horizontal radius is divided by the squeeze, so the corners look the same on
+     screen at every width instead of being pinched into a flat lozenge. */
+  html[data-motion="on"] button[data-motion-chain="on"] {
+    border-radius: calc(var(--motion-radius, 8px) / var(--motion-shape, 1)) /
+      var(--motion-radius, 8px);
+  }
+  /* Loader and tick: a pill that lands on a circle (a plain 50% would first snap it
+     into a flat ellipse). */
+  html[data-motion="on"]
+    button[data-motion-chain="on"]:is(
+      [data-motion-phase="busy"],
+      [data-motion-phase="success"]
+    ) {
+    border-radius: calc(999px / var(--motion-shape, 1)) / 999px;
+  }
+}
+@keyframes motion-loader-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+html[data-motion="on"]
+  input[data-motion-range]::-webkit-slider-runnable-track {
+  scale: 1 1;
+  transition: scale var(--duration-sm) var(--ease-out-strong);
+}
+html[data-motion="on"] input[data-motion-range]::-webkit-slider-thumb {
+  transform: translateX(var(--motion-rubber, 0px));
+  scale: 1;
+  transition: scale calc(var(--duration-sm) * 1.5) var(--ease-spring);
+}
+html[data-motion="on"]
+  input[data-motion-dragging="true"]::-webkit-slider-runnable-track {
+  scale: 1 1.75;
+}
+html[data-motion="on"]
+  input[data-motion-dragging="true"]::-webkit-slider-thumb {
+  scale: 1.25 0.7143;
+}
+html[data-motion="on"] input[data-motion-range]::-moz-range-track {
+  scale: 1 1;
+  transition: scale var(--duration-sm) var(--ease-out-strong);
+}
+html[data-motion="on"] input[data-motion-range]::-moz-range-thumb {
+  transform: translateX(var(--motion-rubber, 0px));
+  scale: 1;
+  transition: scale calc(var(--duration-sm) * 1.5) var(--ease-spring);
+}
+html[data-motion="on"]
+  input[data-motion-dragging="true"]::-moz-range-track {
+  scale: 1 1.75;
+}
+html[data-motion="on"]
+  input[data-motion-dragging="true"]::-moz-range-thumb {
+  scale: 1.25;
+}
+html[data-motion="on"] button[data-motion-chain="on"][data-ui-glass] {
+  --motion-ink: var(--ui-glass-ink) !important;
+}
+html[data-motion="on"]
+  .is-collapsed
+  .sidebar
+  a[data-motion-pressed="true"] {
+  scale: 0.92;
+}
+html[data-motion="on"] [data-motion-tabs] {
+  position: relative;
+}
+html[data-motion="on"] [data-motion-tabs] > button {
+  position: relative;
+  z-index: 1;
+}
+.motion-selection {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  border-radius: 8px;
+  background: var(--motion-selection-tint);
+  transform-origin: left center;
+  pointer-events: none;
+}
+.motion-selection.is-underline {
+  border-radius: 0;
+}
+html[data-motion="on"]
+  [data-motion-tabs="underline"]
+  > :is([aria-selected="true"], [aria-pressed="true"]) {
+  border-bottom-color: transparent;
+  text-decoration: none;
+}
+html[data-motion="on"] [data-motion-tabs="pill"] > [aria-pressed="true"] {
+  background: transparent;
+}
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-play-button,
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-mute-button,
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-fullscreen-button {
+  transition:
+    transform var(--duration-press) var(--ease-out),
+    filter var(--duration-press) var(--ease-out);
+}
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-play-button:active,
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-mute-button:active,
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-fullscreen-button:active {
+  transform: scale(0.92);
+}
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-volume-slider:active,
+html[data-motion="on"]
+  :is(audio, video)::-webkit-media-controls-timeline:active {
+  transform: scaleY(1.15);
+}
+/* Reduced motion, from the system or from 设置 › 动效 (shell/appearance.ts puts data-reduced-motion on <html>
+   for either): no movement and no scaling; a control that changes still fades, in 150 ms. */
+html[data-motion="on"][data-reduced-motion="on"]
+  :is(
+    button,
+    a[href],
+    summary,
+    select,
+    input,
+    [role="button"],
+    [role="tab"],
+    [role="switch"],
+    [role="menuitem"],
+    label:has(input:is([type="checkbox"], [type="radio"], [type="file"]))
+  ) {
+  scale: 1 !important;
+  transition: opacity 150ms var(--ease-out) !important;
+}
+html[data-motion="on"][data-reduced-motion="on"]
+  :is(
+    .nav-chevron,
+    .nav-children,
+    .nav-child-list > li,
+    .nav-label,
+    .nav-group-toggle
+  ) {
+  transition: opacity 150ms var(--ease-out) !important;
+}
+html[data-motion="on"][data-reduced-motion="on"] button[data-motion-chain="on"] {
+  transform: none;
+}
+html[data-motion="on"][data-reduced-motion="on"] button[data-motion-chain="on"]::before {
+  transform: none;
+  filter: none;
+  transition: opacity 150ms var(--ease-out) !important;
+}
+html[data-motion="on"][data-reduced-motion="on"] button[data-motion-chain="on"]::after {
+  scale: 1;
+  animation: none;
+  transition: opacity 150ms var(--ease-out) !important;
+}
+html[data-motion="on"][data-reduced-motion="on"]
+  input[data-motion-range]::-webkit-slider-runnable-track,
+html[data-motion="on"][data-reduced-motion="on"] input[data-motion-range]::-webkit-slider-thumb,
+html[data-motion="on"][data-reduced-motion="on"] input[data-motion-range]::-moz-range-track,
+html[data-motion="on"][data-reduced-motion="on"] input[data-motion-range]::-moz-range-thumb {
+  transform: none;
+  scale: 1;
+  transition: none !important;
+}
+html[data-motion="on"][data-reduced-motion="on"]
+  :is(audio, video)::-webkit-media-controls-play-button:active,
+html[data-motion="on"][data-reduced-motion="on"]
+  :is(audio, video)::-webkit-media-controls-mute-button:active,
+html[data-motion="on"][data-reduced-motion="on"]
+  :is(audio, video)::-webkit-media-controls-fullscreen-button:active,
+html[data-motion="on"][data-reduced-motion="on"]
+  :is(audio, video)::-webkit-media-controls-volume-slider:active,
+html[data-motion="on"][data-reduced-motion="on"]
+  :is(audio, video)::-webkit-media-controls-timeline:active {
+  transform: none;
+}
+@media (forced-colors: active) {
+  .motion-selection {
+    background: Highlight;
+  }
+  html[data-motion="on"] button[data-motion-chain="on"] {
+    --motion-ink: ButtonText !important;
+  }
+}

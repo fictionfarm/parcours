@@ -1,0 +1,25 @@
+/* 动词与时态速查 (reference/QuickLookup.tsx): Neon's dual-tab reference card, 368 px. */
+.v8-popover.v8-ref { width: 368px; }
+.v8-ref-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.v8-ref-pick { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+.v8-ref-pick > :is(input, select):first-child { flex: 1; min-width: 0; }
+.v8-popover.v8-ref :is(input.v8-input, select) { box-sizing: border-box; height: 30px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: var(--r-control); background-color: var(--field-bg, #fff); color: var(--ink); font: 400 var(--t-body)/1.4 var(--font-sans); }
+.v8-popover.v8-ref input.v8-input[lang='fr'] { font: 400 15px/1.4 var(--font-serif); }
+.v8-popover.v8-ref :is(input.v8-input, select):focus-visible { outline: none; border-color: rgba(78, 95, 110, 0.5); box-shadow: 0 0 0 3px var(--slate-ring); }
+.v8-ref-tags { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; }
+.v8-ref-tags b { margin-inline-end: auto; font: 500 16px/1.3 var(--font-serif); }
+.v8-ref-conj { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; margin: 0 0 10px; }
+.v8-ref-conj > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; padding: 2px 0; }
+.v8-ref-conj dt { flex: none; width: 62px; color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-serif); }
+.v8-ref-conj dd { min-width: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0 6px; }
+.v8-ref-conj dd button { padding: 0 3px; margin: 0 -3px; border: 0; border-radius: 5px; background: none; color: var(--ink); font: 400 14px/1.5 var(--font-serif); text-align: left; cursor: pointer; --motion-hover: rgba(78, 95, 110, 0.12); }
+.v8-ref-conj dd button:hover { background: rgba(78, 95, 110, 0.12); }
+.v8-ref-conj dd button:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--slate-ring); }
+.v8-ref-none { margin: 4px 0 10px; color: var(--muted); font-size: var(--t-meta); }
+.v8-ref-notes { display: flex; flex-direction: column; gap: 6px; margin: 0 0 10px; padding: 0; list-style: none; color: var(--ink-2); font-size: var(--t-meta); }
+.v8-ref-notes li { padding: 8px 10px; border-radius: 8px; background: rgba(58, 54, 48, 0.045); line-height: 1.5; }
+.v8-ref-notes b { margin-inline-end: 8px; color: var(--ink); font-weight: 600; }
+.v8-ref-notes s { color: var(--rose); }
+.v8-ref-example span { display: block; color: var(--ink); font: 400 13.5px/1.5 var(--font-serif); }
+.v8-ref-example small { color: var(--muted); font-size: var(--t-micro); }
+.v8-ref-notes li > small { display: block; color: var(--muted); font-size: var(--t-micro); }

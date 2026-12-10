@@ -1,0 +1,93 @@
+{
+  "batch": "grammar-03",
+  "reviewer": "opus-5.5",
+  "reviewedAt": "2026-10-20",
+  "summary": "DeepSeek（deepseek-flash）起草 100 题：7 个 B2 语法点各 10–14 题，另给虚拟式现在时补 10 题；规则检查 0 问题。Codex 盲做 100/100 一致。逐题审核后改了 17 题：答案不唯一 2 题、虚拟式与直陈式同形考不出 2 题、句子不自然或不合情理 6 题、与本批或前两批重复 4 题、时间词改用标准转述 1 题、解释补充 2 题。改过题干、提示或选项的 15 题由 Codex 重新盲做，15/15 一致。100 题全部上线。待办：做题页的虚拟式 form 题带 que 作答目前判错（流利度速答已经接受），留给下一张任务单。词汇等级尚未用 FLELex 复核。",
+  "items": [
+    {
+      "id": "g3-005",
+      "decision": "accept",
+      "note": "提示「vous（男性）」分不清是单数尊称还是复数，变位程序只认复数 venus；提示改为「vous（几位男性）」。"
+    },
+    {
+      "id": "g3-007",
+      "decision": "accept",
+      "note": "原句 je t’aurais attendu：t’ 是前置直接宾语，过去分词要随「你」的性别配合（attendu / attendue），答案不唯一；改为间接宾语 je t’aurais montré l’Institut Lumière。"
+    },
+    {
+      "id": "g3-013",
+      "decision": "accept",
+      "note": "j’aurais préféré 没有比较对象，不自然；改为 j’aurais aimé，并把 je n’avais pas le temps 改成 je n’ai pas eu le temps。"
+    },
+    {
+      "id": "g3-024",
+      "decision": "accept",
+      "note": "「入场前先读完表格」不合情理；改为进片场前先读安全须知（les consignes de sécurité）。"
+    },
+    {
+      "id": "g3-026",
+      "decision": "accept",
+      "note": "「挑完照片后把最好的发给我」逻辑重复；改为 envoie-les-moi。"
+    },
+    {
+      "id": "g3-030",
+      "decision": "accept",
+      "note": "commencer 的虚拟式和直陈式同形（commence），考不出虚拟式；改为 devenir → devienne，题干带虚词 ne。"
+    },
+    {
+      "id": "g3-036",
+      "decision": "accept",
+      "note": "trouver 的虚拟式 trouves 和直陈式同形；改为 avoir → aies，题干带虚词 n’。"
+    },
+    {
+      "id": "g3-039",
+      "decision": "accept",
+      "note": "après que + 复合过去时配复合过去时主句，先后关系不严谨；改为将来：Après que le tournage sera terminé, l’équipe rangera le matériel."
+    },
+    {
+      "id": "g3-043",
+      "decision": "accept",
+      "note": "拍纪录片应说 tourner un documentaire，改用 tourner。"
+    },
+    {
+      "id": "g3-044",
+      "decision": "accept",
+      "note": "为避免同一语法点里重复动词，和 g3-043 对调，改用 filmer。"
+    },
+    {
+      "id": "g3-046",
+      "decision": "accept",
+      "note": "与 g3-044 都是 hier → la veille；改为 la semaine dernière → la semaine précédente。"
+    },
+    {
+      "id": "g3-049",
+      "decision": "accept",
+      "note": "avant-hier 的标准转述是 l’avant-veille，替换 deux jours plus tôt。"
+    },
+    {
+      "id": "g3-056",
+      "decision": "accept",
+      "note": "解释补充：现在仍然成立的事实也可以保留现在时。"
+    },
+    {
+      "id": "g3-067",
+      "decision": "accept",
+      "note": "本批 auquel 已有三题；改为阴性 à laquelle（la question），选项相应调整。"
+    },
+    {
+      "id": "g3-073",
+      "decision": "accept",
+      "note": "与第二批 g2-071 的结尾都是 c’est la lumière；改为 c’est la taille des tableaux。"
+    },
+    {
+      "id": "g3-075",
+      "decision": "accept",
+      "note": "la simplicité du dialogue 改为更自然的 la simplicité des dialogues。"
+    },
+    {
+      "id": "g3-083",
+      "decision": "accept",
+      "note": "解释补充：vit 也可以是 vivre 的现在时，这里后面接 le réalisateur entrer，只能是 voir。"
+    }
+  ]
+}

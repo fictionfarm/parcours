@@ -1,0 +1,128 @@
+{
+  "batch": "grammar-02",
+  "reviewer": "opus-5.5",
+  "reviewedAt": "2026-10-20",
+  "summary": "DeepSeek（deepseek-flash）起草 100 题，规则检查 0 问题。Codex 盲做 99/100 一致，唯一分歧 g2-025 指出 déjà 的语序问题，同样的问题还在 g2-027、g2-030、g2-033、g2-034。逐题审核后改了 24 题：语序 5 题、答案不唯一 3 题（补直接引语）、与本批其他题重复 4 题、句子不自然 4 题、提示泄露答案 1 题、补可接受答案 1 题、解释不准确 6 题。改过题干或提示的 18 题由 Codex 重新盲做，18/18 一致。100 题全部上线。词汇等级尚未用 FLELex 复核。",
+  "items": [
+    {
+      "id": "g2-004",
+      "decision": "accept",
+      "note": "解释里的 à les enfants 改为 aux enfants。"
+    },
+    {
+      "id": "g2-025",
+      "decision": "accept",
+      "note": "Codex 盲做答 avions déjà tourné，正好指出语序问题。原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+    },
+    {
+      "id": "g2-027",
+      "decision": "accept",
+      "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+    },
+    {
+      "id": "g2-028",
+      "decision": "accept",
+      "note": "解释改正：过去分词要和前置的 l’ 配合，只是阳性单数没有词尾（原解释说不配合）。"
+    },
+    {
+      "id": "g2-029",
+      "decision": "accept",
+      "note": "原句 avait dit … depuis longtemps 不自然（瞬间动作配 depuis）；改为 Elle a compris que son frère lui ___ toute la vérité."
+    },
+    {
+      "id": "g2-030",
+      "decision": "accept",
+      "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+    },
+    {
+      "id": "g2-032",
+      "decision": "accept",
+      "note": "原句「到得太晚：电影节前一天开幕」逻辑别扭；改为 Nous sommes arrivés le deuxième jour : le festival ___ ses portes la veille."
+    },
+    {
+      "id": "g2-033",
+      "decision": "accept",
+      "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+    },
+    {
+      "id": "g2-034",
+      "decision": "accept",
+      "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+    },
+    {
+      "id": "g2-039",
+      "decision": "accept",
+      "note": "Maintenant … après le tournage 别扭；改为 Après le tournage, le plateau ___ de poussière."
+    },
+    {
+      "id": "g2-053",
+      "decision": "accept",
+      "note": "与 g2-063 都考 en arrivant，且「一到里昂就参观博物馆」不自然；改为 C’est en vivant à Lyon qu’il a découvert l’histoire du cinéma."
+    },
+    {
+      "id": "g2-054",
+      "decision": "accept",
+      "note": "tout en 不表示方式，且与 g2-061（看剧学法语）重复；改为 Elle s’est fait mal au dos en portant le matériel."
+    },
+    {
+      "id": "g2-055",
+      "decision": "accept",
+      "note": "解释改为「读剧本的时候做笔记」，原解释说成了方式。"
+    },
+    {
+      "id": "g2-058",
+      "decision": "accept",
+      "note": "tout en 不表示方式，去掉 tout；解释补充 tout en 的用法。"
+    },
+    {
+      "id": "g2-062",
+      "decision": "accept",
+      "note": "与 g2-057 都是「开门发现……」；改为 En traversant la rue, fais attention aux voitures."
+    },
+    {
+      "id": "g2-078",
+      "decision": "accept",
+      "note": "先行词是人，de qui 也正确，加入可接受答案。"
+    },
+    {
+      "id": "g2-084",
+      "decision": "accept",
+      "note": "提示里直接写了答案 ce que，改为「关系代词（作 dire 的宾语）」。"
+    },
+    {
+      "id": "g2-086",
+      "decision": "accept",
+      "note": "解释改正：de son film 已在句中，缺的是 penser 的直接宾语。"
+    },
+    {
+      "id": "g2-087",
+      "decision": "accept",
+      "note": "解释改正：qui 在间接疑问里问「谁」，这里问的是「发生了什么」。"
+    },
+    {
+      "id": "g2-088",
+      "decision": "accept",
+      "note": "原句 Il demande où partir 太省略；改为 Il me demande ___ partir en vacances cet hiver."
+    },
+    {
+      "id": "g2-092",
+      "decision": "accept",
+      "note": "原题从句主语可以是 il / elle / on，答案不唯一；补上直接引语 « J’arrive dans dix minutes. »"
+    },
+    {
+      "id": "g2-093",
+      "decision": "accept",
+      "note": "原题 qui j’attends、si j’attends 也成立；补上直接引语 « Qu’est-ce que tu attends ? »"
+    },
+    {
+      "id": "g2-094",
+      "decision": "accept",
+      "note": "与 g2-087 重复（ce qui se passe）；改为 « Qu’est-ce qui t’intéresse dans ce film ? » → ce qui m’intéresse，同时练人称变化。"
+    },
+    {
+      "id": "g2-095",
+      "decision": "accept",
+      "note": "原题 quand 也成立；补上直接引语，并练 vous → nous。"
+    }
+  ]
+}

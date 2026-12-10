@@ -1,0 +1,632 @@
+{
+  "batch": "grammar-03",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "items": 100,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g3-001",
+      "key": "j’aurais voulu",
+      "codex": "j’aurais voulu",
+      "agree": true
+    },
+    {
+      "id": "g3-002",
+      "key": "nous aurions fini",
+      "codex": "nous aurions fini",
+      "agree": true
+    },
+    {
+      "id": "g3-003",
+      "key": "elles seraient restées",
+      "codex": "elles seraient restées",
+      "agree": true
+    },
+    {
+      "id": "g3-004",
+      "key": "il aurait pris",
+      "codex": "il aurait pris",
+      "agree": true
+    },
+    {
+      "id": "g3-005",
+      "key": "vous seriez venus",
+      "codex": "vous seriez venus",
+      "agree": true
+    },
+    {
+      "id": "g3-006",
+      "key": "aurions eu",
+      "codex": "aurions eu",
+      "agree": true
+    },
+    {
+      "id": "g3-007",
+      "key": "aurais montré",
+      "codex": "aurais montré",
+      "agree": true
+    },
+    {
+      "id": "g3-008",
+      "key": "aurait choisi",
+      "codex": "aurait choisi",
+      "agree": true
+    },
+    {
+      "id": "g3-009",
+      "key": "auriez vu",
+      "codex": "auriez vu",
+      "agree": true
+    },
+    {
+      "id": "g3-010",
+      "key": "serait parti",
+      "codex": "serait parti",
+      "agree": true
+    },
+    {
+      "id": "g3-011",
+      "key": "aurais dû",
+      "codex": "aurais dû",
+      "agree": true
+    },
+    {
+      "id": "g3-012",
+      "key": "aurait fallu",
+      "codex": "aurait fallu",
+      "agree": true
+    },
+    {
+      "id": "g3-013",
+      "key": "aurais aimé",
+      "codex": "aurais aimé",
+      "agree": true
+    },
+    {
+      "id": "g3-014",
+      "key": "aurais pu",
+      "codex": "aurais pu",
+      "agree": true
+    },
+    {
+      "id": "g3-015",
+      "key": "je serai parti",
+      "codex": "je serai parti",
+      "agree": true
+    },
+    {
+      "id": "g3-016",
+      "key": "nous aurons décidé",
+      "codex": "nous aurons décidé",
+      "agree": true
+    },
+    {
+      "id": "g3-017",
+      "key": "elles seront revenues",
+      "codex": "elles seront revenues",
+      "agree": true
+    },
+    {
+      "id": "g3-018",
+      "key": "tu auras vu",
+      "codex": "tu auras vu",
+      "agree": true
+    },
+    {
+      "id": "g3-019",
+      "key": "il aura écrit",
+      "codex": "il aura écrit",
+      "agree": true
+    },
+    {
+      "id": "g3-020",
+      "key": "vous aurez reçu",
+      "codex": "vous aurez reçu",
+      "agree": true
+    },
+    {
+      "id": "g3-021",
+      "key": "auras acheté",
+      "codex": "auras acheté",
+      "agree": true
+    },
+    {
+      "id": "g3-022",
+      "key": "aurons fini",
+      "codex": "aurons fini",
+      "agree": true
+    },
+    {
+      "id": "g3-023",
+      "key": "sera arrivé",
+      "codex": "sera arrivé",
+      "agree": true
+    },
+    {
+      "id": "g3-024",
+      "key": "aurez lu",
+      "codex": "aurez lu",
+      "agree": true
+    },
+    {
+      "id": "g3-025",
+      "key": "aurai trouvé",
+      "codex": "aurai trouvé",
+      "agree": true
+    },
+    {
+      "id": "g3-026",
+      "key": "auras choisi",
+      "codex": "auras choisi",
+      "agree": true
+    },
+    {
+      "id": "g3-027",
+      "key": "aurons changé",
+      "codex": "aurons changé",
+      "agree": true
+    },
+    {
+      "id": "g3-028",
+      "key": "aura appris",
+      "codex": "aura appris",
+      "agree": true
+    },
+    {
+      "id": "g3-029",
+      "key": "fasse",
+      "codex": "fasse",
+      "agree": true
+    },
+    {
+      "id": "g3-030",
+      "key": "devienne",
+      "codex": "devienne",
+      "agree": true
+    },
+    {
+      "id": "g3-031",
+      "key": "comprenne",
+      "codex": "comprenne",
+      "agree": true
+    },
+    {
+      "id": "g3-032",
+      "key": "entende",
+      "codex": "entende",
+      "agree": true
+    },
+    {
+      "id": "g3-033",
+      "key": "plaise",
+      "codex": "plaise",
+      "agree": true
+    },
+    {
+      "id": "g3-034",
+      "key": "puissions",
+      "codex": "puissions",
+      "agree": true
+    },
+    {
+      "id": "g3-035",
+      "key": "revienne",
+      "codex": "revienne",
+      "agree": true
+    },
+    {
+      "id": "g3-036",
+      "key": "aies",
+      "codex": "aies",
+      "agree": true
+    },
+    {
+      "id": "g3-037",
+      "key": "voie",
+      "codex": "voie",
+      "agree": true
+    },
+    {
+      "id": "g3-038",
+      "key": "Bien que",
+      "codex": "Bien que",
+      "agree": true
+    },
+    {
+      "id": "g3-039",
+      "key": "Après que",
+      "codex": "Après que",
+      "agree": true
+    },
+    {
+      "id": "g3-040",
+      "key": "Pendant que",
+      "codex": "Pendant que",
+      "agree": true
+    },
+    {
+      "id": "g3-041",
+      "key": "parce qu’",
+      "codex": "parce qu’",
+      "agree": true
+    },
+    {
+      "id": "g3-042",
+      "key": "ait",
+      "codex": "ait",
+      "agree": true
+    },
+    {
+      "id": "g3-043",
+      "key": "tournait",
+      "codex": "tournait",
+      "agree": true
+    },
+    {
+      "id": "g3-044",
+      "key": "avaient filmé",
+      "codex": "avaient filmé",
+      "agree": true
+    },
+    {
+      "id": "g3-045",
+      "key": "commencerait",
+      "codex": "commencerait",
+      "agree": true
+    },
+    {
+      "id": "g3-046",
+      "key": "avait regardé",
+      "codex": "avait regardé",
+      "agree": true
+    },
+    {
+      "id": "g3-047",
+      "key": "viendrais",
+      "codex": "viendrais",
+      "agree": true
+    },
+    {
+      "id": "g3-048",
+      "key": "connaissait",
+      "codex": "connaissait",
+      "agree": true
+    },
+    {
+      "id": "g3-049",
+      "key": "avaient découvert",
+      "codex": "avaient découvert",
+      "agree": true
+    },
+    {
+      "id": "g3-050",
+      "key": "partirait",
+      "codex": "partirait",
+      "agree": true
+    },
+    {
+      "id": "g3-051",
+      "key": "ce jour-là",
+      "codex": "ce jour-là",
+      "agree": true
+    },
+    {
+      "id": "g3-052",
+      "key": "le lendemain",
+      "codex": "le lendemain",
+      "agree": true
+    },
+    {
+      "id": "g3-053",
+      "key": "la veille",
+      "codex": "la veille",
+      "agree": true
+    },
+    {
+      "id": "g3-054",
+      "key": "pouvait",
+      "codex": "pouvait",
+      "agree": true
+    },
+    {
+      "id": "g3-055",
+      "key": "avaient vu",
+      "codex": "avaient vu",
+      "agree": true
+    },
+    {
+      "id": "g3-056",
+      "key": "ouvrait",
+      "codex": "ouvrait",
+      "agree": true
+    },
+    {
+      "id": "g3-057",
+      "key": "dans laquelle",
+      "codex": "dans laquelle",
+      "agree": true
+    },
+    {
+      "id": "g3-058",
+      "key": "auxquels",
+      "codex": "auxquels",
+      "agree": true
+    },
+    {
+      "id": "g3-059",
+      "key": "à qui",
+      "codex": "à qui",
+      "agree": true
+    },
+    {
+      "id": "g3-060",
+      "key": "avec qui",
+      "codex": "avec qui",
+      "agree": true
+    },
+    {
+      "id": "g3-061",
+      "key": "auquel",
+      "codex": "auquel",
+      "agree": true
+    },
+    {
+      "id": "g3-062",
+      "key": "auquel",
+      "codex": "auquel",
+      "agree": true
+    },
+    {
+      "id": "g3-063",
+      "key": "duquel",
+      "codex": "duquel",
+      "agree": true
+    },
+    {
+      "id": "g3-064",
+      "key": "de laquelle",
+      "codex": "de laquelle",
+      "agree": true
+    },
+    {
+      "id": "g3-065",
+      "key": "duquel",
+      "codex": "duquel",
+      "agree": true
+    },
+    {
+      "id": "g3-066",
+      "key": "à qui",
+      "codex": "à qui",
+      "agree": true
+    },
+    {
+      "id": "g3-067",
+      "key": "à laquelle",
+      "codex": "à laquelle",
+      "agree": true
+    },
+    {
+      "id": "g3-068",
+      "key": "avec laquelle",
+      "codex": "avec laquelle",
+      "agree": true
+    },
+    {
+      "id": "g3-069",
+      "key": "sur lesquelles",
+      "codex": "sur lesquelles",
+      "agree": true
+    },
+    {
+      "id": "g3-070",
+      "key": "lequel",
+      "codex": "lequel",
+      "agree": true
+    },
+    {
+      "id": "g3-071",
+      "key": "que",
+      "codex": "que",
+      "agree": true
+    },
+    {
+      "id": "g3-072",
+      "key": "qui",
+      "codex": "qui",
+      "agree": true
+    },
+    {
+      "id": "g3-073",
+      "key": "qui",
+      "codex": "qui",
+      "agree": true
+    },
+    {
+      "id": "g3-074",
+      "key": "que",
+      "codex": "que",
+      "agree": true
+    },
+    {
+      "id": "g3-075",
+      "key": "c’est",
+      "codex": "c’est",
+      "agree": true
+    },
+    {
+      "id": "g3-076",
+      "key": "c’est",
+      "codex": "c’est",
+      "agree": true
+    },
+    {
+      "id": "g3-077",
+      "key": "décision",
+      "codex": "décision",
+      "agree": true
+    },
+    {
+      "id": "g3-078",
+      "key": "ouverture",
+      "codex": "ouverture",
+      "agree": true
+    },
+    {
+      "id": "g3-079",
+      "key": "entrée",
+      "codex": "entrée",
+      "agree": true
+    },
+    {
+      "id": "g3-080",
+      "key": "réalisation",
+      "codex": "réalisation",
+      "agree": true
+    },
+    {
+      "id": "g3-081",
+      "key": "faire",
+      "codex": "faire",
+      "agree": true
+    },
+    {
+      "id": "g3-082",
+      "key": "finir",
+      "codex": "finir",
+      "agree": true
+    },
+    {
+      "id": "g3-083",
+      "key": "voir",
+      "codex": "voir",
+      "agree": true
+    },
+    {
+      "id": "g3-084",
+      "key": "venir",
+      "codex": "venir",
+      "agree": true
+    },
+    {
+      "id": "g3-085",
+      "key": "être",
+      "codex": "être",
+      "agree": true
+    },
+    {
+      "id": "g3-086",
+      "key": "avoir",
+      "codex": "avoir",
+      "agree": true
+    },
+    {
+      "id": "g3-087",
+      "key": "prendre",
+      "codex": "prendre",
+      "agree": true
+    },
+    {
+      "id": "g3-088",
+      "key": "pouvoir",
+      "codex": "pouvoir",
+      "agree": true
+    },
+    {
+      "id": "g3-089",
+      "key": "savoir",
+      "codex": "savoir",
+      "agree": true
+    },
+    {
+      "id": "g3-090",
+      "key": "attendre",
+      "codex": "attendre",
+      "agree": true
+    },
+    {
+      "id": "g3-091",
+      "key": "tu fasses",
+      "codex": "tu fasses",
+      "agree": true
+    },
+    {
+      "id": "g3-092",
+      "key": "nous écrivions",
+      "codex": "nous écrivions",
+      "agree": true
+    },
+    {
+      "id": "g3-093",
+      "key": "ils veuillent",
+      "codex": "ils veuillent",
+      "agree": true
+    },
+    {
+      "id": "g3-094",
+      "key": "envoies",
+      "codex": "envoies",
+      "agree": true
+    },
+    {
+      "id": "g3-095",
+      "key": "tournions",
+      "codex": "tournions",
+      "agree": true
+    },
+    {
+      "id": "g3-096",
+      "key": "saches",
+      "codex": "saches",
+      "agree": true
+    },
+    {
+      "id": "g3-097",
+      "key": "soit",
+      "codex": "soit",
+      "agree": true
+    },
+    {
+      "id": "g3-098",
+      "key": "montions",
+      "codex": "montions",
+      "agree": true
+    },
+    {
+      "id": "g3-099",
+      "key": "connaissiez",
+      "codex": "connaissiez",
+      "agree": true
+    },
+    {
+      "id": "g3-100",
+      "key": "alliez",
+      "codex": "alliez",
+      "agree": true
+    }
+  ],
+  "rerun": {
+    "ids": [
+      "g3-005",
+      "g3-007",
+      "g3-013",
+      "g3-024",
+      "g3-026",
+      "g3-030",
+      "g3-036",
+      "g3-039",
+      "g3-043",
+      "g3-044",
+      "g3-046",
+      "g3-049",
+      "g3-067",
+      "g3-073",
+      "g3-075"
+    ],
+    "model": "gpt-6-astra",
+    "effort": "high",
+    "date": "2026-10-20",
+    "reason": "审核时改了这些题的题干、提示或选项，按新题重新盲做。第一次盲做 100/100 一致。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "[\"material-study\",\"oer3-toulouse-memories\",1,\"b44f436156c1b84561145f9da28c789c8187c5f6e7f13e070b8d85b019b1fb44\"]",
+  "lessonId": "oer3-toulouse-memories",
+  "lessonVersion": 1,
+  "sourceSha256": "b44f436156c1b84561145f9da28c789c8187c5f6e7f13e070b8d85b019b1fb44",
+  "stepId": "understand",
+  "questionId": "oer3-understand-study",
+  "answers": {
+    "oer3-understand-study": "Une maîtrise en littérature hispanique."
+  },
+  "attempts": [],
+  "revealedQuestionIds": [],
+  "collectedPhraseIds": [],
+  "outputDraft": "",
+  "createdAt": "2026-09-06T00:00:00Z",
+  "updatedAt": "2026-09-06T00:00:00Z"
+}

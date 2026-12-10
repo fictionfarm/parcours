@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benjour · 桌面预览</title>
+  <!-- Demo only: a simulated Mac desktop around the demo page, for judging the whole window.
+       Geometry follows the native shell: 52 px unified titlebar, 14 px buttons at x=19/39/59, y=19. -->
+  <style>
+    :root { color-scheme: light; --menubar: 26px; --dock: 84px; --radius: 26px; }
+    html, body { margin: 0; height: 100%; overflow: hidden; }
+    body {
+      font: 13px/1 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; color: #1d1d1f;
+      background:
+        radial-gradient(55% 65% at 12% 18%, #c9dcf2 0%, transparent 62%),
+        radial-gradient(45% 55% at 88% 22%, #f3d6cb 0%, transparent 62%),
+        radial-gradient(60% 65% at 72% 92%, #d3e4d5 0%, transparent 62%),
+        radial-gradient(45% 50% at 22% 88%, #e6dcf1 0%, transparent 62%),
+        #eceef2;
+    }
+    .menubar { position: fixed; inset: 0 0 auto; height: var(--menubar); display: flex; align-items: center; gap: 20px; padding: 0 16px;
+      background: rgba(255,255,255,.22); -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); z-index: 2; }
+    .menubar b { font-weight: 700; }
+    .help { position: relative; }
+    .help-menu { position: absolute; top: calc(100% + 8px); left: -8px; min-width: 156px; padding: 4px; border: .5px solid rgba(0,0,0,.12); border-radius: 8px; background: rgba(255,255,255,.88); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+    .menubar .help-menu button { display: block; box-sizing: border-box; width: 100%; padding: 8px 12px; cursor: pointer; }
+    .help-menu button:hover { background: rgba(0,0,0,.05); }
+    .menubar .end { margin-left: auto; display: flex; align-items: center; gap: 16px; }
+    .menubar button { all: unset; cursor: default; padding: 3px 7px; border-radius: 5px; font-variant-numeric: tabular-nums; }
+    .menubar button[aria-pressed="true"] { background: rgba(0,0,0,.1); }
+    .menubar button:focus-visible { outline: 2px solid #0a84ff; }
+    .stage { position: fixed; top: var(--menubar); bottom: var(--dock); left: 0; right: 0; display: grid; place-items: center; }
+    .frame { position: relative; }
+    .window { position: absolute; left: 0; top: 0; transform-origin: 0 0; border-radius: var(--radius); overflow: hidden;
+      background: rgba(242,242,246,.6); -webkit-backdrop-filter: blur(50px) saturate(1.8); backdrop-filter: blur(50px) saturate(1.8);
+      box-shadow: 0 0 0 .5px rgba(0,0,0,.24), 0 24px 72px rgba(0,0,0,.26), 0 6px 18px rgba(0,0,0,.1); }
+    .window[data-preview-state="pending"], .window[data-preview-state="onboarding"] { background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+    .window[data-preview-state="pending"] .lights, .window[data-preview-state="onboarding"] .lights { display: none; }
+    .window[data-preview-state="pending"]::after, .window[data-preview-state="onboarding"]::after { display: none; }
+    .window[data-preview-state="transition"] { background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+    .window[data-preview-state="transition"] .lights { animation: reveal-chrome calc(var(--duration-lg, 400ms) * 1.5) var(--ease-out, cubic-bezier(0,0,.58,1)) both; }
+    @keyframes reveal-chrome { 0%, 45% { opacity: 0; } 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .window[data-preview-state="transition"] .lights { animation: none; } }
+    .window::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(255,255,255,.4); pointer-events: none; }
+    .window iframe { display: block; width: 100%; height: 100%; border: 0; background: transparent; }
+    .lights { position: absolute; left: 19px; top: 19px; display: flex; gap: 6px; z-index: 1; }
+    .lights span { width: 14px; height: 14px; border-radius: 50%; box-shadow: inset 0 0 0 .5px rgba(0,0,0,.18); }
+    .lights span:nth-child(1) { background: #ff5f57; }
+    .lights span:nth-child(2) { background: #febc2e; }
+    .lights span:nth-child(3) { background: #28c840; }
+    .dock { position: fixed; bottom: 8px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; padding: 7px 10px 9px; border-radius: 22px;
+      background: rgba(255,255,255,.34); -webkit-backdrop-filter: blur(28px) saturate(1.6); backdrop-filter: blur(28px) saturate(1.6);
+      box-shadow: 0 0 0 .5px rgba(0,0,0,.14), 0 10px 30px rgba(0,0,0,.12); }
+    .dock figure { margin: 0; display: grid; justify-items: center; gap: 4px; }
+    .dock img { width: 54px; height: 54px; display: block; }
+    .dock i { width: 4px; height: 4px; border-radius: 50%; background: rgba(0,0,0,.55); }
+    /* 预览-蜡笔风格: a paper desk and an opaque paper window; the app inside draws the rest. */
+    body[data-skin="crayon"] { background: #f1ebdf !important; }
+    body[data-skin="crayon"] .window { background: #fbf8f1; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  </style>
+</head>
+<body>
+  <div class="menubar">
+    <b>Benjour</b><span>文件</span><span>编辑</span><span>显示</span><span>学习</span><span>窗口</span><div class="help">
+      <button id="help-toggle" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="demo-help-menu">帮助</button>
+      <div id="demo-help-menu" class="help-menu" role="menu" aria-label="帮助" hidden>
+        <button id="show-onboarding" type="button" role="menuitem">重新查看引导</button>
+      </div>
+    </div>
+    <div class="end">
+      <button type="button" id="skin-toggle" aria-pressed="false" title="只在演示里换一套蜡笔皮肤，随时可以关掉">预览-蜡笔风格</button>
+      <span role="group" aria-label="窗口尺寸">
+        <button type="button" data-size="1440x900">1440 × 900</button>
+        <button type="button" data-size="1040x700">1040 × 700</button>
+      </span>
+      <span id="clock"></span>
+    </div>
+  </div>
+  <main class="stage">
+    <div class="frame" id="frame">
+      <div class="window" id="window" data-preview-state="pending">
+        <div class="lights" aria-hidden="true"><span></span><span></span><span></span></div>
+        <iframe id="demo-app" title="Benjour" data-src="/?frame=mac#/"></iframe>
+      </div>
+    </div>
+  </main>
+  <div class="dock" aria-hidden="true"><figure><img src="/scripts/demo/assets/benjour-icon.png" alt="" title="Benjour 本本猪"><i></i></figure></div>
+  <script>
+    const stage = document.querySelector('.stage'), frame = document.getElementById('frame'), win = document.getElementById('window')
+    const preview = document.getElementById('demo-app')
+    const previewURL = new URL(preview.dataset.src, location.href)
+    if (new URLSearchParams(location.search).get('onboarding') === '1') previewURL.searchParams.set('onboarding', '1')
+    const SKIN_KEY = 'parcours.v7.skin', skinToggle = document.getElementById('skin-toggle')
+    let crayon = false
+    try { crayon = localStorage.getItem(SKIN_KEY) === 'crayon' } catch { /* Preview still works without storage. */ }
+    const applySkin = () => {
+      skinToggle.setAttribute('aria-pressed', String(crayon))
+      if (crayon) document.body.dataset.skin = 'crayon'; else delete document.body.dataset.skin
+      previewURL.searchParams.set('skin', crayon ? 'crayon' : 'off')
+    }
+    applySkin()
+    preview.src = previewURL.href
+    skinToggle.addEventListener('click', () => {
+      crayon = !crayon
+      try { if (crayon) localStorage.setItem(SKIN_KEY, 'crayon'); else localStorage.removeItem(SKIN_KEY) } catch { /* Preview still works without storage. */ }
+      applySkin()
+      previewURL.searchParams.delete('onboarding')
+      preview.src = previewURL.href
+    })
+    addEventListener('message', (event) => {
+      if (event.origin !== location.origin || event.source !== preview.contentWindow) return
+      if (event.data?.type === 'benjour:preview-state' && ['onboarding', 'transition', 'app'].includes(event.data.state)) win.dataset.previewState = event.data.state
+    })
+    const help = document.getElementById('help-toggle'), helpMenu = document.getElementById('demo-help-menu'), showOnboarding = document.getElementById('show-onboarding')
+    const setHelp = (open, focus = false) => {
+      helpMenu.hidden = !open; help.setAttribute('aria-expanded', String(open))
+      if (focus) (open ? showOnboarding : help).focus()
+    }
+    help.addEventListener('click', () => setHelp(helpMenu.hidden, true))
+    help.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); setHelp(true, true) }
+    })
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !helpMenu.hidden) { event.preventDefault(); setHelp(false, true) }
+    })
+    document.addEventListener('click', (event) => { if (!event.target.closest('.help')) setHelp(false) })
+    document.querySelector('.help').addEventListener('focusout', (event) => { if (!event.currentTarget.contains(event.relatedTarget)) setHelp(false) })
+    showOnboarding.addEventListener('click', () => {
+      setHelp(false); preview.focus()
+      preview.contentWindow?.postMessage({ type: 'benjour:show-onboarding' }, location.origin)
+    })
+    const buttons = [...document.querySelectorAll('[data-size]')]
+    let size = [1440, 900]
+    try { const saved = localStorage.getItem('parcours.demo.window'); if (saved) size = saved.split('x').map(Number) } catch { /* Preview still works without storage. */ }
+    function layout() {
+      const [w, h] = size, box = stage.getBoundingClientRect()
+      const scale = Math.min(1, (box.width - 48) / w, (box.height - 32) / h)
+      win.style.width = `${w}px`; win.style.height = `${h}px`; win.style.transform = `scale(${scale})`
+      frame.style.width = `${w * scale}px`; frame.style.height = `${h * scale}px`
+      for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.size === `${w}x${h}`))
+    }
+    for (const b of buttons) b.addEventListener('click', () => {
+      size = b.dataset.size.split('x').map(Number)
+      try { localStorage.setItem('parcours.demo.window', b.dataset.size) } catch { /* Preview still works without storage. */ }
+      layout()
+    })
+    addEventListener('resize', layout); layout()
+    const clock = document.getElementById('clock'), format = new Intl.DateTimeFormat('zh-CN', { month: 'numeric', day: 'numeric', weekday: 'short', hour: '2-digit', minute: '2-digit' })
+    const tick = () => { clock.textContent = format.format(new Date()) }
+    tick(); setInterval(tick, 10_000)
+  </script>
+  <script type="module">
+    import { startDemoGlass } from '/scripts/demo/glass.ts'
+    import { startButtonMotion } from '/src/v3/ui/buttonMotion.ts'
+    startDemoGlass({ desktop: true })
+    startButtonMotion()
+  </script>
+</body>
+</html>

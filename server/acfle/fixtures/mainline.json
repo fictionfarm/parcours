@@ -1,0 +1,33 @@
+[
+  {
+    "blindCheck": { "status": "agree" },
+    "id": "acfle:phase4-invente:1", "kind": "choice", "prompt": "Quel mot est un fruit ?",
+    "instruction": "Choisissez la bonne réponse.", "blanks": 0,
+    "choices": ["pomme", "chaise", "train"], "answers": [["pomme"]], "correctChoiceIndex": 0,
+    "sourceRef": { "kind": "acfle", "id": "phase4-invente", "label": "ac-fle · Exemple inventé" }, "level": "A1"
+  },
+  {
+    "blindCheck": { "status": "agree" },
+    "id": "acfle:phase4-invente:2", "kind": "blank",
+    "prompt": "1. Hugo est sportif. Inès est {{1}}.\n2) Luc est petit. Léa est {{2}}.",
+    "instruction": "Complétez les phrases au féminin.", "blanks": 2,
+    "answers": [["sportive"], ["petite"]],
+    "sourceRef": { "kind": "acfle", "id": "phase4-invente", "label": "ac-fle · Exemple inventé" }, "level": "A1"
+  },
+  {
+    "blindCheck": { "status": "agree" },
+    "id": "acfle:phase4-invente:3", "kind": "drag",
+    "prompt": "1. Le livre est {{1}} la table.\n2. Le chat se cache {{2}} la porte.",
+    "instruction": "Placez les mots.", "blanks": 2,
+    "choices": ["sur", "derrière", "sur"], "answers": [["sur"], ["derrière"]],
+    "sourceRef": { "kind": "acfle", "id": "phase4-invente", "label": "ac-fle · Exemple inventé" }, "level": "A1"
+  },
+  {
+    "blindCheck": { "status": "agree" },
+    "id": "acfle:phase4-invente:4", "kind": "blank",
+    "prompt": "Transformez au pluriel : « Il est prêt. »\n{{1}}",
+    "instruction": "Écrivez la phrase entière.", "blanks": 1,
+    "answers": [["Ils sont prêts.", "Ils sont tous prêts."]],
+    "sourceRef": { "kind": "acfle", "id": "phase4-invente", "label": "ac-fle · Exemple inventé" }, "level": "A1"
+  }
+]

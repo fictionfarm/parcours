@@ -1,0 +1,3204 @@
+{
+  "batch": "grammar-04",
+  "title": "语法进阶 · 第四批（文学原文）",
+  "createdAt": "2026-10-23",
+  "author": "deepseek-flash",
+  "levelBasis": "docs/learning-system-v3.md 3.1（语法进阶表）；句子取自 content/literature 的四篇公版原文",
+  "items": [
+    {
+      "id": "g4-001",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« L’ennui lui vint. » 句中 vint 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "venir",
+        "vivre",
+        "voir"
+      ],
+      "answer": "venir",
+      "accept": [],
+      "explanationZh": "vint 是 venir 的简单过去时第三人称单数；这是书面叙事里的简单过去时。不要和 voir 的 vit 混淆：venir 的简单过去时词干是 vin-。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 16,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "venir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-002",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Quand la chèvre blanche arriva dans la montagne, ce fut un ravissement général. » 句中 fut 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "être",
+        "faire",
+        "falloir"
+      ],
+      "answer": "être",
+      "accept": [],
+      "explanationZh": "fut 是 être 的简单过去时；不要读成 faire 的 fit。这里 ce fut 表示「那成了一个……」。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 36,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "être",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-003",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Elle se retourna et vit dans l’ombre deux oreilles courtes, toutes droites, avec deux yeux qui reluisaient… » 句中 vit 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "voir",
+        "vivre",
+        "venir"
+      ],
+      "answer": "voir",
+      "accept": [],
+      "explanationZh": "vit 是 voir 的简单过去时；venir 的简单过去时是 vint，两个形式只差一个字母。句中是「看见」而不是「来」。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 53,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "voir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-004",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Elle écouta les clochettes d’un troupeau qu’on ramenait, et se sentit l’âme toute triste… » 句中 sentit 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "sentir",
+        "servir",
+        "sortir"
+      ],
+      "answer": "sentir",
+      "accept": [],
+      "explanationZh": "sentit 是 sentir 的简单过去时；servir 的简单过去时是 servit，sortir 是 sortit，注意词干。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 46,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "sentir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-005",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Mme Forestier alla vers son armoire à glace, prit un large coffret » 句中 prit 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "prendre",
+        "peindre",
+        "perdre"
+      ],
+      "answer": "prendre",
+      "accept": [],
+      "explanationZh": "prit 是 prendre 的简单过去时；peindre 的简单过去时是 peignit，perdre 是 perdit。句中后面接 un large coffret，是「拿」。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 42,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "prendre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-006",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Mme Loisel eut un succès. » 句中 eut 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "avoir",
+        "être",
+        "aller"
+      ],
+      "answer": "avoir",
+      "accept": [],
+      "explanationZh": "eut 是 avoir 的简单过去时；être 的简单过去时是 fut。eut un succès 表示「获得了成功」。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 52,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avoir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-007",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Et il sortit. » 句中 sortit 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "sortir",
+        "sentir",
+        "servir"
+      ],
+      "answer": "sortir",
+      "accept": [],
+      "explanationZh": "sortit 是 sortir 的简单过去时；sentir 是 sentit，servir 是 servit。句中是「他出去了」。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 78,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "sortir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-008",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Loisel revint le soir, avec la figure creusée, pâlie ; il n’avait rien découvert. » 句中 revint 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "revenir",
+        "retenir",
+        "redevenir"
+      ],
+      "answer": "revenir",
+      "accept": [],
+      "explanationZh": "revint 是 revenir 的简单过去时；retenir 的简单过去时是 retint。re- 表示「回来」。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 82,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "revenir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-009",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Mme Loisel connut la vie horrible des nécessiteux. » 句中 connut 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "connaître",
+        "conduire",
+        "construire"
+      ],
+      "answer": "connaître",
+      "accept": [],
+      "explanationZh": "connut 是 connaître 的简单过去时；conduire 是 conduisit，construire 是 construisit。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 98,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "connaître",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-010",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Tout à coup elle découvrit, dans une boîte de satin noir, une superbe rivière de diamants ; et son cœur se mit à battre d’un désir immodéré. » 句中 découvrit 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "découvrir",
+        "décrire",
+        "décider"
+      ],
+      "answer": "découvrir",
+      "accept": [],
+      "explanationZh": "découvrit 是 découvrir 的简单过去时；décrire 是 décrivit，décider 是 décida。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 47,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "découvrir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-011",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Par un après-midi du mois d’août, une légère voiture s’arrêta brusquement devant les deux chaumières » 句中 s’arrêta 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "s’arrêter",
+        "arriver",
+        "attendre"
+      ],
+      "answer": "s’arrêter",
+      "accept": [],
+      "explanationZh": "s’arrêta 是代词式动词 s’arrêter 的简单过去时；arriver 的简单过去时是 arriva。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 5,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "s’arrêter",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-012",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Et, sautant de la voiture, elle courut aux enfants, prit un des deux derniers, celui des Tuvache » 句中 courut 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "courir",
+        "croire",
+        "couvrir"
+      ],
+      "answer": "courir",
+      "accept": [],
+      "explanationZh": "courut 是 courir 的简单过去时；croire 的简单过去时是 crut，少一个 ou。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 10,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "courir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-013",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Ils étaient là, en train de fendre du bois pour la soupe ; ils se redressèrent tout surpris, donnèrent des chaises et attendirent. » 句中 attendirent 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "attendre",
+        "entendre",
+        "éteindre"
+      ],
+      "answer": "attendre",
+      "accept": [],
+      "explanationZh": "attendirent 是 attendre 的简单过去时第三人称复数；entendre 是 entendirent，éteindre 是 éteignirent。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 15,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "attendre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-014",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Le second mourut ; Charlot resta seul à peiner avec le vieux père pour nourrir la mère et deux autres sœurs cadettes qu’il avait. » 句中 mourut 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "mourir",
+        "monter",
+        "mordre"
+      ],
+      "answer": "mourir",
+      "accept": [],
+      "explanationZh": "mourut 是 mourir 的简单过去时；monter 是 monta，mordre 是 mordit。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 62,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "mourir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-015",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« On le conduisit chez le maire, chez l’adjoint, chez le curé, chez l’instituteur. » 句中 conduisit 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "conduire",
+        "construire",
+        "connaître"
+      ],
+      "answer": "conduire",
+      "accept": [],
+      "explanationZh": "conduisit 是 conduire 的简单过去时；construire 是 construisit，connaître 是 connut。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 71,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "conduire",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-016",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Le capitaine Baker se crut, tout d’abord, en présence d’un écueil inconnu » 句中 crut 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "croire",
+        "courir",
+        "crier"
+      ],
+      "answer": "croire",
+      "accept": [],
+      "explanationZh": "crut 是 croire 的简单过去时；courir 是 courut。se crut en présence de... 表示「以为自己面对的是……」。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 5,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "croire",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-017",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Les journalistes, qui font profession de science en lutte avec ceux qui font profession d’esprit, versèrent des flots d’encre pendant cette mémorable campagne ; quelques-uns même, deux ou trois gouttes de sang, car du serpent de mer, ils en vinrent aux personnalités les plus offensantes. » 句中 vinrent 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "venir",
+        "vivre",
+        "voir"
+      ],
+      "answer": "venir",
+      "accept": [],
+      "explanationZh": "vinrent 是 venir 的简单过去时第三人称复数；voir 的简单过去时是 virent。en venir à 表示「进而谈到」。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 10,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "venir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-018",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Le monstre redevint îlot, rocher, écueil, mais écueil fuyant, indéterminable, insaisissable. » 句中 redevint 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "redevenir",
+        "revenir",
+        "retenir"
+      ],
+      "answer": "redevenir",
+      "accept": [],
+      "explanationZh": "redevint 是 redevenir 的简单过去时；revenir 是 revint，retenir 是 retint。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 12,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "redevenir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-019",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« On ne put le savoir » 句中 put 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "pouvoir",
+        "prendre",
+        "paraître"
+      ],
+      "answer": "pouvoir",
+      "accept": [],
+      "explanationZh": "put 是 pouvoir 的简单过去时；prendre 是 prit，paraître 是 parut。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 14,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "pouvoir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-020",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Une telle voie d’eau ne pouvait être aveuglée, et le Scotia, ses roues à demi noyées, dut continuer ainsi son voyage. » 句中 dut 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "devoir",
+        "dire",
+        "devenir"
+      ],
+      "answer": "devoir",
+      "accept": [],
+      "explanationZh": "dut 是 devoir 的简单过去时；dire 是 dit，devenir 是 devint。dut continuer 表示「不得不继续」。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 24,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "devoir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-021",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« À quatre heures dix-sept minutes du soir, pendant le lunch des passagers réunis dans le grand salon, un choc, peu sensible, en somme, se produisit sur la coque du Scotia, par sa hanche et un peu en arrière de la roue de bâbord. » 句中 se produisit 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "se produire",
+        "prendre",
+        "promettre"
+      ],
+      "answer": "se produire",
+      "accept": [],
+      "explanationZh": "se produisit 是代词式动词 se produire 的简单过去时；prendre 是 prit，promettre 是 promit。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 19,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "se produire",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-022",
+      "point": "passe-simple-reconnaissance",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "« Cet intelligent industriel fonda, en 1840, un service postal entre Liverpool et Halifax » 句中 fonda 的原形是 ___ 。",
+      "hint": "看句中的简单过去时，选它的原形",
+      "options": [
+        "fonder",
+        "fondre",
+        "fendre"
+      ],
+      "answer": "fonder",
+      "accept": [],
+      "explanationZh": "fonda 是 fonder 的简单过去时；fondre 的简单过去时是 fondit，fendre 是 fendit。这里 fonda un service postal 是「创办了邮政服务」。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 16,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "fonder",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-023",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Ni les caresses de leur maître, ni la peur du loup, rien ne les ___.",
+      "hint": "retenir · 未完成过去时",
+      "answer": "retenait",
+      "accept": [],
+      "explanationZh": "retenait 是 retenir 的未完成过去时，表示过去持续的状态；主语是 rien，用第三人称单数。",
+      "verb": {
+        "inf": "retenir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 6,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "retenait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-024",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La chèvre ___ très heureuse et broutait l’herbe de si bon cœur que M. Seguin était ravi.",
+      "hint": "se trouver · 未完成过去时",
+      "answer": "se trouvait",
+      "accept": [],
+      "explanationZh": "se trouvait 是 se trouver 的未完成过去时，和后面的 broutait 一起描写过去的状态。",
+      "verb": {
+        "inf": "se trouver",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 11,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "se trouvait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-025",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "M. Seguin s’apercevait bien que sa chèvre avait quelque chose, mais il ne ___ pas ce que c’était…",
+      "hint": "savoir · 未完成过去时",
+      "answer": "savait",
+      "accept": [],
+      "explanationZh": "savait 是 savoir 的未完成过去时；这里描写 M. Seguin 过去不知道的事。",
+      "verb": {
+        "inf": "savoir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 17,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "savait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-026",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "De temps en temps la chèvre de M. Seguin ___ les étoiles danser dans le ciel clair, et elle se disait :",
+      "hint": "regarder · 未完成过去时",
+      "answer": "regardait",
+      "accept": [],
+      "explanationZh": "regardait 是 regarder 的未完成过去时，表示过去反复发生的动作；后面 se disait 也是未完成过去时。",
+      "verb": {
+        "inf": "regarder",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 58,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "regardait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-027",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La vue de la petite Bretonne qui ___ son humble ménage éveillait en elle des regrets désolés et des rêves éperdus.",
+      "hint": "faire · 未完成过去时",
+      "answer": "faisait",
+      "accept": [],
+      "explanationZh": "faisait 是 faire 的未完成过去时，描写过去反复出现的场景：qui faisait son humble ménage。",
+      "verb": {
+        "inf": "faire",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 2,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "faisait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-028",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle avait une amie riche, une camarade de couvent qu’elle ne ___ plus aller voir, tant elle souffrait en revenant.",
+      "hint": "vouloir · 未完成过去时",
+      "answer": "voulait",
+      "accept": [],
+      "explanationZh": "voulait 是 vouloir 的未完成过去时；ne voulait plus 表示「不再愿意」。",
+      "verb": {
+        "inf": "vouloir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 5,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "voulait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-029",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle ___ les parures devant la glace, hésitait, ne pouvait se décider à les quitter, à les rendre.",
+      "hint": "essayer · 未完成过去时",
+      "answer": "essayait",
+      "accept": [],
+      "explanationZh": "essayait 是 essayer 的未完成过去时；注意 -ayer 动词在未完成过去时保留 y。",
+      "verb": {
+        "inf": "essayer",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 44,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "essayait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-030",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Ils ___ vers la Seine, désespérés, grelottants.",
+      "hint": "descendre · 未完成过去时",
+      "answer": "descendaient",
+      "accept": [],
+      "explanationZh": "descendaient 是 descendre 的未完成过去时，主语 ils 是复数；这里描写他们当时正往下走。",
+      "verb": {
+        "inf": "descendre",
+        "tense": "imparfait",
+        "person": "ils"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 59,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "descendaient",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-031",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Mais elle revint la semaine suivante, s’assit elle-même par terre, prit le moutard dans ses bras, le bourra de gâteaux, donna des bonbons à tous les autres ; et joua avec eux comme une gamine, tandis que son mari ___ patiemment dans sa frêle voiture.",
+      "hint": "attendre · 未完成过去时",
+      "answer": "attendait",
+      "accept": [],
+      "explanationZh": "attendait 是 attendre 的未完成过去时，表示过去正在等待；tandis que 引出同时的背景动作。",
+      "verb": {
+        "inf": "attendre",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 11,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "attendait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-032",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La paysanne ___ à comprendre.",
+      "hint": "commencer · 未完成过去时",
+      "answer": "commençait",
+      "accept": [],
+      "explanationZh": "commençait 是 commencer 的未完成过去时；-cer 动词在 a、o 前要加 cedilla，所以是 commençait。",
+      "verb": {
+        "inf": "commencer",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 20,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "commençait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-033",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "On la citait ; et Charlot, qui ___ dix-huit ans, élevé avec cette idée qu’on lui répétait sans répit, se jugeait lui-même supérieur à ses camarades parce qu’on ne l’avait pas vendu.",
+      "hint": "prendre · 未完成过去时",
+      "answer": "prenait",
+      "accept": [],
+      "explanationZh": "prenait 是 prendre 的未完成过去时；qui prenait dix-huit ans 表示「当时快十八岁」。",
+      "verb": {
+        "inf": "prendre",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 60,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "prenait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-034",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "L’homme ne ___ rien, grave et réfléchi ; mais il approuvait sa femme d’un mouvement continu de la tête.",
+      "hint": "dire · 未完成过去时",
+      "answer": "disait",
+      "accept": [],
+      "explanationZh": "disait 是 dire 的未完成过去时，描写 L’homme 过去的状态。",
+      "verb": {
+        "inf": "dire",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 26,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "disait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-035",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle n’___ pas de toilettes, pas de bijoux, rien.",
+      "hint": "avoir · 未完成过去时",
+      "answer": "avait",
+      "accept": [],
+      "explanationZh": "avait 是 avoir 的未完成过去时；Elle n’avait pas de toilettes 表示她当时没有礼服。",
+      "verb": {
+        "inf": "avoir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 4,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-036",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le Scotia, divisé en sept compartiments par des cloisons étanches, ___ braver impunément une voie d’eau.",
+      "hint": "devoir · 未完成过去时",
+      "answer": "devait",
+      "accept": [],
+      "explanationZh": "devait 是 devoir 的未完成过去时；这里表示「按设计本应能够」：分成七个水密舱的 Scotia 本来不怕漏水。",
+      "verb": {
+        "inf": "devoir",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 22,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "devait",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释改正：devait 在这里是「按设计本应能够」，原解释说成「当时得面对」。"
+      }
+    },
+    {
+      "id": "g4-037",
+      "point": "passe-compose-imparfait-recit",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Son tirant d’eau ___ alors de six mètres soixante-dix centimètres, et son déplacement de six mille six cent vingt-quatre mètres cubes.",
+      "hint": "être · 未完成过去时",
+      "answer": "était",
+      "accept": [],
+      "explanationZh": "était 是 être 的未完成过去时，描写过去船只的吃水情况。",
+      "verb": {
+        "inf": "être",
+        "tense": "imparfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 18,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "était",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-038",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il fallait donc que l’outil perforant qui l’avait produite fût d’une trempe peu commune — et après avoir été lancé avec une force prodigieuse, ayant ainsi percé une tôle de quatre centimètres, il ___ se retirer de lui-même par un mouvement rétrograde et vraiment inexplicable.",
+      "hint": "devoir · 愈过去时",
+      "answer": "avait dû",
+      "accept": [],
+      "explanationZh": "avait dû 是 devoir 的愈过去时；il avait dû se retirer 表示「它当时想必已经退回去了」。",
+      "verb": {
+        "inf": "devoir",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 25,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait dû",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-039",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "L’accident ___ vers cinq heures du matin, lorsque le jour commençait à poindre.",
+      "hint": "arriver · 愈过去时",
+      "answer": "était arrivé",
+      "accept": [],
+      "explanationZh": "était arrivé 是 arriver 的愈过去时；arriver 用 être 作助动词，过去分词与 l’accident（阳性单数）一致。",
+      "verb": {
+        "inf": "arriver",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 14,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "était arrivé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-040",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Comme s’il l’___ un mois auparavant.",
+      "hint": "voir · 愈过去时",
+      "answer": "avait vu",
+      "accept": [],
+      "explanationZh": "avait vu 是 voir 的愈过去时；comme si 后面用愈过去时表示「仿佛在此之前已经见过」。",
+      "verb": {
+        "inf": "voir",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 70,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-041",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Au bout d’une semaine, ils ___ toute espérance.",
+      "hint": "perdre · 愈过去时",
+      "answer": "avaient perdu",
+      "accept": [],
+      "explanationZh": "avaient perdu 是 perdre 的愈过去时；助动词 avoir，过去分词不随主语变化。",
+      "verb": {
+        "inf": "perdre",
+        "tense": "plus-que-parfait",
+        "person": "ils"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 85,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avaient perdu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-042",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Mais parfois, lorsque son mari était au bureau, elle s’asseyait auprès de la fenêtre, et elle songeait à cette soirée d’autrefois, à ce bal, où elle ___ si belle et si fêtée.",
+      "hint": "être · 愈过去时",
+      "answer": "avait été",
+      "accept": [],
+      "explanationZh": "avait été 是 être 的愈过去时；这里表示在这次回忆之前「曾经那么美」。",
+      "verb": {
+        "inf": "être",
+        "tense": "plus-que-parfait",
+        "person": "il",
+        "gender": "f"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 104,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait été",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-043",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Et maintenant qu’elle ___, elle lui dirait tout.",
+      "hint": "payer · 愈过去时",
+      "answer": "avait payé",
+      "accept": [],
+      "explanationZh": "avait payé 是 payer 的愈过去时；在「她要把一切告诉他」之前，她已经还清了债。",
+      "verb": {
+        "inf": "payer",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 107,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait payé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-044",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Or, un dimanche, comme elle ___ faire un tour aux Champs-Élysées",
+      "hint": "aller · 愈过去时",
+      "answer": "était allée",
+      "accept": [],
+      "explanationZh": "était allée 是 aller 的愈过去时；aller 用 être 作助动词，过去分词与 elle（Mathilde，阴性单数）配合。",
+      "verb": {
+        "inf": "aller",
+        "tense": "plus-que-parfait",
+        "person": "il",
+        "gender": "f"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 106,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "était allée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-045",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La fermière ___, toute furieuse.",
+      "hint": "se lever · 愈过去时",
+      "answer": "s’était levée",
+      "accept": [],
+      "explanationZh": "s’était levée 是 se lever 的愈过去时；助动词 être，过去分词与 la fermière（阴性单数）配合。",
+      "verb": {
+        "inf": "se lever",
+        "tense": "plus-que-parfait",
+        "person": "il",
+        "gender": "f"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 24,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "s’était levée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-046",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La mère Tuvache ___ par se croire supérieure à toute la contrée parce qu’elle n’avait pas vendu Charlot.",
+      "hint": "finir · 愈过去时",
+      "answer": "avait fini",
+      "accept": [],
+      "explanationZh": "avait fini 是 finir 的愈过去时；avoir fini par 表示「最终……」。",
+      "verb": {
+        "inf": "finir",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 58,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait fini",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-047",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Malheureusement, il ___ la fenêtre, et à peine eut-il le dos tourné, que la petite s’en alla…",
+      "hint": "oublier · 愈过去时",
+      "answer": "avait oublié",
+      "accept": [],
+      "explanationZh": "avait oublié 是 oublier 的愈过去时：他把山羊关进棚里时就已经忘了关窗，这件事比后面山羊逃走更早。",
+      "verb": {
+        "inf": "oublier",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 34,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait oublié",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释改正：他关山羊时已经忘了关窗。"
+      }
+    },
+    {
+      "id": "g4-048",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Cependant il ne se découragea pas, et, après avoir perdu six chèvres de la même manière, il ___ acheta une septième ; seulement, cette fois, il eut soin de la prendre toute jeune, pour qu’elle s’habituât mieux à demeurer chez lui.",
+      "hint": "部分冠词代词，代替 des chèvres",
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "en 代替 des chèvres，放在变位动词前：il en acheta une septième（他又买了一只）。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 9,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-049",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Gringoire, qu’elle était jolie la petite chèvre de M. Seguin ! qu’elle était jolie avec ses yeux doux, sa barbiche de sous-officier, ses sabots noirs et luisants, ses cornes zébrées et ses longs poils blancs qui ___ faisaient une houppelande !",
+      "hint": "间接宾语代词，指 la chèvre",
+      "answer": "lui",
+      "accept": [],
+      "explanationZh": "lui 是间接宾语代词，代替 à la chèvre；ses longs poils blancs qui lui faisaient une houppelande：长长的白毛像给它披了一件斗篷。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 10,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "lui",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释改正：长毛像给它披了一件斗篷，不是「做了一件斗篷」。"
+      }
+    },
+    {
+      "id": "g4-050",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Les chèvres, il ___ faut du large.",
+      "hint": "间接宾语代词，指 les chèvres",
+      "answer": "leur",
+      "accept": [],
+      "explanationZh": "leur 是间接宾语代词，代替 aux chèvres；il leur faut du large（它们需要广阔的空间）。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 15,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "leur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-051",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "— Non, c’est aux voisins ; vous pouvez ___ aller, si vous voulez.",
+      "hint": "代词，代替 chez les voisins",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "y 代替 chez les voisins，aller 的补语用 y 复指：vous pouvez y aller（你们可以去他们家）。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 36,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-052",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "« Le ministre de l’instruction publique et Mme Georges Ramponneau prient M. et Mme Loisel de ___ faire l’honneur de venir passer la soirée à l’hôtel du ministère, le lundi 18 janvier. »",
+      "hint": "间接宾语代词，指 M. et Mme Loisel",
+      "answer": "leur",
+      "accept": [],
+      "explanationZh": "leur 是间接宾语代词，代替 à M. et Mme Loisel；faire l’honneur à qqn 用间接宾语。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 9,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "leur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-053",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Combien cela coûterait-il, une toilette convenable, qui pourrait ___ servir encore en d’autres occasions, quelque chose de très simple ?",
+      "hint": "间接宾语代词，指 Mathilde",
+      "answer": "te",
+      "accept": [],
+      "explanationZh": "te 是间接宾语代词，代替 à toi；pourrait te servir（可能对你有用）。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 22,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "te",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-054",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Elle ___ regardait d’un œil irrité, et elle déclara avec impatience :",
+      "hint": "直接宾语代词，指 son mari",
+      "answer": "le",
+      "accept": [],
+      "explanationZh": "le 是直接宾语代词，代替 son mari；放在变位动词 regardait 前。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 13,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "le",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-055",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Il compromit toute la fin de son existence, risqua sa signature sans savoir même s’il pourrait ___ faire honneur,",
+      "hint": "代词，代替 à sa signature",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "y 代替 à sa signature，faire honneur à 的补语用 y 复指：s’il pourrait y faire honneur（他是否能兑现自己的签名）。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 94,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-056",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Ils ne ___ trouvèrent point.",
+      "hint": "直接宾语代词，指前面那条 rivière",
+      "answer": "la",
+      "accept": [],
+      "explanationZh": "la 是直接宾语代词，代替 la rivière；放在 trouver 前，ne... point 否定。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 68,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "la",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-057",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Chaque ménage ___ avait quatre.",
+      "hint": "代词，与数量词 quatre 连用",
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "en 代替 des enfants，与数量词 quatre 连用：chaque ménage en avait quatre（每家四个）。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 1,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-058",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "— Vous voulez ___ prend’e Charlot ?",
+      "hint": "间接宾语代词，指 les parents",
+      "answer": "nous",
+      "accept": [],
+      "explanationZh": "nous 是间接宾语代词，表示「从我们这里」：vous voulez nous prendre Charlot（你们想从我们这里带走夏洛）。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 21,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "nous",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-059",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Alors Mme d’Hubières, qui tremblait d’angoisse, ___ parla de l’avenir du petit, de son bonheur, et de tout l’argent qu’il pourrait leur donner plus tard.",
+      "hint": "间接宾语代词，指 les Vallin",
+      "answer": "leur",
+      "accept": [],
+      "explanationZh": "leur 是间接宾语代词，代替 aux Vallin；parler à qqn 用间接宾语。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 45,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "leur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-060",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Les parents, chaque mois, allaient toucher leurs cent vingt francs chez le notaire ; et ils étaient fâchés avec leurs voisins parce que la mère Tuvache ___ agonisait d’ignominies,",
+      "hint": "直接宾语代词，指 Vallin 一家",
+      "answer": "les",
+      "accept": [],
+      "explanationZh": "les 是直接宾语代词，代替 les Vallin；agonir qqn d’injures 的直接宾语。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 55,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "les",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-061",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Quant à la rejeter au rang des fables, il fallait ___ renoncer.",
+      "hint": "代词，代替 à la rejeter",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "y 代替 à la rejeter，renoncer à 的补语用 y 复指：il fallait y renoncer（只好放弃这个想法）。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 4,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-062",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Partout dans les grands centres, le monstre devint à la mode ; on ___ chanta dans les cafés, on le bafoua dans les journaux, on le joua sur les théâtres.",
+      "hint": "直接宾语代词，指前面那个 monstre",
+      "answer": "le",
+      "accept": [],
+      "explanationZh": "le 是直接宾语代词，代替 le monstre；on le chanta（人们歌唱它）。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 9,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "le",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-063",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "L’abordage avait semblé si léger que personne ne s’___ fût inquiété à bord, sans le cri des caliers qui remontèrent sur le pont en s’écriant :",
+      "hint": "代词，代替 de l’abordage",
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "en 代替 de l’abordage，s’inquiéter de 的补语用 en 复指：personne ne s’en fût inquiété（谁也不会为此担心）。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 20,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-064",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Mme Forestier, fort émue, ___ prit les deux mains.",
+      "hint": "间接宾语代词，指 Mme Loisel",
+      "answer": "lui",
+      "accept": [],
+      "explanationZh": "lui 是间接宾语代词，代替 à Mme Loisel；lui prit les deux mains（握住她的双手）。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 127,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "lui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-065",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Donne ta carte à quelque collègue ___ la femme sera mieux nippée que moi.",
+      "hint": "关系代词，表示所属",
+      "options": [
+        "dont",
+        "que",
+        "qui",
+        "où"
+      ],
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "dont 代替 de + 先行词：un collègue dont la femme...（一位妻子……的同事），表示所属关系。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 20,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-066",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "L’histoire ___ tu as entendue n’est pas un conte de mon invention.",
+      "hint": "直接宾语关系代词",
+      "options": [
+        "que",
+        "qui",
+        "dont",
+        "où"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "que 是直接宾语关系代词，先行词 l’histoire；后接 tu as entendue，que 在从句里作 entendre 的宾语。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 64,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-067",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Voilà ___ t’ont valu dix ans de loyaux services dans les pages du sire Apollo…",
+      "hint": "中性关系代词，作直接宾语",
+      "options": [
+        "ce que",
+        "ce qui",
+        "que",
+        "qui"
+      ],
+      "answer": "ce que",
+      "accept": [],
+      "explanationZh": "ce que 是中性关系代词，作 valoir 的直接宾语，指十年忠诚服务换来的东西。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 2,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-068",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Si c’était un cétacé, il surpassait en volume tous ceux ___ la science avait classés jusqu’alors.",
+      "hint": "直接宾语关系代词",
+      "options": [
+        "que",
+        "qui",
+        "dont",
+        "où"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "que 是直接宾语关系代词，先行词 tous ceux（那些鲸类）；从句里作 classer 的宾语：tous ceux que la science avait classés。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 2,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-069",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "On posait devant eux l’assiette creuse pleine de pain molli dans l’eau ___ avaient cuit les pommes de terre, un demi-chou et trois oignons ;",
+      "hint": "关系代词，作地点补语",
+      "options": [
+        "où",
+        "dont",
+        "que",
+        "qui"
+      ],
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "où 代替 dans l’eau，在关系从句里作地点补语：l’eau où avaient cuit les pommes de terre。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 4,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-070",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Elle gémit tout en avalant des cuillerées de soupe ___ elle répandait la moitié :",
+      "hint": "关系代词，代替 de + 先行词",
+      "options": [
+        "dont",
+        "que",
+        "qui",
+        "où"
+      ],
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "dont 代替 de + 先行词，作数量短语 la moitié 的补语：elle répandait la moitié de la soupe（她把汤洒了一半）。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 83,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-071",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Ni Cuvier, ni Lacépède, ni M. Dumeril, ni M. de Quatrefages n’eussent admis l’existence d’un tel monstre — à moins de l’avoir vu, ___ s’appelle vu de leurs propres yeux de savants.",
+      "hint": "中性关系代词，作主语",
+      "options": [
+        "ce qui",
+        "ce que",
+        "qui",
+        "que"
+      ],
+      "answer": "ce qui",
+      "accept": [],
+      "explanationZh": "ce qui 是中性关系代词，在从句里作主语：ce qui s’appelle vu（所谓亲眼看见）。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 2,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-072",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Quel plaisir de gambader dans la bruyère, sans cette maudite longe ___ vous écorche le cou !…",
+      "hint": "主语关系代词",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "qui 是主语关系代词，先行词 la longe；从句里 qui vous écorche le cou 的 qui 作主语。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 15,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-073",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Ce fantastique animal endossa la responsabilité de tous ces naufrages, ___ le nombre est malheureusement considérable ;",
+      "hint": "关系代词，表示所属",
+      "options": [
+        "dont",
+        "que",
+        "qui",
+        "où"
+      ],
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "dont 代替 de + 先行词，表示所属：tous ces naufrages, dont le nombre...（这些海难的数目）。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 26,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-074",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Aussi, les passagers choisissent-ils encore, malgré la concurrence puissante ___ lui fait la France, la ligne Cunard de préférence à toute autre,",
+      "hint": "直接宾语关系代词",
+      "options": [
+        "que",
+        "qui",
+        "dont",
+        "où"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "que 是直接宾语关系代词，先行词 la concurrence；从句里 que 作 faire 的宾语：la concurrence que lui fait la France。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 17,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-075",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Il se rendit à la Préfecture de police, aux journaux, pour faire promettre une récompense, aux compagnies de petites voitures, partout enfin ___ un soupçon d’espoir le poussait.",
+      "hint": "关系代词，作地点补语",
+      "options": [
+        "où",
+        "dont",
+        "que",
+        "qui"
+      ],
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "où 代替 partout，在关系从句里作地点补语：partout où un soupçon d’espoir le poussait（凡是有一线希望的地方）。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 80,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-076",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Si je donne ces détails très succincts, c’est afin que chacun ___ bien quelle est l’importance de cette compagnie de transports maritimes, connue du monde entier pour son intelligente gestion.",
+      "hint": "savoir · 虚拟式现在时",
+      "answer": "sache",
+      "accept": [],
+      "explanationZh": "afin que 后面用虚拟式现在时；savoir 的虚拟式是 sache，主语 chacun 用第三人称单数。",
+      "verb": {
+        "inf": "savoir",
+        "tense": "subjonctif présent",
+        "person": "il"
+      },
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 17,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "sache",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-077",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "— Que veux-tu que je ___ de cela ?",
+      "hint": "faire · 虚拟式现在时",
+      "answer": "fasse",
+      "accept": [],
+      "explanationZh": "vouloir que 后面用虚拟式；faire 的虚拟式现在时是 fasse，主语 je。",
+      "verb": {
+        "inf": "faire",
+        "tense": "subjonctif présent",
+        "person": "je"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 11,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "fasse",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-078",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "— Que veux-tu que je me ___ sur le dos pour aller là ?",
+      "hint": "mettre · 虚拟式现在时",
+      "answer": "mette",
+      "accept": [],
+      "explanationZh": "vouloir que 后面用虚拟式；mettre 的虚拟式现在时是 mette，主语 je。",
+      "verb": {
+        "inf": "mettre",
+        "tense": "subjonctif présent",
+        "person": "je"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 14,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "mette",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-079",
+      "point": "subjonctif-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "— Oh ! pourvu que je ___ jusqu’à l’aube…",
+      "hint": "tenir · 虚拟式现在时",
+      "answer": "tienne",
+      "accept": [],
+      "explanationZh": "pourvu que 后面用虚拟式；tenir 的虚拟式现在时是 tienne，主语 je。",
+      "verb": {
+        "inf": "tenir",
+        "tense": "subjonctif présent",
+        "person": "je"
+      },
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 59,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tienne",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-080",
+      "point": "subjonctif-concession-but",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "— Faut-il qu’vous ___ sots pour laisser prendre le p’tit aux Vallin.",
+      "hint": "être · 虚拟式过去时",
+      "answer": "ayez été",
+      "accept": [],
+      "explanationZh": "faut-il que 引出虚拟式；这里说的是已经发生的事，用 être 的虚拟式过去时 ayez été。",
+      "verb": {
+        "inf": "être",
+        "tense": "subjonctif passé",
+        "person": "vous"
+      },
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 74,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ayez été",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-081",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "L’année 1866 fut ___ par un événement bizarre, un phénomène inexpliqué et inexplicable que personne n’a sans doute oublié.",
+      "hint": "marquer 的被动语态，过去分词与主语配合",
+      "answer": "marquée",
+      "accept": [],
+      "explanationZh": "被动语态 être + 过去分词；主语 L’année 是阴性单数，所以 marquée 加 e。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 0,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "marquée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-082",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Nulle entreprise de navigation transocéanienne n’a été ___ avec plus d’habileté ;",
+      "hint": "conduire 的被动语态，过去分词与主语配合",
+      "answer": "conduite",
+      "accept": [],
+      "explanationZh": "n’a été conduite 是被动语态；过去分词与 Nulle entreprise（阴性单数）配合。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 17,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "conduite",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-083",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle le sentit et voulut s’enfuir, pour ne pas être ___ par les autres femmes qui s’enveloppaient de riches fourrures.",
+      "hint": "remarquer 的被动语态，过去分词与主语配合",
+      "answer": "remarquée",
+      "accept": [],
+      "explanationZh": "être remarquée 是被动语态；过去分词与 elle（Mathilde）配合，加 e。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 55,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "remarquée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-084",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La première des deux demeures, en venant de la station d’eaux de Rolleport, était ___ par les Tuvache, qui avaient trois filles et un garçon ;",
+      "hint": "occuper 的被动语态，过去分词与主语配合",
+      "answer": "occupée",
+      "accept": [],
+      "explanationZh": "était occupée par 是被动语态；过去分词与 la première des deux demeures（阴性单数）配合。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 3,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "occupée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-085",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "M. Seguin avait derrière sa maison un clos ___ d’aubépines.",
+      "hint": "entourer 的过去分词，修饰 un clos",
+      "answer": "entouré",
+      "accept": [],
+      "explanationZh": "entouré d’aubépines 是过去分词短语，修饰 un clos（阳性单数），不加词尾。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 11,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "entouré",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-086",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Or, un soir, son mari rentra, l’air glorieux, et ___ à la main une large enveloppe.",
+      "hint": "tenir 的现在分词，表示伴随动作",
+      "answer": "tenant",
+      "accept": [],
+      "explanationZh": "tenant 是 tenir 的现在分词，表示伴随动作：et tenant à la main une large enveloppe。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 6,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tenant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-087",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Mais, par un effort violent, elle avait dompté sa peine et elle répondit d’une voix calme en ___ ses joues humides :",
+      "hint": "essuyer 的现在分词，构成副动词",
+      "answer": "essuyant",
+      "accept": [],
+      "explanationZh": "en + 现在分词构成副动词；essuyer 的现在分词是 essuyant，表示一边回答一边擦脸。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 19,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "essuyant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-088",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Mme d’Hubières, ___ d’impatience, les accorda tout de suite ;",
+      "hint": "trépigner 的现在分词，表示伴随动作",
+      "answer": "trépignant",
+      "accept": [],
+      "explanationZh": "trépignant 是 trépigner 的现在分词，表示伴随动作；主语是 Mme d’Hubières。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 52,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "trépignant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-089",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Un jour, elle se dit en ___ la montagne :",
+      "hint": "regarder 的现在分词，构成副动词",
+      "answer": "regardant",
+      "accept": [],
+      "explanationZh": "en + 现在分词构成副动词；regarder 的现在分词是 regardant，表示一边说一边看。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 14,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "regardant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-090",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Une fois, ___ au bord d’un plateau, une fleur de cytise aux dents, elle aperçut en bas, tout en bas dans la plaine,",
+      "hint": "s’avancer 的现在分词，表示伴随动作",
+      "answer": "s’avançant",
+      "accept": [],
+      "explanationZh": "现在分词 s’avançant 表示伴随动作，主语是后面的 elle；代词式动词保留 s’。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 40,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "s’avançant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-091",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Comment ! on t’offre une place de chroniqueur dans un bon journal de Paris, et tu as l’aplomb ___ refuser…",
+      "hint": "aplomb 后面接什么介词？",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "avoir l’aplomb de + 不定式：tu as l’aplomb de refuser（你竟有脸拒绝）。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 2,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-092",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Tu prétends ___ libre à ta guise jusqu’au bout…",
+      "hint": "prétendre 后面直接接不定式",
+      "options": [
+        "rester",
+        "restes",
+        "resté"
+      ],
+      "answer": "rester",
+      "accept": [],
+      "explanationZh": "prétendre 后面直接接不定式，不加介词：tu prétends rester libre。",
+      "verb": {
+        "inf": "rester",
+        "tense": "infinitif"
+      },
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 4,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "rester",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-093",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Plus de dix fois, je ne mens pas, Gringoire, elle força le loup ___ reculer pour reprendre haleine.",
+      "hint": "forcer qqn + 介词 + 不定式",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "forcer qqn à + 不定式：elle força le loup à reculer（她逼得狼后退）。",
+      "source": "literature",
+      "sourceText": "daudet-chevre",
+      "sourceParagraph": 58,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-094",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Elle ôta les vêtements dont elle s’était enveloppé les épaules, devant la glace, afin ___ se voir encore une fois dans sa gloire.",
+      "hint": "表示目的的介词短语",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "afin de + 不定式表示目的：afin de se voir encore une fois（为了再看自己一眼）。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 61,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-095",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Va trouver ton amie Mme Forestier et demande-lui ___ te prêter des bijoux.",
+      "hint": "请求某人做某事的结构",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "demander à qqn de + 不定式：demande-lui de te prêter des bijoux（请她借给你首饰）。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 38,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-096",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "— Il faut aviser ___ remplacer ce bijou.",
+      "hint": "aviser + 介词 + 不定式",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "aviser à + 不定式表示「考虑、设法」：aviser à remplacer ce bijou。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 87,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-097",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "S’il tourne bien, comme tout porte ___ le croire, il sera notre héritier.",
+      "hint": "porter qqn + 介词 + 不定式",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "porter qqn à + 不定式表示「使某人相信、促使」：tout porte à le croire（一切都让人相信这一点）。",
+      "source": "literature",
+      "sourceText": "maupassant-aux-champs",
+      "sourceParagraph": 23,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-098",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Le mari travaillait, le soir, ___ mettre au net les comptes d’un commerçant,",
+      "hint": "travailler + 介词 + 不定式",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "travailler à + 不定式表示「致力于」：travaillait à mettre au net les comptes。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 101,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-099",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Tout d’abord, les passagers furent très-effrayés ; mais le capitaine Anderson se hâta ___ les rassurer.",
+      "hint": "se hâter + 介词 + 不定式",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "se hâter de + 不定式：il se hâta de les rassurer（他赶紧安慰他们）。",
+      "source": "literature",
+      "sourceText": "verne-ecueil",
+      "sourceParagraph": 22,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g4-100",
+      "point": "infinitif-apres-verbe",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Tous les hommes la regardaient, demandaient son nom, cherchaient ___ être présentés.",
+      "hint": "chercher + 介词 + 不定式",
+      "options": [
+        "à",
+        "de",
+        "pour",
+        "en"
+      ],
+      "answer": "à",
+      "accept": [],
+      "explanationZh": "chercher à + 不定式表示「设法」：cherchaient à être présentés（设法被引见）。",
+      "source": "literature",
+      "sourceText": "maupassant-parure",
+      "sourceParagraph": 52,
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-23",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "à",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

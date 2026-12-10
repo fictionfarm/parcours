@@ -1,0 +1,977 @@
+[
+  {
+    "key": "present",
+    "labelZh": "现在时",
+    "engineTense": "présent",
+    "level": "A2",
+    "points": [
+      "present-irreguliers"
+    ],
+    "formationZh": "以不定式词干加词尾：-er 动词加 -e, -es, -e, -ons, -ez, -ent；finir 这类 -ir 动词加 -is, -is, -it, -issons, -issez, -issent。-er 动词在 nous 形式常要调整拼写以保持发音：nous commençons, nous mangeons。另有词干会变音的 -er 动词：je préfère / nous préférons，j’achète / nous achetons，j’appelle / nous appelons。高频不规则动词要单独记：être（suis, es, est, sommes, êtes, sont）、avoir（ai, as, a, avons, avez, ont）、aller（vais, vas, va, allons, allez, vont）、faire（fais, fais, fait, faisons, faites, font）、pouvoir（peux, peux, peut, pouvons, pouvez, peuvent），以及 vouloir, savoir, prendre, venir。",
+    "formationExamples": [
+      "parler → je parle, nous parlons",
+      "finir → je finis, nous finissons",
+      "être → je suis, nous sommes",
+      "aller → je vais, nous allons",
+      "faire → je fais, nous faisons",
+      "prendre → je prends, nous prenons"
+    ],
+    "uses": [
+      {
+        "zh": "表示说话时正在发生的动作或当前状态。",
+        "exampleFr": "Je travaille dans un café du Vieux Lyon.",
+        "exampleZh": "我在里昂老城的一家咖啡馆工作。"
+      },
+      {
+        "zh": "表示习惯或反复发生的动作。",
+        "exampleFr": "Le dimanche, je lis au café plutôt que de regarder des séries.",
+        "exampleZh": "星期天我宁愿在咖啡馆看书，也不看剧。"
+      },
+      {
+        "zh": "表示普遍真理或客观事实。",
+        "exampleFr": "La lumière de Chengdu est souvent grise, ce qui plaît aux photographes.",
+        "exampleZh": "成都的光常常是灰的，这一点很受摄影师喜欢。"
+      },
+      {
+        "zh": "口语中带时间词，表示已经安排好的近期将来。",
+        "exampleFr": "Le film commence à vingt heures ; on se retrouve devant le cinéma ?",
+        "exampleZh": "电影八点开始；我们在电影院门口碰面？"
+      }
+    ],
+    "contrastZh": "法语现在时同时覆盖英语的一般现在时和现在进行时，所以不必一看到“正在”就加 être en train de。表示已经完成的过去事件通常要用复合过去时，不能靠现在时；而带有 demain, ce soir 等时间词的现在时，可以表示已经安排好的近期将来。",
+    "pitfalls": [
+      {
+        "wrongFr": "Hier, je vais au cinéma avec Léa.",
+        "rightFr": "Hier, je suis allé au cinéma avec Léa.",
+        "whyZh": "现在时不能表示已完成的过去动作；有 hier 这类过去时间词时要用复合过去时。"
+      },
+      {
+        "wrongFr": "Nous mangons souvent au café du coin.",
+        "rightFr": "Nous mangeons souvent au café du coin.",
+        "whyZh": "-ger 动词在 nous 形式要保留 e（mangeons），否则 g 会读成硬音。"
+      },
+      {
+        "wrongFr": "Je peut venir ce soir.",
+        "rightFr": "Je peux venir ce soir.",
+        "whyZh": "pouvoir 的 je 形式是 peux，不是 peut；peut 用于 il/elle/on。"
+      }
+    ]
+  },
+  {
+    "key": "passe-compose",
+    "labelZh": "复合过去时",
+    "engineTense": "passé composé",
+    "level": "A2",
+    "points": [
+      "passe-compose-auxiliaire-accord"
+    ],
+    "formationZh": "助动词 avoir 或 être 的现在时加过去分词。绝大多数动词用 avoir；aller, venir, partir, arriver, entrer, sortir, naître, mourir 等表示移动或状态变化的动词，以及代词式动词用 être；代词式动词中，自反代词作直接宾语时过去分词与主语配合（elle s’est levée），作间接宾语时不变（elles se sont parlé）。用 avoir 时过去分词通常不变，但直接宾语在动词前时要配合：la lettre que j’ai écrite。过去分词常见对应：-er → -é，-ir → -i，-re → -u，另有 fait, pris, venu, eu, été 等不规则形式。",
+    "formationExamples": [
+      "parler → j’ai parlé",
+      "finir → j’ai fini",
+      "attendre → j’ai attendu",
+      "aller → je suis allé(e)",
+      "prendre → j’ai pris",
+      "naître → je suis né(e)"
+    ],
+    "uses": [
+      {
+        "zh": "叙述已经完成的过去动作，尤其是对话中交代发生了什么。",
+        "exampleFr": "J’ai vu le nouveau film de Kore-eda au cinéma de la Croix-Rousse.",
+        "exampleZh": "我在红十字山那家电影院看了是枝裕和的新片。"
+      },
+      {
+        "zh": "推进叙事：一串先后发生的动作。",
+        "exampleFr": "Elle a posé son appareil sur la table, a commandé un café et a regardé la place.",
+        "exampleZh": "她把相机放在桌上，点了杯咖啡，然后望着广场。"
+      },
+      {
+        "zh": "表示有次数或有限期的经历。",
+        "exampleFr": "Je suis allé trois fois à Chengdu, mais je n’ai jamais vu les pandas.",
+        "exampleZh": "我去过成都三次，却从没见过熊猫。"
+      },
+      {
+        "zh": "在限定时间内完成的数量或结果。",
+        "exampleFr": "Hier, j’ai lu cinquante pages de ce roman dans le train.",
+        "exampleZh": "昨天我在火车上读了这本小说五十页。"
+      }
+    ],
+    "contrastZh": "复合过去时讲“发生了什么”：一个完成的事件、一次结果或一串动作；未完成过去时讲“当时是什么样”：背景、状态、习惯或正在进行的动作。叙事中两者常配合：未完成过去时铺开场景，复合过去时推进情节。",
+    "pitfalls": [
+      {
+        "wrongFr": "J’ai allé au marché ce matin.",
+        "rightFr": "Je suis allé au marché ce matin.",
+        "whyZh": "aller 用 être 作助动词，不用 avoir。"
+      },
+      {
+        "wrongFr": "Elle est allé au cinéma.",
+        "rightFr": "Elle est allée au cinéma.",
+        "whyZh": "以 être 作助动词时，过去分词要与主语性数配合；主语 elle 是阴性单数。"
+      },
+      {
+        "wrongFr": "Les photos que j’ai pris sont belles.",
+        "rightFr": "Les photos que j’ai prises sont belles.",
+        "whyZh": "直接宾语 les photos 提前到 avoir 前，过去分词要与其阴性复数配合。"
+      }
+    ]
+  },
+  {
+    "key": "imparfait",
+    "labelZh": "未完成过去时",
+    "engineTense": "imparfait",
+    "level": "A2",
+    "points": [
+      "imparfait-formation",
+      "passe-compose-imparfait-recit"
+    ],
+    "formationZh": "取现在时 nous 形式去掉 -ons，加 -ais, -ais, -ait, -ions, -iez, -aient。这套办法适用于除 être 以外的所有动词，包括 aller（nous allons → j’allais）和不规则动词（nous faisons → je faisais）。être 用 ét-：j’étais, tu étais, il était, nous étions, vous étiez, ils étaient。-er 动词在 nous/vous 形式回到 nous 的词干：nous parlions, vous parliez。",
+    "formationExamples": [
+      "parler → nous parlons → je parlais",
+      "finir → nous finissons → je finissais",
+      "faire → nous faisons → je faisais",
+      "aller → nous allons → j’allais",
+      "être → j’étais, nous étions",
+      "manger → nous mangeons → nous mangions"
+    ],
+    "uses": [
+      {
+        "zh": "描写过去的背景、天气、环境。",
+        "exampleFr": "Ce jour-là, la pluie tombait sur Lyon et les cafés étaient presque vides.",
+        "exampleZh": "那天里昂下着雨，咖啡馆几乎空着。"
+      },
+      {
+        "zh": "表示过去的习惯或反复动作。",
+        "exampleFr": "Quand j’habitais à Chengdu, je photographiais les marchés le matin.",
+        "exampleZh": "我住在成都的时候，早上常去拍市场。"
+      },
+      {
+        "zh": "表示过去正在进行的动作，常与另一突发事件对照。",
+        "exampleFr": "Je lisais au café quand mon amie m’a appelé.",
+        "exampleZh": "我正在咖啡馆看书，朋友打来了电话。"
+      },
+      {
+        "zh": "用在 si + 未完成过去时里，表示现在或未来的假设。",
+        "exampleFr": "Si j’avais plus de temps, je me promènerais dans les rues de Lyon.",
+        "exampleZh": "如果我有更多时间，我会在里昂到处走走。"
+      }
+    ],
+    "contrastZh": "未完成过去时 vs 复合过去时：前者是“背景/状态/习惯”，后者是“事件/结果/动作”。判断时看动作有没有明确终点：有终点、有次数、推进情节的通常用复合过去时；描写当时的样子或反复习惯的用未完成过去时。",
+    "pitfalls": [
+      {
+        "wrongFr": "Quand j’étais petit, j’ai joué au foot chaque mercredi.",
+        "rightFr": "Quand j’étais petit, je jouais au foot chaque mercredi.",
+        "whyZh": "chaque mercredi 表示过去的重复习惯，要用未完成过去时。"
+      },
+      {
+        "wrongFr": "Je étais au café quand tu m’as appelé.",
+        "rightFr": "J’étais au café quand tu m’as appelé.",
+        "whyZh": "je 在元音开头的词前要省音，写成 j’；étais 以元音开头。"
+      },
+      {
+        "wrongFr": "Je mangais au café quand il est arrivé.",
+        "rightFr": "Je mangeais au café quand il est arrivé.",
+        "whyZh": "-ger 动词在 a/o 前要保留 e（mangeais），否则 g 的发音会变硬。"
+      }
+    ]
+  },
+  {
+    "key": "plus-que-parfait",
+    "labelZh": "愈过去时",
+    "engineTense": "plus-que-parfait",
+    "level": "B1",
+    "points": [
+      "plus-que-parfait"
+    ],
+    "formationZh": "助动词 avoir 或 être 的未完成过去时加过去分词：j’avais parlé, j’étais parti(e)。助动词的选择与复合过去时相同；用 être 时过去分词与主语配合，用 avoir 且直接宾语提前时也要配合。代词式动词同样用 être：je m’étais levé(e)。",
+    "formationExamples": [
+      "parler → j’avais parlé",
+      "finir → j’avais fini",
+      "partir → j’étais parti(e)",
+      "se lever → je m’étais levé(e)",
+      "prendre → j’avais pris"
+    ],
+    "uses": [
+      {
+        "zh": "表示过去某一时刻之前已经完成的动作，即“过去的过去”。",
+        "exampleFr": "Quand le film a commencé, nous avions déjà lu toutes les critiques.",
+        "exampleZh": "电影开始时，我们已经读完了所有评论。"
+      },
+      {
+        "zh": "交代更早的事情，用来说明过去的状态或结果。",
+        "exampleFr": "Je n’ai pas reconnu la place : ils avaient construit un nouveau café.",
+        "exampleZh": "我没认出那个广场：他们在那儿建了一家新咖啡馆。"
+      },
+      {
+        "zh": "与 si 连用，构成过去未实现的假设。",
+        "exampleFr": "Si tu m’avais prévenu, j’aurais apporté mon appareil photo.",
+        "exampleZh": "你要是早告诉我，我就把相机带来了。"
+      },
+      {
+        "zh": "在间接引语中代替复合过去时（主句为过去时）。",
+        "exampleFr": "Elle a raconté qu’elle avait photographié les rizières près de Chengdu.",
+        "exampleZh": "她讲述说，她拍过成都附近的稻田。"
+      }
+    ],
+    "contrastZh": "愈过去时 vs 复合过去时：复合过去时是叙事主线上的事件，愈过去时是更早发生、为这个过去场景提供前因或背景的动作。句子里常有 déjà, avant, quand + 复合过去时 来定位先后。",
+    "pitfalls": [
+      {
+        "wrongFr": "Quand je suis arrivé, le film a déjà commencé.",
+        "rightFr": "Quand je suis arrivé, le film avait déjà commencé.",
+        "whyZh": "电影开始得更早，是“过去的过去”，要用愈过去时。"
+      },
+      {
+        "wrongFr": "J’avais allé au cinéma avant toi.",
+        "rightFr": "J’étais allé au cinéma avant toi.",
+        "whyZh": "aller 用 être 作助动词，愈过去时也一样。"
+      },
+      {
+        "wrongFr": "Elle avait parti avant moi.",
+        "rightFr": "Elle était partie avant moi.",
+        "whyZh": "partir 用 être，且过去分词要与阴性主语 elle 配合。"
+      }
+    ]
+  },
+  {
+    "key": "passe-simple",
+    "labelZh": "简单过去时（只需认得）",
+    "engineTense": "passé simple",
+    "level": "B2",
+    "points": [
+      "passe-simple-reconnaissance"
+    ],
+    "formationZh": "在动词词干后加专用词尾。-er 动词加 -ai, -as, -a, -âmes, -âtes, -èrent（je parlai, il parla, ils parlèrent）；许多 -ir/-re 动词加 -is, -is, -it, -îmes, -îtes, -irent（je finis, il finit）或 -us, -us, -ut, -ûmes, -ûtes, -urent（je lus, il lut）。高频不规则形式要单独认：être（je fus, il fut）、avoir（j’eus, il eut）、faire（je fis, il fit）、venir（je vins, il vint）、prendre（je pris, il prit）。",
+    "formationExamples": [
+      "parler → je parlai, il parla",
+      "finir → je finis, ils finirent",
+      "être → je fus, il fut",
+      "avoir → j’eus, il eut",
+      "faire → je fis, il fit",
+      "prendre → je pris, il prit"
+    ],
+    "uses": [
+      {
+        "zh": "读懂文学叙事中推进情节的完成动作。",
+        "exampleFr": "Il ouvrit la porte, posa son appareil et sortit.",
+        "exampleZh": "他打开门，放下相机，走了出去。"
+      },
+      {
+        "zh": "历史叙述中的事实或事件。",
+        "exampleFr": "En 1895, les frères Lumière organisèrent leur première projection publique à Paris.",
+        "exampleZh": "1895 年，卢米埃尔兄弟在巴黎举办了他们的第一场公开放映。"
+      },
+      {
+        "zh": "与未完成过去时配合：背景用未完成过去时，事件用简单过去时。",
+        "exampleFr": "La nuit tombait ; elle ferma le livre et sortit.",
+        "exampleZh": "夜色渐深；她合上书，走了出去。"
+      }
+    ],
+    "contrastZh": "简单过去时和复合过去时都表示已完成的过去动作，但简单过去时主要出现在书面叙事（小说、历史、童话），口语和日常写作通常用复合过去时。阅读时看到 -a, -it, -èrent, -urent 这类词尾，要先想到简单过去时，不要误认成现在时或虚拟式。",
+    "pitfalls": [
+      {
+        "wrongFr": "Hier, je mangeai au café avec Paul.",
+        "rightFr": "Hier, j’ai mangé au café avec Paul.",
+        "whyZh": "口语和日常写作通常不用简单过去时；这里应使用复合过去时。"
+      },
+      {
+        "wrongFr": "Il fit content de nous voir.",
+        "rightFr": "Il fut content de nous voir.",
+        "whyZh": "认读时要分清：fut 是 être 的简单过去时，fit 是 faire 的；「很高兴」要用 être content。"
+      },
+      {
+        "wrongFr": "Elle allit au marché.",
+        "rightFr": "Elle alla au marché.",
+        "whyZh": "aller 的简单过去时是 alla, allèrent，不是按 -ir 规则变出来的 allit。"
+      }
+    ]
+  },
+  {
+    "key": "futur-proche",
+    "labelZh": "最近将来时（aller + 不定式）",
+    "engineTense": null,
+    "level": "A2",
+    "points": [],
+    "formationZh": "aller 的现在时（je vais, tu vas, il va, nous allons, vous allez, ils vont）加动词不定式。代词式动词的自反代词放在不定式前：je vais me lever；否定词 ne...pas 包住 aller：je ne vais pas partir。它多用于口语，表示即将发生或已经决定的事。",
+    "formationExamples": [
+      "parler → je vais parler",
+      "partir → nous allons partir",
+      "se lever → je vais me lever",
+      "ne pas oublier → je ne vais pas oublier"
+    ],
+    "uses": [
+      {
+        "zh": "表示即将发生或已经安排好的事。",
+        "exampleFr": "Je vais retrouver Léa devant le cinéma à huit heures.",
+        "exampleZh": "我八点要在电影院门口和莱娅碰面。"
+      },
+      {
+        "zh": "口语中表示意图或打算。",
+        "exampleFr": "Nous allons louer des vélos pour visiter Lyon.",
+        "exampleZh": "我们打算租自行车逛里昂。"
+      },
+      {
+        "zh": "根据眼前迹象作出预测。",
+        "exampleFr": "Regarde ces nuages : il va pleuvoir.",
+        "exampleZh": "看这些云，要下雨了。"
+      }
+    ],
+    "contrastZh": "最近将来时强调“马上”或“已经安排”，简单将来时更常用于书面预测、承诺和较远的将来。口语里两者有时可以换用，但 aller + 不定式不能用来讲“过去的将来”，那要用条件式，或 aller 的未完成过去时（j’allais partir）。",
+    "pitfalls": [
+      {
+        "wrongFr": "Je vais à partir.",
+        "rightFr": "Je vais partir.",
+        "whyZh": "aller + 不定式之间不加介词 à。"
+      },
+      {
+        "wrongFr": "Je me vais lever.",
+        "rightFr": "Je vais me lever.",
+        "whyZh": "代词式动词的自反代词放在不定式前，不是放在 aller 前。"
+      },
+      {
+        "wrongFr": "Je ne vais partir.",
+        "rightFr": "Je ne vais pas partir.",
+        "whyZh": "否定词 ne...pas 要包住变位动词 aller。"
+      }
+    ]
+  },
+  {
+    "key": "passe-recent",
+    "labelZh": "最近过去时（venir de + 不定式）",
+    "engineTense": null,
+    "level": "A2",
+    "points": [],
+    "formationZh": "venir 的现在时（je viens, tu viens, il vient, nous venons, vous venez, ils viennent）加 de 再加动词不定式。它表示说话时刻之前刚刚完成的动作；否定时 ne...pas 包住 venir：je ne viens pas de sortir。de 在元音或哑音 h 前省音：je viens d’arriver。",
+    "formationExamples": [
+      "sortir → je viens de sortir",
+      "finir → il vient de finir",
+      "se lever → elle vient de se lever",
+      "arriver → je viens d’arriver",
+      "ne pas finir → je ne viens pas de finir"
+    ],
+    "uses": [
+      {
+        "zh": "表示刚刚完成的动作。",
+        "exampleFr": "Je viens de voir le film ; je suis encore bouleversé.",
+        "exampleZh": "我刚看完那部电影，心里还很难受。"
+      },
+      {
+        "zh": "解释此刻的状态或去向。",
+        "exampleFr": "Elle vient de sortir, vous pouvez l’attendre au café.",
+        "exampleZh": "她刚出去，您可以在咖啡馆等她。"
+      },
+      {
+        "zh": "口语中强调“才刚”，比复合过去时更有即时感。",
+        "exampleFr": "Nous venons d’arriver à Chengdu, et il fait déjà nuit.",
+        "exampleZh": "我们刚到成都，天已经黑了。"
+      }
+    ],
+    "contrastZh": "最近过去时 = 说话时刻前不久刚完成；复合过去时通常只说明过去发生，不强调“刚刚”。构成最近过去时的时候，venir de 后面接不定式，不是过去分词；而 venir de + 地点或名词表示“来自”，那是另一回事。",
+    "pitfalls": [
+      {
+        "wrongFr": "Je viens de sorti.",
+        "rightFr": "Je viens de sortir.",
+        "whyZh": "venir de 后面接不定式，不是过去分词。"
+      },
+      {
+        "wrongFr": "Je viens de arriver.",
+        "rightFr": "Je viens d’arriver.",
+        "whyZh": "de 在元音前要省音，写成 d’。"
+      },
+      {
+        "wrongFr": "Je ne viens de finir.",
+        "rightFr": "Je ne viens pas de finir.",
+        "whyZh": "否定词 ne...pas 要包住 venir。"
+      }
+    ]
+  },
+  {
+    "key": "futur-simple",
+    "labelZh": "简单将来时",
+    "engineTense": "futur simple",
+    "level": "A2",
+    "points": [
+      "futur-simple"
+    ],
+    "formationZh": "在不定式后加 -ai, -as, -a, -ons, -ez, -ont；-re 动词先去掉词尾 e：prendre → je prendrai。许多不规则动词有特殊词干：être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, savoir → saur-, venir → viendr-。si 引导的真实条件从句里不能用简单将来时，要用现在时。",
+    "formationExamples": [
+      "parler → je parlerai",
+      "finir → je finirai",
+      "prendre → je prendrai",
+      "être → je serai",
+      "avoir → j’aurai",
+      "aller → j’irai"
+    ],
+    "uses": [
+      {
+        "zh": "表示较远的将来或对未来的预测。",
+        "exampleFr": "Dans dix ans, Chengdu aura sans doute un autre visage.",
+        "exampleZh": "十年后，成都大概会是另一番面貌。"
+      },
+      {
+        "zh": "表示承诺、决心。",
+        "exampleFr": "Je t’enverrai les photos de Lyon dès que je rentrerai.",
+        "exampleZh": "我一回到里昂就把照片发给你。"
+      },
+      {
+        "zh": "用于书面语中的客观预测或天气预报。",
+        "exampleFr": "La météo annonce qu’il fera beau demain dans la région.",
+        "exampleZh": "天气预报说明天这一带天气会很好。"
+      }
+    ],
+    "contrastZh": "简单将来时 vs 最近将来时：最近将来时用于近期、已计划或口语，简单将来时更偏预测、承诺和书面语。另一个常见混淆是简单将来时（-ai）和条件式现在时（-ais），词尾只差一个字母，但一个讲“会”，一个讲“在假设下会”。",
+    "pitfalls": [
+      {
+        "wrongFr": "Si j’aurai le temps, je viendrai.",
+        "rightFr": "Si j’ai le temps, je viendrai.",
+        "whyZh": "si 引导的真实条件从句用现在时，主句才用将来时。"
+      },
+      {
+        "wrongFr": "Demain, je serais à Lyon.",
+        "rightFr": "Demain, je serai à Lyon.",
+        "whyZh": "简单将来时是 serai；serais 是条件式，不能表示确定的将来。"
+      },
+      {
+        "wrongFr": "J’allerai au cinéma.",
+        "rightFr": "J’irai au cinéma.",
+        "whyZh": "aller 的将来时词干是 ir-，不是 aller-。"
+      }
+    ]
+  },
+  {
+    "key": "futur-anterieur",
+    "labelZh": "先将来时",
+    "engineTense": "futur antérieur",
+    "level": "B2",
+    "points": [
+      "futur-anterieur"
+    ],
+    "formationZh": "助动词 avoir 或 être 的简单将来时加过去分词：j’aurai parlé, je serai parti(e)。助动词选择与复合过去时一致；用 être 时过去分词与主语配合。代词式动词：je me serai levé(e)。",
+    "formationExamples": [
+      "parler → j’aurai parlé",
+      "finir → j’aurai fini",
+      "partir → je serai parti(e)",
+      "se lever → je me serai levé(e)",
+      "prendre → j’aurai pris"
+    ],
+    "uses": [
+      {
+        "zh": "表示将来某一时刻之前已经完成的动作。",
+        "exampleFr": "Quand tu arriveras, j’aurai déjà préparé le dîner.",
+        "exampleZh": "你到的时候，我已经把晚饭准备好了。"
+      },
+      {
+        "zh": "与 dès que, quand 等连用，强调先后完成。",
+        "exampleFr": "Dès que j’aurai lu ce livre, je te le prêterai.",
+        "exampleZh": "我读完这本书就借给你。"
+      },
+      {
+        "zh": "表示对过去事情的推测，相当于“想必已经……”。",
+        "exampleFr": "Il n’est pas là ; il aura oublié notre rendez-vous.",
+        "exampleZh": "他不在；他大概是忘了我们的约。"
+      }
+    ],
+    "contrastZh": "先将来时 = 以将来为参照点，在那之前已经完成；愈过去时 = 以过去为参照点，在那之前已经完成。它还可以表示对过去的推测，这时不要按“将来”去理解。常与 quand, dès que, lorsque 加简单将来时的句子配合。",
+    "pitfalls": [
+      {
+        "wrongFr": "Quand tu arriveras, j’ai déjà préparé le dîner.",
+        "rightFr": "Quand tu arriveras, j’aurai déjà préparé le dîner.",
+        "whyZh": "以将来时刻为参照、在那之前完成的动作，要用先将来时。"
+      },
+      {
+        "wrongFr": "J’aurai allé à Lyon avant toi.",
+        "rightFr": "Je serai allé à Lyon avant toi.",
+        "whyZh": "aller 用 être 作助动词，先将来时也一样。"
+      },
+      {
+        "wrongFr": "Elle aura parti avant midi.",
+        "rightFr": "Elle sera partie avant midi.",
+        "whyZh": "partir 用 être，且过去分词要与阴性主语配合。"
+      }
+    ]
+  },
+  {
+    "key": "conditionnel-present",
+    "labelZh": "条件式现在时",
+    "engineTense": "conditionnel présent",
+    "level": "B1",
+    "points": [
+      "conditionnel-present"
+    ],
+    "formationZh": "用简单将来时的词干加未完成过去时的词尾 -ais, -ais, -ait, -ions, -iez, -aient：je parlerais, tu parlerais。不规则词干与简单将来时相同：ser-, aur-, ir-, fer-, pourr-, voudr-, saur-。注意 -er 动词的条件式词干是整条不定式（parler-），不是未完成过去时的 parl-。",
+    "formationExamples": [
+      "parler → je parlerais",
+      "finir → je finirais",
+      "être → je serais",
+      "avoir → j’aurais",
+      "aller → j’irais",
+      "faire → je ferais"
+    ],
+    "uses": [
+      {
+        "zh": "礼貌地提出请求或问题。",
+        "exampleFr": "Pourrais-tu m’envoyer les photos de Lyon ?",
+        "exampleZh": "你能把里昂的照片发给我吗？"
+      },
+      {
+        "zh": "给出建议。",
+        "exampleFr": "Tu devrais voir ce film au cinéma, les images y sont magnifiques.",
+        "exampleZh": "你应该去电影院看这部电影，画面很美。"
+      },
+      {
+        "zh": "si + 未完成过去时的假设结果。",
+        "exampleFr": "Si j’avais plus de temps, je photographierais les rues de Chengdu.",
+        "exampleZh": "如果我有更多时间，我会去拍成都的街道。"
+      },
+      {
+        "zh": "表示未经证实的消息或传闻。",
+        "exampleFr": "Le festival serait annulé cette année.",
+        "exampleZh": "据说今年的电影节要取消。"
+      }
+    ],
+    "contrastZh": "条件式现在时 vs 简单将来时：将来时讲“会发生”，条件式讲“在某个假设下会发生”，或用于礼貌、建议、传闻。两者词干通常相同，只差词尾 -ai / -ais，但意思差别很大。si 假设从句里不能用条件式现在时，要用未完成过去时。",
+    "pitfalls": [
+      {
+        "wrongFr": "Si j’aurais le temps, je viendrais.",
+        "rightFr": "Si j’avais le temps, je viendrais.",
+        "whyZh": "si 引导的假设从句用未完成过去时，不用条件式。"
+      },
+      {
+        "wrongFr": "Je voudrai un café, s’il vous plaît.",
+        "rightFr": "Je voudrais un café, s’il vous plaît.",
+        "whyZh": "礼貌请求用条件式 voudrais，不用将来时 voudrai。"
+      },
+      {
+        "wrongFr": "Je voudrais que tu viens avec moi.",
+        "rightFr": "Je voudrais que tu viennes avec moi.",
+        "whyZh": "voudrais 后面的 que 从句要用虚拟式。"
+      }
+    ]
+  },
+  {
+    "key": "conditionnel-passe",
+    "labelZh": "条件式过去时",
+    "engineTense": "conditionnel passé",
+    "level": "B2",
+    "points": [
+      "conditionnel-passe"
+    ],
+    "formationZh": "助动词 avoir 或 être 的条件式现在时加过去分词：j’aurais parlé, je serais parti(e)。助动词选择与复合过去时一致；用 être 时过去分词与主语配合。代词式动词：je me serais levé(e)。",
+    "formationExamples": [
+      "parler → j’aurais parlé",
+      "finir → j’aurais fini",
+      "partir → je serais parti(e)",
+      "se lever → je me serais levé(e)",
+      "prendre → j’aurais pris"
+    ],
+    "uses": [
+      {
+        "zh": "表示过去未实现的假设结果。",
+        "exampleFr": "Si j’avais su, j’aurais pris mon appareil photo.",
+        "exampleZh": "我要是早知道，就带上相机了。"
+      },
+      {
+        "zh": "表示对过去的遗憾或温和的指责。",
+        "exampleFr": "Tu aurais pu me prévenir avant de partir.",
+        "exampleZh": "你本可以在走之前告诉我的。"
+      },
+      {
+        "zh": "表示对过去事情的推测或传闻。",
+        "exampleFr": "Il serait parti hier soir sans prévenir personne.",
+        "exampleZh": "据说他昨晚没跟任何人打招呼就走了。"
+      }
+    ],
+    "contrastZh": "条件式过去时 = 过去本可发生却没有发生，常与 si + 愈过去时配合；先将来时 = 将来之前完成，或对过去的推测。形式上注意 aurais / serais（条件式）与 aurai / serai（将来时）只差一个字母。si 从句里用愈过去时，不用条件式过去时。",
+    "pitfalls": [
+      {
+        "wrongFr": "Si j’aurais su, j’aurais pris mon appareil.",
+        "rightFr": "Si j’avais su, j’aurais pris mon appareil.",
+        "whyZh": "si 从句表示与过去事实相反，用愈过去时，不用条件式过去时。"
+      },
+      {
+        "wrongFr": "J’aurais allé au cinéma hier.",
+        "rightFr": "Je serais allé au cinéma hier.",
+        "whyZh": "aller 用 être 作助动词，条件式过去时也一样。"
+      },
+      {
+        "wrongFr": "Elle aurait parti avant nous.",
+        "rightFr": "Elle serait partie avant nous.",
+        "whyZh": "partir 用 être，且过去分词与阴性主语 elle 配合。"
+      }
+    ]
+  },
+  {
+    "key": "subjonctif-present",
+    "labelZh": "虚拟式现在时",
+    "engineTense": "subjonctif présent",
+    "level": "B1",
+    "points": [
+      "subjonctif-present"
+    ],
+    "formationZh": "通常取现在时 ils 形式去掉 -ent，加 -e, -es, -e, -ions, -iez, -ent：ils parlent → que je parle, que nous parlions。nous/vous 形式常与未完成过去时同形。不规则动词要单独记：être → que je sois, que nous soyons；avoir → que j’aie, que nous ayons；faire → que je fasse；aller → que j’aille, que nous allions；pouvoir → que je puisse；savoir → que je sache；vouloir → que je veuille, que nous voulions。",
+    "formationExamples": [
+      "parler → que je parle",
+      "finir → que je finisse",
+      "être → que je sois",
+      "avoir → que j’aie",
+      "faire → que je fasse",
+      "aller → que j’aille"
+    ],
+    "uses": [
+      {
+        "zh": "表示必要、义务（il faut que）。",
+        "exampleFr": "Il faut que j’arrive tôt au café pour avoir une table près de la fenêtre.",
+        "exampleZh": "我得早点到咖啡馆，才能坐到窗边的位子。"
+      },
+      {
+        "zh": "表示愿望、情感。",
+        "exampleFr": "Je suis content que tu viennes à Lyon cet été.",
+        "exampleZh": "我很高兴你今年夏天来里昂。"
+      },
+      {
+        "zh": "表示怀疑或否定的判断。",
+        "exampleFr": "Je ne crois pas que ce film soit aussi bon que la critique le dit.",
+        "exampleZh": "我不觉得这部电影有评论说的那么好。"
+      },
+      {
+        "zh": "表示目的、让步（pour que, bien que）。",
+        "exampleFr": "Bien que la lumière soit grise, Chengdu reste une ville très photogénique.",
+        "exampleZh": "虽然光线灰蒙，成都仍然很上镜。"
+      }
+    ],
+    "contrastZh": "虚拟式现在时 vs 直陈式现在时：虚拟式多出现在 que 从句中，由主句的意愿、必要、情感、怀疑等触发；但并非所有 que 从句都用虚拟式，表示事实或确定判断时用直陈式（je pense que tu as raison）。不要把它理解成某个将来的时态。",
+    "pitfalls": [
+      {
+        "wrongFr": "Il faut que je pars.",
+        "rightFr": "Il faut que je parte.",
+        "whyZh": "il faut que 后面要用虚拟式。"
+      },
+      {
+        "wrongFr": "Je suis content que tu es là.",
+        "rightFr": "Je suis content que tu sois là.",
+        "whyZh": "表示情感的表语从句要用虚拟式。"
+      },
+      {
+        "wrongFr": "Bien que je suis fatigué, je continue.",
+        "rightFr": "Bien que je sois fatigué, je continue.",
+        "whyZh": "bien que 引导让步从句，要用虚拟式。"
+      }
+    ]
+  },
+  {
+    "key": "subjonctif-passe",
+    "labelZh": "虚拟式过去时",
+    "engineTense": "subjonctif passé",
+    "level": "B2",
+    "points": [],
+    "formationZh": "助动词 avoir 或 être 的虚拟式现在时加过去分词：que j’aie parlé, que je sois parti(e)。助动词选择与复合过去时一致；用 être 时过去分词与主语配合。代词式动词：que je me sois levé(e)。",
+    "formationExamples": [
+      "parler → que j’aie parlé",
+      "finir → que j’aie fini",
+      "partir → que je sois parti(e)",
+      "se lever → que je me sois levé(e)",
+      "prendre → que j’aie pris"
+    ],
+    "uses": [
+      {
+        "zh": "主句是现在或将来，从句动作已经先完成。",
+        "exampleFr": "Je suis content que tu aies vu ce film avant moi.",
+        "exampleZh": "我很高兴你先看了这部电影。"
+      },
+      {
+        "zh": "表示对过去事情的遗憾、判断或情感。",
+        "exampleFr": "Il est dommage que tu n’aies pas visité le musée des Confluences.",
+        "exampleZh": "可惜你没去参观汇流博物馆。"
+      },
+      {
+        "zh": "在 bien que 等连词后表示已完成的让步。",
+        "exampleFr": "Bien qu’il ait plu toute la journée, nous sommes sortis pour photographier les rues.",
+        "exampleZh": "尽管下了一整天雨，我们还是出门拍街景。"
+      }
+    ],
+    "contrastZh": "虚拟式过去时 vs 虚拟式现在时：主句是现在或将来时，从句动作与主句同时或在其后，用虚拟式现在时；从句动作先于主句、已经完成，用虚拟式过去时。主句是过去时时，口语常直接用虚拟式现在时或过去时，正式的文学语言则可能用虚拟式未完成过去时或愈过去时。",
+    "pitfalls": [
+      {
+        "wrongFr": "Je suis content que tu as vu ce film.",
+        "rightFr": "Je suis content que tu aies vu ce film.",
+        "whyZh": "虚拟式过去时的助动词也要用虚拟式：aies，不是 as。"
+      },
+      {
+        "wrongFr": "Bien qu’il a plu, nous sommes sortis.",
+        "rightFr": "Bien qu’il ait plu, nous sommes sortis.",
+        "whyZh": "bien que 后接虚拟式，这里用 ait plu。"
+      },
+      {
+        "wrongFr": "Elle est contente que nous soyons allé.",
+        "rightFr": "Elle est contente que nous soyons allés.",
+        "whyZh": "以 être 作助动词时，过去分词要与主语 nous 配合，加 s。"
+      }
+    ]
+  },
+  {
+    "key": "imperatif",
+    "labelZh": "命令式",
+    "engineTense": "impératif présent",
+    "level": "A2",
+    "points": [],
+    "formationZh": "直接用现在时的 tu / nous / vous 形式，去掉主语代词：parle ! / parlons ! / parlez !。-er 动词和 aller 的 tu 形式去掉词尾 s（tu parles → parle, tu vas → va），但后面接 y 或 en 时要保留：vas-y, parles-en。être, avoir, savoir, vouloir 的 tu 形式分别是 sois, aie, sache, veuille；vous 形式常用 soyez, ayez, sachez, veuillez。否定用 ne...pas：ne parle pas。",
+    "formationExamples": [
+      "tu parles → parle !",
+      "nous finissons → finissons !",
+      "vous attendez → attendez !",
+      "tu vas → va !",
+      "être → sois ! / soyez !",
+      "avoir → aie ! / ayez !"
+    ],
+    "uses": [
+      {
+        "zh": "发出指令、提出建议。",
+        "exampleFr": "Prends ton appareil photo et viens avec nous.",
+        "exampleZh": "带上相机，跟我们一起来。"
+      },
+      {
+        "zh": "礼貌地请求（常加 s’il te plaît / s’il vous plaît）。",
+        "exampleFr": "Fermez la fenêtre, s’il vous plaît.",
+        "exampleZh": "请把窗户关上。"
+      },
+      {
+        "zh": "给出说明或指示。",
+        "exampleFr": "Poussez la porte, puis montez au premier étage.",
+        "exampleZh": "推开门，然后上二楼。"
+      }
+    ],
+    "contrastZh": "命令式没有主语代词，但肯定句里的宾语代词和自反代词要放在动词后，用连字符连接：donne-le-moi, lève-toi。否定时代词回到动词前：ne te lève pas。与直陈式现在时相比，-er 动词的 tu 形式少一个 s。",
+    "pitfalls": [
+      {
+        "wrongFr": "Parles !",
+        "rightFr": "Parle !",
+        "whyZh": "-er 动词的命令式 tu 形式通常去掉词尾 s；只有后接 y 或 en 时才保留（parles-en）。"
+      },
+      {
+        "wrongFr": "Te lève !",
+        "rightFr": "Lève-toi !",
+        "whyZh": "肯定命令式的自反代词要后置，并用连字符连接。"
+      },
+      {
+        "wrongFr": "Ne lève-toi pas.",
+        "rightFr": "Ne te lève pas.",
+        "whyZh": "否定命令式的自反代词要放回动词前。"
+      }
+    ]
+  },
+  {
+    "key": "passif",
+    "labelZh": "被动语态",
+    "engineTense": null,
+    "level": "B1",
+    "points": [
+      "passif"
+    ],
+    "formationZh": "être 的相应时态加过去分词，过去分词与主语性数配合：la porte est fermée / les fenêtres sont fermées。施动者通常用 par 引出；工具、手段或状态常用 de。时态由 être 承担：现在时 est fait，复合过去时 a été fait，未完成过去时 était fait，简单将来时 sera fait。",
+    "formationExamples": [
+      "on construit la maison → la maison est construite",
+      "le réalisateur a tourné le film → le film a été tourné par le réalisateur",
+      "on fermera le café → le café sera fermé",
+      "on a pris les photos → les photos ont été prises",
+      "on admire ce photographe → ce photographe est admiré"
+    ],
+    "uses": [
+      {
+        "zh": "强调动作的承受者，或施动者不重要、不知道。",
+        "exampleFr": "Le musée a été photographié des milliers de fois.",
+        "exampleZh": "这座博物馆被拍过成千上万次。"
+      },
+      {
+        "zh": "用于客观说明、通知或正式文字。",
+        "exampleFr": "Les billets sont vendus en ligne.",
+        "exampleZh": "票在网上出售。"
+      },
+      {
+        "zh": "描写状态或结果。",
+        "exampleFr": "La place est entourée de cafés.",
+        "exampleZh": "广场四周都是咖啡馆。"
+      }
+    ],
+    "contrastZh": "被动语态 vs 代词式动词：被动句强调“被……”，代词式动词（se vendre, se construire）常表示事物本身“能卖/正在建”，不强调施动者。中文的“被”字句不一定对应法语被动，有些动词（avoir, pouvoir 等）没有被动形式。",
+    "pitfalls": [
+      {
+        "wrongFr": "Le film a réalisé par Truffaut.",
+        "rightFr": "Le film a été réalisé par Truffaut.",
+        "whyZh": "被动句要用 être 加过去分词；a réalisé 是主动的复合过去时。"
+      },
+      {
+        "wrongFr": "Les photos sont pris.",
+        "rightFr": "Les photos sont prises.",
+        "whyZh": "被动句的过去分词要与主语性数配合：les photos 是阴性复数。"
+      },
+      {
+        "wrongFr": "La ville est connue par ses cafés.",
+        "rightFr": "La ville est connue pour ses cafés.",
+        "whyZh": "être connu pour 表示“因……而闻名”，不用 par 引出这个特征。"
+      }
+    ]
+  },
+  {
+    "key": "pronominal",
+    "labelZh": "代词式动词",
+    "engineTense": null,
+    "level": "A2",
+    "points": [],
+    "formationZh": "在动词前加与主语一致的自反代词 me, te, se, nous, vous, se：je me lave, il se lève。复合过去时用 être；自反代词是直接宾语时，过去分词与主语配合（elle s’est levée），是间接宾语时不配合（elles se sont parlé）。肯定命令式把代词放在动词后并用连字符：lève-toi, asseyons-nous；否定时放回动词前：ne te lève pas。常见四类：自反（se laver）、相互（se parler）、被动（se vendre）、绝对（se souvenir）。",
+    "formationExamples": [
+      "laver → je me lave",
+      "lever → il se lève",
+      "se lever (passé composé) → elle s’est levée",
+      "s’asseoir (impératif) → asseyez-vous",
+      "se souvenir → je me souviens"
+    ],
+    "uses": [
+      {
+        "zh": "表示自反的日常动作。",
+        "exampleFr": "Je me lève tôt pour photographier le marché avant la foule.",
+        "exampleZh": "我早起去拍市场，赶在人潮之前。"
+      },
+      {
+        "zh": "表示相互动作。",
+        "exampleFr": "On se retrouve devant le café après la séance.",
+        "exampleZh": "散场后我们在咖啡馆门口碰面。"
+      },
+      {
+        "zh": "表示被动意义，常用于事物。",
+        "exampleFr": "Ce roman se lit très vite.",
+        "exampleZh": "这本小说读起来很快。"
+      },
+      {
+        "zh": "构成固定的词汇意义。",
+        "exampleFr": "Je me souviens très bien de ce voyage à Lyon.",
+        "exampleZh": "我非常清楚地记得那次里昂之行。"
+      }
+    ],
+    "contrastZh": "代词式动词 vs 普通动词：自反代词是动词的一部分，不能随意省略；但并非所有带 se 的动词都是“自己对自己”，se souvenir, s’en aller 是固定用法。复合过去时用 être；自反代词作直接宾语时过去分词与主语配合（elle s’est levée），作间接宾语时不配合（elles se sont parlé），这是它与大多数用 avoir 的动词最大的不同。",
+    "pitfalls": [
+      {
+        "wrongFr": "Je lève à sept heures.",
+        "rightFr": "Je me lève à sept heures.",
+        "whyZh": "表示“起床”要用代词式动词 se lever。"
+      },
+      {
+        "wrongFr": "Elle s’est levé.",
+        "rightFr": "Elle s’est levée.",
+        "whyZh": "代词式动词的复合过去时用 être，过去分词与主语 elle 配合。"
+      },
+      {
+        "wrongFr": "Je me souviens ce film.",
+        "rightFr": "Je me souviens de ce film.",
+        "whyZh": "se souvenir 后接 de，不能直接接宾语。"
+      }
+    ]
+  },
+  {
+    "key": "gerondif-participe",
+    "labelZh": "副动词和现在分词",
+    "engineTense": null,
+    "level": "B1",
+    "points": [
+      "gerondif-participe-present"
+    ],
+    "formationZh": "副动词 = en + 现在分词。现在分词取现在时 nous 形式去掉 -ons，加 -ant：parlons → parlant, finissons → finissant；être → étant, avoir → ayant, savoir → sachant。副动词的主语通常与主句主语一致；现在分词还可作形容词或书面短语，但日常口语里较少单独使用。",
+    "formationExamples": [
+      "parler → en parlant",
+      "finir → en finissant",
+      "faire → en faisant",
+      "être → en étant",
+      "avoir → en ayant",
+      "savoir → en sachant"
+    ],
+    "uses": [
+      {
+        "zh": "表示与主句动作同时发生，或表示方式。",
+        "exampleFr": "Elle a pris la photo en marchant le long du fleuve.",
+        "exampleZh": "她沿着河边走，一边拍下了那张照片。"
+      },
+      {
+        "zh": "表示原因或条件。",
+        "exampleFr": "En lisant les critiques, j’ai changé d’avis sur ce film.",
+        "exampleZh": "读了那些评论之后，我对这部电影改变了看法。"
+      },
+      {
+        "zh": "现在分词作形容词，修饰名词。",
+        "exampleFr": "Une lumière venant de la fenêtre éclairait la table du café.",
+        "exampleZh": "从窗户照进来的光落在咖啡馆的桌上。"
+      },
+      {
+        "zh": "现在分词构成独立短语，多见于书面语。",
+        "exampleFr": "La nuit tombant, les cafés ont fermé leurs terrasses.",
+        "exampleZh": "夜色降临，咖啡馆收起了露台。"
+      }
+    ],
+    "contrastZh": "副动词（en + -ant）说明主句动作的方式、同时或原因，主语通常要与主句主语一致；现在分词（-ant）更像形容词或书面短语，前面没有 en。中文的“一边……一边……”常对应 en + 副动词，但不要把它当成进行时。",
+    "pitfalls": [
+      {
+        "wrongFr": "En marchant, la photo a été prise.",
+        "rightFr": "En marchant, elle a pris la photo.",
+        "whyZh": "副动词的主语要与主句主语一致；photo 不会走路。"
+      },
+      {
+        "wrongFr": "J’apprends le français en regarde des films.",
+        "rightFr": "J’apprends le français en regardant des films.",
+        "whyZh": "en 后面接现在分词，不是变位动词。"
+      },
+      {
+        "wrongFr": "C’est une histoire passionnant.",
+        "rightFr": "C’est une histoire passionnante.",
+        "whyZh": "现在分词作形容词时要与名词性数配合：histoire 是阴性单数。"
+      }
+    ]
+  },
+  {
+    "key": "concordance",
+    "labelZh": "时态配合（主句过去时的间接引语）",
+    "engineTense": null,
+    "level": "B2",
+    "points": [
+      "concordance-discours-indirect-passe"
+    ],
+    "formationZh": "主句是过去时（a dit, a demandé, pensait）时，间接引语的时态要后移：现在时 → 未完成过去时；复合过去时 → 愈过去时；简单将来时 → 条件式现在时；先将来时 → 条件式过去时。人称、时间词和地点词也要跟着调整：aujourd’hui → ce jour-là, demain → le lendemain, hier → la veille, ici → là-bas。主句是现在时，引语时态通常不变。",
+    "formationExamples": [
+      "« Je lis. » → Il a dit qu’il lisait.",
+      "« J’ai lu. » → Il a dit qu’il avait lu.",
+      "« Je lirai. » → Il a dit qu’il lirait.",
+      "« J’aurai fini. » → Il a dit qu’il aurait fini.",
+      "« Je viendrai demain. » → Il a dit qu’il viendrait le lendemain."
+    ],
+    "uses": [
+      {
+        "zh": "转述过去说过的话或想法。",
+        "exampleFr": "Elle a expliqué qu’elle avait découvert Chengdu grâce à un reportage.",
+        "exampleZh": "她解释说，她是因为一篇报道才知道成都的。"
+      },
+      {
+        "zh": "转述过去的计划或承诺。",
+        "exampleFr": "Il a promis qu’il m’enverrait les photos de Lyon.",
+        "exampleZh": "他答应会把里昂的照片发给我。"
+      },
+      {
+        "zh": "转述过去的问题。",
+        "exampleFr": "Le photographe a demandé où nous avions trouvé cette lumière.",
+        "exampleZh": "摄影师问我们是在哪里找到这种光线的。"
+      }
+    ],
+    "contrastZh": "主句过去时 → 引语时态后移；主句现在时 → 引语保持原时态。但若引语内容仍是现在的事实（普遍真理、当前状态），正式法语也可以保留现在时。中文没有时态后移，所以不要按中文直译。",
+    "pitfalls": [
+      {
+        "wrongFr": "Il a dit qu’il lit ce livre.",
+        "rightFr": "Il a dit qu’il lisait ce livre.",
+        "whyZh": "主句是过去时，引语里的现在时要后移为未完成过去时。"
+      },
+      {
+        "wrongFr": "Elle a dit qu’elle viendra demain.",
+        "rightFr": "Elle a dit qu’elle viendrait le lendemain.",
+        "whyZh": "将来时要后移为条件式现在时，时间词 demain 也要改成 le lendemain。"
+      },
+      {
+        "wrongFr": "Il a demandé où est la gare.",
+        "rightFr": "Il a demandé où était la gare.",
+        "whyZh": "间接问句的主句是过去时，从句时态也要后移。"
+      }
+    ]
+  }
+]

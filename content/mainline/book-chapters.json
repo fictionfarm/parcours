@@ -1,0 +1,317 @@
+{
+  "about": "Code-side placement of exercise-book chapters on main-line units. The content library's toc.json stays the reviewed source of chapter→unit links; this file only (1) names the unit where a chapter's (or one page's) grammar is first taught, so the chapter never appears in an earlier unit, and (2) adds or replaces units where the toc has none. `taught` also gives the items their level. `units` on a page replaces the chapter's units for that page; `add` extends them. Chapters left out keep the toc's units and the book's lowest level. A book's entries apply only while its toc.json has the recorded tocSha256; another toc gets its own units and the book's lowest level.",
+  "books": {
+    "gp-intermediaire": {
+      "tocSha256": "82bab4c02560771a43874468295f39c5bfd154e118612faad16cbc23e47bd21a",
+      "floor": "A2",
+      "chapters": {
+        "1": {
+          "taught": "latelier-a1:1"
+        },
+        "2": {
+          "taught": "latelier-a1:1"
+        },
+        "3": {
+          "taught": "latelier-a1:1"
+        },
+        "4": {
+          "taught": "latelier-a1:1"
+        },
+        "5": {
+          "taught": "latelier-a1:1"
+        },
+        "6": {
+          "taught": "latelier-a1:2"
+        },
+        "7": {
+          "taught": "latelier-a1:2"
+        },
+        "10": {
+          "taught": "latelier-a1:3"
+        },
+        "11": {
+          "taught": "latelier-a1:1"
+        },
+        "12": {
+          "taught": "latelier-a1:8"
+        },
+        "15": {
+          "taught": "latelier-a2:7"
+        },
+        "16": {
+          "taught": "latelier-a1:1"
+        },
+        "17": {
+          "taught": "latelier-a1:8"
+        },
+        "18": {
+          "taught": "latelier-a2:6"
+        },
+        "19": {
+          "taught": "latelier-a1:4"
+        },
+        "20": {
+          "taught": "latelier-a2:1"
+        },
+        "21": {
+          "taught": "latelier-a1:3"
+        },
+        "22": {
+          "taught": "latelier-a1:7",
+          "pages": {
+            "101": {
+              "taught": "latelier-a2:3"
+            }
+          },
+          "add": [
+            "latelier-b2:6"
+          ]
+        },
+        "23": {
+          "taught": "latelier-a1:2"
+        },
+        "24": {
+          "taught": "latelier-a1:3"
+        },
+        "25": {
+          "taught": "latelier-a1:3"
+        },
+        "26": {
+          "taught": "latelier-a1:2",
+          "pages": {
+            "119": {
+              "taught": "latelier-a1:6"
+            }
+          }
+        },
+        "27": {
+          "taught": "latelier-a1:6"
+        },
+        "28": {
+          "taught": "latelier-a1:7",
+          "pages": {
+            "129": {
+              "taught": "latelier-b1:10",
+              "units": [
+                "latelier-b1:10",
+                "latelier-b2:11"
+              ]
+            },
+            "130": {
+              "taught": "latelier-a2:4"
+            },
+            "131": {
+              "taught": "latelier-a2:5"
+            }
+          }
+        },
+        "29": {
+          "taught": "latelier-a1:7"
+        },
+        "30": {
+          "taught": "latelier-a2:8"
+        },
+        "31": {
+          "taught": "latelier-a2:8"
+        },
+        "32": {
+          "taught": "latelier-a2:2",
+          "pages": {
+            "143": {
+              "taught": "latelier-b1:4",
+              "units": [
+                "latelier-b1:4"
+              ]
+            },
+            "145": {
+              "taught": "latelier-b1:7",
+              "units": [
+                "latelier-b1:7"
+              ]
+            },
+            "147": {
+              "taught": "latelier-b1:5",
+              "units": [
+                "latelier-b1:5"
+              ]
+            }
+          }
+        },
+        "33": {
+          "taught": "latelier-a1:1",
+          "pages": {
+            "149": {
+              "taught": "latelier-a2:3"
+            }
+          }
+        },
+        "34": {
+          "taught": "latelier-a2:5",
+          "add": [
+            "latelier-b2:6"
+          ]
+        },
+        "35": {
+          "taught": "latelier-b1:5",
+          "units": [
+            "latelier-b1:5"
+          ]
+        },
+        "36": {
+          "taught": "latelier-b1:3",
+          "units": [
+            "latelier-b1:3",
+            "latelier-b2:2"
+          ]
+        },
+        "39": {
+          "taught": "latelier-a1:4"
+        },
+        "40": {
+          "taught": "latelier-a1:5",
+          "pages": {
+            "187": {
+              "taught": "latelier-a1:7"
+            },
+            "193": {
+              "taught": "latelier-a2:4"
+            },
+            "196": {
+              "taught": "latelier-a2:6"
+            }
+          }
+        },
+        "41": {
+          "taught": "latelier-a1:8",
+          "add": [
+            "latelier-b2:9"
+          ]
+        },
+        "42": {
+          "taught": "latelier-b1:6",
+          "units": [
+            "latelier-b1:6",
+            "latelier-b2:7"
+          ]
+        },
+        "43": {
+          "taught": "latelier-a2:2",
+          "pages": {
+            "212": {
+              "taught": "latelier-a2:7"
+            },
+            "213": {
+              "taught": "latelier-a2:7"
+            }
+          }
+        },
+        "46": {
+          "taught": "latelier-a1:7"
+        },
+        "47": {
+          "taught": "latelier-a2:1"
+        },
+        "49": {
+          "taught": "latelier-b1:7",
+          "units": [
+            "latelier-b1:7",
+            "latelier-b2:8"
+          ]
+        },
+        "50": {
+          "taught": "latelier-a2:8",
+          "add": [
+            "latelier-b1:7",
+            "latelier-b2:8"
+          ]
+        },
+        "51": {
+          "taught": "latelier-b1:1",
+          "units": [
+            "latelier-b1:1",
+            "latelier-b1:8",
+            "latelier-b2:1"
+          ]
+        },
+        "52": {
+          "taught": "latelier-a2:7",
+          "add": [
+            "latelier-b1:3",
+            "latelier-b2:4"
+          ]
+        }
+      }
+    },
+    "vp-a2b1": {
+      "tocSha256": "20eed30ee9da3efa5edee3ec4b50f57440a8dd457e0d3d94d0edaaa3d26aec39",
+      "floor": "A2",
+      "chapters": {}
+    },
+    "vp-b2c1": {
+      "tocSha256": "bf6933b042c3ec5ed290aef62947c5d6662db47203be51cd16fdb1f3e549a41e",
+      "floor": "B2",
+      "chapters": {
+        "5": {
+          "units": [
+            "latelier-b2:10"
+          ]
+        },
+        "6": {
+          "units": [
+            "latelier-b2:6"
+          ]
+        },
+        "7": {
+          "units": [
+            "latelier-b2:6"
+          ]
+        },
+        "8": {
+          "units": [
+            "latelier-b2:6"
+          ]
+        },
+        "9": {
+          "units": [
+            "latelier-b2:6"
+          ]
+        },
+        "10": {
+          "units": [
+            "latelier-b2:1"
+          ]
+        },
+        "11": {
+          "units": [
+            "latelier-b2:1"
+          ]
+        },
+        "12": {
+          "units": [
+            "latelier-b2:2"
+          ]
+        },
+        "14": {
+          "units": [
+            "latelier-b2:5"
+          ]
+        },
+        "19": {
+          "units": [
+            "latelier-b2:3"
+          ]
+        },
+        "23": {
+          "units": [
+            "latelier-b2:8"
+          ]
+        },
+        "24": {
+          "units": [
+            "latelier-b2:8"
+          ]
+        }
+      }
+    }
+  }
+}

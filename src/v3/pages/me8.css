@@ -1,0 +1,103 @@
+/* 我的 (Neon's me.html). 进步: the month and the measures on the left, writing or speaking then and
+   now on the right. 档案: kinds as chips over the lists. Loaded after me7.css, which still styles
+   the record lists themselves. */
+html:root .main3 .page3.v8-page.v8-me { padding: 16px var(--v8-page-x) 18px; }
+.v8-me-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 16px; }
+.v8-me-col { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 16px; }
+.v8-me-kept { color: var(--muted); font: 400 var(--t-meta)/1 var(--font-sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* The month. As tall as the grid and the chosen day's records; in a short window the records scroll inside it. */
+.v8-cal { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+.v8-cal-head { flex: none; display: flex; align-items: center; gap: 10px; }
+.v8-cal-pig { flex: none; width: 34px; height: 44px; margin: -6px 0 -4px -2px; object-fit: contain; mix-blend-mode: multiply; }
+.v8-cal-pig[data-mood='tired'] { filter: saturate(0.5); opacity: 0.8; }
+.v8-cal-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.v8-cal-title strong { color: var(--ink); font: 600 var(--t-lead)/1.3 var(--font-sans); }
+.v8-cal-title small { color: var(--muted); font: 400 11.5px/1.3 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-cal-nav { display: inline-flex; gap: 2px; }
+.v8-cal-nav .v8-icon-btn { width: 24px; height: 24px; }
+.v8-cal-nav .v8-icon-btn svg { width: 13px; height: 13px; }
+.v8-cal-grid { flex: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; font-variant-numeric: tabular-nums; }
+.v8-cal-wd { padding-bottom: 2px; color: var(--faint); font: 400 var(--t-micro)/1.4 var(--font-sans); text-align: center; }
+html:root .main3 .v8-me .v8-cal-day { display: grid; place-items: center; height: 28px; min-height: 0; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--ink-2); font: 500 var(--t-meta)/1 var(--font-sans); box-shadow: none; }
+html:root .main3 .v8-me span.v8-cal-day { color: var(--faint); font-weight: 400; }
+html:root .main3 .v8-me button.v8-cal-day:hover { background: rgba(58, 54, 48, 0.05); }
+html:root .main3 .v8-me .v8-cal-day[data-level='studied'] { background: var(--sage-soft); color: var(--sage); font-weight: 600; }
+html:root .main3 .v8-me .v8-cal-day[data-level='strong'] { background: var(--sage); color: #fff; font-weight: 600; }
+html:root .main3 .v8-me .v8-cal-day[data-today]:not([data-level]) { box-shadow: inset 0 0 0 0.5px var(--line-strong); }
+html:root .main3 .v8-me .v8-cal-day[aria-pressed='true'] { box-shadow: 0 0 0 1.5px var(--paper), 0 0 0 3px var(--slate); }
+html:root .main3 .v8-me .v8-cal-day[aria-pressed='true']:not([data-level]) { background: #fff; color: var(--ink); }
+
+.v8-day { flex: 0 1 auto; min-height: 56px; overflow-y: auto; scrollbar-width: none; padding: 10px 12px; border-radius: var(--r-control); background: rgba(255, 255, 255, 0.72); box-shadow: inset 0 0 0 0.5px var(--line); }
+.v8-day-date { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; color: var(--ink); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+.v8-day ul { display: flex; flex-direction: column; gap: 6px; }
+.v8-day li { display: grid; grid-template-columns: 50px minmax(0, 1fr); align-items: baseline; gap: 8px; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-day li .v8-tag { justify-self: start; }
+.v8-day li a { color: inherit; text-decoration: none; }
+.v8-day li a:hover { color: var(--slate); text-decoration: underline; text-underline-offset: 2px; }
+.v8-day-none { color: var(--muted); font: 400 var(--t-meta)/1.6 var(--font-sans); }
+
+/* The measures: as tall as their rows, no more. */
+html:root .main3 .v8-me .v8-me-progress { flex: none; display: flex; flex-direction: column; gap: 4px; }
+.v8-kicker { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; color: var(--faint); font: 400 var(--t-micro)/1.4 var(--font-sans); }
+html:root .app3 .main3 .v8-me .v8-kicker h2 { margin: 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+.v8-me-compare { width: 100%; border-collapse: collapse; font: 400 var(--t-meta)/1.3 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-me-compare tr + tr { border-top: 0.5px solid var(--line); }
+.v8-me-compare th { padding: 8px 4px; color: var(--ink-2); font-weight: 500; text-align: left; }
+.v8-me-compare td { width: 30%; padding: 8px 4px 8px 12px; color: var(--muted); text-align: right; white-space: nowrap; }
+.v8-me-compare td:last-child { color: var(--ink); font-weight: 600; }
+.v8-me-compare td[data-better='true'] { color: var(--sage); }
+.v8-me-compare td[data-better='false'] { color: var(--rose); }
+
+/* Then and now. */
+html:root .main3 .v8-me .v8-me-sides { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+.v8-me-sides-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+html:root .app3 .main3 .v8-me .v8-me-sides-head h2 { margin: 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+.v8-me-sides-head small { display: block; margin-top: 2px; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+.v8-me-pair { flex: 0 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: none; display: flex; flex-direction: column; gap: 10px; }
+.v8-me-pair figure { padding: 12px 14px; border-radius: 12px; background: rgba(255, 255, 255, 0.5); box-shadow: inset 0 0 0 0.5px var(--line); }
+.v8-me-pair figure[data-now] { background: #fff; box-shadow: inset 0 0 0 0.5px var(--line-strong), 0 1px 2px rgba(58, 54, 48, 0.05); }
+.v8-me-pair figcaption { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .main3 .v8-me .v8-me-pair p { margin: 0; color: var(--ink); font: 400 15px/1.6 var(--font-serif); white-space: pre-wrap; }
+.v8-me-pair mark { padding: 1px 3px; border-radius: 4px; background: var(--rose-soft); color: var(--rose); }
+.v8-me-sides-foot { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 4px; color: var(--ink-2); font: 400 var(--t-meta)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+
+/* 档案: the kinds as chips over the lists, 重做错题 at their end. */
+html:root .main3 .v8-me .v8-me-records { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 0; font: 400 var(--t-body)/1.5 var(--font-sans); }
+.v8-archive-bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+html:root .main3 .v8-me .v8-me-tabs { display: flex; flex-flow: row wrap; gap: 5px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+html:root .main3 .v8-me .v8-me-tabs button { height: 26px; min-height: 26px; padding: 0 11px; border: 0; border-radius: var(--r-pill); background: none; color: var(--muted); font: 500 var(--t-meta)/1 var(--font-sans); white-space: nowrap; box-shadow: none; }
+html:root .main3 .v8-me .v8-me-tabs button:hover { background: rgba(58, 54, 48, 0.05); color: var(--ink); }
+html:root .main3 .v8-me .v8-me-tabs button[aria-selected='true'] { background: rgba(58, 54, 48, 0.07); color: var(--ink); }
+.v8-me-tabs > :is(.motion-selection, .v8-tabs-thumb) { display: none; }
+html:root .main3 .v8-me .m7.v8-me-records .m7-panel { align-self: stretch; flex: 1; width: auto; min-height: 0; max-height: none; padding: 0; border: 0; background: none; box-shadow: none; }
+html:root .main3 .v8-me .m7-panel .m7-scroll { flex: 1; }
+.v8-archive-list { display: flex; flex-direction: column; border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.62); box-shadow: inset 0 0 0 0.5px var(--line); overflow: hidden; }
+.v8-archive-list li { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 40px; padding: 6px 16px; color: var(--ink); font: 400 var(--t-body)/1.45 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-archive-list li + li { border-top: 0.5px solid var(--line); }
+.v8-archive-list .v8-tag { justify-self: start; }
+.v8-archive-list a.v8-archive-text { color: inherit; text-decoration: none; }
+.v8-archive-list a.v8-archive-text:hover { color: var(--slate); text-decoration: underline; text-underline-offset: 2px; }
+.v8-archive-list time { color: var(--muted); font-size: var(--t-meta); white-space: nowrap; }
+html:root .main3 .v8-me .v8-me-cols { padding: 18px 20px; border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.62); box-shadow: inset 0 0 0 0.5px var(--line); }
+
+@media (max-width: 1100px) { .v8-me-grid, .v8-me-col { gap: 12px; } }
+@media (max-height: 760px) {
+  .v8-me-compare th, .v8-me-compare td { padding-block: 6px; }
+  html:root .main3 .v8-me .v8-cal-day { height: 25px; }
+  .v8-cal { gap: 9px; }
+}
+
+/* A records tab: columns side by side, each headed by its name over a hairline. They wrap under each other
+   when the zone is narrow, and the zone scrolls. */
+.v8-me-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(196px, 1fr)); gap: 26px 32px; align-content: start; min-height: 100%; }
+.v8-me-cols .v8-me-col { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+html:root .app3 .main3 .v8-me .v8-me-col > header, html:root .app3 .main3 .v8-me .v8-me-col > h2, html:root .app3 .main3 .v8-me .v8-me-col > .pruning5 > h2 { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 30px; margin: 0 0 4px; padding-bottom: 8px; border-bottom: 0.5px solid var(--ui-line); }
+html:root .app3 .main3 .v8-me .v8-me-col h2 { margin: 0; color: var(--ui-ink); font: 600 var(--t-body)/1.3 var(--ui-font); }
+html:root .app3 .main3 .v8-me .v8-me-col h3 { margin: 14px 0 2px; color: var(--ui-muted); font: 500 var(--t-small)/1.4 var(--ui-font); }
+html:root .app3 .main3 .v8-me .v8-me-col :is(p, .note3) { margin: 0; }
+html:root .app3 .main3 .v8-me .v8-me-col .note3 { color: var(--ui-muted); font: var(--type-small); }
+.v8-me-line { color: var(--ui-ink); font: var(--type-small); }
+.v8-me-col .history5-list { min-width: 0; }
+.v8-me-col .pruning5 { display: flex; flex-direction: column; gap: 8px; }
+.v8-me-col .tasks10-history + .tasks10-history { margin-top: 12px; }

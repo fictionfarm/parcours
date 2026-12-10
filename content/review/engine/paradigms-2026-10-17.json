@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6-astra",
+  "effort": "medium",
+  "verbs": 124,
+  "compared": 4650,
+  "differences": [
+    {
+      "infinitive": "apparaître / apparaitre",
+      "note": "Codex 返回了不在请求里的动词"
+    },
+    {
+      "infinitive": "connaître / connaitre",
+      "note": "Codex 返回了不在请求里的动词"
+    },
+    {
+      "infinitive": "naître / naitre",
+      "note": "Codex 返回了不在请求里的动词"
+    },
+    {
+      "infinitive": "valoir",
+      "tense": "impératif présent",
+      "person": "tu",
+      "engine": [],
+      "codex": [
+        "vaux"
+      ]
+    },
+    {
+      "infinitive": "valoir",
+      "tense": "impératif présent",
+      "person": "nous",
+      "engine": [],
+      "codex": [
+        "valons"
+      ]
+    },
+    {
+      "infinitive": "valoir",
+      "tense": "impératif présent",
+      "person": "vous",
+      "engine": [],
+      "codex": [
+        "valez"
+      ]
+    }
+  ],
+  "pronominalBases": {
+    "lever": "se lever",
+    "promener": "se promener",
+    "reposer": "se reposer",
+    "dépêcher": "se dépêcher",
+    "habiller": "s’habiller"
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "observedAt": "2026-09-18T06:57:52.921Z",
+  "unit": {
+    "level": "B2",
+    "kind": "grammar",
+    "scope": "unit",
+    "concepts": [
+      "论证组织",
+      "表达同意与反对",
+      "原因与结果深化"
+    ],
+    "rubric": "b2-grammar-v1",
+    "objectives": [
+      "辨认并解释：论证组织、表达同意与反对、原因与结果深化",
+      "在控制练习中作答，由应用自动批改并记录结果。",
+      "把目标结构用于“Deux regards sur l’écologie”写作。"
+    ],
+    "lessonContext": {
+      "unitId": "grammar-week-37",
+      "title": "提出立场，也处理限制",
+      "attribution": "Parcours 原创教学短段 · 虚构情境，不是现实调查数据",
+      "observation": "观察作者认同什么、保留什么，以及建议如何回应限制。",
+      "sentences": [
+        {
+          "id": "w37-s1",
+          "french": "Notre quartier souhaite réduire la circulation automobile."
+        },
+        {
+          "id": "w37-s2",
+          "french": "Je partage cet objectif, car les rues seraient plus calmes."
+        },
+        {
+          "id": "w37-s3",
+          "french": "Certes, fermer le centre aux voitures limiterait la pollution locale ; toutefois, certains habitants dépendent encore de leur véhicule pour aller travailler."
+        },
+        {
+          "id": "w37-s4",
+          "french": "Les transports publics restent peu fréquents le soir."
+        },
+        {
+          "id": "w37-s5",
+          "french": "Par conséquent, une interdiction immédiate risquerait de pénaliser ces personnes."
+        },
+        {
+          "id": "w37-s6",
+          "french": "Il serait donc préférable de renforcer d’abord les bus, puis de tester une zone piétonne le week-end."
+        },
+        {
+          "id": "w37-s7",
+          "french": "Cette expérimentation permettrait de comparer les effets avant de prendre une décision définitive."
+        }
+      ],
+      "explanations": [
+        {
+          "title": "认同目标，不等于同意所有做法",
+          "sentenceIds": [
+            "w37-s2",
+            "w37-s3"
+          ],
+          "explanation": "Je partage cet objectif 明确认同的对象。Certes 先承认收益，toutefois 再引出具体限制。",
+          "contrast": [
+            {
+              "french": "Je partage votre objectif, mais pas votre méthode. / Je souscris à votre proposition.",
+              "meaning": "区分共同目标与对方法的保留。正式表达 souscrire à 表示赞同，后接所赞同的提议，注意保留介词 à。"
+            },
+            {
+              "french": "Certes, la mesure serait utile ; toutefois, son coût reste élevé.",
+              "meaning": "让步与限制成对出现，不能只堆两个连接词。"
+            }
+          ],
+          "commonMistake": "提出限制不等于全盘反对；读题时要说明作者反对的是哪一种实施方式。"
+        },
+        {
+          "title": "因果连接词要对应实际推理",
+          "sentenceIds": [
+            "w37-s4",
+            "w37-s5"
+          ],
+          "explanation": "公交不足是前提，立即禁车可能惩罚依赖汽车的人是推导出的风险。par conséquent 连接的是这两个具体命题。",
+          "contrast": [
+            {
+              "french": "Les bus sont rares ; par conséquent, certains habitants prennent la voiture.",
+              "meaning": "先原因，后结果。"
+            },
+            {
+              "french": "Certains habitants prennent la voiture parce que les bus sont rares.",
+              "meaning": "先结果，后说明原因。"
+            }
+          ],
+          "commonMistake": "不要只靠出现 donc 或 par conséquent 就判定论证成立；前后命题必须存在可解释的因果关系。"
+        },
+        {
+          "title": "建议要可执行，预期不能冒充已证实的事实",
+          "sentenceIds": [
+            "w37-s6",
+            "w37-s7"
+          ],
+          "explanation": "serait、risquerait、permettrait 表达预计或可能的效果。先增公交、再试行、然后比较效果，使建议可以执行和检验。",
+          "contrast": [
+            {
+              "french": "Cette mesure permettrait de réduire le trafic.",
+              "meaning": "预期可能带来的效果。"
+            },
+            {
+              "french": "Cette mesure a réduit le trafic.",
+              "meaning": "宣称已经发生的结果，需要相应依据。"
+            }
+          ],
+          "commonMistake": "本文没有调查数据，不能把虚构论证情境改写成“实验已经证明”。"
+        }
+      ]
+    },
+    "learnerContext": {
+      "scope": "unit"
+    }
+  },
+  "entries": [
+    {
+      "question": {
+        "id": "q15",
+        "type": "fill-blank",
+        "prompt": "资料：食堂试用小餐盘的一周内，厨余减少；同一周菜单也改变了。没有证据能区分两项变化的作用，管理方准备进行菜单固定的第二次试验。选择恰好三个片段，各用一次：① les déchets ont diminué pendant l’essai；② les petites assiettes ont causé cette diminution；③ le rôle des petites assiettes reste incertain；④ un nouvel essai avec un menu identique permet de mieux évaluer leur effet。以观察结果开头，组成一个句子；自行安排其余片段并分配 toutefois、par conséquent，各用一次。两个连接表达必须置于各自分句开头并紧接逗号，不得插入分句内部或末尾。分句之间用分号，句末用句号。预期效果须改为条件式现在时，其他词不变，句首字母大写。空格填写整个报告句：___",
+        "answer": "Les déchets ont diminué pendant l’essai ; toutefois, le rôle des petites assiettes reste incertain ; par conséquent, un nouvel essai avec un menu identique permettrait de mieux évaluer leur effet.",
+        "acceptableAnswers": [],
+        "options": [],
+        "explanation": "既要筛除未经证实的因果归因，又要让后续检验回应归因不确定性。厨余减少是观察事实，不证明小餐盘导致减少；固定菜单的试验有助于进一步评估。连接表达的位置已在题面限定。",
+        "conceptKey": "论证组织",
+        "difficulty": 4
+      },
+      "hash": "ca197868b9c528b0323f309451ae68b3cb6e75f81d77dcb7b34d1adcfe3c8243",
+      "audit": {
+        "questionId": "q15",
+        "candidateHash": "ca197868b9c528b0323f309451ae68b3cb6e75f81d77dcb7b34d1adcfe3c8243",
+        "verdict": "revise",
+        "perspective": {
+          "status": "explicit",
+          "cueSpans": [
+            {
+              "start": 0,
+              "end": 94,
+              "quote": "资料：食堂试用小餐盘的一周内，厨余减少；同一周菜单也改变了。没有证据能区分两项变化的作用，管理方准备进行菜单固定的第二次试验。选择恰好三个片段，各用一次：① les déchets ont"
+            },
+            {
+              "start": 287,
+              "end": 387,
+              "quote": " effet。以观察结果开头，组成一个句子；自行安排其余片段并分配 toutefois、par conséquent，各用一次。两个连接表达必须置于各自分句开头并紧接逗号，不得插入分句内部或末尾。分句"
+            },
+            {
+              "start": 387,
+              "end": 439,
+              "quote": "之间用分号，句末用句号。预期效果须改为条件式现在时，其他词不变，句首字母大写。空格填写整个报告句：___"
+            }
+          ],
+          "counterReading": {
+            "answer": "Les petites assiettes ont causé cette diminution.",
+            "compatibleWithVisibleTask": false,
+            "reason": "该片段将观察结果归因于小餐盘，违反无法区分菜单与餐盘作用的资料；其余连接顺序也须让再次试验回应归因不确定性。"
+          }
+        },
+        "alternatives": [
+          {
+            "candidateIndex": 0,
+            "status": "supported",
+            "cueIndexes": [
+              0,
+              1,
+              2
+            ],
+            "reason": "保留观察结果与归因限制，以限制推出再次试验，并将 permet 改为 permettrait；完整回填句符合题面。"
+          }
+        ],
+        "demand": {
+          "assessedBand": 4,
+          "scopeFit": "supported",
+          "operations": [
+            {
+              "kind": "logical-relation",
+              "promptSpan": {
+                "start": 0,
+                "end": 94,
+                "quote": "资料：食堂试用小餐盘的一周内，厨余减少；同一周菜单也改变了。没有证据能区分两项变化的作用，管理方准备进行菜单固定的第二次试验。选择恰好三个片段，各用一次：① les déchets ont"
+              },
+              "answerSpan": {
+                "start": 0,
+                "end": 98,
+                "quote": "Les déchets ont diminué pendant l’essai ; toutefois, le rôle des petites assiettes reste incertain"
+              }
+            },
+            {
+              "kind": "clause-integration",
+              "promptSpan": {
+                "start": 287,
+                "end": 387,
+                "quote": " effet。以观察结果开头，组成一个句子；自行安排其余片段并分配 toutefois、par conséquent，各用一次。两个连接表达必须置于各自分句开头并紧接逗号，不得插入分句内部或末尾。分句"
+              },
+              "answerSpan": {
+                "start": 98,
+                "end": 196,
+                "quote": " ; par conséquent, un nouvel essai avec un menu identique permettrait de mieux évaluer leur effet."
+              }
+            },
+            {
+              "kind": "verb-form-production",
+              "promptSpan": {
+                "start": 387,
+                "end": 439,
+                "quote": "之间用分号，句末用句号。预期效果须改为条件式现在时，其他词不变，句首字母大写。空格填写整个报告句：___"
+              },
+              "answerSpan": {
+                "start": 98,
+                "end": 196,
+                "quote": " ; par conséquent, un nouvel essai avec un menu identique permettrait de mieux évaluer leur effet."
+              }
+            }
+          ]
+        },
+        "explanationSupport": {
+          "status": "supported",
+          "unsupportedClaim": null
+        },
+        "issueCodes": [
+          "ANSWER_UNIT_MISMATCH"
+        ]
+      }
+    },
+    {
+      "question": {
+        "id": "q16",
+        "type": "fill-blank",
+        "prompt": "学校会议记录：代表投票赞成增加素食选择，未通过下周取消所有其他餐食的提案。部分学生的特殊饮食需求尚未调查；增加选择的目标不因此撤回。请组织声明，准确限定反对范围，并使下一步行动回应尚缺的信息。\n立场材料：je partage / je conteste；l’objectif de diversifier les repas végétariens / la suppression immédiate de tous les autres repas。事实片段：les besoins alimentaires particuliers ne sont pas encore connus。行动材料：étudier les besoins alimentaires particuliers / supprimer tous les autres repas。\n空格填写两句完整法语。第一句用两个立场动词及两个名词组各一次，以认同立场开始，用 mais 连接两个完整主句。第二句用事实片段与 il serait préférable de 加一个自行选定的行动组成两个分句，用 par conséquent 连接，自行确定因果顺序。立场句不加理由；第二句不重复立场。除所列材料、mais 和 par conséquent 外不加词。mais 前用逗号；第二句分句之间用分号，par conséquent 置于后一分句开头并紧接逗号；各句末用句号，句首字母大写：___",
+        "answer": "Je partage l’objectif de diversifier les repas végétariens, mais je conteste la suppression immédiate de tous les autres repas. Les besoins alimentaires particuliers ne sont pas encore connus ; par conséquent, il serait préférable d’étudier les besoins alimentaires particuliers.",
+        "acceptableAnswers": [],
+        "options": [],
+        "explanation": "第一项任务是将认同目标与反对立即取消的范围分开；第二项是从信息缺口推导行动，而非把全面取消当作调查不足的合理结果。答案填写的是整个两句声明，d’étudier 须省音。",
+        "conceptKey": "表达同意与反对",
+        "difficulty": 4
+      },
+      "hash": "c8cd28a72389d4e8bc06fa12a839caaec3245ba0ce105e46d1ccec3017778d8d",
+      "audit": {
+        "questionId": "q16",
+        "candidateHash": "c8cd28a72389d4e8bc06fa12a839caaec3245ba0ce105e46d1ccec3017778d8d",
+        "verdict": "revise",
+        "perspective": {
+          "status": "explicit",
+          "cueSpans": [
+            {
+              "start": 0,
+              "end": 96,
+              "quote": "学校会议记录：代表投票赞成增加素食选择，未通过下周取消所有其他餐食的提案。部分学生的特殊饮食需求尚未调查；增加选择的目标不因此撤回。请组织声明，准确限定反对范围，并使下一步行动回应尚缺的信息。"
+            },
+            {
+              "start": 381,
+              "end": 470,
+              "quote": "\n空格填写两句完整法语。第一句用两个立场动词及两个名词组各一次，以认同立场开始，用 mais 连接两个完整主句。第二句用事实片段与 il serait préférable de"
+            },
+            {
+              "start": 470,
+              "end": 561,
+              "quote": " 加一个自行选定的行动组成两个分句，用 par conséquent 连接，自行确定因果顺序。立场句不加理由；第二句不重复立场。除所列材料、mais 和 par conséquent"
+            },
+            {
+              "start": 561,
+              "end": 634,
+              "quote": " 外不加词。mais 前用逗号；第二句分句之间用分号，par conséquent 置于后一分句开头并紧接逗号；各句末用句号，句首字母大写：___"
+            }
+          ],
+          "counterReading": {
+            "answer": "Il serait préférable de supprimer tous les autres repas.",
+            "compatibleWithVisibleTask": false,
+            "reason": "全面取消不能回应尚未调查的特殊需求，且背离准确限定反对范围的要求；倒置因果也不能让信息缺口成为行动理由。"
+          }
+        },
+        "alternatives": [
+          {
+            "candidateIndex": 0,
+            "status": "supported",
+            "cueIndexes": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "reason": "认同增加选择而反对立即取消，再由需求未知推出调查；两个主句、因果顺序及 d’étudier 省音均正确，但 answerUnit 标为 fragment 与两句输出不符。"
+          }
+        ],
+        "demand": {
+          "assessedBand": 4,
+          "scopeFit": "supported",
+          "operations": [
+            {
+              "kind": "logical-relation",
+              "promptSpan": {
+                "start": 0,
+                "end": 96,
+                "quote": "学校会议记录：代表投票赞成增加素食选择，未通过下周取消所有其他餐食的提案。部分学生的特殊饮食需求尚未调查；增加选择的目标不因此撤回。请组织声明，准确限定反对范围，并使下一步行动回应尚缺的信息。"
+              },
+              "answerSpan": {
+                "start": 0,
+                "end": 91,
+                "quote": "Je partage l’objectif de diversifier les repas végétariens, mais je conteste la suppression"
+              }
+            },
+            {
+              "kind": "clause-integration",
+              "promptSpan": {
+                "start": 470,
+                "end": 561,
+                "quote": " 加一个自行选定的行动组成两个分句，用 par conséquent 连接，自行确定因果顺序。立场句不加理由；第二句不重复立场。除所列材料、mais 和 par conséquent"
+              },
+              "answerSpan": {
+                "start": 184,
+                "end": 279,
+                "quote": " connus ; par conséquent, il serait préférable d’étudier les besoins alimentaires particuliers."
+              }
+            }
+          ]
+        },
+        "explanationSupport": {
+          "status": "supported",
+          "unsupportedClaim": null
+        },
+        "issueCodes": [
+          "ANSWER_UNIT_MISMATCH"
+        ]
+      }
+    }
+  ]
+}

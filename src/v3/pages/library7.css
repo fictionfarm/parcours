@@ -1,0 +1,99 @@
+/* 书架 › 书库 and the readers of imported magazines and textbooks (UI v7). Grouped rows like
+   设置 (pages7.css .rd-settings-rows): a plain heading per kind, rows under a hairline, the row's
+   controls on the right. The page does not scroll; the list does, inside its own area. */
+
+.rd-books-import { display: flex; align-items: center; gap: var(--s-2); }
+.rd-books-notice { min-height: 1.4em; margin: 0; overflow: hidden; color: var(--ui-muted); font: var(--type-small); white-space: nowrap; text-overflow: ellipsis; }
+.rd-books-notice.is-failed { color: var(--v-bad); white-space: normal; }
+.rd-books-list { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: rgb(0 0 0 / .16) transparent; }
+.rd-books-list:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); border-radius: var(--r-surface); }
+.rd-books-empty { margin: 0; color: var(--ui-muted); font: var(--type-body); }
+.rd-books-rows { margin: 0; padding: 0 var(--s-4); list-style: none; border: var(--skin-surface-border); border-image: var(--skin-surface-frame); border-radius: var(--r-surface); background: var(--skin-surface-bg); }
+.rd-books-row { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); min-height: 48px; padding: var(--s-2) 0; font: var(--type-body); }
+.rd-books-row + .rd-books-row { box-shadow: 0 -.5px 0 rgb(0 0 0 / .08); }
+.rd-books-main { min-width: 0; display: grid; gap: 2px; }
+.rd-books-title { overflow: hidden; color: var(--ui-ink); font: var(--type-read); white-space: nowrap; text-overflow: ellipsis; text-decoration: none; }
+a.rd-books-title:hover { text-decoration: underline; text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+a.rd-books-title:focus-visible { outline: none; box-shadow: var(--skin-focus); border-radius: 4px; }
+.rd-books-meta { color: var(--ui-muted); font: var(--type-caption); }
+.rd-books-error { color: var(--v-bad); }
+.rd-books-error { font: var(--type-caption); }
+.rd-books-ask { margin: 0; color: var(--ui-ink); font: var(--type-body); }
+.rd-books-actions { flex: none; display: flex; align-items: center; gap: var(--s-2); }
+.main3 .rd-books .rd-books-actions select { height: 26px; min-height: 26px; }
+/* 最近删除: collapsed under the list; opened, it scrolls inside its own short area. */
+.rd-books-trash { flex: none; max-height: 34vh; overflow: auto; scrollbar-width: thin; }
+.rd-books-trash > summary { width: fit-content; color: var(--ui-muted); font: var(--type-small); cursor: default; }
+.rd-books-trash > summary:focus-visible { outline: none; box-shadow: var(--skin-focus); border-radius: 4px; }
+.rd-books-trash[open] > summary { margin-bottom: var(--s-2); }
+.rd-books-row.is-removed .rd-books-ask { color: var(--ui-muted); }
+
+/* One imported magazine or textbook: its contents as rows. */
+.rd-imported-contents { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: rgb(0 0 0 / .16) transparent; }
+.rd-imported-contents a { color: inherit; text-decoration: none; }
+.rd-imported-contents a.rd-books-row:hover { background: var(--skin-surface-hover); margin-inline: calc(-1 * var(--s-4)); padding-inline: var(--s-4); }
+.rd-imported-contents a.rd-books-row:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); }
+.rd-imported-tags { display: flex; gap: var(--s-2); color: var(--ui-muted); font: var(--type-caption); white-space: nowrap; }
+.rd-imported-tags span { padding: 0 6px; border-radius: 4px; background: rgb(0 0 0 / .05); }
+
+/* An imported textbook, a spread of one or two pages at a time; lines kept as printed. */
+.rd-imported-page { white-space: pre-line; }
+.rd-imported-page + .rd-imported-page { margin-top: var(--s-6); padding-top: var(--s-4); border-top: .5px solid var(--ui-line); }
+.rd-imported-contents li + li { box-shadow: 0 -.5px 0 rgb(0 0 0 / .08); }
+
+/* 书库 as a catalogue (BookLibrary.tsx, LibraryItem.tsx, LibraryParts.tsx): rows like Apple Books'
+   list view, a small cover, the title, the author and one status line. Nothing here opens a reader. */
+.lib-row-line { display: flex; align-items: center; gap: var(--s-3); min-height: 48px; }
+.lib-row-link { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--s-3); padding: var(--s-2) 0; color: inherit; text-decoration: none; border-radius: 6px; }
+.lib-row-link:hover .lib-row-title { text-decoration: underline; text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+.lib-row-link:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+.lib-row-text { min-width: 0; display: grid; gap: 1px; }
+.lib-row-title { overflow: hidden; color: var(--ui-ink); font: var(--type-read); white-space: nowrap; text-overflow: ellipsis; }
+.lib-row-author { overflow: hidden; color: var(--ui-ink); font: var(--type-small); white-space: nowrap; text-overflow: ellipsis; opacity: .82; }
+.lib-row-status[data-state="failed"], .lib-row-error, .lib-error { color: var(--v-bad); }
+.lib-row-error { margin: 0 0 var(--s-2) 52px; font: var(--type-caption); }
+.lib-row.is-removed .lib-row-line { justify-content: space-between; padding: var(--s-2) 0; }
+.lib-row.is-removed .lib-panel-text { color: var(--ui-muted); }
+
+/* Covers: the drawn one (Cover.tsx) underneath; the image fades in over it once loaded. */
+.lib-cover { position: relative; flex: none; display: block; overflow: hidden; border-radius: 3px; box-shadow: 0 0 0 .5px rgb(0 0 0 / .14); }
+.lib-cover[data-size="row"] { width: 40px; height: 54px; }
+.lib-cover[data-size="head"] { width: 96px; height: 130px; }
+.lib-cover .rd-cover { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
+.lib-cover[data-size="row"] .rd-cover-face { display: none; }
+/* Too small for the title face: a monogram (LibraryParts.tsx monogram()) in the face's serif and ink. */
+.lib-cover .rd-cover-monogram { position: absolute; inset: 0; display: grid; place-items: center; font: 400 14px/1 var(--ui-serif); letter-spacing: .02em; color: var(--cover-ink); }
+.lib-cover .rd-cover[data-kind="magazine"] .rd-cover-monogram { font-weight: 600; }
+.lib-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 160ms ease-out; }
+.lib-cover[data-loaded] img { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .lib-cover img { transition: none; } }
+
+/* •••: the AI page's pull-down menu, without its caret. */
+.lib-menu { flex: none; }
+.lib-menu .ai-menu-button { justify-content: center; min-width: 32px; padding: 0 6px; color: var(--ui-muted); letter-spacing: .08em; }
+.lib-menu .ai-menu-button svg { display: none; }
+
+/* What a menu action opened: in place, under the row's text or the item's header. */
+.lib-panel { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3); margin: 0 0 var(--s-2) 52px; }
+.lib-panel-text { flex: 1 1 320px; max-width: 64ch; margin: 0; color: var(--ui-ink); font: var(--type-small); }
+.lib-panel-actions { flex: none; display: flex; align-items: center; gap: var(--s-2); margin-inline-start: auto; }
+.lib-edit { align-items: flex-end; }
+.lib-field { min-width: 0; display: grid; gap: 2px; color: var(--ui-muted); font: var(--type-caption); }
+.lib-field.is-title { flex: 2 1 220px; }
+.lib-field.is-author { flex: 1 1 160px; }
+.main3 .lib-field input { box-sizing: border-box; width: 100%; height: 26px; padding: 0 var(--s-2); color: var(--ui-ink); font: var(--type-body); }
+.lib-edit-note { flex-basis: 100%; margin: 0; color: var(--ui-muted); font: var(--type-caption); }
+
+/* One item: cover beside the title, author and info; its contents as plain rows below. */
+.lib-item-head { flex: none; display: flex; align-items: flex-start; gap: var(--s-4); padding-bottom: var(--s-4); margin-bottom: var(--s-3); border-bottom: 1px solid var(--v-line); }
+.lib-item-text { flex: 1; min-width: 0; display: grid; gap: var(--s-1); align-content: start; }
+.main3 .lib-item-text h1 { margin: 0; color: var(--ui-ink); font: var(--type-title); font-family: var(--ui-serif); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.lib-item-text h1:focus { outline: none; }
+.lib-toc { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: rgb(0 0 0 / .16) transparent; }
+.lib-toc:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); border-radius: var(--r-surface); }
+.main3 .lib-toc-section > h2 { margin: 0 0 var(--s-1); color: var(--ui-muted); font: var(--type-small); letter-spacing: .04em; }
+.lib-toc-rows > li { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-4); min-height: 36px; padding: var(--s-2) 0; }
+.lib-toc-rows > li + li { box-shadow: 0 -.5px 0 rgb(0 0 0 / .08); }
+.lib-toc-title { min-width: 0; color: var(--ui-ink); font: var(--type-body); font-family: var(--ui-serif); }
+.lib-toc-meta { flex: none; color: var(--ui-muted); font: var(--type-caption); white-space: nowrap; }
+.lib-toc-empty { margin: 0; color: var(--ui-muted); font: var(--type-body); }

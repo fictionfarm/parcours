@@ -1,0 +1,48 @@
+/* Material questions (出题练习) beside a text: literature, textbook, RFI transcript. Sizes, fills and
+   lines come from the v7 foundation (src/v3/ui/foundation.css); a skin changes only --skin-*. */
+.material5-layout, .reader5-body.material5-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr); gap: var(--s-3); flex: 1; min-height: 0; min-width: 0; }
+.material5-practice { box-sizing: border-box; display: flex; flex-direction: column; min-height: 0; min-width: 0; padding: var(--skin-surface-pad); border: var(--skin-surface-border); border-image: var(--skin-surface-frame); border-radius: var(--r-surface); background: var(--skin-surface-bg); color: var(--ui-ink); font: var(--type-body); }
+.material5-head { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); flex: none; min-height: 28px; }
+.material5-content { display: flex; flex-direction: column; flex: 1; min-height: 0; min-width: 0; }
+.material5-content[hidden] { display: none; }
+/* Two kinds of question, drawn as a segmented control; they stay toggle buttons. */
+.material5-tabs { flex: none; display: inline-flex; align-self: flex-start; gap: 0; margin-block: var(--s-2) var(--s-3); padding: 2px; border-radius: var(--r-control); background: var(--skin-control-bg); }
+.material5-tabs button { height: 24px; padding: 0 10px; border: 0; border-radius: 6px; background: transparent; color: var(--skin-control-ink); font: var(--type-small); line-height: 24px; white-space: nowrap; cursor: default; }
+.material5-tabs [aria-pressed="true"] { background: var(--skin-control-on); box-shadow: 0 0 0 .5px rgb(0 0 0 / .08), 0 1px 2px rgb(0 0 0 / .08); color: var(--ui-ink); font-weight: 500; }
+.material5-tabs button:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); }
+.material5-output { padding-block: var(--s-3); box-shadow: inset 0 -.5px 0 var(--ui-line); }
+html:root .main3 .material5-practice .material5-output h3 { margin: 0 0 var(--s-2); font: var(--type-label); }
+.material5-consigne { font: var(--type-read); }
+.material5-output blockquote { margin: var(--s-2) 0; padding-left: var(--s-3); border-left: 2px solid var(--ui-line); font: var(--type-read); }
+html:root .main3 .material5-practice .material5-head h2 { margin: 0; font: var(--type-label); }
+.material5-head h2:focus { outline: none; }
+.material5-scroll { min-height: 0; overflow: auto; overscroll-behavior: contain; overflow-wrap: anywhere; scrollbar-width: none; }
+.material5-scroll::-webkit-scrollbar { display: none; }
+.material5-scroll:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); border-radius: var(--r-control); }
+.material5-scroll p { margin: var(--s-2) 0; }
+.material5-scroll .note3 { margin: 0 0 var(--s-1); color: var(--ui-muted); font: var(--type-small); }
+html:root .main3 .material5-practice .material5-turn h3 { margin: var(--s-2) 0; font: var(--type-title); }
+.material5-turn h3:focus { outline: none; }
+.material5-turn fieldset { border: 0; padding: 0; margin: var(--s-2) 0; min-width: 0; display: grid; gap: 2px; }
+/* Options read like rows: a light fill under the pointer, the chosen one filled. */
+.material5-option { display: flex; align-items: center; gap: var(--s-3); min-height: 36px; padding: 6px 10px; border-radius: var(--r-control); font: var(--type-read); }
+.material5-option:hover { background: var(--skin-row-hover); }
+.material5-option:has(input:checked) { background: var(--skin-surface-hover); }
+.material5-option:has(input:focus-visible) { box-shadow: var(--skin-focus-inset); }
+.material5-option.is-correct { box-shadow: inset 2px 0 0 var(--ui-good); }
+.material5-option input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--skin-accent); }
+.material5-option input:focus-visible { outline: none; }
+.material5-turn textarea { box-sizing: border-box; display: block; width: 100%; min-height: 96px; margin: var(--s-1) 0 var(--s-2); padding: var(--s-2) var(--s-3); border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); font: var(--type-read); resize: vertical; }
+.material5-turn label:has(textarea) { color: var(--ui-muted); font: var(--type-small); }
+.material5-feedback blockquote { margin: var(--s-3) 0; padding-left: var(--s-3); border-left: 2px solid var(--ui-line); font: var(--type-read); }
+.material5-feedback > .btn3 { margin-block: var(--s-1); }
+.material5-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: var(--s-2) 0; }
+.material5-stages { padding-left: var(--s-5); color: var(--ui-muted); font: var(--type-small); }
+.material5-stages [aria-current] { color: var(--ui-ink); font-weight: 600; }
+.material5-counts { margin-top: var(--s-4); color: var(--ui-muted); font: var(--type-small); }
+/* Where the evidence of a question is in the text: the soft focus ring, never a black box. */
+.material5-located { outline: 0; border-radius: var(--r-mark); box-shadow: var(--skin-focus); background: var(--skin-surface-hover); }
+.material5-rfi-evidence { outline: 0; border-radius: var(--r-mark); box-shadow: var(--skin-focus); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.listening5-materials > .page5-scroll { flex: none; max-height: 130px; }
+.listening5-materials > .material5-practice { flex: 1; margin-top: var(--s-4); }
+@media (max-width: 1199px) { .material5-layout { grid-template-columns: minmax(0, 1fr) minmax(260px, 1.15fr); } }

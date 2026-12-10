@@ -1,0 +1,810 @@
+/* 蜡笔皮肤 (src/v3/skins/crayon.ts). Every rule sits behind html[data-skin="crayon"]; without the
+   attribute nothing here applies. Textures come from crayon.ts as CSS variables. */
+
+html[data-skin="crayon"] {
+  --c-sheet: #fffefb;
+  --c-ink: #2b2a30;
+  --c-dim: #57525c;
+  --c-accent: var(--c-orange);
+  --crayon-accent-scribble: var(--crayon-mark-orange);
+  --crayon-accent-hatch: var(--crayon-hatch-orange);
+  --crayon-accent-fill: var(--crayon-fill-orange);
+  --crayon-accent-rule: var(--crayon-rule-orange);
+  --crayon-accent-frame: var(--crayon-frame-orange);
+  --crayon-accent-ring: var(--crayon-ring-orange);
+  --crayon-accent-stroke: var(--crayon-stroke-orange);
+  /* Straight hairlines that remain read as pencil, not grey plastic. */
+  --v-line: rgb(143 133 121 / 0.42);
+  --ui-line: rgb(143 133 121 / 0.42);
+  /* Inherited by every scroller: a warm pencil grey instead of the system grey. */
+  scrollbar-color: rgb(143 133 121 / 0.4) transparent;
+  color-scheme: light;
+  /* The foundation's skin variables (src/v3/ui/foundation.css). Surfaces are sheets drawn round
+     in soft pencil; only the one that leads the page gets the section's crayon. */
+  --skin-surface-bg: var(--c-sheet);
+  --skin-surface-hover: var(--crayon-accent-hatch);
+  --skin-surface-border: 3px solid transparent;
+  --skin-surface-frame: var(--crayon-frame-soft) 28 / 18px / 0 round;
+  --skin-surface-frame-primary: var(--crayon-accent-frame) 28 / 18px / 0 round;
+  --skin-surface-pad: 13px;
+  --skin-accent: var(--c-accent);
+  --skin-bar-track: var(--crayon-stroke-soft) left center / 100% 14px no-repeat;
+  --skin-bar-fill: var(--crayon-accent-stroke) left center / 180px 14px no-repeat;
+  --skin-bar-size: 14px;
+  --skin-bar-radius: 0;
+  --skin-mark: var(--crayon-accent-scribble);
+  --skin-control-bg: rgb(90 70 50 / .08);
+  --skin-control-hover: rgb(90 70 50 / .12);
+  --skin-control-on: var(--c-sheet);
+  --skin-control-ink: var(--c-dim);
+  --skin-control-frame: var(--crayon-frame-soft) 28 / 15px / 0 round;
+  --skin-row-hover: rgb(90 70 50 / .06);
+}
+html[data-skin="crayon"][data-crayon-accent="blue"] {
+  --c-accent: var(--c-blue);
+  --crayon-accent-scribble: var(--crayon-mark-blue);
+  --crayon-accent-hatch: var(--crayon-hatch-blue);
+  --crayon-accent-fill: var(--crayon-fill-blue);
+  --crayon-accent-rule: var(--crayon-rule-blue);
+  --crayon-accent-frame: var(--crayon-frame-blue);
+  --crayon-accent-ring: var(--crayon-ring-blue);
+  --crayon-accent-stroke: var(--crayon-stroke-blue);
+}
+html[data-skin="crayon"][data-crayon-accent="pink"] {
+  --c-accent: var(--c-pink);
+  --crayon-accent-scribble: var(--crayon-mark-pink);
+  --crayon-accent-hatch: var(--crayon-hatch-pink);
+  --crayon-accent-fill: var(--crayon-fill-pink);
+  --crayon-accent-rule: var(--crayon-rule-pink);
+  --crayon-accent-frame: var(--crayon-frame-pink);
+  --crayon-accent-ring: var(--crayon-ring-pink);
+  --crayon-accent-stroke: var(--crayon-stroke-pink);
+}
+html[data-skin="crayon"][data-crayon-accent="green"] {
+  --c-accent: var(--c-green);
+  --crayon-accent-scribble: var(--crayon-mark-green);
+  --crayon-accent-hatch: var(--crayon-hatch-green);
+  --crayon-accent-fill: var(--crayon-fill-green);
+  --crayon-accent-rule: var(--crayon-rule-green);
+  --crayon-accent-frame: var(--crayon-frame-green);
+  --crayon-accent-ring: var(--crayon-ring-green);
+  --crayon-accent-stroke: var(--crayon-stroke-green);
+}
+html[data-skin="crayon"][data-crayon-accent="purple"] {
+  --c-accent: var(--c-purple);
+  --crayon-accent-scribble: var(--crayon-mark-purple);
+  --crayon-accent-hatch: var(--crayon-hatch-purple);
+  --crayon-accent-fill: var(--crayon-fill-purple);
+  --crayon-accent-rule: var(--crayon-rule-purple);
+  --crayon-accent-frame: var(--crayon-frame-purple);
+  --crayon-accent-ring: var(--crayon-ring-purple);
+  --crayon-accent-stroke: var(--crayon-stroke-purple);
+}
+
+/* Paper instead of the glass wallpaper (which is an inline background on body). */
+html[data-skin="crayon"],
+html[data-skin="crayon"] body {
+  background:
+    var(--crayon-paper) repeat,
+    #fbf8f1 !important;
+}
+
+/* ---------- Sidebar ---------- */
+html[data-skin="crayon"] .sidebar {
+  position: relative;
+}
+html[data-skin="crayon"] .nav-groups > li:nth-child(1) {
+  --c-group: var(--c-orange);
+  --crayon-group-scribble: var(--crayon-scribble-orange);
+  --crayon-group-hatch: var(--crayon-hatch-orange);
+}
+html[data-skin="crayon"] .nav-groups > li:nth-child(2) {
+  --c-group: var(--c-blue);
+  --crayon-group-scribble: var(--crayon-scribble-blue);
+  --crayon-group-hatch: var(--crayon-hatch-blue);
+}
+html[data-skin="crayon"] .nav-groups > li:nth-child(3) {
+  --c-group: var(--c-pink);
+  --crayon-group-scribble: var(--crayon-scribble-pink);
+  --crayon-group-hatch: var(--crayon-hatch-pink);
+}
+html[data-skin="crayon"] .nav-groups > li:nth-child(4) {
+  --c-group: var(--c-green);
+  --crayon-group-scribble: var(--crayon-scribble-green);
+  --crayon-group-hatch: var(--crayon-hatch-green);
+}
+html[data-skin="crayon"] .sidebar-settings {
+  --c-group: var(--c-purple);
+  --crayon-group-scribble: var(--crayon-scribble-purple);
+  --crayon-group-hatch: var(--crayon-hatch-purple);
+}
+html[data-skin="crayon"] .sidebar a {
+  color: var(--c-dim);
+}
+html[data-skin="crayon"] .sidebar a > svg {
+  color: var(--c-group, var(--c-dim));
+}
+html[data-skin="crayon"] .sidebar :is(a, button):hover {
+  background: var(--crayon-group-hatch, transparent);
+  color: var(--c-ink);
+}
+html[data-skin="crayon"]
+  .sidebar
+  :is(a.active, .sidebar-settings[aria-current="page"]) {
+  background: var(--crayon-group-scribble) center / 100% 100% no-repeat;
+  color: var(--c-ink);
+}
+html[data-skin="crayon"] .sidebar-toggle:hover {
+  background: var(--crayon-hatch-purple);
+}
+
+
+/* ---------- The page: a sheet drawn round with crayon ---------- */
+/* The drawn line sits about 2px inside the box, so the box moves out by that much: the paper
+   between the line and the window edge stays as narrow as the normal skin's gap. */
+html[data-skin="crayon"] .workspace {
+  margin: max(1px, calc(var(--workspace-gap) - 2px)) max(1px, calc(var(--workspace-gap) - 2px))
+    max(1px, calc(var(--workspace-gap) - 2px)) 0;
+  background: var(--c-sheet);
+  border: 3px solid transparent;
+  border-image: var(--crayon-accent-frame) 28 / 22px / 0 round;
+  border-radius: var(--workspace-radius);
+  box-shadow: none;
+}
+html[data-skin="crayon"] .main3 {
+  background: transparent;
+}
+html[data-skin="crayon"] .page5-head {
+  border-bottom: 0;
+  background: var(--crayon-accent-rule) left bottom / 100% 10px no-repeat;
+}
+/* The page name is coloured in underneath, the way a child marks a word that matters. */
+html[data-skin="crayon"] .page5-title h1 {
+  width: fit-content;
+  padding-inline: 4px;
+  margin-inline-start: -4px;
+  background: var(--crayon-accent-scribble) left 0 bottom 6px / 100% 48%
+    no-repeat;
+}
+
+/* ---------- Regions: light colouring-in inside a crayon outline ---------- */
+html[data-skin="crayon"] :is(.panel5, .page5-fixed .shelf3) {
+  border: 3px solid transparent;
+  border-image: var(--crayon-frame-yellow) 28 / 20px / 0 round;
+  border-radius: 16px;
+  background: var(--crayon-hatch-yellow), var(--c-sheet);
+}
+html[data-skin="crayon"] .panel5-sage {
+  border-image-source: var(--crayon-frame-green);
+  background: var(--crayon-hatch-green), var(--c-sheet);
+}
+html[data-skin="crayon"] .panel5-rose {
+  border-image-source: var(--crayon-frame-pink);
+  background: var(--crayon-hatch-pink), var(--c-sheet);
+}
+html[data-skin="crayon"] .panel5-paper {
+  border-image-source: var(--crayon-frame-cyan);
+  background: var(--crayon-hatch-cyan), var(--c-sheet);
+}
+/* Rows inside a region are separated by a pencil stroke rather than a ruled line. */
+html[data-skin="crayon"] :is(.page5-fixed .shelf3 .item, .list5 > li) {
+  border-bottom-color: transparent;
+  background: var(--crayon-rule-soft) left bottom / 100% 8px no-repeat;
+}
+
+/* ---------- Buttons ---------- */
+/* Soft pencil round every button; the section's crayon only round the primary one, so a screen
+   keeps one coloured outline (docs/design-v7-foundation.md §5). */
+html[data-skin="crayon"] .btn3:not(.quiet) {
+  border: 2px solid transparent;
+  border-image: var(--skin-control-frame);
+  border-radius: 11px;
+  background: transparent;
+}
+html[data-skin="crayon"] .btn3:not(.quiet):hover:not(:disabled) {
+  background: var(--crayon-accent-hatch);
+}
+html[data-skin="crayon"] .btn3.primary {
+  border-image: var(--crayon-accent-frame) 28 / 15px / 0 round;
+  color: var(--c-ink);
+  font-weight: 600;
+  background: var(--crayon-accent-fill), var(--c-sheet);
+}
+html[data-skin="crayon"] .btn3.primary:hover:not(:disabled) {
+  background:
+    var(--crayon-accent-fill), var(--crayon-accent-hatch), var(--c-sheet);
+}
+
+/* ---------- 今天 ---------- */
+html[data-skin="crayon"] .today-head h1 {
+  width: fit-content;
+  padding-inline: 4px;
+  margin-inline-start: -4px;
+  background: var(--crayon-accent-scribble) left 0 bottom 2px / 100% 50%
+    no-repeat;
+}
+html[data-skin="crayon"] .plan3 > .strand3 {
+  border-top-color: transparent;
+  background: var(--crayon-rule-soft) left top / 100% 8px no-repeat;
+}
+html[data-skin="crayon"] .plan3 > .strand3:first-child {
+  background: none;
+}
+html[data-skin="crayon"] .plan3 > .strand3.is-current {
+  background: var(--crayon-accent-hatch);
+}
+/* Task state: a pencil circle to do, the section colour while doing, green when done. */
+html[data-skin="crayon"] .today-state {
+  width: 20px;
+  height: 20px;
+  justify-content: center;
+  background: var(--crayon-ring-soft) center / 100% 100% no-repeat;
+}
+html[data-skin="crayon"]
+  .today-state:is([aria-label="未做"], [aria-label="正在做"])
+  svg {
+  visibility: hidden;
+}
+html[data-skin="crayon"] .today-state[aria-label="正在做"] {
+  background-image: var(--crayon-accent-ring);
+}
+html[data-skin="crayon"] .today3 .is-done .today-state {
+  color: var(--c-green);
+  background-image: var(--crayon-ring-green);
+}
+html[data-skin="crayon"] .today-state[aria-label="已完成"] svg {
+  scale: 0.7;
+}
+html[data-skin="crayon"] .today-state[aria-label="锁住"] {
+  background: none;
+}
+html[data-skin="crayon"] .example3-daily {
+  border-top-color: transparent;
+  background: var(--crayon-rule-soft) left top / 100% 8px no-repeat;
+}
+
+/* ---------- Player ---------- */
+/* Play sits inside a crayon circle in the section's colour. */
+html[data-skin="crayon"] .player .player-icon {
+  border-radius: 50%;
+  color: var(--c-ink);
+  background: var(--crayon-accent-ring) center / 30px 30px no-repeat;
+}
+html[data-skin="crayon"] .player button:hover:not(:disabled) {
+  background: var(--crayon-accent-hatch);
+}
+html[data-skin="crayon"] .player .player-icon:hover:not(:disabled) {
+  background:
+    var(--crayon-accent-ring) center / 30px 30px no-repeat,
+    var(--crayon-accent-hatch);
+}
+/* The controls are a sheet of paper with a crayon outline, not frosted glass. */
+html[data-skin="crayon"] .player-popover {
+  border: 3px solid transparent;
+  border-image: var(--crayon-accent-frame) 28 / 18px / 0 round;
+  border-radius: 14px;
+  background: var(--c-sheet);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: 0 10px 24px rgb(90 70 50 / 0.1);
+}
+/* Progress: a pale stroke, coloured in up to where the audio is (crayon.ts sets the share). */
+html[data-skin="crayon"] .player-progress {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+html[data-skin="crayon"] .player-progress::-webkit-slider-runnable-track {
+  height: 14px;
+  background:
+    var(--crayon-accent-stroke) left center / var(--crayon-progress, 0%) 14px
+      no-repeat,
+    var(--crayon-stroke-soft) left center / 100% 14px no-repeat;
+}
+html[data-skin="crayon"] .player-progress::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: -3px;
+  border: 0;
+  border-radius: 50%;
+  background:
+    var(--crayon-accent-ring) center / 100% 100% no-repeat,
+    var(--c-sheet);
+}
+html[data-skin="crayon"] .player-speed [aria-pressed="true"] {
+  background: var(--crayon-accent-scribble) center / 100% 100% no-repeat;
+}
+
+/* ---------- 今天, player, shelves and readers (v7 pages) ---------- */
+/* The path is drawn in pencil, coloured in up to the last finished stop. */
+html[data-skin="crayon"] .rd-track {
+  --dot: 26px;
+}
+html[data-skin="crayon"] .rd-track::before,
+html[data-skin="crayon"] .rd-track::after {
+  top: calc(var(--dot) / 2 - 5px);
+  height: 10px;
+  border-radius: 0;
+}
+html[data-skin="crayon"] .rd-track::before {
+  background: var(--crayon-rule-soft) left center / 100% 10px no-repeat;
+}
+html[data-skin="crayon"] .rd-track::after {
+  background: var(--crayon-rule-green) left center / 100% 10px no-repeat;
+}
+html[data-skin="crayon"] .rd-dot {
+  border: 0;
+  color: var(--c-ink);
+  background:
+    var(--crayon-ring-soft) center / 100% 100% no-repeat,
+    var(--c-sheet);
+}
+html[data-skin="crayon"] .rd-stop[data-state="current"] .rd-dot {
+  border: 0;
+  box-shadow: none;
+  background:
+    var(--crayon-accent-ring) center / 100% 100% no-repeat,
+    var(--crayon-accent-fill),
+    var(--c-sheet);
+}
+html[data-skin="crayon"] .rd-stop[data-state="done"] .rd-dot {
+  background:
+    var(--crayon-ring-green) center / 100% 100% no-repeat,
+    var(--crayon-fill-green),
+    var(--c-sheet);
+}
+/* The selected stop is coloured in under its name instead of underlined. */
+html[data-skin="crayon"] .rd-stop::after {
+  display: none;
+}
+html[data-skin="crayon"] .rd-stop[aria-selected="true"] .rd-stop-name {
+  color: var(--c-ink);
+  background: var(--crayon-accent-scribble) left 0 bottom 1px / 100% 50%
+    no-repeat;
+}
+html[data-skin="crayon"] .rd-today .rd-focus .rd-focus-title {
+  width: fit-content;
+  padding-inline: 4px;
+  margin-inline-start: -4px;
+  background: var(--crayon-accent-scribble) left 0 bottom 3px / 100% 38%
+    no-repeat;
+}
+/* Two weeks as little circles, coloured in green on the days you studied. */
+html[data-skin="crayon"] .rd-days li {
+  border-radius: 50%;
+  background: var(--crayon-ring-soft) center / 100% 100% no-repeat;
+}
+html[data-skin="crayon"] .rd-days li[data-studied="true"] {
+  background:
+    var(--crayon-ring-green) center / 100% 100% no-repeat,
+    var(--crayon-fill-green);
+}
+html[data-skin="crayon"] .rd-days li[data-today] {
+  box-shadow: none;
+  background:
+    var(--crayon-accent-ring) center / 100% 100% no-repeat,
+    var(--c-sheet);
+}
+html[data-skin="crayon"] .rd-days li[data-today][data-studied="true"] {
+  background:
+    var(--crayon-accent-ring) center / 100% 100% no-repeat,
+    var(--crayon-accent-fill);
+}
+
+/* ---------- Redesigned player ---------- */
+/* The capsule is coloured in from the left as the track plays. */
+html[data-skin="crayon"] .rd-capsule {
+  border: 2px solid transparent;
+  border-image: var(--crayon-accent-frame) 28 / 14px / 0 round;
+  background: var(--c-sheet);
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html[data-skin="crayon"] .rd-capsule-fill {
+  background: var(--crayon-accent-fill);
+}
+html[data-skin="crayon"] :is(.rd-play, .rd-transport-play) {
+  color: var(--c-ink);
+  background:
+    var(--crayon-accent-ring) center / 100% 100% no-repeat,
+    var(--crayon-accent-fill),
+    var(--c-sheet);
+}
+html[data-skin="crayon"] .rd-panel {
+  border: 3px solid transparent;
+  border-image: var(--crayon-accent-frame) 28 / 18px / 0 round;
+  background: var(--c-sheet);
+  box-shadow: 0 10px 24px rgb(90 70 50 / 0.1);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html[data-skin="crayon"] .rd-icon {
+  background: var(--crayon-ring-soft) center / 100% 100% no-repeat;
+}
+html[data-skin="crayon"] .rd-icon:hover {
+  background:
+    var(--crayon-ring-soft) center / 100% 100% no-repeat,
+    var(--crayon-accent-hatch);
+}
+html[data-skin="crayon"] .rd-scrub {
+  height: 20px;
+}
+html[data-skin="crayon"] .rd-scrub::-webkit-slider-runnable-track {
+  height: 14px;
+  border-radius: 0;
+  background:
+    var(--crayon-accent-stroke) left center / calc(var(--played, 0) * 100%) 14px
+      no-repeat,
+    var(--crayon-stroke-soft) left center / 100% 14px no-repeat;
+}
+html[data-skin="crayon"] .rd-scrub::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  margin-top: -2px;
+  box-shadow: none;
+  background:
+    var(--crayon-accent-ring) center / 100% 100% no-repeat,
+    var(--c-sheet);
+}
+html[data-skin="crayon"] .rd-skip:hover:not(:disabled) {
+  background: var(--crayon-accent-hatch);
+}
+html[data-skin="crayon"] .rd-speed {
+  background: none;
+}
+html[data-skin="crayon"] .rd-speed button[aria-pressed="true"] {
+  box-shadow: none;
+  color: var(--c-ink);
+  background: var(--crayon-accent-scribble) center / 100% 100% no-repeat;
+}
+/* Widgets take the foundation's surface. Each keeps a crayon of its own, used sparingly: its
+   icon, its hover, its cover. Only 核心一局 is drawn round in colour. */
+html[data-skin="crayon"] .rd-w {
+  --tile: var(--c-accent);
+  --tile-frame: var(--crayon-accent-frame);
+  --tile-hatch: var(--crayon-accent-hatch);
+}
+html[data-skin="crayon"] .rd-w[data-widget="streak"] {
+  --tile: var(--c-yellow);
+  --tile-frame: var(--crayon-frame-yellow);
+  --tile-hatch: var(--crayon-hatch-yellow);
+}
+html[data-skin="crayon"] .rd-w[data-widget="sentence"] {
+  --tile: var(--c-blue);
+  --tile-frame: var(--crayon-frame-blue);
+  --tile-hatch: var(--crayon-hatch-blue);
+}
+html[data-skin="crayon"] .rd-w[data-widget="tasks"] {
+  --tile: var(--c-purple);
+  --tile-frame: var(--crayon-frame-purple);
+  --tile-hatch: var(--crayon-hatch-purple);
+}
+html[data-skin="crayon"] .rd-w[data-widget="radio"] {
+  --tile: var(--c-cyan);
+  --tile-frame: var(--crayon-frame-cyan);
+  --tile-hatch: var(--crayon-hatch-cyan);
+}
+html[data-skin="crayon"] .rd-w[data-widget="books"] {
+  --tile: var(--c-green);
+  --tile-frame: var(--crayon-frame-green);
+  --tile-hatch: var(--crayon-hatch-green);
+}
+html[data-skin="crayon"] .rd-w[data-widget="cahiers"] {
+  --tile: var(--c-pink);
+  --tile-frame: var(--crayon-frame-pink);
+  --tile-hatch: var(--crayon-hatch-pink);
+}
+html[data-skin="crayon"] .rd-w-link:hover {
+  background: var(--tile-hatch);
+}
+html[data-skin="crayon"] .rd-w-name svg {
+  color: var(--tile);
+}
+html[data-skin="crayon"] .rd-rungs i {
+  height: 10px;
+  border-radius: 0;
+  background: var(--crayon-rule-soft) left center / 100% 10px no-repeat;
+}
+html[data-skin="crayon"] .rd-rungs i[data-done] {
+  background: var(--crayon-rule-green) left center / 100% 10px no-repeat;
+}
+html[data-skin="crayon"] .rd-mini-track i[data-state="current"] {
+  background: var(--c-orange);
+}
+/* Covers are coloured in by hand in the widget's crayon. */
+html[data-skin="crayon"] .rd-cover,
+html[data-skin="crayon"] .rd-cover[data-kind="magazine"] {
+  border: 2px solid transparent;
+  border-image: var(--tile-frame) 28 / 12px / 0 round;
+  border-radius: 6px;
+  color: var(--c-ink);
+  background: var(--tile-hatch), var(--c-sheet);
+  box-shadow: none;
+}
+html[data-skin="crayon"] .rd-cover::before,
+html[data-skin="crayon"] .rd-cover::after {
+  display: none;
+}
+html[data-skin="crayon"] .rd-slot[data-dragging] .rd-w {
+  background: var(--c-sheet);
+  box-shadow: 0 12px 26px rgb(90 70 50 / 0.16);
+}
+html[data-skin="crayon"] .rd-w-sizes button[aria-pressed="true"],
+html[data-skin="crayon"] .rd-edit-bar .rd-edit-toggle[aria-pressed="true"] {
+  color: var(--c-ink);
+  background: var(--crayon-accent-scribble) center / 100% 100% no-repeat;
+}
+
+/* ---------- Redesigned reading page ---------- */
+/* A looked-up word is coloured in under its name, as on the page itself. */
+html[data-skin="crayon"] .rd-note b {
+  padding-inline: 2px;
+  background: var(--skin-mark) left 0 bottom 1px / 100% 46% no-repeat;
+}
+html[data-skin="crayon"] .rd-book .textbook3-reading-area {
+  border: var(--skin-surface-border);
+  border-image: var(--skin-surface-frame);
+}
+
+/* ---------- Shelves ---------- */
+html[data-skin="crayon"] .rd-shelf {
+  --tile-frame: var(--crayon-accent-frame);
+  --tile-hatch: var(--crayon-accent-hatch);
+}
+
+/* ---------- The v8 shell (src/v3/ui/v8.css) on paper ---------- */
+/* v8 draws its shell in frosted glass and its zones in grey paper. Here the same tokens are warm
+   paper and soft pencil, so nothing built from them shows the plain skin's grey. All light. */
+html[data-skin="crayon"] {
+  --paper: var(--c-sheet);
+  --surface: #f9f4e9;
+  --surface-hover: #f3ebdb;
+  --surface-white: var(--c-sheet);
+  --field-bg: var(--c-sheet);
+  --line: rgb(143 133 121 / 0.3);
+  --line-strong: rgb(143 133 121 / 0.55);
+  --glass-rail: transparent;
+  --glass-bar: transparent;
+  --glass-lift: var(--c-sheet);
+  --glass-popover: var(--c-sheet);
+  --glass-edge: 0 0 0 1px rgb(143 133 121 / 0.32);
+  --glass-popover-edge: 0 10px 24px rgb(90 70 50 / 0.12);
+  --skin-on-accent: var(--c-ink);
+}
+/* The sidebar lies straight on the paper; the current page is only the scribble under its name. */
+html:root[data-skin="crayon"] .sidebar {
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html:root[data-skin="crayon"] .sidebar .nav-groups > li > a,
+html:root[data-skin="crayon"] .sidebar .sidebar-settings {
+  --motion-hover: transparent;
+  color: var(--c-dim);
+}
+html:root[data-skin="crayon"] .sidebar .nav-groups > li > a:hover,
+html:root[data-skin="crayon"] .sidebar .sidebar-settings:hover {
+  background: var(--crayon-group-hatch, transparent);
+  color: var(--c-ink);
+}
+html:root[data-skin="crayon"] .sidebar .nav-groups > li > a.active {
+  background: var(--crayon-group-scribble) center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--c-ink);
+}
+html[data-skin="crayon"] .nav-ic {
+  color: var(--c-group, var(--c-dim));
+}
+html[data-skin="crayon"] .nav-dot {
+  background: var(--c-green);
+}
+html[data-skin="crayon"] .sidebar-foot {
+  border-top-color: transparent;
+  background: var(--crayon-rule-soft) left top / 100% 8px no-repeat;
+}
+html:root[data-skin="crayon"] .sidebar-toggle {
+  --motion-hover: transparent;
+}
+html:root[data-skin="crayon"] .is-collapsed .sidebar-toggle {
+  background: var(--c-sheet);
+  box-shadow: none;
+}
+html:root[data-skin="crayon"] .sidebar-toggle:hover {
+  background: var(--crayon-hatch-purple), var(--c-sheet);
+}
+/* The toolbar is part of the sheet, ruled off in pencil, so the page's crayon outline shows whole. */
+html[data-skin="crayon"] .topbar {
+  border-bottom-color: transparent;
+  background: var(--crayon-rule-soft) left bottom / 100% 8px no-repeat;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html[data-skin="crayon"] .topbar .step-progress > .v8-step-bar {
+  background: rgb(143 133 121 / 0.22);
+}
+html[data-skin="crayon"] .topbar .step-progress > .v8-step-bar > span {
+  background: var(--c-accent);
+}
+html:root[data-skin="crayon"] .v8-back {
+  --motion-hover: transparent;
+  border: 0.5px solid transparent;
+  border-image: var(--crayon-frame-soft) 28 / 13px / 0 round;
+  background: var(--c-sheet);
+  box-shadow: none;
+  color: var(--c-ink);
+}
+html:root[data-skin="crayon"] .v8-back:hover {
+  background: var(--crayon-accent-hatch), var(--c-sheet);
+}
+/* Tabs: a pencilled strip; the chosen one is coloured in, and the colouring slides with the thumb. */
+html[data-skin="crayon"] .v8-tabs {
+  border: 0.5px solid transparent;
+  border-image: var(--crayon-frame-soft) 28 / 14px / 0 round;
+  background: none;
+  box-shadow: none;
+}
+html[data-skin="crayon"] .v8-tabs :is(a, button) {
+  color: var(--c-dim);
+}
+html[data-skin="crayon"]
+  .v8-tabs
+  :is(
+    a[aria-current="page"],
+    button[aria-selected="true"],
+    button[aria-checked="true"],
+    button[aria-pressed="true"]
+  ) {
+  color: var(--c-ink);
+}
+html[data-skin="crayon"] .v8-tabs-thumb {
+  border-radius: 0;
+  background: var(--crayon-accent-scribble) center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+html[data-skin="crayon"] .v8-icon-btn:hover {
+  background: var(--crayon-accent-hatch);
+}
+html[data-skin="crayon"] .v8-row[aria-pressed="true"],
+html[data-skin="crayon"] .v8-row[aria-current="true"],
+html[data-skin="crayon"] .v8-row[aria-selected="true"] {
+  background: var(--crayon-accent-hatch), var(--c-sheet);
+  box-shadow: none;
+}
+/* The main action: coloured in and drawn round in the section's crayon, with ink for the words
+   (white on the crayon colours is too pale to read). */
+html:root[data-skin="crayon"] .btn3.primary {
+  border: 2px solid transparent;
+  border-image: var(--crayon-accent-frame) 28 / 15px / 0 round;
+  background: var(--crayon-accent-fill), var(--c-sheet);
+  color: var(--c-ink);
+  opacity: 1;
+}
+/* A primary button that is off still looks off (foundation.css: .btn3:disabled). */
+html:root[data-skin="crayon"] .btn3.primary:disabled { opacity: .45; }
+html:root[data-skin="crayon"] .btn3.primary:hover:not(:disabled) {
+  background:
+    var(--crayon-accent-fill), var(--crayon-accent-hatch), var(--c-sheet);
+  opacity: 1;
+}
+
+/* ---------- Menus, popovers and the settings sheet ---------- */
+/* A sheet of paper with a crayon outline, as the player's panel is; no glass. */
+html[data-skin="crayon"] :is(.menu1-surface, .v8-popover) {
+  border: 0.5px solid transparent;
+  border-image: var(--crayon-accent-frame) 28 / 15px / 0 round;
+  background: var(--c-sheet);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: 0 10px 24px rgb(90 70 50 / 0.12);
+  color: var(--c-ink);
+}
+html[data-skin="crayon"] .menu1-surface {
+  padding: 7px;
+}
+html[data-skin="crayon"] .menu1-item svg {
+  color: var(--c-accent);
+}
+html[data-skin="crayon"] .menu1-item[data-danger],
+html[data-skin="crayon"] .menu1-item[data-danger] svg {
+  color: var(--v-bad, #7f4f4b);
+}
+html[data-skin="crayon"] .menu1-highlight {
+  left: 7px;
+  right: 7px;
+  /* The highlight is a 1px strip scaled to the row, so a drawn texture would stretch: flat colour. */
+  background: color-mix(in srgb, var(--c-accent) 18%, var(--c-sheet));
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+html[data-skin="crayon"] .menu1-separator {
+  height: 6px;
+  margin: 2px 8px;
+  background: var(--crayon-rule-soft) left center / 100% 6px no-repeat;
+}
+html[data-skin="crayon"] .v8-sheet-backdrop {
+  background: rgb(90 70 50 / 0.16);
+}
+html[data-skin="crayon"] .v8-sheet {
+  border: 3px solid transparent;
+  border-image: var(--crayon-accent-frame) 28 / 20px / 0 round;
+  background: var(--crayon-paper) repeat, var(--c-sheet);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: 0 14px 34px rgb(90 70 50 / 0.16);
+}
+html[data-skin="crayon"] .v8-sheet-head {
+  border-bottom-color: transparent;
+  background: var(--crayon-accent-rule) left bottom / 100% 10px no-repeat;
+}
+html[data-skin="crayon"] .v8-sheet .rd-settings-group {
+  border-color: transparent;
+  border-image: var(--crayon-frame-soft) 28 / 14px / 0 round;
+  background: none;
+}
+html[data-skin="crayon"] .v8-sheet .rd-settings-restore {
+  background: var(--crayon-hatch-yellow);
+}
+
+/* ---------- 今天: the state cards (first day, settlement, way back in) ---------- */
+html[data-skin="crayon"] :is(.v8-zone, .v8-today-card) {
+  border-color: transparent;
+  border-image: var(--crayon-frame-soft) 28 / 14px / 0 round;
+}
+html[data-skin="crayon"] .v8-zone[data-primary] {
+  background: var(--c-sheet);
+}
+html[data-skin="crayon"] .v8-settle-banner,
+html[data-skin="crayon"] .v8-settle-banner[data-tone] {
+  border-color: transparent;
+  border-image: var(--crayon-frame-green) 28 / 15px / 0 round;
+  background: var(--crayon-hatch-green), var(--c-sheet);
+}
+html[data-skin="crayon"] .v8-settle-banner[data-tone="oat"] {
+  border-image-source: var(--crayon-frame-yellow);
+  background: var(--crayon-hatch-yellow), var(--c-sheet);
+}
+html[data-skin="crayon"] .v8-settle-banner[data-tone="slate"] {
+  border-image-source: var(--crayon-accent-frame);
+  background: var(--crayon-accent-hatch), var(--c-sheet);
+}
+html[data-skin="crayon"] .v8-settle-banner p,
+html[data-skin="crayon"] .v8-settle-banner[data-tone] p {
+  color: var(--c-dim);
+}
+html[data-skin="crayon"] .v8-first-steps li,
+html[data-skin="crayon"] .v8-settle-evidence li {
+  border: 0.5px solid transparent;
+  border-image: var(--crayon-frame-soft) 28 / 13px / 0 round;
+  background: none;
+}
+html[data-skin="crayon"] .v8-step-actions {
+  border-top-color: transparent;
+  background: var(--crayon-rule-soft) left top / 100% 8px no-repeat;
+}
+/* The chosen step, and the chosen book on the shelf: coloured in, not a raised white tile. */
+html:root[data-skin="crayon"] .v8-stop[aria-selected="true"],
+html:root[data-skin="crayon"] .v8-cover-pick[aria-pressed="true"] {
+  --motion-hover: transparent;
+  background: var(--crayon-accent-hatch), var(--c-sheet);
+  box-shadow: none;
+}
+html[data-skin="crayon"] .v8-today-card {
+  background: var(--c-sheet);
+}
+/* The older segmented control (toolbars, 设置) is drawn like the tabs. */
+html[data-skin="crayon"] .rd-seg {
+  border: 0.5px solid transparent;
+  border-image: var(--crayon-frame-soft) 28 / 14px / 0 round;
+  background: none;
+  box-shadow: none;
+}
+html:root[data-skin="crayon"] .rd-seg button[aria-checked="true"] {
+  border-radius: 0;
+  background: var(--crayon-accent-scribble) center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--c-ink);
+}

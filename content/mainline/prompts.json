@@ -1,0 +1,29 @@
+{
+  "source": "Claude 2026-10-29，按 L'atelier A1、A2 各单元标题写的入门输出题。只用于主线核心一局的「输出」；B1、B2 沿用现有题库。",
+  "words": { "A1": 40, "A2": 80, "B1": 160, "B2": 250 },
+  "speakingSeconds": { "A1": 60, "A2": 120, "B1": 180, "B2": 240 },
+  "units": {
+    "latelier-a1": {
+      "0": { "write": "Présentez-vous : votre prénom, votre nationalité, votre ville et une langue que vous parlez.", "speak": "Dites bonjour et présentez-vous à la classe." },
+      "1": { "write": "Présentez une personne de votre famille ou un ami : son nom, son âge, sa profession.", "speak": "Qui est-ce ? Décrivez une personne sur une photo de votre téléphone." },
+      "2": { "write": "Écrivez un message à un ami pour proposer une sortie ce week-end.", "speak": "Qu'est-ce que vous aimez faire le week-end ? Pourquoi ?" },
+      "3": { "write": "Décrivez une ville où vous voulez aller cet été et dites pourquoi.", "speak": "Présentez une ville ou un pays que vous connaissez bien : où c'est, comment on y va, ce qu'on y fait." },
+      "4": { "write": "Écrivez votre liste de courses pour la semaine et un menu pour un dîner.", "speak": "Qu'est-ce que vous mangez au petit-déjeuner ? Et le soir ?" },
+      "5": { "write": "Racontez votre dernier week-end au passé composé.", "speak": "Racontez une journée importante de votre vie." },
+      "6": { "write": "Décrivez votre travail ou vos études : vos horaires, vos collègues, ce que vous aimez.", "speak": "Présentez un métier que vous aimez et dites pourquoi." },
+      "7": { "write": "Décrivez votre logement : les pièces, le quartier, ce qui vous plaît ou pas.", "speak": "Vous cherchez un appartement. Décrivez l'appartement idéal." },
+      "8": { "write": "Écrivez un message pour signaler un problème (retard, objet perdu, panne) et demander de l'aide.", "speak": "Vous êtes malade. Appelez votre travail pour l'expliquer." }
+    },
+    "latelier-a2": {
+      "0": { "write": "Vous commencez une nouvelle vie dans une autre ville. Écrivez à un ami : qu'est-ce qui change ?", "speak": "Parlez d'un nouveau départ dans votre vie." },
+      "1": { "write": "Vous avez une idée pour améliorer votre quartier. Présentez-la et expliquez pourquoi elle est utile.", "speak": "Proposez une idée de sortie à un groupe d'amis et convainquez-les." },
+      "2": { "write": "Répondez à un sondage : comment utilisez-vous votre temps libre ? Donnez des exemples.", "speak": "Un journaliste vous arrête dans la rue. Répondez à ses questions sur vos habitudes." },
+      "3": { "write": "Racontez une information ou une vidéo qui vous a surpris récemment et donnez votre avis.", "speak": "Présentez un réseau social que vous utilisez : avantages et inconvénients." },
+      "4": { "write": "Vous voulez changer quelque chose dans votre vie (travail, ville, habitudes). Expliquez quoi et pourquoi.", "speak": "Comparez votre vie aujourd'hui et il y a cinq ans." },
+      "5": { "write": "Racontez une expérience où vous avez travaillé en équipe. Qu'est-ce qui a bien marché ?", "speak": "Vous faites une activité en groupe (sport, musique, association) ? Dites où vous y allez, avec qui, et ce que vous n'aimez pas." },
+      "6": { "write": "Décrivez un objet, un lieu ou une œuvre que vous trouvez très beau.", "speak": "Présentez un film ou une exposition que vous avez aimé." },
+      "7": { "write": "Racontez un souvenir d'enfance avec un grand-parent ou une personne âgée.", "speak": "Racontez une tradition de votre famille." },
+      "8": { "write": "Écrivez un e-mail poli pour demander un service ou une information.", "speak": "Vous demandez à un voisin de vous aider. Expliquez la situation poliment." }
+    }
+  }
+}

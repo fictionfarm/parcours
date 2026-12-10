@@ -1,0 +1,304 @@
+{
+  "sujets": [
+    {
+      "id": "w-01",
+      "genre": "essai",
+      "level": "B1",
+      "titleFr": "Faut-il apprendre à se passer de son téléphone ?",
+      "consigneFr": "Votre professeur de français vous demande d’écrire un texte argumentatif pour le journal du cours. La question est la suivante : faut-il apprendre à se passer de son téléphone ? Vous donnez votre opinion, deux arguments et des exemples.",
+      "consigneZh": "法语课的报纸要收一篇短文：该不该学会离开手机？请表明立场，给出两个论点和例子。",
+      "words": 160,
+      "angleZh": "可以从「专注力和睡眠」与「安全和联系家人」两个角度权衡。"
+    },
+    {
+      "id": "w-02",
+      "genre": "essai",
+      "level": "B1",
+      "titleFr": "Les salles de cinéma ont-elles encore leur place ?",
+      "consigneFr": "Un cinéma de votre quartier ferme ses portes. Le journal local vous demande un texte : d’après vous, les salles de cinéma ont-elles encore leur place à l’époque des plateformes ? Vous donnez votre avis et vous l’illustrez par des exemples.",
+      "consigneZh": "街区影院关门，本地报纸请你谈谈：流媒体时代，电影院还有存在必要吗？",
+      "words": 160,
+      "angleZh": "可以从「大银幕的集体体验」和「票价与便利」两方面展开。"
+    },
+    {
+      "id": "w-03",
+      "genre": "essai",
+      "level": "B1",
+      "titleFr": "Le télétravail : une bonne idée pour tous ?",
+      "consigneFr": "Votre école organise une semaine de réflexion sur le travail. On vous demande d’écrire un texte pour le panneau d’affichage : le travail à distance convient-il à tout le monde ? Vous présentez votre opinion avec des arguments et des exemples.",
+      "consigneZh": "学校办「工作周」，请你就「远程工作适合所有人吗」写一篇短文贴在海报栏。",
+      "words": 160,
+      "angleZh": "可以比较「自由与通勤时间」和「孤独感与团队合作」。"
+    },
+    {
+      "id": "w-04",
+      "genre": "essai",
+      "level": "B1",
+      "titleFr": "Partir seul ou à plusieurs ?",
+      "consigneFr": "Un magazine de voyage prépare un numéro spécial étudiants. Vous écrivez un texte pour répondre à la question : vaut-il mieux voyager seul ou avec des amis ? Vous donnez votre point de vue et vous racontez un exemple personnel.",
+      "consigneZh": "旅行杂志的学生特辑问你：一个人旅行好，还是和朋友一起好？",
+      "words": 160,
+      "angleZh": "可以从「自由安排行程」和「分享与安全」两个角度比较。"
+    },
+    {
+      "id": "w-05",
+      "genre": "essai",
+      "level": "B1",
+      "titleFr": "Les musées devraient-ils être gratuits pour les étudiants ?",
+      "consigneFr": "La ville réfléchit à rendre les musées gratuits pour les étudiants. Le journal de l’université vous demande un texte : êtes-vous pour ou contre cette idée ? Vous donnez votre opinion et des exemples de votre expérience.",
+      "consigneZh": "城市考虑让大学生免费进博物馆，校报请你表态。",
+      "words": 160,
+      "angleZh": "可以从「文化更容易接触」和「博物馆的收入与维护」两方面论证。"
+    },
+    {
+      "id": "w-06",
+      "genre": "essai",
+      "level": "B2",
+      "titleFr": "Une machine peut-elle écrire un bon scénario ?",
+      "consigneFr": "Un magazine de cinéma consacre un dossier aux outils d’intelligence artificielle. Vous écrivez un texte argumenté : ces outils peuvent-ils remplacer un scénariste ? Vous prenez position, vous développez deux arguments et vous les illustrez par des exemples précis.",
+      "consigneZh": "电影杂志做人工智能专题：人工智能工具能取代编剧吗？请写一篇论证文。",
+      "words": 250,
+      "angleZh": "可以从「效率和套路化」与「人的经历和情感」两方面对照。"
+    },
+    {
+      "id": "w-07",
+      "genre": "essai",
+      "level": "B2",
+      "titleFr": "Étudier à l’étranger : un passage obligé ?",
+      "consigneFr": "À l’occasion d’une journée d’information sur les échanges universitaires, le journal de l’école vous demande un texte : partir étudier à l’étranger est-il indispensable pour progresser en français ? Vous défendez votre point de vue avec des arguments et des exemples.",
+      "consigneZh": "学校留学说明日的校刊征稿：出国学习对提高法语是必需的吗？",
+      "words": 250,
+      "angleZh": "可以从「沉浸式环境和独立生活」与「成本和本地资源」两方面讨论。"
+    },
+    {
+      "id": "w-08",
+      "genre": "essai",
+      "level": "B2",
+      "titleFr": "Lire des romans, un loisir du passé ?",
+      "consigneFr": "Un club de lecture vous invite à réagir à cette question : à l’époque des écrans, la lecture de romans est-elle encore utile ? Vous écrivez un texte argumenté pour le club, avec une introduction, deux parties et une conclusion.",
+      "consigneZh": "读书会请你回应：在屏幕时代，读小说还有用吗？",
+      "words": 250,
+      "angleZh": "可以从「想象力和注意力」与「时间成本和信息获取速度」两方面权衡。"
+    },
+    {
+      "id": "w-09",
+      "genre": "essai",
+      "level": "B2",
+      "titleFr": "À quoi servent les festivals de cinéma ?",
+      "consigneFr": "Après avoir assisté à un festival de cinéma, vous écrivez pour une revue en ligne un texte sur cette question : les festivals servent-ils vraiment à faire découvrir des films ? Vous donnez votre opinion, vous la nuancez et vous vous appuyez sur des exemples de films ou de séances.",
+      "consigneZh": "影展之后，网络杂志请你谈谈：电影节真的能让人发现电影吗？",
+      "words": 250,
+      "angleZh": "可以从「小众影片的曝光」和「商业与明星效应」两面考虑。"
+    },
+    {
+      "id": "w-10",
+      "genre": "essai",
+      "level": "B2",
+      "titleFr": "Faut-il fermer le centre-ville aux voitures ?",
+      "consigneFr": "Votre quartier prépare un projet de rues sans voitures. Le journal local vous demande un texte : faut-il fermer le centre-ville aux voitures ? Vous pesez le pour et le contre, puis vous donnez votre position avec des exemples.",
+      "consigneZh": "你所在街区准备打造无车街道，本地报纸请你论证：市中心该不该禁车？",
+      "words": 250,
+      "angleZh": "可以从「空气、噪音和散步空间」与「商户送货和居民出行」两方面分析。"
+    },
+    {
+      "id": "w-11",
+      "genre": "lettre",
+      "level": "B1",
+      "titleFr": "Proposer un court-métrage à un festival",
+      "consigneFr": "Vous avez réalisé un court-métrage avec des amis. Vous écrivez au directeur du festival de cinéma de votre ville pour proposer votre film : présentez-le en quelques lignes, expliquez pourquoi il correspond au festival et demandez les conditions de participation. Terminez par une formule de politesse.",
+      "consigneZh": "你拍了一部短片，写信给本地电影节主席，介绍影片、说明为何适合并询问参展条件。",
+      "words": 160,
+      "angleZh": "可以从「影片主题与观众」和「团队经验与学习」来写，不必两个都写满。"
+    },
+    {
+      "id": "w-12",
+      "genre": "lettre",
+      "level": "B1",
+      "titleFr": "Un appareil photo arrivé endommagé",
+      "consigneFr": "Vous avez commandé un appareil photo sur un site français. Le colis est arrivé avec un objectif rayé. Vous écrivez au service client pour expliquer le problème, demander un échange et préciser ce que vous attendez comme réponse.",
+      "consigneZh": "网购的相机镜头有划痕，写信给客服说明情况并要求换货。",
+      "words": 160,
+      "angleZh": "可以写「事实与证据（照片、单号）」加「明确要求（换货或退款）」。"
+    },
+    {
+      "id": "w-13",
+      "genre": "lettre",
+      "level": "B1",
+      "titleFr": "Inviter un ami à découvrir Chengdu",
+      "consigneFr": "Un ami français vous écrit qu’il aimerait visiter la Chine pendant les vacances. Vous lui répondez pour l’inviter à Chengdu : proposez un programme de quelques jours, parlez de ce que vous aimez dans votre ville et demandez-lui à quelles dates il souhaite venir.",
+      "consigneZh": "法国朋友想来中国度假，你回信邀请他来成都，安排几天行程并询问时间。",
+      "words": 160,
+      "angleZh": "可以从「日常生活（茶馆、市场）」和「周边景点与美食」两方面介绍。"
+    },
+    {
+      "id": "w-14",
+      "genre": "lettre",
+      "level": "B1",
+      "titleFr": "Demander des informations pour un séjour à Lyon",
+      "consigneFr": "Vous préparez un séjour d’une semaine à Lyon avec deux amis. Vous écrivez à l’office de tourisme pour demander des informations : un hébergement pas trop cher, les transports et des activités culturelles pour des étudiants. Posez au moins trois questions précises.",
+      "consigneZh": "准备去里昂一周，写信问旅游局：便宜住宿、交通和学生文化活动。",
+      "words": 160,
+      "angleZh": "可以围绕「预算」和「兴趣（电影、博物馆）」提问，问题要具体。"
+    },
+    {
+      "id": "w-15",
+      "genre": "lettre",
+      "level": "B1",
+      "titleFr": "Excuser une absence et demander les documents",
+      "consigneFr": "Vous n’avez pas pu suivre deux cours de français à cause d’une grippe. Vous écrivez à votre professeur pour excuser votre absence, demander les exercices et le texte étudié, et proposer de venir le voir pendant ses heures de permanence. Gardez un ton poli.",
+      "consigneZh": "因感冒缺了两次法语课，写信给老师道歉、要练习和课文，并约时间补课。",
+      "words": 160,
+      "angleZh": "可以写「说明原因」和「具体补救安排」两部分，语气要礼貌。"
+    },
+    {
+      "id": "w-16",
+      "genre": "lettre",
+      "level": "B2",
+      "titleFr": "Candidature pour un stage sur un tournage",
+      "consigneFr": "Une maison de production cherche un assistant pour un tournage de trois semaines à Lyon. Vous envoyez votre candidature au responsable : présentez votre parcours, expliquez ce que vous pouvez apporter à l’équipe et indiquez vos disponibilités. Précisez que votre CV est joint et terminez par une formule de politesse.",
+      "consigneZh": "制片公司招三周剧组助理，写信应聘：介绍经历、能贡献什么、可到岗时间。",
+      "words": 250,
+      "angleZh": "可以从「技术能力（摄影、剪辑）」和「人际与组织能力」两方面推销自己。"
+    },
+    {
+      "id": "w-17",
+      "genre": "lettre",
+      "level": "B2",
+      "titleFr": "Proposer une nocturne au musée",
+      "consigneFr": "Le musée de votre ville ferme à 18 h et attire peu d’étudiants. Vous écrivez à sa directrice pour proposer une nocturne jusqu’à 22 h : décrivez le public visé, suggérez deux activités et expliquez pourquoi cette formule serait utile au musée.",
+      "consigneZh": "市博物馆 18 点关门、学生少，你写信给馆长，建议开到晚上 10 点并提两项活动。",
+      "words": 250,
+      "angleZh": "可以从「学生的时间安排」和「博物馆的年轻观众」两方面说明好处。"
+    },
+    {
+      "id": "w-18",
+      "genre": "lettre",
+      "level": "B2",
+      "titleFr": "Signaler un problème d’organisation à un festival",
+      "consigneFr": "Vous avez réservé deux séances au festival de cinéma, mais l’une a été annulée sans prévenir et l’autre a commencé avec une heure de retard. Vous écrivez au directeur du festival pour décrire les faits, exprimer votre déception et demander un dédommagement. Gardez un ton courtois mais ferme.",
+      "consigneZh": "影展两场放映，一场无故取消，另一场迟开一小时；写信给主席说明事实、表达失望并要求补偿。",
+      "words": 250,
+      "angleZh": "可以按「事实经过」和「合理要求」组织，避免情绪化指责。"
+    },
+    {
+      "id": "w-19",
+      "genre": "lettre",
+      "level": "B2",
+      "titleFr": "Répondre à une invitation et proposer autre chose",
+      "consigneFr": "Une amie vous invite à venir avec elle au festival du film de Lyon, mais vous ne pouvez pas vous libérer à ces dates. Vous lui répondez : remerciez-la, expliquez poliment votre refus et proposez une autre date ou une autre activité pour voir des films ensemble, puis argumentez pour la convaincre que votre proposition vaut le déplacement.",
+      "consigneZh": "朋友邀你去里昂电影节，你抽不出时间，回信感谢、婉拒并另约。",
+      "words": 250,
+      "angleZh": "可以写「感谢与遗憾」和「替代方案（本地影院、另一个周末）」两层。"
+    },
+    {
+      "id": "w-20",
+      "genre": "lettre",
+      "level": "B2",
+      "titleFr": "Réagir à un article dans un magazine de cinéma",
+      "consigneFr": "Un magazine de cinéma a publié un article qui affirme que les jeunes ne vont plus au cinéma. Vous écrivez à la rédaction pour réagir : expliquez pourquoi cette affirmation vous paraît trop générale, donnez des exemples autour de vous et proposez un sujet d’article.",
+      "consigneZh": "电影杂志称年轻人不再进影院，你写信给编辑部反驳，并举身边例子、提议选题。",
+      "words": 250,
+      "angleZh": "可以从「自己的观影习惯」和「不同类型影院的观众」两方面反驳。"
+    },
+    {
+      "id": "w-21",
+      "genre": "critique",
+      "level": "B1",
+      "titleFr": "Critique d’un film que vous avez aimé",
+      "consigneFr": "Le blog de votre classe publie des critiques de films. Choisissez un film que vous avez vu récemment et écrivez une critique : racontez brièvement l’histoire sans dévoiler la fin, dites ce qui vous a plu ou déplu et conseillez le film à un public précis.",
+      "consigneZh": "班级博客征影评：选一部最近看的电影，简述剧情（不剧透）、评价并推荐给某类观众。",
+      "words": 160,
+      "angleZh": "可以从「故事与人物」和「画面或音乐」两个角度评价。"
+    },
+    {
+      "id": "w-22",
+      "genre": "critique",
+      "level": "B1",
+      "titleFr": "Critique d’une exposition de photographies",
+      "consigneFr": "Vous avez visité une exposition de photos à Chengdu. Le journal de votre école vous demande une critique : présentez l’exposition en quelques mots, choisissez deux photos qui vous ont plu et expliquez pourquoi vous recommandez ou non cette visite.",
+      "consigneZh": "在成都看了摄影展，校刊请你写评论：简介展览、挑两张印象深的照片、说明是否推荐。",
+      "words": 160,
+      "angleZh": "可以从「照片的内容与构图」和「展览的布置与说明文字」来写。"
+    },
+    {
+      "id": "w-23",
+      "genre": "critique",
+      "level": "B1",
+      "titleFr": "Critique d’un restaurant de quartier",
+      "consigneFr": "Un site de bons plans pour étudiants cherche des critiques de restaurants à Chengdu. Écrivez celle d’un restaurant que vous connaissez : décrivez les plats, le service et l’ambiance, puis donnez un avis sur les prix pour des étudiants.",
+      "consigneZh": "学生优惠网站征集成都餐馆评论：写一家你熟悉的，评价菜、服务和氛围，并谈学生价位。",
+      "words": 160,
+      "angleZh": "可以从「味道与分量」和「价格与服务」两方面打分。"
+    },
+    {
+      "id": "w-24",
+      "genre": "critique",
+      "level": "B1",
+      "titleFr": "Critique d’un livre pour le club de lecture",
+      "consigneFr": "Le club de lecture de votre école vous demande de présenter un livre. Écrivez une critique : résumez le livre en quelques phrases, dites ce que vous avez pensé des personnages ou du style, et expliquez à qui vous le conseillez.",
+      "consigneZh": "读书会请你推荐一本书：简介内容、评价人物或文笔、说明适合谁读。",
+      "words": 160,
+      "angleZh": "可以写「人物是否可信」和「读完后的感受或疑问」。"
+    },
+    {
+      "id": "w-25",
+      "genre": "critique",
+      "level": "B1",
+      "titleFr": "Critique d’un documentaire",
+      "consigneFr": "Vous avez regardé un documentaire sur le cinéma ou sur une ville. Le site du club de cinéma vous demande une critique : présentez le sujet du film, dites ce que vous avez appris et évaluez la façon dont il est raconté.",
+      "consigneZh": "看了一部关于电影或城市的纪录片，电影俱乐部网站请你写评：介绍主题、学到什么、叙述方式如何。",
+      "words": 160,
+      "angleZh": "可以从「信息是否清楚」和「画面与旁白是否吸引人」两方面评价。"
+    },
+    {
+      "id": "w-26",
+      "genre": "critique",
+      "level": "B2",
+      "titleFr": "Bilan critique d’un festival",
+      "consigneFr": "Après la dernière édition du festival de cinéma de votre ville, une revue en ligne vous commande un texte critique. Présentez la programmation, analysez deux points forts et deux points faibles, puis donnez un avis argumenté sur l’avenir du festival.",
+      "consigneZh": "本地影展刚结束，网络杂志约你写评论：介绍片单、分析两个优点和两个不足、展望影展。",
+      "words": 250,
+      "angleZh": "可以从「选片质量」和「组织与观众体验」两方面评价。"
+    },
+    {
+      "id": "w-27",
+      "genre": "critique",
+      "level": "B2",
+      "titleFr": "Critique d’un film d’auteur pour un journal étudiant",
+      "consigneFr": "Le journal de l’université vous demande une critique développée d’un film d’auteur. Vous devez situer le film dans l’œuvre du réalisateur, analyser une scène précise et expliquer en quoi le film intéresse un public étudiant. Votre texte doit défendre un point de vue.",
+      "consigneZh": "校报约你写一篇有深度的作者电影评论：放回导演的作品脉络中、分析一个具体场景、说明对大学生意义。",
+      "words": 250,
+      "angleZh": "可以从「导演的一贯主题」和「某一场景的拍法」入手，最后落到观众。"
+    },
+    {
+      "id": "w-28",
+      "genre": "critique",
+      "level": "B2",
+      "titleFr": "Critique d’un atelier de photographie",
+      "consigneFr": "Vous avez participé à un atelier de photographie de deux jours. Le magazine de votre école vous demande un retour critique : décrivez le contenu et l’organisation, évaluez ce que vous avez appris et indiquez à quel niveau cet atelier convient.",
+      "consigneZh": "参加了两天摄影工作坊，校刊请你写评价：内容与组织、收获、适合什么水平。",
+      "words": 250,
+      "angleZh": "可以从「教学内容」和「实践时间与指导」两方面评价。"
+    },
+    {
+      "id": "w-29",
+      "genre": "critique",
+      "level": "B2",
+      "titleFr": "Critique d’une exposition immersive",
+      "consigneFr": "Un musée de votre ville présente une exposition immersive sur l’histoire du cinéma. Vous écrivez une critique pour un magazine culturel : décrivez le parcours, analysez l’usage des images et du son, et demandez-vous si ce format aide vraiment à comprendre le sujet.",
+      "consigneZh": "市博物馆办电影史沉浸展，你为文化杂志写评：描述参观路线、分析声画运用、讨论这种形式是否真有助于理解。",
+      "words": 250,
+      "angleZh": "可以从「沉浸感」和「信息量与学习效果」两方面评价。"
+    },
+    {
+      "id": "w-30",
+      "genre": "critique",
+      "level": "B2",
+      "titleFr": "Critique d’un essai sur le cinéma",
+      "consigneFr": "Vous avez lu un essai ou un livre sur le cinéma. Une revue culturelle vous demande une critique : présentez la thèse de l’auteur, commentez un exemple du livre et expliquez ce que cette lecture change dans votre façon de voir les films.",
+      "consigneZh": "读了一本电影随笔或论著，文化杂志约评：介绍作者论点、讨论书中一例、说明它如何改变你看电影的方式。",
+      "words": 250,
+      "angleZh": "可以从「论点是否有说服力」和「例子是否具体」两方面评价。"
+    }
+  ]
+}

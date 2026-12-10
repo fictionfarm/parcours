@@ -1,0 +1,400 @@
+{
+  "groups": [
+    {
+      "key": "poser",
+      "labelZh": "提出问题",
+      "items": [
+        {
+          "fr": "Aujourd’hui, on entend souvent dire que",
+          "zh": "如今人们常说……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Aujourd’hui, on entend souvent dire que les jeunes passent leurs soirées devant un écran au lieu de lire.",
+          "level": "B1"
+        },
+        {
+          "fr": "De nos jours,",
+          "zh": "如今、现在；放在句首，后面接逗号。",
+          "exampleFr": "De nos jours, les festivals de cinéma attirent un public plus jeune que dans les années quatre-vingt.",
+          "level": "B1"
+        },
+        {
+          "fr": "On peut se demander si",
+          "zh": "我们不禁要问是否……；后接陈述句（si + 直陈式），用来引出问题。",
+          "exampleFr": "On peut se demander si les films d’auteur trouvent encore leur place dans les salles de quartier.",
+          "level": "B1"
+        },
+        {
+          "fr": "Chacun sait que",
+          "zh": "众所周知……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Chacun sait que la photographie demande de la patience, surtout quand on travaille dans la rue à Chengdu.",
+          "level": "B1"
+        },
+        {
+          "fr": "La question qui se pose est la suivante :",
+          "zh": "由此产生的问题是：……；后面接一个问题或一句说明，冒号前有空格。",
+          "exampleFr": "La question qui se pose est la suivante : faut-il autoriser les voitures au centre-ville le week-end ?",
+          "level": "B1"
+        },
+        {
+          "fr": "Force est de constater que",
+          "zh": "不得不承认……；后接陈述句（que + 直陈式），书面语。",
+          "exampleFr": "Force est de constater que les plateformes de streaming ont changé notre façon de choisir un film.",
+          "level": "B2"
+        },
+        {
+          "fr": "Il convient de s’interroger sur",
+          "zh": "有必要审视……；后接名词或名词短语。",
+          "exampleFr": "Il convient de s’interroger sur la place du smartphone dans la vie quotidienne des étudiants.",
+          "level": "B2"
+        },
+        {
+          "fr": "Tout porte à croire que",
+          "zh": "一切迹象表明……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Tout porte à croire que le prochain festival accueillera davantage de documentaires tournés en Asie.",
+          "level": "B2"
+        },
+        {
+          "fr": "À l’heure où",
+          "zh": "在……的当下；后接陈述句（直陈式），用来交代背景。",
+          "exampleFr": "À l’heure où les caméras tiennent dans une poche, apprendre à regarder reste plus utile que jamais.",
+          "level": "B2"
+        },
+        {
+          "fr": "La problématique est la suivante :",
+          "zh": "问题可以这样提出：……；后接一个问句或名词性说明。",
+          "exampleFr": "La problématique est la suivante : comment concilier le développement du tourisme et la vie des habitants de Lyon ?",
+          "level": "B2"
+        }
+      ]
+    },
+    {
+      "key": "opinion",
+      "labelZh": "表明观点",
+      "items": [
+        {
+          "fr": "À mon avis,",
+          "zh": "依我看；放在句首，后接逗号。",
+          "exampleFr": "À mon avis, les salles de quartier sont indispensables, car elles créent des habitudes de cinéma dès l’enfance.",
+          "level": "B1"
+        },
+        {
+          "fr": "Je pense que",
+          "zh": "我认为……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Je pense que les photos de rue racontent mieux une ville que les cartes postales traditionnelles.",
+          "level": "B1"
+        },
+        {
+          "fr": "Il me semble que",
+          "zh": "我觉得……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Il me semble que le travail à distance convient mieux aux personnes qui ont un bureau calme à la maison.",
+          "level": "B1"
+        },
+        {
+          "fr": "Pour ma part,",
+          "zh": "就我而言；放在句首，后接逗号。",
+          "exampleFr": "Pour ma part, un voyage à Lyon se prépare mieux avec un carnet qu’avec une longue liste de lieux à visiter.",
+          "level": "B1"
+        },
+        {
+          "fr": "Je trouve que",
+          "zh": "我觉得……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Je trouve que les musées devraient proposer des visites courtes pour les étudiants qui ont peu de temps.",
+          "level": "B1"
+        },
+        {
+          "fr": "En ce qui me concerne,",
+          "zh": "就我而言；放在句首，后接逗号。",
+          "exampleFr": "En ce qui me concerne, un scénario réussi repose davantage sur l’observation que sur les effets spéciaux.",
+          "level": "B2"
+        },
+        {
+          "fr": "À mes yeux,",
+          "zh": "在我眼里；放在句首，后接逗号。",
+          "exampleFr": "À mes yeux, le smartphone est devenu un carnet de notes et un appareil photo, mais il reste un piètre compagnon de lecture.",
+          "level": "B2"
+        },
+        {
+          "fr": "J’ai la conviction que",
+          "zh": "我确信……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "J’ai la conviction que la lecture régulière d’un journal de cinéma aide à mieux choisir ses films.",
+          "level": "B2"
+        },
+        {
+          "fr": "Il me paraît évident que",
+          "zh": "在我看来很明显……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Il me paraît évident que les petites salles disparaîtront si les spectateurs ne réservent plus leurs places à l’avance.",
+          "level": "B2"
+        },
+        {
+          "fr": "Ma position est claire :",
+          "zh": "我的立场很明确：……；后面接一句表明立场的话。",
+          "exampleFr": "Ma position est claire : je préfère voir un film au cinéma, même si le trajet et le billet coûtent plus cher.",
+          "level": "B2"
+        }
+      ]
+    },
+    {
+      "key": "ajouter",
+      "labelZh": "递进、补充",
+      "items": [
+        {
+          "fr": "De plus,",
+          "zh": "此外；补充一个论点，放在句首。",
+          "exampleFr": "De plus, les ateliers de photographie permettent de rencontrer des gens qui partagent la même curiosité.",
+          "level": "B1"
+        },
+        {
+          "fr": "Par ailleurs,",
+          "zh": "另外；补充一个不同方面的论点。",
+          "exampleFr": "Par ailleurs, un séjour à Lyon offre l’occasion de visiter des musées et de goûter la cuisine locale.",
+          "level": "B1"
+        },
+        {
+          "fr": "D’ailleurs,",
+          "zh": "况且、再说；用来补充一个支持前面说法的例子或理由。",
+          "exampleFr": "D’ailleurs, plusieurs étudiants de ma classe filment déjà leurs trajets à Chengdu avec leur téléphone.",
+          "level": "B1"
+        },
+        {
+          "fr": "Il faut ajouter que",
+          "zh": "还要补充一点……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Il faut ajouter que le festival propose des séances gratuites pour les moins de vingt-cinq ans.",
+          "level": "B1"
+        },
+        {
+          "fr": "Sans compter que",
+          "zh": "更不用说……；后接陈述句（que + 直陈式），补充一个有利或不利因素。",
+          "exampleFr": "La nocturne du vendredi attire beaucoup de jeunes, sans compter qu’elle est gratuite pour les étudiants.",
+          "level": "B2"
+        },
+        {
+          "fr": "En outre,",
+          "zh": "此外；比 de plus 更书面。",
+          "exampleFr": "En outre, la lecture d’un essai sur le cinéma aide à comprendre les choix d’un réalisateur.",
+          "level": "B2"
+        },
+        {
+          "fr": "Qui plus est,",
+          "zh": "而且、更重要的是；书面语，补充更有分量的论点。",
+          "exampleFr": "Qui plus est, ce projet de rue piétonne réduirait le bruit et laisserait plus de place aux terrasses.",
+          "level": "B2"
+        },
+        {
+          "fr": "À cela s’ajoute",
+          "zh": "除此之外还有……；后接名词或名词短语。",
+          "exampleFr": "À cela s’ajoute le coût des études à l’étranger, que tous les étudiants ne peuvent pas assumer.",
+          "level": "B2"
+        },
+        {
+          "fr": "Non seulement … mais aussi",
+          "zh": "不仅……而且……；连接两个并列成分或分句，第二个分句可倒装。",
+          "exampleFr": "Non seulement le smartphone facilite les recherches, mais il permet aussi de garder des notes de tournage.",
+          "level": "B2"
+        },
+        {
+          "fr": "De surcroît,",
+          "zh": "此外、再者；正式书面语，补充论点。",
+          "exampleFr": "De surcroît, les horaires tardifs du festival obligent les spectateurs à rentrer en taxi après minuit.",
+          "level": "B2"
+        }
+      ]
+    },
+    {
+      "key": "opposer",
+      "labelZh": "对比、让步",
+      "items": [
+        {
+          "fr": "En revanche,",
+          "zh": "相反、另一方面；用于对比，放在句首。",
+          "exampleFr": "En revanche, le prix du billet reste un obstacle pour les étudiants qui vivent loin du centre.",
+          "level": "B1"
+        },
+        {
+          "fr": "Pourtant,",
+          "zh": "然而；表示转折，语气比 cependant 强。",
+          "exampleFr": "Pourtant, beaucoup de jeunes préfèrent attendre la sortie en ligne plutôt que de payer une place.",
+          "level": "B1"
+        },
+        {
+          "fr": "Cependant,",
+          "zh": "然而；书面转折，放在句首或句中。",
+          "exampleFr": "Cependant, suivre un tournage pendant un semestre demande des horaires irréguliers que peu d’étudiants peuvent supporter.",
+          "level": "B1"
+        },
+        {
+          "fr": "Même si",
+          "zh": "即使……；后接直陈式，不用虚拟式。",
+          "exampleFr": "Même si les plateformes offrent un large choix, elles ne remplacent pas l’émotion d’une salle pleine.",
+          "level": "B1"
+        },
+        {
+          "fr": "Au contraire,",
+          "zh": "相反；用来纠正或反驳前面的说法。",
+          "exampleFr": "Au contraire, un voyage sans programme précis laisse de la place aux rencontres et aux découvertes imprévues.",
+          "level": "B1"
+        },
+        {
+          "fr": "Bien que",
+          "zh": "虽然、尽管……；后接虚拟式。",
+          "exampleFr": "Bien que les salles de quartier soient moins confortables, elles gardent un charme que les multiplexes n’ont pas.",
+          "level": "B2"
+        },
+        {
+          "fr": "Certes … mais",
+          "zh": "诚然……但是……；先让步，再用 mais 转折。",
+          "exampleFr": "Certes, la photographie numérique permet de multiplier les essais, mais elle rend parfois le choix plus difficile.",
+          "level": "B2"
+        },
+        {
+          "fr": "En dépit de",
+          "zh": "尽管……；后接名词或名词短语，不接从句。",
+          "exampleFr": "En dépit de ses efforts, le musée attire encore peu d’étudiants le soir en semaine.",
+          "level": "B2"
+        },
+        {
+          "fr": "Il n’en reste pas moins que",
+          "zh": "尽管如此，仍然……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Il n’en reste pas moins que le cinéma demeure un lieu où l’on apprend à regarder ensemble.",
+          "level": "B2"
+        },
+        {
+          "fr": "Toutefois,",
+          "zh": "不过、然而；书面转折，比 cependant 稍正式。",
+          "exampleFr": "Toutefois, les horaires des séances ne conviennent pas toujours aux étudiants qui travaillent le soir.",
+          "level": "B2"
+        }
+      ]
+    },
+    {
+      "key": "illustrer",
+      "labelZh": "举例",
+      "items": [
+        {
+          "fr": "Par exemple,",
+          "zh": "例如；放在句首或句中，引出例子。",
+          "exampleFr": "Par exemple, une photo prise dans une rue de Chengdu peut raconter une journée entière.",
+          "level": "B1"
+        },
+        {
+          "fr": "Comme le montre l’exemple de",
+          "zh": "正如……的例子所表明的；后接名词或名词短语（de + les 写成 des）。",
+          "exampleFr": "Comme le montre l’exemple des festivals, les rencontres entre réalisateurs et spectateurs suscitent une réelle curiosité.",
+          "level": "B1"
+        },
+        {
+          "fr": "Prenons l’exemple de",
+          "zh": "以……为例；后接名词或名词短语。",
+          "exampleFr": "Prenons l’exemple de Lyon : ses musées et ses quais offrent un cadre agréable pour étudier.",
+          "level": "B1"
+        },
+        {
+          "fr": "C’est le cas de",
+          "zh": "……就是这种情况；后接名词或名词短语。",
+          "exampleFr": "C’est le cas de mon voisin, qui a appris la photographie en filmant les marchés de son quartier.",
+          "level": "B1"
+        },
+        {
+          "fr": "En particulier,",
+          "zh": "特别是；放在句首或名词前，引出具体例子。",
+          "exampleFr": "En particulier, les séances du matin attirent les retraités et les étudiants qui ont cours l’après-midi.",
+          "level": "B1"
+        },
+        {
+          "fr": "À titre d’exemple,",
+          "zh": "举例来说；正式书面语。",
+          "exampleFr": "À titre d’exemple, le festival a programmé trois documentaires tournés à Chengdu et a attiré un public nouveau.",
+          "level": "B2"
+        },
+        {
+          "fr": "Ainsi,",
+          "zh": "例如、这样；引出例证或结果，正式语体可倒装。",
+          "exampleFr": "Ainsi, un étudiant qui tient un carnet de tournage apprend à observer la lumière avant de filmer.",
+          "level": "B2"
+        },
+        {
+          "fr": "Comme en témoigne",
+          "zh": "正如……所证明的那样；后接名词或名词短语。",
+          "exampleFr": "Comme en témoigne l’exposition de photographies, les habitants portent un regard nouveau sur leur quartier.",
+          "level": "B2"
+        },
+        {
+          "fr": "Pour ne citer qu’un exemple,",
+          "zh": "只举一个例子；后面接一个具体例子。",
+          "exampleFr": "Pour ne citer qu’un exemple, la librairie du coin organise chaque mois une rencontre entre lecteurs et traducteurs.",
+          "level": "B2"
+        },
+        {
+          "fr": "Un exemple frappant est celui de",
+          "zh": "一个突出的例子是……；后接名词或名词短语。",
+          "exampleFr": "Un exemple frappant est celui de ce restaurant de Chengdu, où l’on attend une heure pour une table.",
+          "level": "B2"
+        }
+      ]
+    },
+    {
+      "key": "conclure",
+      "labelZh": "总结",
+      "items": [
+        {
+          "fr": "En conclusion,",
+          "zh": "总之、最后；放在结论段开头。",
+          "exampleFr": "En conclusion, le téléphone reste un outil pratique à condition de fixer soi-même des limites claires.",
+          "level": "B1"
+        },
+        {
+          "fr": "Pour conclure,",
+          "zh": "最后；用来收束全文。",
+          "exampleFr": "Pour conclure, les petites salles doivent inventer des séances originales pour garder leur public étudiant.",
+          "level": "B1"
+        },
+        {
+          "fr": "Tout compte fait,",
+          "zh": "仔细权衡之后、总之；用来引出经过考虑的结论。书面论证里不用 finalement 收尾，它的意思是「最后、终于」。",
+          "exampleFr": "Finalement, partir seul m’a appris à demander de l’aide et à profiter des rencontres imprévues.",
+          "level": "B1"
+        },
+        {
+          "fr": "En résumé,",
+          "zh": "概括地说；用一两句收束主要观点。",
+          "exampleFr": "En résumé, un atelier de photographie vaut surtout par le temps passé à pratiquer et à regarder.",
+          "level": "B1"
+        },
+        {
+          "fr": "En fin de compte,",
+          "zh": "归根结底；表示经过权衡后的结论。",
+          "exampleFr": "En fin de compte, le musée gratuit attire un public plus large mais ne règle pas tout.",
+          "level": "B1"
+        },
+        {
+          "fr": "En définitive,",
+          "zh": "最终、归根结底；书面语，用于结论。",
+          "exampleFr": "En définitive, la qualité d’un film dépend moins de son budget que du regard de son réalisateur.",
+          "level": "B2"
+        },
+        {
+          "fr": "En somme,",
+          "zh": "总之；概括全文，书面语。",
+          "exampleFr": "En somme, les festivals jouent un rôle utile à condition de ne pas se limiter aux films déjà primés.",
+          "level": "B2"
+        },
+        {
+          "fr": "Pour toutes ces raisons,",
+          "zh": "基于以上所有理由；后面接结论或立场。",
+          "exampleFr": "Pour toutes ces raisons, je continuerai à privilégier les séances en salle pour les films que j’attends.",
+          "level": "B2"
+        },
+        {
+          "fr": "Il ressort de tout cela que",
+          "zh": "从这一切可以看出……；后接陈述句（que + 直陈式）。",
+          "exampleFr": "Il ressort de tout cela que la lecture reste le meilleur entraînement pour écrire un scénario.",
+          "level": "B2"
+        },
+        {
+          "fr": "Au terme de cette réflexion,",
+          "zh": "在思考的最后；书面语，引出最终结论。",
+          "exampleFr": "Au terme de cette réflexion, il me semble urgent de repenser les horaires des séances pour les étudiants.",
+          "level": "B2"
+        }
+      ]
+    }
+  ]
+}

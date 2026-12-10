@@ -1,0 +1,63 @@
+{
+  "source": "Claude 2026-10-29 编写，供 A1、A2 写作页的语块使用；例句为自编。B1、B2 仍用 connecteurs.json。",
+  "groups": [
+    {
+      "key": "relier",
+      "labelZh": "连接",
+      "items": [
+        { "fr": "et", "zh": "和、并且；连接两个词或两个句子。", "exampleFr": "Je m’appelle Léa et j’habite à Lyon.", "level": "A1" },
+        { "fr": "mais", "zh": "但是；前后意思相反。", "exampleFr": "J’aime le café, mais je n’aime pas le thé.", "level": "A1" },
+        { "fr": "aussi", "zh": "也；放在动词后面。", "exampleFr": "Je parle anglais. Je parle aussi un peu français.", "level": "A1" },
+        { "fr": "ou", "zh": "或者。", "exampleFr": "Le samedi, je vais au cinéma ou je reste à la maison.", "level": "A1" }
+      ]
+    },
+    {
+      "key": "expliquer",
+      "labelZh": "说原因",
+      "items": [
+        { "fr": "parce que", "zh": "因为；后接完整的句子，元音前写 parce qu’。", "exampleFr": "J’apprends le français parce que j’aime la France.", "level": "A1" },
+        { "fr": "alors", "zh": "所以、那么；口语里很常用。", "exampleFr": "Il fait beau, alors on va à la plage.", "level": "A1" },
+        { "fr": "donc", "zh": "因此；比 alors 更书面一点。", "exampleFr": "J’ai un examen demain, donc je travaille ce soir.", "level": "A2" },
+        { "fr": "car", "zh": "因为；书面语，不放在句首。", "exampleFr": "Je prends le bus, car ma voiture est en panne.", "level": "A2" }
+      ]
+    },
+    {
+      "key": "ordonner",
+      "labelZh": "排顺序",
+      "items": [
+        { "fr": "D’abord,", "zh": "首先；放在句首，后接逗号。", "exampleFr": "D’abord, je prends mon petit-déjeuner.", "level": "A1" },
+        { "fr": "Ensuite,", "zh": "然后。", "exampleFr": "Ensuite, je vais au travail en métro.", "level": "A1" },
+        { "fr": "Après,", "zh": "之后；口语里也说 après ça。", "exampleFr": "Après, je déjeune avec mes collègues.", "level": "A1" },
+        { "fr": "Enfin,", "zh": "最后。", "exampleFr": "Enfin, je rentre à la maison vers sept heures.", "level": "A1" }
+      ]
+    },
+    {
+      "key": "temps",
+      "labelZh": "说时间",
+      "items": [
+        { "fr": "quand", "zh": "当……的时候；后接完整的句子。", "exampleFr": "Quand il pleut, je lis à la maison.", "level": "A1" },
+        { "fr": "le week-end,", "zh": "周末；表示习惯，不加介词。", "exampleFr": "Le week-end, je fais du sport.", "level": "A1" },
+        { "fr": "souvent", "zh": "经常；放在变位动词后面。", "exampleFr": "Je mange souvent avec ma famille.", "level": "A1" },
+        { "fr": "hier,", "zh": "昨天；和复合过去时一起用。", "exampleFr": "Hier, j’ai visité un musée.", "level": "A2" }
+      ]
+    },
+    {
+      "key": "illustrer",
+      "labelZh": "举例",
+      "items": [
+        { "fr": "par exemple", "zh": "比如。", "exampleFr": "J’aime les sports d’équipe, par exemple le football.", "level": "A2" },
+        { "fr": "comme", "zh": "比如、像；放在名词前。", "exampleFr": "J’aime les fruits comme les pommes et les fraises.", "level": "A2" }
+      ]
+    },
+    {
+      "key": "opinion",
+      "labelZh": "说喜好和看法",
+      "items": [
+        { "fr": "J’aime", "zh": "我喜欢；后接名词（带定冠词）或动词不定式。", "exampleFr": "J’aime la musique et j’aime danser.", "level": "A1" },
+        { "fr": "Je préfère", "zh": "我更喜欢。", "exampleFr": "Je préfère la mer à la montagne.", "level": "A1" },
+        { "fr": "Je pense que", "zh": "我认为；后接完整的句子。", "exampleFr": "Je pense que ce quartier est très agréable.", "level": "A2" },
+        { "fr": "C’est", "zh": "这是、这很……；后接形容词或名词。", "exampleFr": "C’est une ville calme. C’est super !", "level": "A1" }
+      ]
+    }
+  ]
+}

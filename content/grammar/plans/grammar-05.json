@@ -1,0 +1,20 @@
+{
+  "batch": "grammar-05",
+  "title": "A1 第一组：现在时、否定、疑问、名词",
+  "idPrefix": "g5",
+  "model": "deepseek-flash",
+  "points": [
+    { "key": "present-etre-avoir", "count": 15, "types": "form 5 道，cloze 7 道，choice 3 道", "verbRequired": true,
+      "focus": "être、avoir、s’appeler 的现在时六个人称；choice 题考该用 être 还是 avoir（avoir faim、avoir 20 ans、être fatigué、être photographe）。on 作主语时动词用第三人称单数（verb.person 写 il）。" },
+    { "key": "present-er", "count": 20, "types": "form 7 道，cloze 10 道，choice 3 道", "verbRequired": true,
+      "focus": "-er 规则动词现在时（parler、habiter、aimer、regarder、travailler、écouter、chercher、jouer、étudier、filmer）；也要有拼写变化的：manger / voyager（nous mangeons）、commencer（nous commençons）、acheter（j’achète）、appeler（j’appelle）、préférer（je préfère）、nettoyer / envoyer（je nettoie）。choice 题的干扰项用同一个动词的其他人称形式。" },
+    { "key": "present-irreguliers-a1", "count": 20, "types": "form 8 道，cloze 10 道，choice 2 道", "verbRequired": true,
+      "focus": "只用这 9 个动词的现在时：aller、faire、venir、prendre、vouloir、pouvoir、devoir、boire、mettre。六个人称都要有，重点是容易错的：vous faites、ils font、ils vont、ils prennent、ils viennent、ils veulent、ils peuvent、ils doivent、ils boivent、nous buvons。" },
+    { "key": "negation-base", "count": 15, "types": "choice 8 道，cloze 7 道",
+      "focus": "ne… pas、n’… pas（元音前）、ne… plus；否定后不定冠词和部分冠词变 de（je n’ai pas de voiture）；口头回答 Moi non plus / pas du tout 不考。空格只挖一个词：ne、n’、pas、plus 或 de / d’。不要考复合过去时。" },
+    { "key": "interrogation-base", "count": 20, "types": "choice 12 道，cloze 8 道",
+      "focus": "疑问词的选择：où、quand、comment、pourquoi、combien (de)、qui、que / qu’est-ce que、est-ce que；quel / quelle / quels / quelles 和名词的性数配合。每道题用一问一答，回答必须把疑问词确定下来（例如回答是地点，问句只能填 où）。" },
+    { "key": "noms-genre-nombre", "count": 15, "types": "choice 8 道，cloze 7 道",
+      "focus": "名词的阴性形式（un étudiant / une étudiante、un acteur / une actrice、un chanteur / une chanteuse、un boulanger / une boulangère）和复数形式（-s；-eau / -eu 加 x；-al 变 -aux：un journal / des journaux；-s、-x、-z 结尾不变：un pays / des pays）。cloze 题在提示里给出单数或阳性形式，让学习者写出阴性或复数。" }
+  ]
+}

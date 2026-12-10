@@ -1,0 +1,26 @@
+/* Appearance choices from 设置 (appearance.ts). Nothing here applies at the defaults. */
+
+/* 阅读字号: only French being read. --t-read is the reading serif's size; the two readers and
+   跟读's sentence have sizes of their own, scaled by the same factor. Interface text keeps its size. */
+html[data-reading-size="small"] { --t-read: 14px; --read-scale: .9; }
+html[data-reading-size="large"] { --t-read: 17px; --read-scale: 1.15; }
+html[data-reading-size]:root .reader5 .reader-article { font-size: calc(19px * var(--read-scale)); }
+html[data-reading-size]:root .app3 .main3 .rd-drill .fluency3-sentence .prompt3[lang="fr"] { font-size: calc(var(--t-display) * var(--read-scale)); }
+
+/* Reduced motion, whether the system asks for it or 设置 › 动效 is 减少: appearance.ts puts
+   data-reduced-motion on <html> for either, so the two fall back the same way. Nothing moves or
+   scales; the few fades kept are written with !important and a more specific selector next to the
+   motion they replace (the settings sheet and PushDeck panes in ui/v8.css, controls in
+   ui/buttonMotion.css, menu content in ui/contextMenu.css), all 150 ms. Web Animations and springs
+   read the same state through reducedMotionQuery(). */
+html[data-reduced-motion="on"],
+html[data-reduced-motion="on"] *,
+html[data-reduced-motion="on"] *::before,
+html[data-reduced-motion="on"] *::after {
+  animation-duration: .01ms !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: .01ms !important;
+  transition-delay: 0s !important;
+  scroll-behavior: auto !important;
+}

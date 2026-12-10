@@ -1,0 +1,20 @@
+.example3-fr { font: 400 23px/1.5 var(--v-serif); overflow-wrap: anywhere; }
+.example3-list { margin: 16px 0; padding: 0; list-style: none; }
+.example3-row { padding: 18px 0; border-top: 1px solid var(--v-line); }
+.example3-row p { margin: 8px 0; }
+.example3-row textarea, .st-edit input, .st-edit textarea {
+  display: block; width: 100%; color: var(--v-ink); background: var(--v-paper);
+  border: 1px solid var(--v-line); border-radius: 6px; padding: 8px;
+  font: 20px/1.4 var(--v-serif); resize: vertical;
+}
+.example3-row textarea { min-height: 100px; margin: 6px 0 12px; }
+.example3-daily, .example3-recall { border: 1px solid var(--v-line); background: var(--v-paper); border-radius: 12px; padding: 18px; margin-top: 24px; }
+.example3-daily h2, .example3-recall h2 { margin: 0 0 10px; }
+.example3-confirm { padding: 12px; border: 1px solid var(--v-line); border-radius: 8px; }
+.example3-mark.is-highlight { background: var(--v-oat-2); color: var(--v-ink); }
+.example3-mark.is-underline { text-decoration: underline; text-decoration-color: var(--v-ink-2); text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-skip-ink: none; }
+.st-edit { display: block; margin-bottom: 10px; }
+.st-edit input, .st-edit textarea { margin-top: 4px; }
+.st-collect { margin: 12px 0 8px; padding: 8px 0 0; border: 0; border-top: 1px solid var(--v-line); }
+.app3 .selection-translate { max-height: calc(100dvh - 24px); }
+.app3 .selection-translate .note3 { margin-bottom: 8px; }

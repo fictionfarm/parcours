@@ -1,0 +1,3545 @@
+{
+  "batch": "grammar-14",
+  "title": "B2 第二组：条件、疑问、否定与限制、比较、被动、时间、推测、连接词、复合分词、faire / laisser、主谓配合",
+  "createdAt": "2026-12-10",
+  "author": "claude-fable-5-2",
+  "levelBasis": "points.json 的等级（课本 L’atelier 与 CEFR 大纲）",
+  "items": [
+    {
+      "id": "g14-001",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je viendrai ___ tu m’invites.",
+      "options": [
+        "à condition que",
+        "à moins que",
+        "au cas où"
+      ],
+      "answer": "à condition que",
+      "accept": [],
+      "explanationZh": "à condition que + 虚拟式：只要你邀请我。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à condition que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-002",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Nous irons à la plage, ___ fasse trop froid.",
+      "options": [
+        "à condition qu’il",
+        "à moins qu’il",
+        "au cas où il"
+      ],
+      "answer": "à moins qu’il",
+      "accept": [],
+      "explanationZh": "à moins que + 虚拟式：除非太冷。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à moins qu’il",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-003",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Prends un parapluie ___ pleuvrait.",
+      "options": [
+        "à condition qu’il",
+        "pourvu qu’il",
+        "au cas où il"
+      ],
+      "answer": "au cas où il",
+      "accept": [],
+      "explanationZh": "au cas où + 条件式：万一下雨。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "au cas où il",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-004",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ qu’il fasse beau demain !",
+      "options": [
+        "Pourvu",
+        "Au cas",
+        "À moins"
+      ],
+      "answer": "Pourvu",
+      "accept": [],
+      "explanationZh": "pourvu que + 虚拟式单独成句，表示愿望：但愿明天天气好。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Pourvu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-005",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Dépêche-toi, ___ tu vas rater ton train.",
+      "options": [
+        "pourvu que",
+        "sinon",
+        "au cas où"
+      ],
+      "answer": "sinon",
+      "accept": [],
+      "explanationZh": "sinon（否则）引出条件不满足时的后果。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sinon",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-006",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il parle ___ savait tout.",
+      "options": [
+        "pourvu qu’il",
+        "à moins qu’il",
+        "comme s’il"
+      ],
+      "answer": "comme s’il",
+      "accept": [],
+      "explanationZh": "comme si + 未完成过去时表示不真实的比较：好像他什么都知道。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "comme s’il",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-007",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ besoin, appelez-moi.",
+      "options": [
+        "En cas de",
+        "Au cas où",
+        "À condition de"
+      ],
+      "answer": "En cas de",
+      "accept": [],
+      "explanationZh": "en cas de + 名词（不加冠词）：如有需要。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "En cas de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-008",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Tu réussiras ___ travailler régulièrement.",
+      "options": [
+        "à moins de",
+        "à condition de",
+        "au cas de"
+      ],
+      "answer": "à condition de",
+      "accept": [],
+      "explanationZh": "主语相同时用 à condition de + 不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "à condition de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-009",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Au ___ où tu aurais un problème, téléphone-moi.",
+      "hint": "一个词",
+      "answer": "cas",
+      "accept": [],
+      "explanationZh": "au cas où + 条件式（aurais）：万一。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "cas",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-010",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "À ___ que tu ne sois pas d’accord, nous partons demain.",
+      "hint": "一个词",
+      "answer": "moins",
+      "accept": [],
+      "explanationZh": "à moins que + 虚拟式：除非你不同意。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "moins",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-011",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "___ qu’elle arrive à l’heure !",
+      "hint": "表示愿望，一个词",
+      "answer": "Pourvu",
+      "accept": [],
+      "explanationZh": "pourvu que + 虚拟式：但愿她准时到。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Pourvu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-012",
+      "point": "condition-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Il me regarde comme ___ j’étais un inconnu.",
+      "hint": "一个词",
+      "answer": "si",
+      "accept": [],
+      "explanationZh": "comme si + 未完成过去时：好像我是陌生人。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "si",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-013",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Dis-moi ___ tu veux.",
+      "options": [
+        "qu’est-ce que",
+        "quoi",
+        "ce que"
+      ],
+      "answer": "ce que",
+      "accept": [],
+      "explanationZh": "间接疑问句里 qu’est-ce que 变成 ce que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ce que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-014",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je me demande ___ s’est passé.",
+      "options": [
+        "ce qui",
+        "qu’est-ce qui",
+        "ce que"
+      ],
+      "answer": "ce qui",
+      "accept": [],
+      "explanationZh": "qu’est-ce qui 在间接疑问句里变成 ce qui（作主语）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ce qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-015",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Pierre ___ demain ?",
+      "options": [
+        "vient-Pierre",
+        "vient-il",
+        "il vient-il"
+      ],
+      "answer": "vient-il",
+      "accept": [],
+      "explanationZh": "主语是名词时用复合倒装：名词留在动词前，再用代词重复。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vient-il",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-016",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je ne sais pas ___.",
+      "options": [
+        "où habite-t-il",
+        "où est-ce il habite",
+        "où il habite"
+      ],
+      "answer": "où il habite",
+      "accept": [],
+      "explanationZh": "间接疑问句不倒装，也不用 est-ce que：où il habite。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "où il habite",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-017",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ est-ce que tu parles ?",
+      "options": [
+        "De quoi",
+        "Que",
+        "Quoi"
+      ],
+      "answer": "De quoi",
+      "accept": [],
+      "explanationZh": "parler de quelque chose：介词要放到疑问词前，指物用 quoi。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "De quoi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-018",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "À ___ penses-tu ?",
+      "options": [
+        "que",
+        "quoi",
+        "quel"
+      ],
+      "answer": "quoi",
+      "accept": [],
+      "explanationZh": "介词后面指物用 quoi：à quoi。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "quoi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-019",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Quand vos parents ___ ?",
+      "options": [
+        "arrivent-vos parents",
+        "ils arrivent-ils",
+        "arrivent-ils"
+      ],
+      "answer": "arrivent-ils",
+      "accept": [],
+      "explanationZh": "书面语里的复合倒装：vos parents arrivent-ils。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "arrivent-ils",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-020",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Elle veut savoir ___ nous sommes prêts.",
+      "hint": "一个词",
+      "answer": "si",
+      "accept": [],
+      "explanationZh": "一般疑问句变成间接疑问句用 si。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "si",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-021",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Explique-moi ce ___ tu as besoin.",
+      "hint": "一个词",
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "avoir besoin de：带 de 的补语用 ce dont。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-022",
+      "point": "interrogation-formes-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Je ne comprends pas ce ___ te dérange.",
+      "hint": "一个词",
+      "answer": "qui",
+      "accept": [],
+      "explanationZh": "作 dérange 的主语，用 ce qui。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-023",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il ne boit ___.",
+      "options": [
+        "ni vin ni bière",
+        "pas ni vin ni bière",
+        "ni vin et bière"
+      ],
+      "answer": "ni vin ni bière",
+      "accept": [],
+      "explanationZh": "ne… ni… ni…：两项都否定，不再用 pas，名词前一般不加冠词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ni vin ni bière",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-024",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je n’ai ___ dix euros.",
+      "options": [
+        "guère",
+        "que",
+        "ni"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "ne… que 表示限制（只有）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-025",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il ne sort ___ : il préfère rester chez lui.",
+      "options": [
+        "que",
+        "ni",
+        "guère"
+      ],
+      "answer": "guère",
+      "accept": [],
+      "explanationZh": "ne… guère（书面语）等于「不怎么」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "guère",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-026",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Personne n’a ___ dit.",
+      "options": [
+        "rien",
+        "pas",
+        "quelque chose"
+      ],
+      "answer": "rien",
+      "accept": [],
+      "explanationZh": "几个否定词可以连用，但不能加 pas：personne n’a rien dit。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "rien",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-027",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je n’ai ___ vu personne.",
+      "options": [
+        "pas",
+        "jamais",
+        "guère"
+      ],
+      "answer": "jamais",
+      "accept": [],
+      "explanationZh": "jamais 可以和 personne 连用；pas 不能和其他否定词连用。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "jamais",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-028",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il n’y a ___ lui qui puisse nous aider.",
+      "options": [
+        "pas",
+        "guère",
+        "que"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "il n’y a que… qui + 虚拟式：只有他能帮我们。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-029",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ son père ni sa mère ne sont venus.",
+      "options": [
+        "Ni",
+        "Pas",
+        "Non"
+      ],
+      "answer": "Ni",
+      "accept": [],
+      "explanationZh": "ni… ni… 作主语时，动词前仍然要有 ne。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ni",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-030",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Elle ne fait ___ se plaindre.",
+      "options": [
+        "pas",
+        "que",
+        "guère"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "ne faire que + 不定式：一直在、只是在做某事。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-031",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Il n’a ___ frère ni sœur.",
+      "hint": "一个词",
+      "answer": "ni",
+      "accept": [],
+      "explanationZh": "ne… ni… ni…：既没有兄弟也没有姐妹。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ni",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-032",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Je n’ai plus ___ à dire.",
+      "hint": "一个词",
+      "answer": "rien",
+      "accept": [],
+      "explanationZh": "ne… plus rien：再也没有什么。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "rien",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-033",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Nous ne sommes restés ___ deux jours.",
+      "hint": "表示「只」",
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "ne… que 放在被限制的成分前：只待了两天。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-034",
+      "point": "negation-restriction",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Sans ___ doute, il a raison.",
+      "hint": "一个词",
+      "answer": "aucun",
+      "accept": [],
+      "explanationZh": "sans aucun doute：毫无疑问。doute 是阳性。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aucun",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-035",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il fait ___ froid.",
+      "options": [
+        "plus en plus",
+        "de plus à plus",
+        "de plus en plus"
+      ],
+      "answer": "de plus en plus",
+      "accept": [],
+      "explanationZh": "de plus en plus 表示「越来越」。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de plus en plus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-036",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ je le connais, plus je l’apprécie.",
+      "options": [
+        "Plus",
+        "Le plus",
+        "Autant"
+      ],
+      "answer": "Plus",
+      "accept": [],
+      "explanationZh": "plus… plus…（越……越……），前面不加冠词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Plus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-037",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il est d’autant plus content ___ a réussi seul.",
+      "options": [
+        "car il",
+        "qu’il",
+        "comme il"
+      ],
+      "answer": "qu’il",
+      "accept": [],
+      "explanationZh": "d’autant plus… que：因为……所以更加。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "qu’il",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-038",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Tu devrais dormir ___.",
+      "options": [
+        "plus de",
+        "autant de",
+        "davantage"
+      ],
+      "answer": "davantage",
+      "accept": [],
+      "explanationZh": "davantage 修饰动词，等于 plus，常放在句末。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "davantage",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-039",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je n’ai pas la ___ idée.",
+      "options": [
+        "moindre",
+        "moins",
+        "pire"
+      ],
+      "answer": "moindre",
+      "accept": [],
+      "explanationZh": "le / la moindre 是 petit 的最高级，用于抽象意义：一点主意也没有。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "moindre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-040",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "La situation est ___ que l’an dernier.",
+      "options": [
+        "plus mal",
+        "pire",
+        "plus pire"
+      ],
+      "answer": "pire",
+      "accept": [],
+      "explanationZh": "mauvais 的比较级是 pire；pire 本身已经是比较级，不能再加 plus。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "pire",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "盲做一致。plus mal 修饰 être 的表语不规范，保留 pire。"
+      }
+    },
+    {
+      "id": "g14-041",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Les prix sont de ___ en plus élevés.",
+      "hint": "一个词",
+      "answer": "plus",
+      "accept": [],
+      "explanationZh": "de plus en plus + 形容词。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "plus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-042",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Moins il dort, ___ il est efficace.",
+      "hint": "一个词",
+      "answer": "moins",
+      "accept": [],
+      "explanationZh": "moins… moins…：越少……越不……。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "moins",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-043",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Elle travaille ___ que son frère : huit heures chacun.",
+      "hint": "一个词",
+      "answer": "autant",
+      "accept": [],
+      "explanationZh": "比较动词的同等程度用 autant que。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "autant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-044",
+      "point": "comparaison-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Sa santé va de ___ en pis.",
+      "hint": "一个词",
+      "answer": "mal",
+      "accept": [],
+      "explanationZh": "固定说法 de mal en pis：每况愈下。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mal",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-045",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il s’est fait ___ son portefeuille.",
+      "options": [
+        "volé",
+        "volant",
+        "voler"
+      ],
+      "answer": "voler",
+      "accept": [],
+      "explanationZh": "se faire + 不定式表示被动：他的钱包被偷了。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "voler",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-046",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ce vin ___ frais.",
+      "options": [
+        "se boit",
+        "est bu",
+        "boit"
+      ],
+      "answer": "se boit",
+      "accept": [],
+      "explanationZh": "代词式被动表示习惯或规则：这种酒要冰着喝。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "se boit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-047",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ beaucoup de ce film.",
+      "options": [
+        "Il se parle",
+        "On parle",
+        "Est parlé"
+      ],
+      "answer": "On parle",
+      "accept": [],
+      "explanationZh": "施动者不明确时用 on 代替被动：on parle beaucoup de…",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "On parle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-048",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Elle s’est vu ___ l’entrée.",
+      "options": [
+        "refusée",
+        "refusé",
+        "refuser"
+      ],
+      "answer": "refuser",
+      "accept": [],
+      "explanationZh": "se voir + 不定式表示被动：她被拒绝入内。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "refuser",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-049",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ce mot ___ plus.",
+      "options": [
+        "ne s’emploie",
+        "n’emploie",
+        "n’est employant"
+      ],
+      "answer": "ne s’emploie",
+      "accept": [],
+      "explanationZh": "代词式被动：这个词不再使用了。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ne s’emploie",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-050",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Les billets ___ en ligne.",
+      "options": [
+        "se vend",
+        "se vendent",
+        "vendent"
+      ],
+      "answer": "se vendent",
+      "accept": [],
+      "explanationZh": "代词式被动，动词和主语 les billets 配合：se vendent。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "se vendent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-051",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il s’est laissé ___ par la publicité.",
+      "options": [
+        "convaincu",
+        "convainquant",
+        "convaincre"
+      ],
+      "answer": "convaincre",
+      "accept": [],
+      "explanationZh": "se laisser + 不定式：任由自己被说服。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "convaincre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-052",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "La porte ___ toute seule.",
+      "options": [
+        "s’est ouverte",
+        "a ouvert",
+        "s’est ouvert"
+      ],
+      "answer": "s’est ouverte",
+      "accept": [],
+      "explanationZh": "代词式动词表示事情自己发生；过去分词和 la porte 配合。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "s’est ouverte",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-053",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Elle s’est ___ couper les cheveux.",
+      "hint": "faire → 过去分词",
+      "answer": "fait",
+      "accept": [],
+      "explanationZh": "se faire + 不定式里的 fait 不配合。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-054",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Ça ne se ___ pas !",
+      "hint": "faire · 现在时",
+      "answer": "fait",
+      "accept": [],
+      "verb": {
+        "inf": "faire",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "代词式被动表示规矩：这样做不合适。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-055",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "___ a construit ce pont en 1900.",
+      "hint": "泛指主语",
+      "answer": "On",
+      "accept": [],
+      "explanationZh": "用 on 作主语，避免被动：这座桥建于 1900 年。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "On",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-056",
+      "point": "passif-autres-formes",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Ce plat se ___ froid.",
+      "hint": "manger · 现在时",
+      "answer": "mange",
+      "accept": [],
+      "verb": {
+        "inf": "manger",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "代词式被动：这道菜是凉着吃的。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mange",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-057",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Rentre avant qu’il ne ___ nuit.",
+      "options": [
+        "fait",
+        "fasse",
+        "fera"
+      ],
+      "answer": "fasse",
+      "accept": [],
+      "explanationZh": "avant que + 虚拟式，常带赘词 ne。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fasse",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-058",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Après ___ dîné, ils sont sortis.",
+      "options": [
+        "être",
+        "ayant",
+        "avoir"
+      ],
+      "answer": "avoir",
+      "accept": [],
+      "explanationZh": "après + 不定式过去时：après avoir dîné。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "avoir",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-059",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je reste ici jusqu’à ce que tu ___.",
+      "options": [
+        "reviennes",
+        "reviens",
+        "reviendras"
+      ],
+      "answer": "reviennes",
+      "accept": [],
+      "explanationZh": "jusqu’à ce que + 虚拟式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "reviennes",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-060",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ arrivera, nous commencerons.",
+      "options": [
+        "Avant qu’il",
+        "Dès qu’il",
+        "Jusqu’à ce qu’il"
+      ],
+      "answer": "Dès qu’il",
+      "accept": [],
+      "explanationZh": "dès que + 直陈式（这里是将来时）：他一到就开始。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Dès qu’il",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-061",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ tu es là, profites-en.",
+      "options": [
+        "Avant que",
+        "Jusqu’à ce que",
+        "Tant que"
+      ],
+      "answer": "Tant que",
+      "accept": [],
+      "explanationZh": "tant que + 直陈式：只要你还在。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Tant que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-062",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il lisait ___ cuisinait.",
+      "options": [
+        "pendant qu’elle",
+        "avant qu’elle",
+        "jusqu’à ce qu’elle"
+      ],
+      "answer": "pendant qu’elle",
+      "accept": [],
+      "explanationZh": "pendant que + 直陈式表示同时。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "pendant qu’elle",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-063",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ de partir, vérifie tes clés.",
+      "options": [
+        "Après",
+        "Avant",
+        "Dès"
+      ],
+      "answer": "Avant",
+      "accept": [],
+      "explanationZh": "avant de + 不定式（主语相同）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Avant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-064",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Une fois le travail ___, nous irons dîner.",
+      "options": [
+        "terminer",
+        "terminant",
+        "terminé"
+      ],
+      "answer": "terminé",
+      "accept": [],
+      "explanationZh": "une fois + 名词 + 过去分词：工作一做完。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "terminé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-065",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Avant ___ partir, il a éteint la lumière.",
+      "hint": "一个词",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "avant de + 不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-066",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Depuis ___ nous habitons ici, tout va mieux.",
+      "hint": "一个词",
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "depuis que + 直陈式：自从。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-067",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Au ___ où il sortait, le téléphone a sonné.",
+      "hint": "一个词",
+      "answer": "moment",
+      "accept": [],
+      "explanationZh": "au moment où：正当……的时候。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "moment",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-068",
+      "point": "expressions-temps-b2",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Jusqu’à ___ que tu comprennes, je répéterai.",
+      "hint": "一个词",
+      "answer": "ce",
+      "accept": [],
+      "explanationZh": "jusqu’à ce que + 虚拟式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ce",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-069",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il se peut qu’il ___ en retard.",
+      "options": [
+        "soit",
+        "est",
+        "sera"
+      ],
+      "answer": "soit",
+      "accept": [],
+      "explanationZh": "il se peut que 表示可能，后面用虚拟式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "soit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-070",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Elle n’est pas là : elle ___ être malade.",
+      "options": [
+        "faut",
+        "doit",
+        "a"
+      ],
+      "answer": "doit",
+      "accept": [],
+      "explanationZh": "devoir + 不定式可以表示推测：她大概病了。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "doit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-071",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Selon la presse, le ministre ___ démissionné.",
+      "options": [
+        "avait",
+        "ait",
+        "aurait"
+      ],
+      "answer": "aurait",
+      "accept": [],
+      "explanationZh": "条件式用来转述没有证实的消息：据说已经辞职。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aurait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-072",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il a ___ oublié notre rendez-vous.",
+      "options": [
+        "sans doute",
+        "sans aucun",
+        "peut-être que"
+      ],
+      "answer": "sans doute",
+      "accept": [],
+      "explanationZh": "sans doute 表示「大概」，不是「毫无疑问」（那是 sans aucun doute）。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sans doute",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-073",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ viendra-t-il demain.",
+      "options": [
+        "Peut-être que",
+        "Peut-être",
+        "Sans doute que"
+      ],
+      "answer": "Peut-être",
+      "accept": [],
+      "explanationZh": "句首的 peut-être 后面主谓倒装；peut-être que 后面不倒装。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Peut-être",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-074",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il est ___ qu’il pleuve ce soir.",
+      "options": [
+        "probable",
+        "certain",
+        "possible"
+      ],
+      "answer": "possible",
+      "accept": [],
+      "explanationZh": "pleuve 是虚拟式：il est possible que 接虚拟式，probable 和 certain 接直陈式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "possible",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "盲做一致。口语里 il est probable que 也有人接虚拟式；规范用法只有 possible 接虚拟式，解释里已写明，保留。"
+      }
+    },
+    {
+      "id": "g14-075",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Peut-être ___ nous avons tort.",
+      "hint": "一个词",
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "peut-être que + 正常语序。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-076",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Il ___ avoir trente ans environ.",
+      "hint": "devoir · 现在时",
+      "answer": "doit",
+      "accept": [],
+      "verb": {
+        "inf": "devoir",
+        "tense": "présent",
+        "person": "il"
+      },
+      "explanationZh": "devoir 表示推测：他大概三十岁左右。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "doit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-077",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Il se ___ que nous soyons en retard.",
+      "hint": "一个词",
+      "answer": "peut",
+      "accept": [],
+      "explanationZh": "il se peut que + 虚拟式：有可能。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "peut",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-078",
+      "point": "probabilite",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Sans ___, il a raison.",
+      "hint": "表示「大概」，一个词",
+      "answer": "doute",
+      "accept": [],
+      "explanationZh": "sans doute：大概、很可能。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "doute",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-079",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ce logement est cher ; ___, il est mal situé.",
+      "options": [
+        "en outre",
+        "en revanche",
+        "par conséquent"
+      ],
+      "answer": "en outre",
+      "accept": [],
+      "explanationZh": "en outre（此外）补充一个同方向的论据。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en outre",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-080",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___, il a raison, mais il manque de tact.",
+      "options": [
+        "Donc",
+        "Certes",
+        "Ainsi"
+      ],
+      "answer": "Certes",
+      "accept": [],
+      "explanationZh": "certes… mais…：先让一步，再提出反对。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Certes",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-081",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Non seulement il chante, ___ il danse.",
+      "options": [
+        "et aussi",
+        "donc",
+        "mais aussi"
+      ],
+      "answer": "mais aussi",
+      "accept": [],
+      "explanationZh": "non seulement… mais aussi…：不仅……而且……。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mais aussi",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-082",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Je n’ai pas faim ; ___, je viens de manger.",
+      "options": [
+        "d’ailleurs",
+        "pourtant",
+        "néanmoins"
+      ],
+      "answer": "d’ailleurs",
+      "accept": [],
+      "explanationZh": "d’ailleurs（再说）补充一个支持前面说法的理由。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "d’ailleurs",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-083",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "D’une part, c’est pratique ; ___, c’est économique.",
+      "options": [
+        "par contre",
+        "d’autre part",
+        "en effet"
+      ],
+      "answer": "d’autre part",
+      "accept": [],
+      "explanationZh": "d’une part… d’autre part…：一方面……另一方面……。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "d’autre part",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-084",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Il était absent ; ___, il était malade.",
+      "options": [
+        "en outre",
+        "cependant",
+        "en effet"
+      ],
+      "answer": "en effet",
+      "accept": [],
+      "explanationZh": "en effet 引出对前一句的解释或证实。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "en effet",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-085",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Pour finir, je voudrais remercier l’équipe. ___, ce projet a été une réussite collective.",
+      "options": [
+        "En somme",
+        "En revanche",
+        "Or"
+      ],
+      "answer": "En somme",
+      "accept": [],
+      "explanationZh": "en somme（总之）用来总结。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "En somme",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-086",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Premièrement, c’est trop cher ; ___, nous n’avons pas le temps.",
+      "options": [
+        "cependant",
+        "deuxièmement",
+        "en effet"
+      ],
+      "answer": "deuxièmement",
+      "accept": [],
+      "explanationZh": "列举论据：premièrement… deuxièmement…。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "deuxièmement",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-087",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Non ___ il est en retard, mais en plus il ne s’excuse pas.",
+      "hint": "一个词",
+      "answer": "seulement",
+      "accept": [],
+      "explanationZh": "non seulement… mais en plus… 表示递进：不仅……而且……。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "seulement",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-088",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "D’une ___, il faut agir vite ; d’autre part, il faut réfléchir.",
+      "hint": "一个词",
+      "answer": "part",
+      "accept": [],
+      "explanationZh": "d’une part… d’autre part… 并列两个方面：一方面……另一方面……。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "part",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-089",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "En ___, je dirais que ce projet est réaliste.",
+      "hint": "表示总结，一个词",
+      "answer": "conclusion",
+      "accept": [
+        "résumé",
+        "somme",
+        "bref",
+        "définitive"
+      ],
+      "explanationZh": "en conclusion 引出结论；en résumé、en somme、en bref、en définitive 也可以。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "conclusion",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，可接受答案加 bref、définitive（原有 résumé、somme）。题干没变，盲做答 conclusion，一致。"
+      }
+    },
+    {
+      "id": "g14-090",
+      "point": "connecteurs-argumentation",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Par ___, je vous signale que la réunion est reportée.",
+      "hint": "一个词",
+      "answer": "ailleurs",
+      "accept": [],
+      "explanationZh": "par ailleurs（另外）引出另一个话题或补充信息。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ailleurs",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-091",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ son travail, il est rentré chez lui.",
+      "options": [
+        "Étant fini",
+        "Avoir fini",
+        "Ayant fini"
+      ],
+      "answer": "Ayant fini",
+      "accept": [],
+      "explanationZh": "复合分词表示先完成的动作；finir 用 avoir：ayant fini。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ayant fini",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-092",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ en retard, elle a raté le début.",
+      "options": [
+        "Étant arrivée",
+        "Ayant arrivé",
+        "Être arrivée"
+      ],
+      "answer": "Étant arrivée",
+      "accept": [],
+      "explanationZh": "arriver 用 être，过去分词和主语 elle 配合：étant arrivée。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Étant arrivée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-093",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "N’___ pas reçu de réponse, je vous écris à nouveau.",
+      "options": [
+        "étant",
+        "ayant",
+        "avoir"
+      ],
+      "answer": "ayant",
+      "accept": [],
+      "explanationZh": "否定时 ne… pas 夹住助动词：n’ayant pas reçu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ayant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-094",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "S’___ levé tard, il a manqué son bus.",
+      "options": [
+        "ayant",
+        "être",
+        "étant"
+      ],
+      "answer": "étant",
+      "accept": [],
+      "explanationZh": "代词式动词用 être：s’étant levé。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "étant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-095",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Les invités ___ partis, nous avons rangé.",
+      "options": [
+        "étant",
+        "ayant",
+        "sont"
+      ],
+      "answer": "étant",
+      "accept": [],
+      "explanationZh": "独立分词从句，有自己的主语：les invités étant partis。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "étant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-096",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "___ bien dormi, elle était en forme.",
+      "options": [
+        "Étant",
+        "Ayant",
+        "Avoir"
+      ],
+      "answer": "Ayant",
+      "accept": [],
+      "explanationZh": "dormir 用 avoir：ayant bien dormi。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ayant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-097",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Ayant ___ le film, je peux vous le conseiller.",
+      "hint": "voir → 过去分词",
+      "answer": "vu",
+      "accept": [],
+      "explanationZh": "ayant + 过去分词：ayant vu。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-098",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Étant ___ à Rome l’an dernier, elles connaissent bien la ville.",
+      "hint": "aller → 过去分词",
+      "answer": "allées",
+      "accept": [],
+      "explanationZh": "用 être 时过去分词和主语 elles 配合：allées。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "allées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-099",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "___ terminé ses études, il cherche un emploi.",
+      "hint": "avoir 或 être 的现在分词",
+      "answer": "Ayant",
+      "accept": [],
+      "explanationZh": "terminer 用 avoir：ayant terminé。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ayant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-100",
+      "point": "participe-compose",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "___ tombée malade, elle a annulé son voyage.",
+      "hint": "avoir 或 être 的现在分词",
+      "answer": "Étant",
+      "accept": [],
+      "explanationZh": "tomber 用 être：étant tombée。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Étant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-101",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ma voiture ? Je ___ hier.",
+      "options": [
+        "ai fait la réparer",
+        "l’ai faite réparer",
+        "l’ai fait réparer"
+      ],
+      "answer": "l’ai fait réparer",
+      "accept": [],
+      "explanationZh": "faire + 不定式：代词放在 faire 前面，fait 不和前面的直接宾语配合：je l’ai fait réparer。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "l’ai fait réparer",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。"
+      }
+    },
+    {
+      "id": "g14-102",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ses enfants ? Elle ___ dehors tout l’après-midi.",
+      "options": [
+        "les laisse jouer",
+        "laisse les jouer",
+        "leur laisse jouer"
+      ],
+      "answer": "les laisse jouer",
+      "accept": [],
+      "explanationZh": "代词放在 laisser 前面；jouer 没有直接宾语，动作的发出者用直接宾语代词 les。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "les laisse jouer",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。"
+      }
+    },
+    {
+      "id": "g14-103",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Les élèves ? Le professeur ___ travailler en groupes.",
+      "options": [
+        "fait les",
+        "les fait",
+        "leur fait"
+      ],
+      "answer": "les fait",
+      "accept": [],
+      "explanationZh": "不定式没有直接宾语时，动作的发出者是 faire 的直接宾语：il les fait travailler；代词放在 faire 前。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "les fait",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。"
+      }
+    },
+    {
+      "id": "g14-104",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Le professeur fait réciter le poème ___ élèves.",
+      "options": [
+        "les",
+        "des",
+        "aux"
+      ],
+      "answer": "aux",
+      "accept": [],
+      "explanationZh": "不定式已经有直接宾语（le poème）时，动作的发出者用 à 或 par 引出：fait réciter le poème aux élèves。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "aux",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。"
+      }
+    },
+    {
+      "id": "g14-105",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Les robes qu’elle s’est ___ faire sont magnifiques.",
+      "options": [
+        "fait",
+        "faites",
+        "faite"
+      ],
+      "answer": "fait",
+      "accept": [],
+      "explanationZh": "se faire + 不定式里的 fait 永远不配合，即使直接宾语（les robes）在前面。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fait",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。"
+      }
+    },
+    {
+      "id": "g14-106",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ce dossier est urgent : ___ par ton assistant !",
+      "options": [
+        "le fais envoyer",
+        "fais-le envoyer",
+        "fais envoyer-le"
+      ],
+      "answer": "fais-le envoyer",
+      "accept": [],
+      "explanationZh": "肯定命令式里代词跟在 faire 后面，不跟在不定式后面：fais-le envoyer。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fais-le envoyer",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。"
+      }
+    },
+    {
+      "id": "g14-107",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Mon fils est puni : je ne ___ pas sortir ce soir.",
+      "options": [
+        "laisserai le",
+        "lui laisserai",
+        "le laisserai"
+      ],
+      "answer": "le laisserai",
+      "accept": [],
+      "explanationZh": "代词放在 laisser 前；sortir 没有直接宾语，用直接宾语代词 le：je ne le laisserai pas sortir。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "le laisserai",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。"
+      }
+    },
+    {
+      "id": "g14-108",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Mes élèves ? Cette chanson, je la ___ ai fait écouter hier.",
+      "options": [
+        "leur",
+        "les",
+        "eux"
+      ],
+      "answer": "leur",
+      "accept": [],
+      "explanationZh": "不定式有直接宾语（la）时，动作的发出者用间接宾语代词：je la leur ai fait écouter。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "leur",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题只是在几个动词形式里挑不定式，不到 B2；换成考代词位置、动作发出者用直接还是间接宾语、fait 不配合的题；重新盲做一致。盲做者说句尾补「à mes élèves」别扭，题干再改一次后又盲做，一致。"
+      }
+    },
+    {
+      "id": "g14-109",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Ce film m’a ___ pleurer.",
+      "hint": "faire → 过去分词",
+      "answer": "fait",
+      "accept": [],
+      "explanationZh": "faire + 不定式里的 fait 永远不配合。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fait",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-110",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Ne le ___ pas tomber !",
+      "hint": "laisser · 命令式（tu）",
+      "answer": "laisse",
+      "accept": [],
+      "explanationZh": "laisser tomber：别让它掉下来。-er 动词的 tu 命令式没有 s。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "laisse",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-111",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Je l’ai fait ___ par mon assistant.",
+      "hint": "envoyer 的正确形式",
+      "answer": "envoyer",
+      "accept": [],
+      "explanationZh": "faire 后面的动词用不定式。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "envoyer",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-112",
+      "point": "faire-laisser-infinitif",
+      "level": "B2",
+      "type": "cloze",
+      "prompt": "Le client est pressé : ne le ___ pas attendre !",
+      "hint": "faire · 命令式（tu）",
+      "answer": "fais",
+      "accept": [],
+      "explanationZh": "faire attendre quelqu’un：让某人等；faire 的 tu 命令式是 fais。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fais",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "抽查（Opus，2026-12-10）后修改，原题考感官动词 regarder，不属于这个点，换成 faire attendre 的命令式；重新盲做答 fais，一致。"
+      }
+    },
+    {
+      "id": "g14-113",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "La plupart des étudiants ___ réussi.",
+      "options": [
+        "a",
+        "ont",
+        "avons"
+      ],
+      "answer": "ont",
+      "accept": [],
+      "explanationZh": "la plupart de + 复数名词，动词用复数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-114",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "C’est moi qui ___ fait ce gâteau.",
+      "options": [
+        "a",
+        "as",
+        "ai"
+      ],
+      "answer": "ai",
+      "accept": [],
+      "explanationZh": "qui 的先行词是 moi，动词用第一人称单数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ai",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-115",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Paul et moi ___ au cinéma.",
+      "options": [
+        "allons",
+        "vont",
+        "allez"
+      ],
+      "answer": "allons",
+      "accept": [],
+      "explanationZh": "主语里有 moi，相当于 nous：allons。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "allons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-116",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Tout le monde ___ content.",
+      "options": [
+        "sont",
+        "est",
+        "êtes"
+      ],
+      "answer": "est",
+      "accept": [],
+      "explanationZh": "tout le monde 是单数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-117",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Toi et ton frère ___ invités.",
+      "options": [
+        "sont",
+        "sommes",
+        "êtes"
+      ],
+      "answer": "êtes",
+      "accept": [],
+      "explanationZh": "主语里有 toi、没有 moi，相当于 vous：êtes。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "êtes",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-118",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Beaucoup de gens ___ que c’est vrai.",
+      "options": [
+        "pensent",
+        "pense",
+        "pensez"
+      ],
+      "answer": "pensent",
+      "accept": [],
+      "explanationZh": "beaucoup de + 复数名词，动词用复数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "pensent",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-119",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Chacun ___ faire un effort.",
+      "options": [
+        "doivent",
+        "doit",
+        "devons"
+      ],
+      "answer": "doit",
+      "accept": [],
+      "explanationZh": "chacun 是单数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "doit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-120",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Le groupe de touristes ___ arrivé hier.",
+      "options": [
+        "sont",
+        "ont",
+        "est"
+      ],
+      "answer": "est",
+      "accept": [],
+      "explanationZh": "主语的中心词是 le groupe（单数）；过去分词 arrivé 也是单数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "est",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-121",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "Ni Paul ni Luc ne ___ venus.",
+      "options": [
+        "sont",
+        "est",
+        "êtes"
+      ],
+      "answer": "sont",
+      "accept": [],
+      "explanationZh": "过去分词 venus 是复数，动词用复数：ne sont venus。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "sont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g14-122",
+      "point": "accord-sujet-verbe",
+      "level": "B2",
+      "type": "choice",
+      "prompt": "C’est nous qui ___ raison.",
+      "options": [
+        "ont",
+        "avons",
+        "a"
+      ],
+      "answer": "avons",
+      "accept": [],
+      "explanationZh": "qui 的先行词是 nous，动词用第一人称复数。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "avons",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

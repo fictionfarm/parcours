@@ -1,0 +1,157 @@
+/* Drill pages (一局练习, 流利度, 语块回想, 4/3/2 复述, 写作, 口语答辩) on the v7 foundation
+   (docs/design-v7-foundation.md). The pages keep their markup and flow; this file only brings
+   their sizes, fills and controls onto the foundation values, the way tools7.css does for the
+   tool pages.
+
+   ┌ .page5-head ─ one 28px row: what this is, data on the right, then its actions ┐
+   ├ the work (a surface) ───────────────────────────────┬ hints, feedback, material ┤
+   │ question, answer, footer with the one primary button │ (plain column)            │
+   └──────────────────────────────────────────────────────┴───────────────────────────┘
+
+   Colours come from variables only, so the crayon skin applies without rules of its own.
+   Rules start with `html:root .app3 .main3` where they must win over app3.css, pages5.css
+   and pages7.css, which load in an order this file does not control. */
+
+html:root .app3 .main3 .rd-drill { color: var(--ui-ink); font: var(--type-body); }
+html:root .app3 .main3 .rd-drill p { margin: 0 0 var(--s-2); }
+
+/* ---------- The head: one 28px row ---------- */
+html:root .app3 .main3 .rd-drill > .page5-head { flex: none; min-height: 28px; margin: 0 0 var(--s-3); padding: 0; border: 0; background: none; gap: var(--s-3); }
+html:root .app3 .main3 .rd-drill > .page5-head .page5-title { display: flex; align-items: baseline; gap: var(--s-2); min-width: 0; }
+html:root .app3 .main3 .rd-drill > .page5-head h1 { width: auto; margin: 0; padding: 0; background: none; font: var(--type-label); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html:root .app3 .main3 .rd-drill > .page5-head h1:focus { outline: none; }
+html:root .app3 .main3 .rd-drill > .page5-head .page5-subtitle { overflow: hidden; color: var(--ui-muted); font: var(--type-small); text-overflow: ellipsis; white-space: nowrap; }
+/* The toolbar already names the step (stepContext); the page keeps the name for screen readers. */
+html:root .app3 .main3 .rd-drill[data-step-title] > .page5-head h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+html:root .app3 .main3 .rd-drill > .page5-head .page5-head-right { flex-wrap: nowrap; gap: var(--s-2); }
+html:root .app3 .main3 .rd-drill > .page5-head .page5-info { color: var(--ui-muted); font: var(--type-small); font-variant-numeric: tabular-nums; white-space: nowrap; }
+html:root .app3 .main3 .rd-drill > .page5-head label { display: inline-flex; align-items: center; gap: var(--s-2); color: var(--ui-muted); font: var(--type-small); white-space: nowrap; }
+
+/* ---------- Buttons: two heights, one dark primary, the rest filled ---------- */
+/* A toggle that is on looks like the chosen segment of a segmented control. */
+html:root .app3 .main3 .rd-drill .btn3[aria-pressed="true"]:not(.quiet) { border-color: transparent; background: var(--skin-control-on); box-shadow: 0 0 0 .5px var(--ui-line), 0 1px 2px var(--ui-line); font-weight: 600; }
+html:root .app3 .main3 .rd-drill .btn3.quiet[aria-pressed="true"] { border-color: transparent; color: var(--ui-ink); }
+/* Buttons that sit inside a line of content: 24px. */
+html:root .app3 .main3 .rd-drill :is(.writing3-connecteurs, .writing3-corrections, .page5-index-row, .speaking3-preparation, .error3) .btn3 { min-height: 24px; padding: 0 10px; }
+html:root .app3 .main3 .rd-drill .writing3-connecteurs .btn3:hover:not(:disabled) { background: var(--skin-control-hover); }
+html:root .app3 .main3 .rd-drill :is(button, a, summary):focus-visible { outline: none; box-shadow: var(--skin-focus); }
+
+/* ---------- Fields: no border, a quiet fill ---------- */
+html:root .app3 .main3 .rd-drill :is(input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"]), textarea) { box-sizing: border-box; min-height: 28px; padding: 2px var(--s-2); border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); font: var(--type-body); }
+html:root .app3 .main3 .rd-drill :is(input, textarea)[lang="fr"] { font: 400 var(--t-read)/1.5 var(--ui-serif); }
+html:root .app3 .main3 .page3.rd-drill textarea { display: block; width: 100%; max-width: 100%; min-height: 132px; padding: var(--s-2) var(--s-3); resize: vertical; }
+html:root .app3 .main3 .rd-drill :is(input, textarea, select):focus-visible { outline: none; box-shadow: var(--skin-focus); }
+html:root .app3 .main3 .rd-drill :is(input, textarea):disabled { opacity: 1; color: var(--ui-muted); }
+html:root .app3 .main3 .rd-drill select { background-color: var(--skin-control-bg); }
+/* A checkbox: 16px, filled like the other controls, the accent when on. */
+html:root .app3 .main3 .rd-drill input[type="checkbox"] { width: 16px; height: 16px; margin: 0 var(--s-1) 0 0; border: 0; border-radius: var(--r-mark); background: var(--skin-control-bg); }
+html:root .app3 .main3 .rd-drill input[type="checkbox"]:checked { background: var(--skin-accent); }
+html:root .app3 .main3 .rd-drill input[type="checkbox"]:checked::before { color: var(--skin-on-accent); font-size: var(--t-small); }
+html:root .app3 .main3 .rd-drill input[type="checkbox"]:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+html:root .app3 .main3 .rd-drill label:has(> input[type="checkbox"]) { display: inline-flex; align-items: center; font: var(--type-body); }
+html:root .app3 .main3 .rd-drill :is(input, textarea)::placeholder { color: var(--ui-muted); }
+html:root .app3 .main3 .rd-drill .form3 > input { width: min(100%, 360px); }
+
+/* The accent keys: a row of 24px keys. */
+html:root .app3 .main3 .rd-drill .accents3 button { min-width: 24px; height: 24px; padding: 0 var(--s-1); border: 0; border-radius: var(--r-mark); background: var(--skin-control-bg); color: var(--ui-ink); font: 400 var(--t-read)/24px var(--ui-serif); }
+html:root .app3 .main3 .rd-drill .accents3 button:hover:not(:disabled) { background: var(--skin-control-hover); }
+html:root .app3 .main3 .rd-drill .accents3 button:focus-visible { box-shadow: var(--skin-focus); }
+
+/* ---------- The work and what sits beside it ---------- */
+/* The work is one surface; hints, feedback and the material beside it are a plain column,
+   as an index is beside a detail on the tool pages. */
+html:root .app3 .main3 .rd-drill :is(.page5-scroll, .session5-scroll) { scrollbar-width: none; }
+html:root .app3 .main3 .rd-drill :is(.page5-scroll, .session5-scroll)::-webkit-scrollbar { display: none; }
+html:root .app3 .main3 .rd-drill .page5-scroll:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); border-radius: var(--r-control); }
+/* The footer of the work: its actions, under a hairline. */
+html:root .app3 .main3 .rd-drill .page5-footer :is(p, .row3) { margin: 0; gap: var(--s-2); }
+html:root .app3 .main3 .rd-drill .next3 { margin: 0; }
+
+/* ---------- The work, gathered in the middle ---------- */
+/* A surface as wide as the page keeps a reading measure in its middle. */
+html:root .app3 .main3 .rd-drill .session5-card > *,
+html:root .app3 .main3 .rd-drill .workspace5:has(> section.page5-stack:only-child, > .panel5 > .page5-scroll:empty) > section.page5-stack:first-child > * { box-sizing: border-box; width: min(100%, 680px); align-self: center; }
+/* 跟读 and 重复朗读: the sentence is the whole exercise, so it is set large. */
+html:root .app3 .main3 .rd-drill .fluency3-sentence .prompt3[lang="fr"] { font: 400 var(--t-display)/1.45 var(--ui-serif); }
+/* 写作: the text box takes the height the surface has. */
+html:root .app3 .main3 .writing3-editor .page5-scroll > form { display: flex; flex-direction: column; min-height: 100%; }
+html:root .app3 .main3 .page3.writing3-editor .page5-scroll > form textarea { flex: 1 0 200px; resize: none; }
+
+/* ---------- Type ---------- */
+html:root .app3 .main3 .rd-drill :is(h2, h3) { margin: 0 0 var(--s-2); color: var(--ui-ink); font: var(--type-label); }
+html:root .app3 .main3 .rd-drill h3 { margin-top: var(--s-4); color: var(--ui-muted); font: 500 var(--t-small)/1.4 var(--ui-font); }
+html:root .app3 .main3 .rd-drill h2[lang="fr"] { font: var(--type-title); }
+/* A heading part-way down the work starts a new part: a step of air above it. */
+html:root .app3 .main3 .rd-drill .page5-scroll :is(h2, section > h2):not(:first-child) { margin-top: var(--s-4); }
+html:root .app3 .main3 .rd-drill :is(.note3, .sub) { margin: 0 0 var(--s-2); color: var(--ui-muted); font: var(--type-small); }
+html:root .app3 .main3 .rd-drill .error3 { font: var(--type-small); }
+html:root .app3 .main3 .rd-drill :is(.ask, .point, .kicker, .writing3-label) { display: block; margin: 0 0 var(--s-2); color: var(--ui-muted); font: var(--type-small); }
+/* The question: the one thing to look at, in the title size. French in the reading serif. */
+html:root .app3 .main3 .rd-drill :is(.prompt3, .what, .fluency3-question) { margin: 0 0 var(--s-4); color: var(--ui-ink); font: 600 var(--t-title)/1.4 var(--ui-font); }
+html:root .app3 .main3 .rd-drill :is(.prompt3, .what)[lang="fr"],
+html:root .app3 .main3 .rd-drill .fluency3-question [lang="fr"] { font: 400 var(--t-title)/1.4 var(--ui-serif); }
+html:root .app3 .main3 .rd-drill .prompt3 .hint { color: var(--ui-muted); font: var(--type-small); }
+html:root .app3 .main3 .page3.rd-drill .prompt3 input { height: 28px; min-height: 28px; padding-block: 0; vertical-align: baseline; font: 400 var(--t-title)/28px var(--ui-serif); }
+/* French being read: the reading serif, 15px. */
+html:root .app3 .main3 .rd-drill :is(.speaking3-text, .speaking3-quote, .writing3-consigne, .writing3-text, .fluency3-text p, .missed3 .fr, .feedback3 .key, .book-exercise3-context p, .form3 > p.fr, .writing3-change [lang="fr"], .writing3-structure [lang="fr"], .speaking3-structure [lang="fr"], .page5-index-row [lang="fr"]) { max-width: 70ch; color: var(--ui-ink); font: var(--type-read); }
+html:root .app3 .main3 .rd-drill :is(.speaking3-title, .fluency3-text h2) { margin: 0 0 var(--s-2); font: var(--type-title); }
+html:root .app3 .main3 .rd-drill .writing3-connector-help { margin: var(--s-1) 0 var(--s-2); color: var(--ui-muted); font: var(--type-small); }
+html:root .app3 .main3 .rd-drill .writing3-connector-help [lang="fr"] { color: var(--ui-ink); font: 400 var(--t-read)/1.4 var(--ui-serif); }
+/* Numbers to read at a glance: a score, a clock. */
+html:root .app3 .main3 .rd-drill .score { margin: 0 0 var(--s-2); font: var(--type-display); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill .speaking3-clock { margin: var(--s-4) 0; font: var(--type-display); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill .fluency3-timer { font: 500 var(--t-read)/1.4 var(--ui-font); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill .number5 { font-variant-numeric: tabular-nums; }
+
+/* ---------- Feedback and lists ---------- */
+html:root .app3 .main3 .rd-drill .feedback3 { margin: var(--s-4) 0 0; padding: var(--s-4) 0 0; border: 0; border-radius: 0; background: none; box-shadow: inset 0 .5px 0 var(--ui-line); }
+html:root .app3 .main3 .rd-drill .workspace5 > .panel5 .feedback3 { margin: 0; padding: 0; box-shadow: none; }
+html:root .app3 .main3 .rd-drill .feedback3 .verdict { margin: 0 0 var(--s-1); font: var(--type-label); }
+html:root .app3 .main3 .rd-drill .feedback3.is-right .verdict { color: var(--ui-good); }
+html:root .app3 .main3 .rd-drill .feedback3 .why { color: var(--ui-ink); font: var(--type-body); }
+html:root .app3 .main3 .rd-drill .feedback3 .mine { margin-right: var(--s-2); color: var(--ui-muted); }
+html:root .app3 .main3 .rd-drill :is(.missed3, .days3, .writing3-corrections) { margin: 0; padding: 0; list-style: none; }
+html:root .app3 .main3 .rd-drill :is(.missed3, .days3, .writing3-corrections) > li { padding: var(--s-2) 0; border: 0; box-shadow: inset 0 .5px 0 var(--ui-line); }
+html:root .app3 .main3 .rd-drill .missed3 .zh { margin: var(--s-1) 0 0; color: var(--ui-muted); font: var(--type-small); }
+html:root .app3 .main3 .rd-drill .missed3 .fr { margin: 0; }
+html:root .app3 .main3 .rd-drill .fluency3-times li { gap: 2px; }
+html:root .app3 .main3 .rd-drill .fluency3-times li > span { font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill .fluency3-times small { margin: 0; }
+html:root .app3 .main3 .rd-drill audio { display: block; width: min(100%, 360px); height: 32px; margin: var(--s-2) 0; }
+html:root .app3 .main3 .rd-drill details > summary:not(.btn3) { padding-block: var(--s-1); color: var(--ui-muted); font: var(--type-small); cursor: default; }
+html:root .app3 .main3 .rd-drill mark { border-radius: 2px; background: var(--skin-surface-hover); color: inherit; }
+
+/* ---------- 流利度 ---------- */
+html:root .app3 .main3 .rd-drill .fluency3 .form3, html:root .app3 .main3 .rd-drill.fluency3 .form3 { margin-top: 0; }
+html:root .app3 .main3 .rd-drill .fluency3-sentence { margin: 0 0 var(--s-4); min-height: 0; }
+html:root .app3 .main3 .rd-drill .fluency3-sentence .prompt3 { margin: 0; }
+html:root .app3 .main3 .rd-drill .fluency3-covered { color: var(--ui-muted); font: var(--type-small); }
+html:root .app3 .main3 .rd-drill.fluency3 .form3 input { width: min(100%, 360px); }
+html:root .app3 .main3 .rd-drill .page5-footer label.row3 { gap: var(--s-2); color: var(--ui-muted); font: var(--type-small); }
+
+/* ---------- 写作 ---------- */
+html:root .app3 .main3 .rd-drill .writing3-blocks { padding: 0; border: 0; background: none; }
+html:root .app3 .main3 .rd-drill .writing3-blocks h3 { margin: var(--s-3) 0 var(--s-1); }
+html:root .app3 .main3 .rd-drill .writing3-outline label { gap: var(--s-1); color: var(--ui-muted); font: var(--type-small); }
+html:root .app3 .main3 .rd-drill .writing3-outline input { width: 100%; }
+html:root .app3 .main3 .rd-drill .writing3-clock { gap: var(--s-2); color: var(--ui-muted); font: var(--type-small); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill .writing3-number { color: var(--ui-muted); font: var(--type-caption); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill .writing3-corrections p { margin: var(--s-1) 0; }
+html:root .app3 .main3 .rd-drill .writing3-structure { margin-top: var(--s-4); }
+html:root .app3 .main3 .rd-drill .writing3-structure dl { margin: var(--s-2) 0; }
+html:root .app3 .main3 .rd-drill .writing3-structure dl > div { grid-template-columns: 88px minmax(0, 1fr); gap: var(--s-3); padding: var(--s-1) 0; }
+html:root .app3 .main3 .rd-drill .writing3-structure dt { color: var(--ui-muted); }
+html:root .app3 .main3 .rd-drill .writing5-result-actions .note3 { margin: 0; }
+/* 考试作文 · 选题: the list of subjects. */
+html:root .app3 .main3 .rd-drill .paged5 { box-sizing: border-box; padding: calc(var(--skin-surface-pad) + var(--s-2)); padding-block: var(--s-2); border: var(--skin-surface-border); border-image: var(--skin-surface-frame); border-radius: var(--r-surface); background: var(--skin-surface-bg); }
+html:root .app3 .main3 .rd-drill .list5 > li { border: 0; background: none; box-shadow: inset 0 -.5px 0 var(--ui-line); }
+html:root .app3 .main3 .rd-drill .list5 > li:last-child { box-shadow: none; }
+html:root .app3 .main3 .rd-drill .page5-index-row { min-height: 48px; padding: var(--s-2) 0; background: none; }
+html:root .app3 .main3 .rd-drill .page5-index-row > span { display: grid; gap: 2px; min-width: 0; }
+html:root .app3 .main3 .rd-drill .page5-index-row small { color: var(--ui-muted); font: var(--type-caption); }
+
+/* ---------- 口语 ---------- */
+html:root .app3 .main3 .rd-drill .speaking3-select { display: grid; gap: var(--s-1); margin: 0 0 var(--s-4); color: var(--ui-muted); font: var(--type-small); }
+html:root .app3 .main3 .rd-drill .speaking3-select select { width: 100%; padding-block: 0; }
+html:root .app3 .main3 .rd-drill .speaking3-structure ol { margin: 0 0 var(--s-2); padding-inline-start: var(--s-4); }
+html:root .app3 .main3 .rd-drill .speaking3-preparation { margin-top: var(--s-2); }

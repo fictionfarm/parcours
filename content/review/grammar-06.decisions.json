@@ -1,0 +1,10 @@
+{
+  "batch": "grammar-06",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "A1 第二组 101 题，Claude Fable 5.2 起草。规则检查 0 问题（初稿 4 题中文解释太短，补写）。Opus 5.5（medium，子代理，只看到题目）盲做 101/101 一致，并指出两题：g6-095 的干扰项 une nouvelle 对女老师也说得通，换成了 un nouveaux；g6-041 不看提示时 la musique 也对，提示已写明「部分冠词」，保留。起草者和审核者是同一个模型，独立性只来自盲做。",
+  "items": [
+    { "id": "g6-095", "decision": "accept", "note": "盲做一致。盲做者指出 une nouvelle（女老师）也成立，干扰项换成不存在的搭配 un nouveaux；题干和答案没改，没有重新盲做。" },
+    { "id": "g6-041", "decision": "accept", "note": "盲做一致。écouter la musique 也是对的法语，这题靠提示「部分冠词」确定答案，保留。" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "batch": "grammar-07",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "A1 第三组 103 题，Claude Fable 5.2 起草。规则检查 0 问题。Opus 5.5（medium，子代理，只看到题目）盲做第一轮 103/103 一致，并指出两题不自然：g7-005（rangez ___ chambre，孩子各有一间时该说 vos chambres）和 g7-087（vont aller 别扭）。两题换了题干后单独重新盲做，都一致；盲做记录里这两题是第二轮的答案。起草者和审核者是同一个模型，独立性只来自盲做。 2026-12-10 抽查后修订 2 题，见各题的结论。",
+  "items": [
+    {
+      "id": "g7-005",
+      "decision": "accept",
+      "note": "原题干「Les enfants, rangez ___ chambre !」有 vos chambres 的歧义，改成「Les enfants, écoutez ___ professeur !」，重新盲做，答 votre，一致。"
+    },
+    {
+      "id": "g7-087",
+      "decision": "accept",
+      "note": "原题「Elles ___ à Lyon demain（aller）」答案 vont aller 不自然，改成「Elles ___ leurs amis demain（inviter）」，重新盲做，答 vont inviter，一致。"
+    },
+    {
+      "id": "g7-037",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，原题干里的 celle-là 泄露答案，改成「___-ci ou l’autre」；重新盲做答 Celle，一致。"
+    },
+    {
+      "id": "g7-097",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，变位记录补上阴性（verb.gender = f）；本库的人称写法里 ils 兼指 elles，所以 person 仍是 ils。题目没变。"
+    }
+  ]
+}

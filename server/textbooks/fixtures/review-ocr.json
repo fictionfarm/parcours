@@ -1,0 +1,11 @@
+{
+  "width": 1200, "height": 1600,
+  "lines": [
+    {"text": "Une figure simple.", "confidence": 0.99, "bbox": {"x": 60, "y": 120, "width": 340, "height": 40}},
+    {"text": "La fin arrive.", "confidence": 0.99, "bbox": {"x": 60, "y": 200, "width": 280, "height": 40}},
+    {"text": "Un défi facile.", "confidence": 0.99, "bbox": {"x": 60, "y": 280, "width": 280, "height": 40}},
+    {"text": "→", "confidence": 0.99, "bbox": {"x": 60, "y": 360, "width": 20, "height": 40}},
+    {"text": "→", "confidence": 0.99, "bbox": {"x": 60, "y": 440, "width": 20, "height": 40}},
+    {"text": "→", "confidence": 0.99, "bbox": {"x": 60, "y": 520, "width": 20, "height": 40}}
+  ]
+}

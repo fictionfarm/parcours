@@ -1,0 +1,9 @@
+{
+  "batch": "grammar-11",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "B1 第一组 101 题，Claude Fable 5.2 起草。规则检查 0 问题。Opus 5.5（medium，子代理，只看到题目）盲做 101/101 一致（其中 g11-081 答的是可接受答案 tellement）。它指出的 4 道多解题（g11-070、081、083、099）另一个答案都已列在可接受答案里，没有改题。起草者和审核者是同一个模型，独立性只来自盲做。",
+  "items": [
+    { "id": "g11-081", "decision": "accept", "note": "盲做答 tellement，是已列的可接受答案；标准答案 tant。" }
+  ]
+}

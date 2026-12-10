@@ -1,0 +1,35 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+tmp/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+macos/.build/
+macos/.swiftpm/
+build/
+artifacts/
+
+# Local learner data and exports never belong in source control.
+backups/
+exports/
+*.parcours-backup.json
+# Extracted text from the learner's private/commercial library stays local.
+private-data/
+
+# Local speech models are large, separately licensed runtime artifacts.
+*.gguf
+*.safetensors
+models/tts/**/.cache/
+# Recreate downloaded Qwen assets from the pinned manifest; keep the authored voice.
+models/tts/qwen3-tts-1.7b-fr/*
+!models/tts/qwen3-tts-1.7b-fr/ATTRIBUTION.md
+!models/tts/qwen3-tts-1.7b-fr/parcours-voice.json
+!models/tts/qwen3-tts-1.7b-fr/reference.txt
+!models/tts/qwen3-tts-1.7b-fr/reference.wav

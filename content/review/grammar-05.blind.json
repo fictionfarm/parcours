@@ -1,0 +1,640 @@
+{
+  "batch": "grammar-05",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 105,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g5-001",
+      "key": "je suis",
+      "answer": "je suis",
+      "agree": true
+    },
+    {
+      "id": "g5-002",
+      "key": "nous avons",
+      "answer": "nous avons",
+      "agree": true
+    },
+    {
+      "id": "g5-003",
+      "key": "vous êtes",
+      "answer": "vous êtes",
+      "agree": true
+    },
+    {
+      "id": "g5-004",
+      "key": "ils ont",
+      "answer": "ils ont",
+      "agree": true
+    },
+    {
+      "id": "g5-005",
+      "key": "tu as",
+      "answer": "tu as",
+      "agree": true
+    },
+    {
+      "id": "g5-006",
+      "key": "est",
+      "answer": "est",
+      "agree": true
+    },
+    {
+      "id": "g5-007",
+      "key": "avons",
+      "answer": "avons",
+      "agree": true
+    },
+    {
+      "id": "g5-008",
+      "key": "as",
+      "answer": "as",
+      "agree": true
+    },
+    {
+      "id": "g5-009",
+      "key": "sont",
+      "answer": "sont",
+      "agree": true
+    },
+    {
+      "id": "g5-010",
+      "key": "ai",
+      "answer": "ai",
+      "agree": true
+    },
+    {
+      "id": "g5-011",
+      "key": "avez",
+      "answer": "avez",
+      "agree": true
+    },
+    {
+      "id": "g5-012",
+      "key": "appelle",
+      "answer": "appelle",
+      "agree": true
+    },
+    {
+      "id": "g5-013",
+      "key": "a",
+      "answer": "a",
+      "agree": true
+    },
+    {
+      "id": "g5-014",
+      "key": "sommes",
+      "answer": "sommes",
+      "agree": true
+    },
+    {
+      "id": "g5-015",
+      "key": "a",
+      "answer": "a",
+      "agree": true
+    },
+    {
+      "id": "g5-016",
+      "key": "je parle",
+      "answer": "je parle",
+      "agree": true
+    },
+    {
+      "id": "g5-017",
+      "key": "tu habites",
+      "answer": "tu habites",
+      "agree": true
+    },
+    {
+      "id": "g5-018",
+      "key": "nous mangeons",
+      "answer": "nous mangeons",
+      "agree": true
+    },
+    {
+      "id": "g5-019",
+      "key": "nous commençons",
+      "answer": "nous commençons",
+      "agree": true
+    },
+    {
+      "id": "g5-020",
+      "key": "j’achète",
+      "answer": "j’achète",
+      "agree": true
+    },
+    {
+      "id": "g5-021",
+      "key": "ils préfèrent",
+      "answer": "ils préfèrent",
+      "agree": true
+    },
+    {
+      "id": "g5-022",
+      "key": "vous étudiez",
+      "answer": "vous étudiez",
+      "agree": true
+    },
+    {
+      "id": "g5-023",
+      "key": "habite",
+      "answer": "habite",
+      "agree": true
+    },
+    {
+      "id": "g5-024",
+      "key": "regardons",
+      "answer": "regardons",
+      "agree": true
+    },
+    {
+      "id": "g5-025",
+      "key": "travailles",
+      "answer": "travailles",
+      "agree": true
+    },
+    {
+      "id": "g5-026",
+      "key": "jouent",
+      "answer": "jouent",
+      "agree": true
+    },
+    {
+      "id": "g5-027",
+      "key": "écoute",
+      "answer": "écoute",
+      "agree": true
+    },
+    {
+      "id": "g5-028",
+      "key": "parlez",
+      "answer": "parlez",
+      "agree": true
+    },
+    {
+      "id": "g5-029",
+      "key": "voyageons",
+      "answer": "voyageons",
+      "agree": true
+    },
+    {
+      "id": "g5-030",
+      "key": "appelle",
+      "answer": "appelle",
+      "agree": true
+    },
+    {
+      "id": "g5-031",
+      "key": "préfères",
+      "answer": "préfères",
+      "agree": true
+    },
+    {
+      "id": "g5-032",
+      "key": "envoie",
+      "answer": "envoie",
+      "agree": true
+    },
+    {
+      "id": "g5-033",
+      "key": "achètent",
+      "answer": "achètent",
+      "agree": true
+    },
+    {
+      "id": "g5-034",
+      "key": "cherches",
+      "answer": "cherches",
+      "agree": true
+    },
+    {
+      "id": "g5-035",
+      "key": "nettoyons",
+      "answer": "nettoyons",
+      "agree": true
+    },
+    {
+      "id": "g5-036",
+      "key": "nous faisons",
+      "answer": "nous faisons",
+      "agree": true
+    },
+    {
+      "id": "g5-037",
+      "key": "tu vas",
+      "answer": "tu vas",
+      "agree": true
+    },
+    {
+      "id": "g5-038",
+      "key": "vous prenez",
+      "answer": "vous prenez",
+      "agree": true
+    },
+    {
+      "id": "g5-039",
+      "key": "je viens",
+      "answer": "je viens",
+      "agree": true
+    },
+    {
+      "id": "g5-040",
+      "key": "vous buvez",
+      "answer": "vous buvez",
+      "agree": true
+    },
+    {
+      "id": "g5-041",
+      "key": "nous devons",
+      "answer": "nous devons",
+      "agree": true
+    },
+    {
+      "id": "g5-042",
+      "key": "tu peux",
+      "answer": "tu peux",
+      "agree": true
+    },
+    {
+      "id": "g5-043",
+      "key": "je veux",
+      "answer": "je veux",
+      "agree": true
+    },
+    {
+      "id": "g5-044",
+      "key": "vais",
+      "answer": "vais",
+      "agree": true
+    },
+    {
+      "id": "g5-045",
+      "key": "fais",
+      "answer": "fais",
+      "agree": true
+    },
+    {
+      "id": "g5-046",
+      "key": "vient",
+      "answer": "vient",
+      "agree": true
+    },
+    {
+      "id": "g5-047",
+      "key": "prenons",
+      "answer": "prenons",
+      "agree": true
+    },
+    {
+      "id": "g5-048",
+      "key": "voulez",
+      "answer": "voulez",
+      "agree": true
+    },
+    {
+      "id": "g5-049",
+      "key": "peut",
+      "answer": "peut",
+      "agree": true
+    },
+    {
+      "id": "g5-050",
+      "key": "dois",
+      "answer": "dois",
+      "agree": true
+    },
+    {
+      "id": "g5-051",
+      "key": "boivent",
+      "answer": "boivent",
+      "agree": true
+    },
+    {
+      "id": "g5-052",
+      "key": "mets",
+      "answer": "mets",
+      "agree": true
+    },
+    {
+      "id": "g5-053",
+      "key": "font",
+      "answer": "font",
+      "agree": true
+    },
+    {
+      "id": "g5-054",
+      "key": "vont",
+      "answer": "vont",
+      "agree": true
+    },
+    {
+      "id": "g5-055",
+      "key": "mettons",
+      "answer": "mettons",
+      "agree": true
+    },
+    {
+      "id": "g5-056",
+      "key": "ne",
+      "answer": "ne",
+      "agree": true
+    },
+    {
+      "id": "g5-057",
+      "key": "n’a",
+      "answer": "n’a",
+      "agree": true
+    },
+    {
+      "id": "g5-058",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g5-059",
+      "key": "pas d’eau",
+      "answer": "pas d’eau",
+      "agree": true
+    },
+    {
+      "id": "g5-060",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g5-061",
+      "key": "pas",
+      "answer": "pas",
+      "agree": true
+    },
+    {
+      "id": "g5-062",
+      "key": "un",
+      "answer": "un",
+      "agree": true
+    },
+    {
+      "id": "g5-063",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g5-064",
+      "key": "pas",
+      "answer": "pas",
+      "agree": true
+    },
+    {
+      "id": "g5-065",
+      "key": "ne",
+      "answer": "ne",
+      "agree": true
+    },
+    {
+      "id": "g5-066",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g5-067",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g5-068",
+      "key": "plus",
+      "answer": "plus",
+      "agree": true
+    },
+    {
+      "id": "g5-069",
+      "key": "n’avez",
+      "answer": "n’avez",
+      "agree": true
+    },
+    {
+      "id": "g5-070",
+      "key": "n’est",
+      "answer": "n’est",
+      "agree": true
+    },
+    {
+      "id": "g5-071",
+      "key": "Où",
+      "answer": "Où",
+      "agree": true
+    },
+    {
+      "id": "g5-072",
+      "key": "Quand",
+      "answer": "Quand",
+      "agree": true
+    },
+    {
+      "id": "g5-073",
+      "key": "Comment",
+      "answer": "Comment",
+      "agree": true
+    },
+    {
+      "id": "g5-074",
+      "key": "Pourquoi",
+      "answer": "Pourquoi",
+      "agree": true
+    },
+    {
+      "id": "g5-075",
+      "key": "Combien",
+      "answer": "Combien",
+      "agree": true
+    },
+    {
+      "id": "g5-076",
+      "key": "Qui",
+      "answer": "Qui",
+      "agree": true
+    },
+    {
+      "id": "g5-077",
+      "key": "Qu’est-ce que",
+      "answer": "Qu’est-ce que",
+      "agree": true
+    },
+    {
+      "id": "g5-078",
+      "key": "Est-ce que",
+      "answer": "Est-ce que",
+      "agree": true
+    },
+    {
+      "id": "g5-079",
+      "key": "Quelle",
+      "answer": "Quelle",
+      "agree": true
+    },
+    {
+      "id": "g5-080",
+      "key": "Quels",
+      "answer": "Quels",
+      "agree": true
+    },
+    {
+      "id": "g5-081",
+      "key": "quel",
+      "answer": "quel",
+      "agree": true
+    },
+    {
+      "id": "g5-082",
+      "key": "Combien",
+      "answer": "Combien",
+      "agree": true
+    },
+    {
+      "id": "g5-083",
+      "key": "Où",
+      "answer": "Où",
+      "agree": true
+    },
+    {
+      "id": "g5-084",
+      "key": "Quand",
+      "answer": "Quand",
+      "agree": true
+    },
+    {
+      "id": "g5-085",
+      "key": "Qui",
+      "answer": "Qui",
+      "agree": true
+    },
+    {
+      "id": "g5-086",
+      "key": "Comment",
+      "answer": "Comment",
+      "agree": true
+    },
+    {
+      "id": "g5-087",
+      "key": "Pourquoi",
+      "answer": "Pourquoi",
+      "agree": true
+    },
+    {
+      "id": "g5-088",
+      "key": "Quelle",
+      "answer": "Quelle",
+      "agree": true
+    },
+    {
+      "id": "g5-089",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g5-090",
+      "key": "Combien",
+      "answer": "Combien",
+      "agree": true
+    },
+    {
+      "id": "g5-091",
+      "key": "actrice",
+      "answer": "actrice",
+      "agree": true
+    },
+    {
+      "id": "g5-092",
+      "key": "étudiante",
+      "answer": "étudiante",
+      "agree": true
+    },
+    {
+      "id": "g5-093",
+      "key": "journaux",
+      "answer": "journaux",
+      "agree": true
+    },
+    {
+      "id": "g5-094",
+      "key": "bateaux",
+      "answer": "bateaux",
+      "agree": true
+    },
+    {
+      "id": "g5-095",
+      "key": "chanteuse",
+      "answer": "chanteuse",
+      "agree": true
+    },
+    {
+      "id": "g5-096",
+      "key": "pays",
+      "answer": "pays",
+      "agree": true
+    },
+    {
+      "id": "g5-097",
+      "key": "boulangère",
+      "answer": "boulangère",
+      "agree": true
+    },
+    {
+      "id": "g5-098",
+      "key": "cheveux",
+      "answer": "cheveux",
+      "agree": true
+    },
+    {
+      "id": "g5-099",
+      "key": "gâteaux",
+      "answer": "gâteaux",
+      "agree": true
+    },
+    {
+      "id": "g5-100",
+      "key": "serveuse",
+      "answer": "serveuse",
+      "agree": true
+    },
+    {
+      "id": "g5-101",
+      "key": "animaux",
+      "answer": "animaux",
+      "agree": true
+    },
+    {
+      "id": "g5-102",
+      "key": "musicienne",
+      "answer": "musicienne",
+      "agree": true
+    },
+    {
+      "id": "g5-103",
+      "key": "fils",
+      "answer": "fils",
+      "agree": true
+    },
+    {
+      "id": "g5-104",
+      "key": "infirmière",
+      "answer": "infirmière",
+      "agree": true
+    },
+    {
+      "id": "g5-105",
+      "key": "jeux",
+      "answer": "jeux",
+      "agree": true
+    }
+  ]
+}

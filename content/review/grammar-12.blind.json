@@ -1,0 +1,598 @@
+{
+  "batch": "grammar-12",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 98,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g12-001",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g12-002",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g12-003",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g12-004",
+      "key": "Ce qui",
+      "answer": "Ce qui",
+      "agree": true
+    },
+    {
+      "id": "g12-005",
+      "key": "Ce que",
+      "answer": "Ce que",
+      "agree": true
+    },
+    {
+      "id": "g12-006",
+      "key": "Ce dont",
+      "answer": "Ce dont",
+      "agree": true
+    },
+    {
+      "id": "g12-007",
+      "key": "ai",
+      "answer": "ai",
+      "agree": true
+    },
+    {
+      "id": "g12-008",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g12-009",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g12-010",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g12-011",
+      "key": "es",
+      "answer": "es",
+      "agree": true
+    },
+    {
+      "id": "g12-012",
+      "key": "qui",
+      "answer": "qui",
+      "agree": true
+    },
+    {
+      "id": "g12-013",
+      "key": "départ",
+      "answer": "départ",
+      "agree": true
+    },
+    {
+      "id": "g12-014",
+      "key": "arrivée",
+      "answer": "arrivée",
+      "agree": true
+    },
+    {
+      "id": "g12-015",
+      "key": "augmentation",
+      "answer": "augmentation",
+      "agree": true
+    },
+    {
+      "id": "g12-016",
+      "key": "ouverture",
+      "answer": "ouverture",
+      "agree": true
+    },
+    {
+      "id": "g12-017",
+      "key": "changement",
+      "answer": "changement",
+      "agree": true
+    },
+    {
+      "id": "g12-018",
+      "key": "construction",
+      "answer": "construction",
+      "agree": true
+    },
+    {
+      "id": "g12-019",
+      "key": "gentillesse",
+      "answer": "gentillesse",
+      "agree": true
+    },
+    {
+      "id": "g12-020",
+      "key": "beauté",
+      "answer": "beauté",
+      "agree": true
+    },
+    {
+      "id": "g12-021",
+      "key": "fermeture",
+      "answer": "fermeture",
+      "agree": true
+    },
+    {
+      "id": "g12-022",
+      "key": "lecture",
+      "answer": "lecture",
+      "agree": true
+    },
+    {
+      "id": "g12-023",
+      "key": "développement",
+      "answer": "développement",
+      "agree": true
+    },
+    {
+      "id": "g12-024",
+      "key": "réduction",
+      "answer": "réduction",
+      "agree": true
+    },
+    {
+      "id": "g12-025",
+      "key": "te le",
+      "answer": "te le",
+      "agree": true
+    },
+    {
+      "id": "g12-026",
+      "key": "les lui",
+      "answer": "les lui",
+      "agree": true
+    },
+    {
+      "id": "g12-027",
+      "key": "nous les",
+      "answer": "nous les",
+      "agree": true
+    },
+    {
+      "id": "g12-028",
+      "key": "leur en",
+      "answer": "leur en",
+      "agree": true
+    },
+    {
+      "id": "g12-029",
+      "key": "me l’a",
+      "answer": "me l’a",
+      "agree": true
+    },
+    {
+      "id": "g12-030",
+      "key": "les y",
+      "answer": "les y",
+      "agree": true
+    },
+    {
+      "id": "g12-031",
+      "key": "lui en",
+      "answer": "lui en",
+      "agree": true
+    },
+    {
+      "id": "g12-032",
+      "key": "Donne-le-moi",
+      "answer": "Donne-le-moi",
+      "agree": true
+    },
+    {
+      "id": "g12-033",
+      "key": "le lui",
+      "answer": "le lui",
+      "agree": true
+    },
+    {
+      "id": "g12-034",
+      "key": "y en",
+      "answer": "y en",
+      "agree": true
+    },
+    {
+      "id": "g12-035",
+      "key": "le lui",
+      "answer": "le lui",
+      "agree": true
+    },
+    {
+      "id": "g12-036",
+      "key": "vous les",
+      "answer": "vous les",
+      "agree": true
+    },
+    {
+      "id": "g12-037",
+      "key": "vous la",
+      "answer": "vous la",
+      "agree": true
+    },
+    {
+      "id": "g12-038",
+      "key": "la leur",
+      "answer": "la leur",
+      "agree": true
+    },
+    {
+      "id": "g12-039",
+      "key": "m’en",
+      "answer": "m’en",
+      "agree": true
+    },
+    {
+      "id": "g12-040",
+      "key": "la tienne",
+      "answer": "la tienne",
+      "agree": true
+    },
+    {
+      "id": "g12-041",
+      "key": "le sien",
+      "answer": "le sien",
+      "agree": true
+    },
+    {
+      "id": "g12-042",
+      "key": "les vôtres",
+      "answer": "les vôtres",
+      "agree": true
+    },
+    {
+      "id": "g12-043",
+      "key": "la nôtre",
+      "answer": "la nôtre",
+      "agree": true
+    },
+    {
+      "id": "g12-044",
+      "key": "les tiennes",
+      "answer": "les tiennes",
+      "agree": true
+    },
+    {
+      "id": "g12-045",
+      "key": "les miens",
+      "answer": "les miens",
+      "agree": true
+    },
+    {
+      "id": "g12-046",
+      "key": "à la leur",
+      "answer": "à la leur",
+      "agree": true
+    },
+    {
+      "id": "g12-047",
+      "key": "le mien",
+      "answer": "le mien",
+      "agree": true
+    },
+    {
+      "id": "g12-048",
+      "key": "les tiennes",
+      "answer": "les tiennes",
+      "agree": true
+    },
+    {
+      "id": "g12-049",
+      "key": "la sienne",
+      "answer": "la sienne",
+      "agree": true
+    },
+    {
+      "id": "g12-050",
+      "key": "les vôtres",
+      "answer": "les vôtres",
+      "agree": true
+    },
+    {
+      "id": "g12-051",
+      "key": "la leur",
+      "answer": "la leur",
+      "agree": true
+    },
+    {
+      "id": "g12-052",
+      "key": "avoir mangé",
+      "answer": "avoir mangé",
+      "agree": true
+    },
+    {
+      "id": "g12-053",
+      "key": "être arrivée",
+      "answer": "être arrivée",
+      "agree": true
+    },
+    {
+      "id": "g12-054",
+      "key": "être venu",
+      "answer": "être venu",
+      "agree": true
+    },
+    {
+      "id": "g12-055",
+      "key": "être parti",
+      "answer": "être parti",
+      "agree": true
+    },
+    {
+      "id": "g12-056",
+      "key": "être douchée",
+      "answer": "être douchée",
+      "agree": true
+    },
+    {
+      "id": "g12-057",
+      "key": "avoir vu",
+      "answer": "avoir vu",
+      "agree": true
+    },
+    {
+      "id": "g12-058",
+      "key": "fini",
+      "answer": "fini",
+      "agree": true
+    },
+    {
+      "id": "g12-059",
+      "key": "être",
+      "answer": "être",
+      "agree": true
+    },
+    {
+      "id": "g12-060",
+      "key": "avoir",
+      "answer": "avoir",
+      "agree": true
+    },
+    {
+      "id": "g12-061",
+      "key": "allées",
+      "answer": "allées",
+      "agree": true
+    },
+    {
+      "id": "g12-062",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-063",
+      "key": "qu’il",
+      "answer": "qu’il",
+      "agree": true
+    },
+    {
+      "id": "g12-064",
+      "key": "vaut",
+      "answer": "vaut",
+      "agree": true
+    },
+    {
+      "id": "g12-065",
+      "key": "s’agit",
+      "answer": "s’agit",
+      "agree": true
+    },
+    {
+      "id": "g12-066",
+      "key": "reste",
+      "answer": "reste",
+      "agree": true
+    },
+    {
+      "id": "g12-067",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-068",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-069",
+      "key": "faut",
+      "answer": "faut",
+      "agree": true
+    },
+    {
+      "id": "g12-070",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g12-071",
+      "key": "mieux",
+      "answer": "mieux",
+      "agree": true
+    },
+    {
+      "id": "g12-072",
+      "key": "est médecin",
+      "answer": "est médecin",
+      "agree": true
+    },
+    {
+      "id": "g12-073",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-074",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-075",
+      "key": "argent",
+      "answer": "argent",
+      "agree": true
+    },
+    {
+      "id": "g12-076",
+      "key": "train",
+      "answer": "train",
+      "agree": true
+    },
+    {
+      "id": "g12-077",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-078",
+      "key": "patience",
+      "answer": "patience",
+      "agree": true
+    },
+    {
+      "id": "g12-079",
+      "key": "beaucoup d’amis",
+      "answer": "beaucoup d’amis",
+      "agree": true
+    },
+    {
+      "id": "g12-080",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g12-081",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-082",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-083",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-084",
+      "key": "par",
+      "answer": "par",
+      "agree": true
+    },
+    {
+      "id": "g12-085",
+      "key": "pour",
+      "answer": "pour",
+      "agree": true
+    },
+    {
+      "id": "g12-086",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g12-087",
+      "key": "dans",
+      "answer": "dans",
+      "agree": true
+    },
+    {
+      "id": "g12-088",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g12-089",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g12-090",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    },
+    {
+      "id": "g12-091",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g12-092",
+      "key": "pour",
+      "answer": "pour",
+      "agree": true
+    },
+    {
+      "id": "g12-093",
+      "key": "par",
+      "answer": "par",
+      "agree": true
+    },
+    {
+      "id": "g12-094",
+      "key": "pour",
+      "answer": "pour",
+      "agree": true
+    },
+    {
+      "id": "g12-095",
+      "key": "en",
+      "answer": "en",
+      "agree": true
+    },
+    {
+      "id": "g12-096",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g12-097",
+      "key": "par",
+      "answer": "par",
+      "agree": true
+    },
+    {
+      "id": "g12-098",
+      "key": "à",
+      "answer": "à",
+      "agree": true
+    }
+  ]
+}

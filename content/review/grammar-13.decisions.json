@@ -1,0 +1,63 @@
+{
+  "batch": "grammar-13",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "B2 第一组 121 题，Claude Fable 5.2 起草。规则检查 0 问题。Opus 5.5（medium，子代理，只看到题目）第一轮盲做 121/121 一致，并指出几题在规范用法和口语之间两可：g13-026、g13-036、g13-046 的干扰项原来是口语里也有人用的直陈式，换成了别的形式；g13-076（je le veux bien 生硬）换了题干后重新盲做，一致；g13-092 保留规范答案；g13-108 的 façon、manière 已是可接受答案。起草者和审核者是同一个模型，独立性只来自盲做。 2026-12-10 抽查后修订 6 题，见各题的结论。",
+  "items": [
+    {
+      "id": "g13-026",
+      "decision": "accept",
+      "note": "盲做一致。最高级后口语里也用直陈式 ai vu，干扰项换成 aurai vu；题干和答案没改。"
+    },
+    {
+      "id": "g13-036",
+      "decision": "accept",
+      "note": "盲做一致。il semble que 有时也接直陈式，干扰项 avez、aurez 换成虚拟式的其他人称 aient、aie。"
+    },
+    {
+      "id": "g13-046",
+      "decision": "accept",
+      "note": "盲做一致。le seul… qui 强调事实时可接直陈式，干扰项换成 comprennes、comprendrait。"
+    },
+    {
+      "id": "g13-076",
+      "decision": "accept",
+      "note": "原题「Oui, je ___ veux bien」填 le 不自然，换成「Non, je ne ___ sais pas」，重新盲做，答 le，一致。"
+    },
+    {
+      "id": "g13-092",
+      "decision": "accept",
+      "note": "盲做一致。带补语 à leurs parents，按现在分词不变；有人当形容词配合，这里只收规范写法。"
+    },
+    {
+      "id": "g13-030",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，和 g1-100 题干重复，换成「Je ne pense pas que ce ___ possible.」；重新盲做答 soit，一致。"
+    },
+    {
+      "id": "g13-078",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，原干扰项（chanson、tableau）靠常识就能排除，换成考指示词性数的 Cette ouvrage、Ce ouvrage；重新盲做一致。"
+    },
+    {
+      "id": "g13-080",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，原干扰项靠常识就能排除，整题换成 ce dernier 的性数配合（les habitantes → ces dernières）；重新盲做一致。"
+    },
+    {
+      "id": "g13-085",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，自查同组时发现干扰项（chaleur、beau temps）也是靠常识排除，改成考单复数和配合；盲做者说「Ces pluies」略生硬，改成 ces pluies continuelles，再次盲做一致。"
+    },
+    {
+      "id": "g13-086",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，原干扰项靠常识就能排除，整题换成 la première… la seconde 的指代和性数；重新盲做一致。"
+    },
+    {
+      "id": "g13-119",
+      "decision": "accept",
+      "note": "抽查（Opus，2026-12-10）后修改，原题 quand même 偏易，换成 pour autant；重新盲做答 autant，一致。"
+    }
+  ]
+}

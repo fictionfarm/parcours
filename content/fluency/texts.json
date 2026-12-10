@@ -1,0 +1,122 @@
+[
+  {
+    "id": "f-01",
+    "level": "A2",
+    "titleFr": "Après le film",
+    "titleZh": "电影散场后",
+    "sentences": [
+      "Hier soir, je suis allé au cinéma avec une amie.",
+      "Nous avons choisi un film français qui racontait la vie d’une famille.",
+      "Au début, je ne comprenais pas tout, mais les images m’aidaient beaucoup.",
+      "Après le film, nous avons marché jusqu’à la rivière.",
+      "Mon amie parlait de la musique, et moi, je pensais au dernier plan.",
+      "Aujourd’hui, j’ai encore cette image dans la tête.",
+      "Je voudrais revoir le film avec elle."
+    ]
+  },
+  {
+    "id": "f-02",
+    "level": "A2",
+    "titleFr": "Une photo à la fenêtre",
+    "titleZh": "窗边的一张照片",
+    "sentences": [
+      "Le matin, la lumière entre doucement dans ma cuisine.",
+      "Je pose une tasse près de la fenêtre et je prends mon appareil photo.",
+      "Hier, j’ai photographié la même tasse à trois moments de la journée.",
+      "Sur chaque photo, sa couleur semblait un peu différente.",
+      "Je n’ai pas déplacé la table et je n’ai pas ajouté de lampe.",
+      "Seule la lumière a changé l’image.",
+      "Cet exercice simple me donne envie de regarder plus longtemps les objets de la maison."
+    ]
+  },
+  {
+    "id": "f-03",
+    "level": "A2",
+    "titleFr": "Un matin à Chengdu",
+    "titleZh": "成都的早晨",
+    "sentences": [
+      "J’habite dans une petite rue de Chengdu, près d’un marché.",
+      "Chaque matin, je descends acheter quelque chose à manger.",
+      "Le vendeur me reconnaît et me demande si je travaille aujourd’hui.",
+      "Hier, il pleuvait, alors nous avons parlé quelques minutes sous son grand parasol.",
+      "Ensuite, j’ai pris le métro pour rejoindre une amie.",
+      "Nous avons bu du thé dans un parc.",
+      "Autour de nous, des gens jouaient aux cartes et d’autres marchaient lentement."
+    ]
+  },
+  {
+    "id": "f-04",
+    "level": "A2",
+    "titleFr": "Préparer un voyage à Lyon",
+    "titleZh": "准备去里昂",
+    "sentences": [
+      "Je prépare un voyage à Lyon pour le mois prochain.",
+      "J’ai réservé une petite chambre près de la gare.",
+      "Hier soir, j’ai regardé le plan de la ville avec un ami.",
+      "Il connaît bien Lyon parce qu’il y a étudié.",
+      "Il m’a conseillé de marcher au bord de la Saône.",
+      "Je veux aussi visiter l’Institut Lumière et acheter quelques livres.",
+      "Dans mon carnet, j’écris les adresses utiles et des phrases pour demander mon chemin."
+    ]
+  },
+  {
+    "id": "f-05",
+    "level": "A2",
+    "titleFr": "À la table voisine",
+    "titleZh": "咖啡馆的邻桌",
+    "sentences": [
+      "Cet après-midi, je lisais dans un café près de chez moi.",
+      "Une femme à la table voisine m’a demandé quel livre je lisais.",
+      "Je lui ai montré la couverture et nous avons commencé à parler.",
+      "Elle apprend le français, comme moi.",
+      "Nous avons comparé nos façons de travailler et nos films préférés.",
+      "Avant de partir, elle a noté le titre d’un film dans son téléphone.",
+      "La prochaine fois, nous parlerons peut-être de ce film."
+    ]
+  },
+  {
+    "id": "f-06",
+    "level": "B1",
+    "titleFr": "Entre deux séances",
+    "titleZh": "电影节的两场之间",
+    "sentences": [
+      "Au festival, j’avais prévu de voir quatre films dans la journée.",
+      "Après le deuxième, pourtant, je n’arrivais plus à me concentrer.",
+      "Je suis sorti prendre l’air au lieu de rejoindre tout de suite la file d’attente.",
+      "Sur un banc, une spectatrice m’a parlé du documentaire qu’elle venait de voir.",
+      "Son récit m’a donné envie de changer mon programme.",
+      "Nous sommes entrés ensemble dans une petite salle presque vide.",
+      "Ce film choisi au dernier moment est celui dont je me souviens le mieux."
+    ]
+  },
+  {
+    "id": "f-07",
+    "level": "B1",
+    "titleFr": "Filmer sous la pluie",
+    "titleZh": "雨天拍摄",
+    "sentences": [
+      "Nous devions filmer une scène dehors, mais la pluie a commencé avant notre arrivée.",
+      "Pendant que mon collègue protégeait le matériel, je cherchais un endroit pour attendre.",
+      "Sous un pont, nous avons remarqué les reflets des voitures sur le sol.",
+      "Le bruit de l’eau couvrait presque les voix.",
+      "Nous avons décidé de filmer quelques images sans dialogue.",
+      "Le soir, en regardant ces plans, j’ai compris que la pluie avait changé le rythme de la scène.",
+      "Il fallait maintenant revoir le montage."
+    ]
+  },
+  {
+    "id": "f-08",
+    "level": "B1",
+    "titleFr": "Revenir devant un tableau",
+    "titleZh": "回到一幅画前",
+    "sentences": [
+      "Lors de ma première visite au musée, j’ai traversé les salles assez rapidement.",
+      "Je voulais tout voir et je lisais surtout les petits textes près des œuvres.",
+      "Une semaine plus tard, je suis revenu pour regarder un seul tableau.",
+      "Cette fois, je suis resté devant pendant vingt minutes.",
+      "Peu à peu, j’ai remarqué une main que je n’avais pas vue auparavant.",
+      "Sa position changeait ma façon de comprendre la scène.",
+      "En sortant, je n’avais vu qu’une œuvre, mais je m’en souvenais beaucoup mieux."
+    ]
+  }
+]

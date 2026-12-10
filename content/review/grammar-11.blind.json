@@ -1,0 +1,616 @@
+{
+  "batch": "grammar-11",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 101,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g11-001",
+      "key": "lirais",
+      "answer": "lirais",
+      "agree": true
+    },
+    {
+      "id": "g11-002",
+      "key": "ferions",
+      "answer": "ferions",
+      "agree": true
+    },
+    {
+      "id": "g11-003",
+      "key": "verrais",
+      "answer": "verrais",
+      "agree": true
+    },
+    {
+      "id": "g11-004",
+      "key": "mangerait",
+      "answer": "mangerait",
+      "agree": true
+    },
+    {
+      "id": "g11-005",
+      "key": "feriez",
+      "answer": "feriez",
+      "agree": true
+    },
+    {
+      "id": "g11-006",
+      "key": "viendraient",
+      "answer": "viendraient",
+      "agree": true
+    },
+    {
+      "id": "g11-007",
+      "key": "achèterais",
+      "answer": "achèterais",
+      "agree": true
+    },
+    {
+      "id": "g11-008",
+      "key": "saurais",
+      "answer": "saurais",
+      "agree": true
+    },
+    {
+      "id": "g11-009",
+      "key": "avais",
+      "answer": "avais",
+      "agree": true
+    },
+    {
+      "id": "g11-010",
+      "key": "dormais",
+      "answer": "dormais",
+      "agree": true
+    },
+    {
+      "id": "g11-011",
+      "key": "partait",
+      "answer": "partait",
+      "agree": true
+    },
+    {
+      "id": "g11-012",
+      "key": "était",
+      "answer": "était",
+      "agree": true
+    },
+    {
+      "id": "g11-013",
+      "key": "sois",
+      "answer": "sois",
+      "agree": true
+    },
+    {
+      "id": "g11-014",
+      "key": "veniez",
+      "answer": "veniez",
+      "agree": true
+    },
+    {
+      "id": "g11-015",
+      "key": "ait",
+      "answer": "ait",
+      "agree": true
+    },
+    {
+      "id": "g11-016",
+      "key": "soyons",
+      "answer": "soyons",
+      "agree": true
+    },
+    {
+      "id": "g11-017",
+      "key": "fasse",
+      "answer": "fasse",
+      "agree": true
+    },
+    {
+      "id": "g11-018",
+      "key": "si",
+      "answer": "si",
+      "agree": true
+    },
+    {
+      "id": "g11-019",
+      "key": "qu’elle est",
+      "answer": "qu’elle est",
+      "agree": true
+    },
+    {
+      "id": "g11-020",
+      "key": "ce que",
+      "answer": "ce que",
+      "agree": true
+    },
+    {
+      "id": "g11-021",
+      "key": "quand",
+      "answer": "quand",
+      "agree": true
+    },
+    {
+      "id": "g11-022",
+      "key": "d’attendre",
+      "answer": "d’attendre",
+      "agree": true
+    },
+    {
+      "id": "g11-023",
+      "key": "laquelle",
+      "answer": "laquelle",
+      "agree": true
+    },
+    {
+      "id": "g11-024",
+      "key": "lequel",
+      "answer": "lequel",
+      "agree": true
+    },
+    {
+      "id": "g11-025",
+      "key": "auxquels",
+      "answer": "auxquels",
+      "agree": true
+    },
+    {
+      "id": "g11-026",
+      "key": "lequel",
+      "answer": "lequel",
+      "agree": true
+    },
+    {
+      "id": "g11-027",
+      "key": "duquel",
+      "answer": "duquel",
+      "agree": true
+    },
+    {
+      "id": "g11-028",
+      "key": "lesquelles",
+      "answer": "lesquelles",
+      "agree": true
+    },
+    {
+      "id": "g11-029",
+      "key": "était",
+      "answer": "était",
+      "agree": true
+    },
+    {
+      "id": "g11-030",
+      "key": "partirait",
+      "answer": "partirait",
+      "agree": true
+    },
+    {
+      "id": "g11-031",
+      "key": "avais",
+      "answer": "avais",
+      "agree": true
+    },
+    {
+      "id": "g11-032",
+      "key": "savaient",
+      "answer": "savaient",
+      "agree": true
+    },
+    {
+      "id": "g11-033",
+      "key": "avait fini",
+      "answer": "avait fini",
+      "agree": true
+    },
+    {
+      "id": "g11-034",
+      "key": "serait",
+      "answer": "serait",
+      "agree": true
+    },
+    {
+      "id": "g11-035",
+      "key": "offertes",
+      "answer": "offertes",
+      "agree": true
+    },
+    {
+      "id": "g11-036",
+      "key": "écrite",
+      "answer": "écrite",
+      "agree": true
+    },
+    {
+      "id": "g11-037",
+      "key": "vus",
+      "answer": "vus",
+      "agree": true
+    },
+    {
+      "id": "g11-038",
+      "key": "mises",
+      "answer": "mises",
+      "agree": true
+    },
+    {
+      "id": "g11-039",
+      "key": "chantée",
+      "answer": "chantée",
+      "agree": true
+    },
+    {
+      "id": "g11-040",
+      "key": "lus",
+      "answer": "lus",
+      "agree": true
+    },
+    {
+      "id": "g11-041",
+      "key": "appelés",
+      "answer": "appelés",
+      "agree": true
+    },
+    {
+      "id": "g11-042",
+      "key": "fait",
+      "answer": "fait",
+      "agree": true
+    },
+    {
+      "id": "g11-043",
+      "key": "faite",
+      "answer": "faite",
+      "agree": true
+    },
+    {
+      "id": "g11-044",
+      "key": "montré",
+      "answer": "montré",
+      "agree": true
+    },
+    {
+      "id": "g11-045",
+      "key": "achetées",
+      "answer": "achetées",
+      "agree": true
+    },
+    {
+      "id": "g11-046",
+      "key": "ouvert",
+      "answer": "ouvert",
+      "agree": true
+    },
+    {
+      "id": "g11-047",
+      "key": "choisie",
+      "answer": "choisie",
+      "agree": true
+    },
+    {
+      "id": "g11-048",
+      "key": "rencontrée",
+      "answer": "rencontrée",
+      "agree": true
+    },
+    {
+      "id": "g11-049",
+      "key": "attendu",
+      "answer": "attendu",
+      "agree": true
+    },
+    {
+      "id": "g11-050",
+      "key": "ancienne école",
+      "answer": "ancienne école",
+      "agree": true
+    },
+    {
+      "id": "g11-051",
+      "key": "homme grand",
+      "answer": "homme grand",
+      "agree": true
+    },
+    {
+      "id": "g11-052",
+      "key": "grand homme",
+      "answer": "grand homme",
+      "agree": true
+    },
+    {
+      "id": "g11-053",
+      "key": "propre chambre",
+      "answer": "propre chambre",
+      "agree": true
+    },
+    {
+      "id": "g11-054",
+      "key": "chambre propre",
+      "answer": "chambre propre",
+      "agree": true
+    },
+    {
+      "id": "g11-055",
+      "key": "chère amie",
+      "answer": "chère amie",
+      "agree": true
+    },
+    {
+      "id": "g11-056",
+      "key": "restaurant cher",
+      "answer": "restaurant cher",
+      "agree": true
+    },
+    {
+      "id": "g11-057",
+      "key": "pauvre homme",
+      "answer": "pauvre homme",
+      "agree": true
+    },
+    {
+      "id": "g11-058",
+      "key": "homme pauvre",
+      "answer": "homme pauvre",
+      "agree": true
+    },
+    {
+      "id": "g11-059",
+      "key": "semaine dernière",
+      "answer": "semaine dernière",
+      "agree": true
+    },
+    {
+      "id": "g11-060",
+      "key": "Aucun",
+      "answer": "Aucun",
+      "agree": true
+    },
+    {
+      "id": "g11-061",
+      "key": "Chacun",
+      "answer": "Chacun",
+      "agree": true
+    },
+    {
+      "id": "g11-062",
+      "key": "certains",
+      "answer": "certains",
+      "agree": true
+    },
+    {
+      "id": "g11-063",
+      "key": "quelques-uns",
+      "answer": "quelques-uns",
+      "agree": true
+    },
+    {
+      "id": "g11-064",
+      "key": "quelques-unes",
+      "answer": "quelques-unes",
+      "agree": true
+    },
+    {
+      "id": "g11-065",
+      "key": "tous",
+      "answer": "tous",
+      "agree": true
+    },
+    {
+      "id": "g11-066",
+      "key": "toutes les deux",
+      "answer": "toutes les deux",
+      "agree": true
+    },
+    {
+      "id": "g11-067",
+      "key": "Chaque",
+      "answer": "Chaque",
+      "agree": true
+    },
+    {
+      "id": "g11-068",
+      "key": "Chacun",
+      "answer": "Chacun",
+      "agree": true
+    },
+    {
+      "id": "g11-069",
+      "key": "aucun",
+      "answer": "aucun",
+      "agree": true
+    },
+    {
+      "id": "g11-070",
+      "key": "certains",
+      "answer": "certains",
+      "agree": true
+    },
+    {
+      "id": "g11-071",
+      "key": "toutes",
+      "answer": "toutes",
+      "agree": true
+    },
+    {
+      "id": "g11-072",
+      "key": "Grâce à",
+      "answer": "Grâce à",
+      "agree": true
+    },
+    {
+      "id": "g11-073",
+      "key": "à cause de",
+      "answer": "à cause de",
+      "agree": true
+    },
+    {
+      "id": "g11-074",
+      "key": "Puisque",
+      "answer": "Puisque",
+      "agree": true
+    },
+    {
+      "id": "g11-075",
+      "key": "qu’il",
+      "answer": "qu’il",
+      "agree": true
+    },
+    {
+      "id": "g11-076",
+      "key": "si bien que",
+      "answer": "si bien que",
+      "agree": true
+    },
+    {
+      "id": "g11-077",
+      "key": "En raison de",
+      "answer": "En raison de",
+      "agree": true
+    },
+    {
+      "id": "g11-078",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g11-079",
+      "key": "Étant donné",
+      "answer": "Étant donné",
+      "agree": true
+    },
+    {
+      "id": "g11-080",
+      "key": "par conséquent",
+      "answer": "par conséquent",
+      "agree": true
+    },
+    {
+      "id": "g11-081",
+      "key": "tant",
+      "answer": "tellement",
+      "agree": true
+    },
+    {
+      "id": "g11-082",
+      "key": "grâce",
+      "answer": "grâce",
+      "agree": true
+    },
+    {
+      "id": "g11-083",
+      "key": "si",
+      "answer": "si",
+      "agree": true
+    },
+    {
+      "id": "g11-084",
+      "key": "Puisque",
+      "answer": "Puisque",
+      "agree": true
+    },
+    {
+      "id": "g11-085",
+      "key": "pourquoi",
+      "answer": "pourquoi",
+      "agree": true
+    },
+    {
+      "id": "g11-086",
+      "key": "cause",
+      "answer": "cause",
+      "agree": true
+    },
+    {
+      "id": "g11-087",
+      "key": "pourtant",
+      "answer": "pourtant",
+      "agree": true
+    },
+    {
+      "id": "g11-088",
+      "key": "Malgré",
+      "answer": "Malgré",
+      "agree": true
+    },
+    {
+      "id": "g11-089",
+      "key": "Bien qu’il",
+      "answer": "Bien qu’il",
+      "agree": true
+    },
+    {
+      "id": "g11-090",
+      "key": "Même s’il",
+      "answer": "Même s’il",
+      "agree": true
+    },
+    {
+      "id": "g11-091",
+      "key": "alors que",
+      "answer": "alors que",
+      "agree": true
+    },
+    {
+      "id": "g11-092",
+      "key": "malgré",
+      "answer": "malgré",
+      "agree": true
+    },
+    {
+      "id": "g11-093",
+      "key": "cependant",
+      "answer": "cependant",
+      "agree": true
+    },
+    {
+      "id": "g11-094",
+      "key": "soit",
+      "answer": "soit",
+      "agree": true
+    },
+    {
+      "id": "g11-095",
+      "key": "Au lieu",
+      "answer": "Au lieu",
+      "agree": true
+    },
+    {
+      "id": "g11-096",
+      "key": "fasse",
+      "answer": "fasse",
+      "agree": true
+    },
+    {
+      "id": "g11-097",
+      "key": "es",
+      "answer": "es",
+      "agree": true
+    },
+    {
+      "id": "g11-098",
+      "key": "Malgré",
+      "answer": "Malgré",
+      "agree": true
+    },
+    {
+      "id": "g11-099",
+      "key": "alors",
+      "answer": "alors",
+      "agree": true
+    },
+    {
+      "id": "g11-100",
+      "key": "que",
+      "answer": "que",
+      "agree": true
+    },
+    {
+      "id": "g11-101",
+      "key": "contre",
+      "answer": "contre",
+      "agree": true
+    }
+  ]
+}

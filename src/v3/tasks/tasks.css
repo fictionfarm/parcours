@@ -1,0 +1,35 @@
+.tasks10-columns { display: grid; grid-template-columns: minmax(180px, .65fr) minmax(0, 2fr); gap: 28px; flex: 1; min-height: 0; min-width: 0; }
+.tasks10-stages { padding: 24px; }
+.tasks10-stages h2, .tasks10-work h2, .tasks10-work h3 { font-size: 17px; }
+.tasks10-stages ol { list-style: none; padding: 0; }
+.tasks10-stages select, .tasks10-self select { width: 100%; margin-block: 8px; }
+.tasks10-rung { display: block; width: 100%; min-height: 48px; text-align: start; border: 0; border-bottom: 1px solid var(--v-line); padding: 10px 8px; background: transparent; color: var(--v-ink); font: inherit; cursor: pointer; border-radius: 8px; }
+.tasks10-rung-name { white-space: nowrap; }
+.tasks10-rung[aria-current] { background: var(--v-rose); font-weight: 600; }
+.tasks10-rung:hover { background: var(--v-paper-2); }
+.tasks10-scroll { padding-inline-end: 8px; overflow-wrap: anywhere; }
+.tasks10-work { min-width: 0; }
+.tasks10-work > h2 { flex: none; margin-top: 0; }
+.tasks10-requirements { margin-block: 20px; }
+.tasks10-requirements summary { cursor: pointer; }
+.tasks10-writing textarea { display: block; width: 100%; min-height: 140px; margin-top: 8px; resize: vertical; font: 19px/1.6 var(--v-serif); }
+.tasks10-checks { font-size: 13px; }
+.tasks10-checks p { margin-block: 8px; }
+.tasks10-checks mark { background: var(--v-rose-2); color: var(--v-ink); }
+.tasks10-actions { flex-wrap: wrap; gap: 12px; }
+.tasks10-self label { display: block; margin-block: 16px; }
+.tasks10-feedback { border-top: 1px solid var(--v-line); margin-top: 28px; padding-top: 24px; }
+.tasks10-scores div { padding-block: 12px; border-bottom: 1px solid var(--v-line); }
+.tasks10-scores dd { margin: 8px 0 0; }
+.tasks10-feedback li { margin-block: 20px; }
+/* Same as the writing page: muted highlight instead of the browser's yellow, and a visible chosen state. */
+.tasks10-feedback mark { color: inherit; background: var(--v-line); }
+.tasks10-feedback [aria-pressed='true'] { border-color: var(--v-ink); background: var(--v-rose); }
+/* The live region stays in the DOM for announcements; when empty it should not leave a gap. */
+.tasks10-work > p[role='status']:empty { margin: 0; }
+.tasks10-hint { flex: none; margin-block: 8px 0; }
+.tasks10-history { margin-block: 24px; }
+.tasks10-history li { margin-block: 8px; }
+@media (max-width: 1199px) { .tasks10-columns { grid-template-columns: 190px minmax(0, 1fr); gap: 16px; } .tasks10-stages { padding: 16px; } }
+
+.tasks10-saved-transcript { white-space: pre-wrap; }

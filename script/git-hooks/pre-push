@@ -1,0 +1,89 @@
+#!/bin/sh
+# Parcours pre-push hook
+#
+# 推送前检查。由 script/install_git_hooks.sh 复制到 Git 公共目录的 hooks/pre-push，
+# 对这个仓库的所有工作树生效。改了这个文件要重新运行安装脚本。
+#
+# 对每个要推送的 ref，只检查这次新推上去的提交（该远程已有的提交不重复检查）：
+#   1. 用 gitleaks 扫描这些提交。有命中就拒绝推送；输出经过 --redact，不含凭据值。
+#   2. 这些提交新增的文件里有超过 50 MB 的，拒绝推送并列出路径和大小。
+# 本机没有 gitleaks 时拒绝推送，不放行。
+# 删除远程分支、没有新提交的推送（包括指向已推送提交的标签）直接通过。
+#
+# 跳过开关：PARCOURS_SKIP_PUSH_CHECKS=1 git push ...
+#   只在人已经看过命中内容、确认是误报的那一次推送使用，由人决定；
+#   脚本、自动化和代理不要自行设置。它同时跳过凭据扫描和大文件检查。
+#   反复出现的误报，优先把 gitleaks 输出里的 Fingerprint 写进仓库根的 .gitleaksignore。
+
+set -u
+set -f
+
+remote="${1:-}"
+limit_bytes=$((50 * 1024 * 1024))
+
+if [ "${PARCOURS_SKIP_PUSH_CHECKS:-}" = "1" ]; then
+  echo "pre-push：PARCOURS_SKIP_PUSH_CHECKS=1，本次推送跳过凭据扫描和大文件检查。" >&2
+  exit 0
+fi
+
+zero=$(git hash-object --stdin </dev/null | tr '0-9a-f' '0')
+failed=0
+
+while read -r local_ref local_oid remote_ref remote_oid; do
+  [ -n "${local_oid:-}" ] || continue
+  # 删除远程 ref：没有要检查的内容。
+  [ "$local_oid" = "$zero" ] && continue
+  # 标签可能指向提交以外的对象，这里只处理能解析成提交的。
+  tip=$(git rev-parse --verify --quiet "$local_oid^{commit}") || continue
+
+  # 新提交 = 从本次推送的提交可达，但从该远程已知的任何分支都不可达。
+  # 远程 ref 的旧位置本地有的话也一并排除（远程跟踪分支可能已过期）。
+  range="$tip --not --remotes=$remote"
+  if [ "$remote_oid" != "$zero" ] && git cat-file -e "$remote_oid^{commit}" 2>/dev/null; then
+    range="$range $remote_oid"
+  fi
+
+  if ! count=$(git rev-list --count $range); then
+    echo "pre-push：算不出 $local_ref 要推送的提交范围，拒绝推送。" >&2
+    failed=1
+    continue
+  fi
+  [ "$count" -eq 0 ] && continue
+
+  echo "pre-push：检查 $local_ref -> $remote_ref 的 $count 个新提交。" >&2
+
+  if ! command -v gitleaks >/dev/null 2>&1; then
+    echo "pre-push：找不到 gitleaks，无法扫描凭据，拒绝推送。" >&2
+    echo "          先安装：brew install gitleaks" >&2
+    exit 1
+  fi
+
+  # 泄漏用单独的退出码，和 gitleaks 自身出错区分开。
+  gitleaks git --log-opts="$range" --platform none --redact --verbose --no-banner --no-color --exit-code 3 . </dev/null >&2
+  status=$?
+  if [ "$status" -eq 3 ]; then
+    echo "pre-push：gitleaks 在 $local_ref 的新提交里发现疑似凭据（上面的值已打码）。" >&2
+    failed=1
+  elif [ "$status" -ne 0 ]; then
+    echo "pre-push：gitleaks 运行失败（退出码 $status），扫描没有完成，拒绝推送。" >&2
+    failed=1
+  fi
+
+  big=$(git rev-list --objects $range |
+    git cat-file --batch-check='%(objecttype) %(objectsize) %(rest)' |
+    awk -v limit="$limit_bytes" '$1 == "blob" && $2 + 0 > limit + 0 {
+      size = $2; sub(/^[^ ]+ [^ ]+ /, ""); printf "  %s（%.1f MB）\n", $0, size / 1048576
+    }')
+  if [ -n "$big" ]; then
+    echo "pre-push：$local_ref 的新提交里有超过 50 MB 的文件：" >&2
+    echo "$big" >&2
+    echo "          大文件请走 Git LFS，或者不要放进仓库。" >&2
+    failed=1
+  fi
+done
+
+if [ "$failed" -ne 0 ]; then
+  echo "pre-push：推送已拒绝。先从提交里去掉上面的内容再推；确认是误报时的处理见 README 的「推送前检查」。" >&2
+  exit 1
+fi
+exit 0

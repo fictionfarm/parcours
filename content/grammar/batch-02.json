@@ -1,0 +1,2893 @@
+{
+  "batch": "grammar-02",
+  "title": "语法进阶 · 第二批",
+  "createdAt": "2026-10-20",
+  "author": "deepseek-flash",
+  "levelBasis": "docs/learning-system-v3.md 3.1（语法进阶表）；词汇等级待 FLELex 接入后复核",
+  "items": [
+    {
+      "id": "g2-001",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Ce documentaire, je ___ ai déjà vu deux fois.",
+      "options": [
+        "l’",
+        "lui",
+        "y"
+      ],
+      "answer": "l’",
+      "accept": [],
+      "explanationZh": "voir 的直接宾语是 le documentaire，用 le，元音前省音成 l’：je l’ai vu。lui 是间接宾语，y 代替 à + 地点或事物，都不能代替 voir 的直接宾语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "l’",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-002",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Paul veut ce livre ? Je ___ donnerai demain.",
+      "options": [
+        "le lui",
+        "lui le",
+        "le leur"
+      ],
+      "answer": "le lui",
+      "accept": [],
+      "explanationZh": "donner 有两个宾语：le livre → le，à Paul → lui。顺序是 le + lui：je le lui donnerai；lui le 顺序反了，le leur 会变成“给他们”，而句子里只有 Paul。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "le lui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-003",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Tu as parlé à la réalisatrice ? — Oui, je ___ ai parlé hier.",
+      "options": [
+        "lui",
+        "la",
+        "y"
+      ],
+      "answer": "lui",
+      "accept": [],
+      "explanationZh": "parler à quelqu’un 用间接宾语代词：à la réalisatrice → lui，所以是 je lui ai parlé。la 是直接宾语代词，y 代替 à + 事物或地点，不代替人。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "lui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-004",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Les enfants, je ___ ai raconté l’histoire.",
+      "options": [
+        "leur",
+        "leurs",
+        "les"
+      ],
+      "answer": "leur",
+      "accept": [],
+      "explanationZh": "raconter quelque chose à quelqu’un：aux enfants → leur，形式不变。les 是直接宾语代词，而句子里 l’histoire 已经是 raconter 的直接宾语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "leur",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释里的 à les enfants 改为 aux enfants。"
+      }
+    },
+    {
+      "id": "g2-005",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Il pense souvent à son premier tournage. Il ___ pense le soir.",
+      "options": [
+        "y",
+        "en",
+        "lui"
+      ],
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "penser à quelque chose 用 y 代替 à + 事物：il y pense。en 代替 de + 事物，lui 代替 à + 人，都不能代替这里的事物 tournage。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-006",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Tu veux du café ? — Oui, j’___ prends un peu.",
+      "options": [
+        "en",
+        "le",
+        "y"
+      ],
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "du café 是部分冠词引出的数量，用 en 代替：j’en prends un peu。le 指特定的全部，y 代替 à + 地点或事物。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-007",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Lyon ? Nous ___ sommes allés en train l’été dernier.",
+      "options": [
+        "y",
+        "en",
+        "là"
+      ],
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "aller à Lyon 的地点补语用 y 代替：nous y sommes allés。en 代替 de + 地点（从里昂来），là 不是宾语代词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-008",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Ce projet ? J’___ ai parlé au directeur.",
+      "options": [
+        "en",
+        "lui",
+        "le"
+      ],
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "parler de quelque chose 用 en：j’en ai parlé au directeur。lui 会代替 au directeur，但 au directeur 已经在句子里；le 是直接宾语，不能代替 de + 事物。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-009",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "La caméra ? Je ___ ai prêtée à Paul.",
+      "hint": "直接宾语代词（la caméra）",
+      "answer": "l’",
+      "accept": [],
+      "explanationZh": "prêter 的直接宾语是 la caméra（阴性单数），用 la，元音前省音成 l’：je l’ai prêtée。过去分词和提前的直接宾语配合，所以是 prêtée。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "l’",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-010",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Ces livres, je ___ ai déjà lus.",
+      "hint": "直接宾语代词（ces livres）",
+      "answer": "les",
+      "accept": [],
+      "explanationZh": "ces livres 是阳性复数直接宾语，用 les：je les ai déjà lus。过去分词 lus 的 -s 也说明宾语是复数，不能用 en。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "les",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-011",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Il téléphone à ses parents chaque dimanche ; il ___ téléphone aussi le soir.",
+      "hint": "间接宾语代词（à ses parents）",
+      "answer": "leur",
+      "accept": [],
+      "explanationZh": "téléphoner à quelqu’un：à ses parents 是复数间接宾语，用 leur，不加 s。不能写成物主形容词 leurs。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "leur",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-012",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Tu as besoin de ce livre ? — Oui, j’___ ai besoin pour demain.",
+      "hint": "代词（de ce livre）",
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "avoir besoin de quelque chose 用 en 代替 de + 事物：j’en ai besoin。不能用 le，因为 besoin 后面是 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-013",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Cette exposition, nous voulons ___ aller dimanche.",
+      "hint": "代词（à cette exposition）",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "aller à une exposition 的地点补语用 y：nous voulons y aller。y 放在不定式 aller 前面。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-014",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "choice",
+      "prompt": "Tu veux voir ces photos ? Je peux ___ envoyer ce soir.",
+      "options": [
+        "te les",
+        "les te",
+        "les leur"
+      ],
+      "answer": "te les",
+      "accept": [],
+      "explanationZh": "envoyer 有两个宾语：à toi → te，ces photos（阴性复数）→ les。顺序是 te + les，放在不定式 envoyer 前：je peux te les envoyer。les te 顺序反了，les leur 指“给他们”，句子里没有这个先行词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "te les",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-015",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Des cartes postales ? J’___ ai envoyé trois.",
+      "hint": "代词（des cartes postales，数量 trois）",
+      "answer": "en",
+      "accept": [],
+      "explanationZh": "数量词 trois 前面用 en 代替 des cartes postales：j’en ai envoyé trois。这里过去分词不配合，因为 en 是数量补语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-016",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "Le réalisateur ? Nous ___ avons rencontré hier.",
+      "hint": "直接宾语代词（le réalisateur）",
+      "answer": "l’",
+      "accept": [],
+      "explanationZh": "rencontrer 的直接宾语 le réalisateur 用 le，元音前省音成 l’：nous l’avons rencontré。不能用 lui，因为 rencontrer 直接接人。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "l’",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-017",
+      "point": "pronoms-complements",
+      "level": "A2",
+      "type": "cloze",
+      "prompt": "La bibliothèque ? Nous ___ allons cet après-midi.",
+      "hint": "代词（à la bibliothèque）",
+      "answer": "y",
+      "accept": [],
+      "explanationZh": "aller à la bibliothèque 用 y 代替地点：nous y allons。en 代替 de + 地点，方向不对。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "y",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-018",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "je · voir · 愈过去时",
+      "answer": "j’avais vu",
+      "accept": [],
+      "verb": {
+        "inf": "voir",
+        "tense": "plus-que-parfait",
+        "person": "je"
+      },
+      "explanationZh": "愈过去时由 avoir 的未完成过去时加过去分词构成：j’avais vu。它表示在另一个过去动作之前已经看完。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "j’avais vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-019",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elle · partir · 愈过去时",
+      "answer": "elle était partie",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "plus-que-parfait",
+        "person": "il",
+        "gender": "f"
+      },
+      "explanationZh": "partir 用 être 作助动词；主语 elle 是阴性，过去分词加 e：elle était partie。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "elle était partie",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-020",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "ils · prendre · 愈过去时",
+      "answer": "ils avaient pris",
+      "accept": [],
+      "verb": {
+        "inf": "prendre",
+        "tense": "plus-que-parfait",
+        "person": "ils"
+      },
+      "explanationZh": "prendre 用 avoir：ils avaient pris。过去分词 pris 不随主语变化。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ils avaient pris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-021",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "nous（男性） · arriver · 愈过去时",
+      "answer": "nous étions arrivés",
+      "accept": [],
+      "verb": {
+        "inf": "arriver",
+        "tense": "plus-que-parfait",
+        "person": "nous",
+        "gender": "m"
+      },
+      "explanationZh": "arriver 用 être；主语 nous 是阳性复数，过去分词加 s：nous étions arrivés。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "nous étions arrivés",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-022",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "tu · finir · 愈过去时",
+      "answer": "tu avais fini",
+      "accept": [],
+      "verb": {
+        "inf": "finir",
+        "tense": "plus-que-parfait",
+        "person": "tu"
+      },
+      "explanationZh": "finir 用 avoir：tu avais fini。愈过去时的助动词是未完成过去时 avais。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tu avais fini",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-023",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "form",
+      "prompt": "___",
+      "hint": "elles · se lever · 愈过去时",
+      "answer": "elles s’étaient levées",
+      "accept": [],
+      "verb": {
+        "inf": "se lever",
+        "tense": "plus-que-parfait",
+        "person": "ils",
+        "gender": "f"
+      },
+      "explanationZh": "代词式动词用 être：elles s’étaient levées。主语 elles 是阴性复数，过去分词加 es。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "elles s’étaient levées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-024",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand je suis arrivé, le film ___ depuis dix minutes.",
+      "hint": "commencer · 愈过去时",
+      "answer": "avait commencé",
+      "accept": [],
+      "verb": {
+        "inf": "commencer",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "explanationZh": "电影在我到达之前已经开始了，用愈过去时 avait commencé 表示更早的动作；depuis dix minutes 说明这个状态已经持续了十分钟。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait commencé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-025",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand nous sommes partis à Lyon, nous ___ toutes les scènes.",
+      "hint": "tourner · 愈过去时",
+      "answer": "avions tourné",
+      "accept": [],
+      "verb": {
+        "inf": "tourner",
+        "tense": "plus-que-parfait",
+        "person": "nous"
+      },
+      "explanationZh": "拍完所有镜头发生在去里昂之前，用愈过去时 avions tourné 表示更早完成的动作。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avions tourné",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "Codex 盲做答 avions déjà tourné，正好指出语序问题。原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+      }
+    },
+    {
+      "id": "g2-026",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le réalisateur était fatigué : la veille, il ___ jusqu’à trois heures.",
+      "hint": "tourner · 愈过去时",
+      "answer": "avait tourné",
+      "accept": [],
+      "verb": {
+        "inf": "tourner",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "explanationZh": "拍摄到凌晨三点发生在“累”这个过去状态之前，用愈过去时 avait tourné。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait tourné",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-027",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand nous sommes entrés dans la salle, les acteurs ___.",
+      "hint": "partir · 愈过去时",
+      "answer": "étaient partis",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "plus-que-parfait",
+        "person": "ils",
+        "gender": "m"
+      },
+      "explanationZh": "我们进门时演员已经走了，用愈过去时 étaient partis 表示更早的动作；les acteurs 是阳性复数，过去分词加 s。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "étaient partis",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+      }
+    },
+    {
+      "id": "g2-028",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je ne trouvais plus mon billet : je l’___ à la maison.",
+      "hint": "oublier · 愈过去时",
+      "answer": "avais oublié",
+      "accept": [],
+      "verb": {
+        "inf": "oublier",
+        "tense": "plus-que-parfait",
+        "person": "je"
+      },
+      "explanationZh": "把票忘在家里发生在“找不到票”之前，用愈过去时 avais oublié。l’ 代替 le billet（阳性单数），过去分词要和它配合，只是阳性单数不加词尾。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avais oublié",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释改正：过去分词要和前置的 l’ 配合，只是阳性单数没有词尾（原解释说不配合）。"
+      }
+    },
+    {
+      "id": "g2-029",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle a compris que son frère lui ___ toute la vérité.",
+      "hint": "dire · 愈过去时",
+      "answer": "avait dit",
+      "accept": [],
+      "verb": {
+        "inf": "dire",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "explanationZh": "哥哥对她说出真相发生在她“明白”之前，用愈过去时 avait dit；lui 指“对她”。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait dit",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原句 avait dit … depuis longtemps 不自然（瞬间动作配 depuis）；改为 Elle a compris que son frère lui ___ toute la vérité."
+      }
+    },
+    {
+      "id": "g2-030",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand les acteurs sont arrivés, les techniciens ___ le décor.",
+      "hint": "changer · 愈过去时",
+      "answer": "avaient changé",
+      "accept": [],
+      "verb": {
+        "inf": "changer",
+        "tense": "plus-que-parfait",
+        "person": "ils"
+      },
+      "explanationZh": "换布景发生在演员到达之前，用愈过去时 avaient changé。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avaient changé",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+      }
+    },
+    {
+      "id": "g2-031",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand elle est arrivée à Chengdu, elle ___ dix ans à Lyon.",
+      "hint": "vivre · 愈过去时",
+      "answer": "avait vécu",
+      "accept": [],
+      "verb": {
+        "inf": "vivre",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "explanationZh": "她在里昂生活十年发生在来成都之前，用愈过去时 avait vécu。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait vécu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-032",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Nous sommes arrivés le deuxième jour : le festival ___ ses portes la veille.",
+      "hint": "ouvrir · 愈过去时",
+      "answer": "avait ouvert",
+      "accept": [],
+      "verb": {
+        "inf": "ouvrir",
+        "tense": "plus-que-parfait",
+        "person": "il"
+      },
+      "explanationZh": "电影节在我们到达的前一天就开幕了，比“到达”更早，用愈过去时 avait ouvert。ouvrir ses portes 指“开幕、开门”。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avait ouvert",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原句「到得太晚：电影节前一天开幕」逻辑别扭；改为 Nous sommes arrivés le deuxième jour : le festival ___ ses portes la veille."
+      }
+    },
+    {
+      "id": "g2-033",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand la pluie est arrivée, ils ___ la scène.",
+      "hint": "filmer · 愈过去时",
+      "answer": "avaient filmé",
+      "accept": [],
+      "verb": {
+        "inf": "filmer",
+        "tense": "plus-que-parfait",
+        "person": "ils"
+      },
+      "explanationZh": "拍完这场戏发生在下雨之前，用愈过去时 avaient filmé。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "avaient filmé",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+      }
+    },
+    {
+      "id": "g2-034",
+      "point": "plus-que-parfait",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Quand nous sommes arrivés à la gare, le train ___ sans nous.",
+      "hint": "partir · 愈过去时",
+      "answer": "était parti",
+      "accept": [],
+      "verb": {
+        "inf": "partir",
+        "tense": "plus-que-parfait",
+        "person": "il",
+        "gender": "m"
+      },
+      "explanationZh": "火车在我们到站之前就开走了，用愈过去时 était parti；le train 是阳性单数，过去分词不加词尾。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "était parti",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题干把 déjà 放在空格后面（如 avions tourné déjà），法语里 déjà 应放在助动词和过去分词之间；已从题干去掉 déjà，先后关系由 Quand… 表达。"
+      }
+    },
+    {
+      "id": "g2-035",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "La scène ___ par deux projecteurs très puissants.",
+      "hint": "éclairer · 被动语态，现在时",
+      "answer": "est éclairée",
+      "accept": [],
+      "explanationZh": "被动语态是 être + 过去分词；主语 la scène 是阴性单数，所以 éclairée 加 e。par 引出施动者。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est éclairée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-036",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "En ce moment, les décors ___ par l’équipe technique.",
+      "hint": "construire · 被动语态，现在时",
+      "answer": "sont construits",
+      "accept": [],
+      "explanationZh": "主语 les décors 是阳性复数，被动语态用 sont construits；par 引出做这件事的团队。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "sont construits",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-037",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le scénario ___ en trois semaines.",
+      "hint": "écrire · 被动语态，复合过去时",
+      "answer": "a été écrit",
+      "accept": [],
+      "explanationZh": "复合过去时的被动是 a été + 过去分词；écrire 的过去分词是 écrit。en trois semaines 指完成的期限。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "a été écrit",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-038",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Les scènes finales ___ hier soir.",
+      "hint": "tourner · 被动语态，复合过去时",
+      "answer": "ont été tournées",
+      "accept": [],
+      "explanationZh": "主语 les scènes finales 是阴性复数，被动语态用 ont été tournées，过去分词加 es。hier soir 要求复合过去时。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ont été tournées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-039",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Après le tournage, le plateau ___ de poussière.",
+      "hint": "couvrir · 被动语态，现在时；用 de",
+      "answer": "est couvert",
+      "accept": [],
+      "explanationZh": "主语 le plateau 是阳性单数，用 est couvert。couvrir 的被动补语用 de 引出覆盖物：couvert de poussière。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est couvert",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "Maintenant … après le tournage 别扭；改为 Après le tournage, le plateau ___ de poussière."
+      }
+    },
+    {
+      "id": "g2-040",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Cette exposition ___ par des milliers de visiteurs chaque année.",
+      "hint": "visiter · 被动语态，现在时",
+      "answer": "est visitée",
+      "accept": [],
+      "explanationZh": "chaque année 表示现在的习惯，用现在时被动 est visitée；主语 cette exposition 是阴性单数。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est visitée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-041",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Les photos ___ hier par le photographe lui-même.",
+      "hint": "développer · 被动语态，复合过去时",
+      "answer": "ont été développées",
+      "accept": [],
+      "explanationZh": "hier 要求复合过去时；les photos 是阴性复数，所以是 ont été développées。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ont été développées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-042",
+      "point": "passif",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Dans cette version, le film ___ de sous-titres anglais.",
+      "hint": "accompagner · 被动语态，现在时；用 de",
+      "answer": "est accompagné",
+      "accept": [],
+      "explanationZh": "主语 le film 是阳性单数，用 est accompagné。accompagner 的被动补语用 de：accompagné de sous-titres。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est accompagné",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-043",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Ce documentaire ___ en 2024.",
+      "options": [
+        "a été réalisé",
+        "a réalisé",
+        "a réalisée"
+      ],
+      "answer": "a été réalisé",
+      "accept": [],
+      "explanationZh": "documentaire 是阳性单数，被动语态用 a été réalisé。a réalisé 是主动，a réalisée 的配合错了。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "a été réalisé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-044",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les invitations ___ hier matin.",
+      "options": [
+        "ont été envoyées",
+        "ont été envoyés",
+        "ont envoyé"
+      ],
+      "answer": "ont été envoyées",
+      "accept": [],
+      "explanationZh": "les invitations 是阴性复数，被动语态用 ont été envoyées。ont envoyé 是主动，且后面缺少宾语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ont été envoyées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-045",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Ce roman ___ par de nombreux lecteurs.",
+      "options": [
+        "est lu",
+        "est lue",
+        "lit"
+      ],
+      "answer": "est lu",
+      "accept": [],
+      "explanationZh": "roman 是阳性单数，被动语态用 est lu；par 引出施动者。est lue 配合错了，lit 是主动形式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est lu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-046",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "La vitrine ___ de buée.",
+      "options": [
+        "est couverte",
+        "est couvert",
+        "couvre"
+      ],
+      "answer": "est couverte",
+      "accept": [],
+      "explanationZh": "la vitrine 是阴性单数，所以是 est couverte。couvrir 的被动补语用 de 引出覆盖物：couverte de buée。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est couverte",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-047",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Le réalisateur ___ par tous les journalistes.",
+      "options": [
+        "est interviewé",
+        "est interviewée",
+        "interviewe"
+      ],
+      "answer": "est interviewé",
+      "accept": [],
+      "explanationZh": "le réalisateur 是阳性单数，被动语态用 est interviewé。interviewe 是主动形式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est interviewé",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-048",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Cette chanson ___ de tout le monde.",
+      "options": [
+        "est connue",
+        "est connu",
+        "connaît"
+      ],
+      "answer": "est connue",
+      "accept": [],
+      "explanationZh": "la chanson 是阴性单数，用 est connue。être connu de 用 de 引出熟悉它的人，所以是 de tout le monde。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est connue",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-049",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les lettres ___ avant la fin de la journée.",
+      "options": [
+        "ont été écrites",
+        "ont été écrit",
+        "ont écrit"
+      ],
+      "answer": "ont été écrites",
+      "accept": [],
+      "explanationZh": "les lettres 是阴性复数，被动语态用 ont été écrites。ont écrit 是主动，ont été écrit 少了阴性复数的配合。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ont été écrites",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-050",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "La porte du studio ___ à six heures.",
+      "options": [
+        "est fermée",
+        "est fermé",
+        "fermer"
+      ],
+      "answer": "est fermée",
+      "accept": [],
+      "explanationZh": "la porte 是阴性单数，用 est fermée。fermer 是原形，不能单独作谓语；est fermé 配合错了。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "est fermée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-051",
+      "point": "passif",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les costumes ___ par une costumière de Chengdu.",
+      "options": [
+        "ont été cousus",
+        "ont été cousu",
+        "ont cousu"
+      ],
+      "answer": "ont été cousus",
+      "accept": [],
+      "explanationZh": "les costumes 是阳性复数，被动语态用 ont été cousus。ont cousu 是主动，ont été cousu 少了复数配合。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ont été cousus",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-052",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle regarde les rushes tout ___ son café.",
+      "hint": "boire · 副动词",
+      "answer": "en buvant",
+      "accept": [],
+      "explanationZh": "两个动作同时进行，用副动词 en buvant；tout en 强调同时。boire 的现在分词是 buvant。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en buvant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-053",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "C’est ___ à Lyon qu’il a découvert l’histoire du cinéma.",
+      "hint": "vivre · 副动词",
+      "answer": "en vivant",
+      "accept": [],
+      "explanationZh": "C’est en + 现在分词 + que 强调方式：正是住在里昂的那段时间，他了解了电影史。vivre 的现在分词是 vivant（nous vivons 去掉 -ons 加 -ant）。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en vivant",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "与 g2-063 都考 en arrivant，且「一到里昂就参观博物馆」不自然；改为 C’est en vivant à Lyon qu’il a découvert l’histoire du cinéma."
+      }
+    },
+    {
+      "id": "g2-054",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle s’est fait mal au dos ___ le matériel.",
+      "hint": "porter · 副动词",
+      "answer": "en portant",
+      "accept": [],
+      "explanationZh": "受伤发生在搬器材的时候，en portant 说明当时的情况，也带出原因。porter 的现在分词是 portant。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en portant",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "tout en 不表示方式，且与 g2-061（看剧学法语）重复；改为 Elle s’est fait mal au dos en portant le matériel."
+      }
+    },
+    {
+      "id": "g2-055",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "C’est ___ le scénario qu’elle a pris des notes.",
+      "hint": "lire · 副动词",
+      "answer": "en lisant",
+      "accept": [],
+      "explanationZh": "C’est en lisant le scénario qu’elle a pris des notes：en + 现在分词说明她是在读剧本的时候做的笔记。lire 的现在分词是 lisant。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en lisant",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释改为「读剧本的时候做笔记」，原解释说成了方式。"
+      }
+    },
+    {
+      "id": "g2-056",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Nous avons discuté tout ___ vers le studio.",
+      "hint": "marcher · 副动词",
+      "answer": "en marchant",
+      "accept": [],
+      "explanationZh": "tout en marchant 表示一边走一边讨论；marcher 的现在分词是 marchant。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en marchant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-057",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "C’est ___ la porte qu’il a trouvé la salle vide.",
+      "hint": "ouvrir · 副动词",
+      "answer": "en ouvrant",
+      "accept": [],
+      "explanationZh": "C’est en ouvrant la porte qu’il a trouvé la salle vide：en + 现在分词说明发现空房间的时机。ouvrir 的现在分词是 ouvrant。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en ouvrant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-058",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle a gagné du temps ___ le métro.",
+      "hint": "prendre · 副动词",
+      "answer": "en prenant",
+      "accept": [],
+      "explanationZh": "en prenant le métro 说明方式：靠坐地铁节省了时间。这里不加 tout：tout en 强调“一边……一边”，常带对比。prendre 的现在分词是 prenant。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en prenant",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "tout en 不表示方式，去掉 tout；解释补充 tout en 的用法。"
+      }
+    },
+    {
+      "id": "g2-059",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "C’est ___ le film que j’ai remarqué une erreur de montage.",
+      "hint": "revoir · 副动词",
+      "answer": "en revoyant",
+      "accept": [],
+      "explanationZh": "C’est en revoyant le film que j’ai remarqué l’erreur：en + 现在分词说明发现的时机。revoir 的现在分词是 revoyant。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en revoyant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-060",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ dans la rue, j’ai rencontré un ancien camarade.",
+      "options": [
+        "En flânant",
+        "En flâné",
+        "En flâne"
+      ],
+      "answer": "En flânant",
+      "accept": [],
+      "explanationZh": "副动词是 en + 现在分词；flâner 的现在分词是 flânant，不是过去分词 flâné，也不是变位形式 flâne。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "En flânant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-061",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Elle a amélioré son français ___ des séries.",
+      "options": [
+        "en regardant",
+        "en regardé",
+        "en regarde"
+      ],
+      "answer": "en regardant",
+      "accept": [],
+      "explanationZh": "en regardant 表示方式；regarder 的现在分词是 regardant，regardé 是过去分词，regarde 是现在时。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en regardant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-062",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ la rue, fais attention aux voitures.",
+      "options": [
+        "En traversant",
+        "En traversé",
+        "En traverse"
+      ],
+      "answer": "En traversant",
+      "accept": [],
+      "explanationZh": "traverser 的现在分词是 traversant；traversé 是过去分词，traverse 是变位形式。副动词的主语就是祈使句里的 tu。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "En traversant",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "与 g2-057 都是「开门发现……」；改为 En traversant la rue, fais attention aux voitures."
+      }
+    },
+    {
+      "id": "g2-063",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ à Chengdu, elle a commencé à filmer.",
+      "options": [
+        "En arrivant",
+        "En arrivé",
+        "En arrive"
+      ],
+      "answer": "En arrivant",
+      "accept": [],
+      "explanationZh": "arriver 的现在分词是 arrivant；arrivé 是过去分词，arrive 是变位形式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "En arrivant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-064",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Nous avons parlé ___ le repas.",
+      "options": [
+        "en préparant",
+        "en préparé",
+        "en prépare"
+      ],
+      "answer": "en préparant",
+      "accept": [],
+      "explanationZh": "préparer 的现在分词是 préparant；en préparant le repas 表示“一边做饭一边聊天”。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "en préparant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-065",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ qu’il pleuvait, nous avons annulé la sortie.",
+      "options": [
+        "Sachant",
+        "Savant",
+        "Saché"
+      ],
+      "answer": "Sachant",
+      "accept": [],
+      "explanationZh": "现在分词可以单独引导原因；savoir 的现在分词是不规则的 sachant，不是 savant（“博学的”）或 saché。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Sachant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-066",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "C’est une photo ___ un tournage à Lyon.",
+      "options": [
+        "représentant",
+        "représenté",
+        "représente"
+      ],
+      "answer": "représentant",
+      "accept": [],
+      "explanationZh": "现在分词 représentant 相当于 qui représente，修饰 photo；représenté 是过去分词，représente 是变位动词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "représentant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-067",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "J’ai vu une actrice ___ un scénario.",
+      "options": [
+        "tenant",
+        "tenu",
+        "tient"
+      ],
+      "answer": "tenant",
+      "accept": [],
+      "explanationZh": "现在分词 tenant 表示“手里拿着”，修饰 actrice；tenu 是过去分词，tient 是现在时变位。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "tenant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-068",
+      "point": "gerondif-participe-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ trop vite, on fait des erreurs.",
+      "options": [
+        "En travaillant",
+        "En travaillé",
+        "En travaille"
+      ],
+      "answer": "En travaillant",
+      "accept": [],
+      "explanationZh": "en travaillant 表示原因或方式；travailler 的现在分词是 travaillant，travaille 是变位形式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "En travaillant",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-069",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Le film ___ je t’ai parlé sort demain.",
+      "options": [
+        "dont",
+        "que",
+        "qui"
+      ],
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "parler de quelque chose 用 dont 代替 de + 先行词：le film dont je t’ai parlé。que 是直接宾语，qui 作主语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-070",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "C’est un réalisateur ___ j’admire beaucoup.",
+      "options": [
+        "que",
+        "dont",
+        "qui"
+      ],
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "admirer 直接接人，先行词 réalisateur 是 admire 的直接宾语，用 que。dont 需要动词带 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-071",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ me plaît dans ce film, c’est la lumière.",
+      "options": [
+        "Ce qui",
+        "Ce que",
+        "Dont"
+      ],
+      "answer": "Ce qui",
+      "accept": [],
+      "explanationZh": "ce qui 在从句里作主语（___ me plaît）；ce que 作宾语，dont 代替 de + 名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Ce qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-072",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ je préfère, c’est la scène finale.",
+      "options": [
+        "Ce que",
+        "Ce qui",
+        "Dont"
+      ],
+      "answer": "Ce que",
+      "accept": [],
+      "explanationZh": "préférer 直接接宾语，ce que 作 préfère 的直接宾语；ce qui 只能作主语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Ce que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-073",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "L’appareil ___ tu as besoin est dans le sac.",
+      "options": [
+        "dont",
+        "que",
+        "qui"
+      ],
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "avoir besoin de 用 dont：l’appareil dont tu as besoin。que 和 qui 都不能代替 de + 名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-074",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Le film ___ elle rêve sort enfin.",
+      "options": [
+        "dont",
+        "que",
+        "qui"
+      ],
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "rêver de 用 dont：le film dont elle rêve。que 是直接宾语，qui 作主语，都不能代替 rêver 后面的 de。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-075",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ m’étonne, c’est son calme.",
+      "options": [
+        "Ce qui",
+        "Ce que",
+        "Dont"
+      ],
+      "answer": "Ce qui",
+      "accept": [],
+      "explanationZh": "étonner 的主语是“这件事”，用 ce qui；ce que 作宾语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Ce qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-076",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Voici la photo ___ je suis le plus fier.",
+      "options": [
+        "dont",
+        "que",
+        "qui"
+      ],
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "être fier de 用 dont：la photo dont je suis fier。que 是直接宾语，qui 作主语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-077",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le musée ___ nous avons visité hier est fermé le lundi.",
+      "hint": "关系代词（visiter 的直接宾语）",
+      "answer": "que",
+      "accept": [],
+      "explanationZh": "visiter 直接接宾语，le musée 是 visité 的直接宾语，用 que：le musée que nous avons visité。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-078",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "C’est une actrice ___ tout le monde parle.",
+      "hint": "关系代词（parler de）",
+      "answer": "dont",
+      "accept": [
+        "de qui"
+      ],
+      "explanationZh": "parler de quelqu’un 用 dont：une actrice dont tout le monde parle。先行词是人，也可以说 de qui。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "先行词是人，de qui 也正确，加入可接受答案。"
+      }
+    },
+    {
+      "id": "g2-079",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "___ me dérange, c’est le bruit de la caméra.",
+      "hint": "关系代词（作主语）",
+      "answer": "Ce qui",
+      "accept": [],
+      "explanationZh": "déranger 的主语是“这件事”，用 ce qui；ce que 只能作宾语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Ce qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-080",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "___ nous voulons, c’est un film plus court.",
+      "hint": "关系代词（作宾语）",
+      "answer": "Ce que",
+      "accept": [],
+      "explanationZh": "vouloir 后面缺直接宾语，用 ce que：ce que nous voulons。ce qui 只能作主语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Ce que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-081",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le projet ___ il s’occupe est presque fini.",
+      "hint": "关系代词（s’occuper de）",
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "s’occuper de 用 dont：le projet dont il s’occupe。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-082",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le chien ___ elle a peur appartient au voisin.",
+      "hint": "关系代词（avoir peur de）",
+      "answer": "dont",
+      "accept": [],
+      "explanationZh": "avoir peur de 用 dont：le chien dont elle a peur。que 是直接宾语，不能代替 de + 名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "dont",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-083",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "___ m’intéresse, c’est la préparation du tournage.",
+      "hint": "关系代词（作主语）",
+      "answer": "Ce qui",
+      "accept": [],
+      "explanationZh": "intéresser 的主语是“这件事”，用 ce qui；ce que 作宾语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "Ce qui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-084",
+      "point": "relatifs-dont-ce-qui",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Je ne comprends pas ___ tu dis.",
+      "hint": "关系代词（作 dire 的宾语）",
+      "answer": "ce que",
+      "accept": [],
+      "explanationZh": "dire 后面缺直接宾语，用 ce que：ce que tu dis。ce qui 只能作主语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce que",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "提示里直接写了答案 ce que，改为「关系代词（作 dire 的宾语）」。"
+      }
+    },
+    {
+      "id": "g2-085",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Il me demande ___ je viens ce soir.",
+      "options": [
+        "si",
+        "que",
+        "ce que"
+      ],
+      "answer": "si",
+      "accept": [],
+      "explanationZh": "一般疑问句“你今晚来吗？”改成间接引语用 si；que 引出陈述，ce que 引出特殊疑问里的宾语。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "si",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-086",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Elle me demande ___ je pense de son film.",
+      "options": [
+        "ce que",
+        "ce qui",
+        "ce dont"
+      ],
+      "answer": "ce que",
+      "accept": [],
+      "explanationZh": "penser quelque chose de…：de son film 已经在句子里，缺的是 penser 的直接宾语，用 ce que。ce qui 作主语，ce dont 代替 de + 名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce que",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释改正：de son film 已在句中，缺的是 penser 的直接宾语。"
+      }
+    },
+    {
+      "id": "g2-087",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Il veut savoir ___ se passe dans la scène finale.",
+      "options": [
+        "ce qui",
+        "ce que",
+        "qui"
+      ],
+      "answer": "ce qui",
+      "accept": [],
+      "explanationZh": "se passer 的主语是“发生的事”，用 ce qui；ce que 作宾语。qui 在间接疑问里问的是“谁”，这里问的是“发生了什么”。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce qui",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "解释改正：qui 在间接疑问里问「谁」，这里问的是「发生了什么」。"
+      }
+    },
+    {
+      "id": "g2-088",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Il me demande ___ partir en vacances cet hiver.",
+      "options": [
+        "où",
+        "si",
+        "que"
+      ],
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "原来的问题是“去哪儿度假？”（Où partir en vacances ?），改成间接引语时保留疑问词 où，后面可以直接接不定式；si 和 que 都不能接不定式。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原句 Il demande où partir 太省略；改为 Il me demande ___ partir en vacances cet hiver."
+      }
+    },
+    {
+      "id": "g2-089",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Elle nous demande ___ fermer la fenêtre.",
+      "options": [
+        "de",
+        "à",
+        "que"
+      ],
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "命令句改成间接引语用 demander de + 不定式：elle nous demande de fermer la fenêtre。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-090",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Il me demande ___ je préfère, le thé ou le café.",
+      "options": [
+        "ce que",
+        "ce qui",
+        "dont"
+      ],
+      "answer": "ce que",
+      "accept": [],
+      "explanationZh": "préférer 缺直接宾语，用 ce que；ce qui 作主语，dont 代替 de + 名词。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce que",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-091",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Le réalisateur nous demande ___ nous sommes prêts.",
+      "options": [
+        "si",
+        "que",
+        "ce que"
+      ],
+      "answer": "si",
+      "accept": [],
+      "explanationZh": "这是一般疑问句的间接引语，用 si。demander que 后面要接虚拟式，ce que 不能直接接 nous sommes prêts。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "si",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-092",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il me répond : « J’arrive dans dix minutes. » Il me répond ___ arrive dans dix minutes.",
+      "hint": "间接引语 · que + 从句",
+      "answer": "qu’il",
+      "accept": [],
+      "explanationZh": "陈述句改成间接引语用 que，直接引语里的 je 变成 il；que 在元音前省音：qu’il arrive。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "qu’il",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题从句主语可以是 il / elle / on，答案不唯一；补上直接引语 « J’arrive dans dix minutes. »"
+      }
+    },
+    {
+      "id": "g2-093",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle me demande : « Qu’est-ce que tu attends ? » Elle me demande ___ j’attends.",
+      "hint": "间接引语 · 作宾语",
+      "answer": "ce que",
+      "accept": [],
+      "explanationZh": "直接问句里的 qu’est-ce que 改成间接引语要变成 ce que：elle me demande ce que j’attends。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce que",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题 qui j’attends、si j’attends 也成立；补上直接引语 « Qu’est-ce que tu attends ? »"
+      }
+    },
+    {
+      "id": "g2-094",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il me demande : « Qu’est-ce qui t’intéresse dans ce film ? » Il me demande ___ m’intéresse dans ce film.",
+      "hint": "间接引语 · 作主语",
+      "answer": "ce qui",
+      "accept": [],
+      "explanationZh": "直接问句里的 qu’est-ce qui 改成间接引语变成 ce qui，作 intéresse 的主语；ce que 作宾语。t’ 也随人称变成 m’。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "ce qui",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "与 g2-087 重复（ce qui se passe）；改为 « Qu’est-ce qui t’intéresse dans ce film ? » → ce qui m’intéresse，同时练人称变化。"
+      }
+    },
+    {
+      "id": "g2-095",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le guide nous demande : « Vous voulez visiter le musée ou le studio ? » Il nous demande ___ nous voulons visiter le musée ou le studio.",
+      "hint": "间接引语 · 一般疑问句",
+      "answer": "si",
+      "accept": [],
+      "explanationZh": "直接引语是一般疑问句（带“还是”的选择问句也一样），改成间接引语用 si；vous 也随之变成 nous。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "si",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题 quand 也成立；补上直接引语，并练 vous → nous。"
+      }
+    },
+    {
+      "id": "g2-096",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il demande : « Où se trouve la sortie ? » Il veut savoir ___ se trouve la sortie.",
+      "hint": "间接引语 · 问地点",
+      "answer": "où",
+      "accept": [],
+      "explanationZh": "直接疑问用 où，改成间接引语仍用 où；主句是现在时，从句时态不变。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "où",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-097",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il me demande : « Quand pars-tu ? » Il me demande ___ je pars.",
+      "hint": "间接引语 · 问时间",
+      "answer": "quand",
+      "accept": [],
+      "explanationZh": "直接疑问用 quand，改成间接引语仍用 quand；主句是现在时，从句时态不变。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "quand",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-098",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Il nous dit : « Ne faites pas de bruit. » Il nous demande ___ ne pas faire de bruit.",
+      "hint": "间接引语 · 命令句",
+      "answer": "de",
+      "accept": [],
+      "explanationZh": "否定命令句改成间接引语用 demander de ne pas + 不定式：nous demande de ne pas faire de bruit。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "de",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-099",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Elle me dit : « Je prends mon appareil. » Elle me dit qu’elle prend ___ appareil.",
+      "hint": "间接引语 · 物主形容词",
+      "answer": "son",
+      "accept": [],
+      "explanationZh": "直接引语里的 mon 指说话人 elle，改成间接引语后要变成 son：elle prend son appareil。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "son",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g2-100",
+      "point": "discours-indirect-present",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Paul me demande : « Tu viens avec moi ? » Paul me demande si je viens avec ___.",
+      "hint": "间接引语 · 人称代词",
+      "answer": "lui",
+      "accept": [],
+      "explanationZh": "直接引语里的 moi 指 Paul，改成间接引语后用 lui：si je viens avec lui。",
+      "source": "original",
+      "author": "deepseek-flash",
+      "status": "online",
+      "review": {
+        "reviewer": "opus-5.5",
+        "reviewedAt": "2026-10-20",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "gpt-6-astra",
+          "effort": "high",
+          "answer": "lui",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

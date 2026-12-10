@@ -1,0 +1,63 @@
+/* AI (Neon's ai.html): the model and what is sent in the toolbar; the conversations in a soft
+   panel on the left; the conversation in a white stage with its composer as the foot.
+   Loaded after ai.css, whose message and file-card rules still apply. */
+html:root .main3 .page3.v8-page.v8-ai { gap: 0; padding: 16px var(--v8-page-x); color: var(--ink); font: 400 var(--t-body)/1.5 var(--font-sans); }
+.v8-ai-split { flex: 1; min-height: 0; display: grid; grid-template-columns: 224px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 14px; }
+
+/* The toolbar. */
+.v8-ai-lead { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.v8-ai-note { min-width: 0; overflow: hidden; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); text-overflow: ellipsis; white-space: nowrap; }
+.topbar .ai-menu-button { height: 28px; min-height: 0; padding: 0 10px 0 12px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); background: rgba(255, 255, 255, 0.86); color: var(--ink); box-shadow: inset 0 1px 2px rgba(58, 54, 48, 0.04); font: 500 var(--t-meta)/1 var(--font-sans); }
+.topbar .ai-menu-button:hover:not(:disabled), .topbar .ai-menu-button[aria-expanded='true'] { background: #fff; }
+.topbar .ai-menu-button:focus-visible { outline: none; border-color: rgba(78, 95, 110, 0.5); box-shadow: 0 0 0 3px var(--slate-ring); }
+.topbar .ai-no-model { color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); white-space: nowrap; }
+.topbar .ai-no-model a { color: var(--slate); }
+
+/* The conversations. */
+.v8-ai-chats { display: flex; flex-direction: column; gap: 10px; padding: 12px; }
+.v8-ai-chats > .btn3.primary { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; }
+.v8-ai-chats > .v8-zone-title { flex: none; margin: 4px 4px 0; }
+.v8-ai-none { margin: 0 4px; color: var(--faint); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+.v8-ai-chats > ul { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; overflow-y: auto; scrollbar-width: none; }
+.v8-ai-chats > ul:empty { display: none; }
+.v8-ai-chats > ul button { box-sizing: border-box; display: flex; flex-direction: column; gap: 1px; width: 100%; padding: 8px 11px; border: 0; border-radius: 10px; background: transparent; color: var(--ink); text-align: left; cursor: default; transition: background-color 140ms ease; }
+.v8-ai-chats > ul button:hover:not(:disabled, [aria-current]) { background: rgba(58, 54, 48, 0.045); }
+.v8-ai-chats > ul button[aria-current] { background: #fff; box-shadow: 0 0 0 0.5px rgba(58, 54, 48, 0.08), 0 1px 3px rgba(45, 42, 38, 0.06); }
+.v8-ai-chats > ul button:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--slate-ring); }
+.v8-ai-chats .ai-chat-title { display: block; overflow: hidden; color: var(--ink); font: 550 var(--t-body)/1.4 var(--font-sans); text-overflow: ellipsis; white-space: nowrap; }
+.v8-ai-chats > ul small { color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-ai-remove { flex: none; align-self: flex-start; margin-top: auto; }
+.v8-ai-chats .ai-delete { flex: none; display: flex; flex-direction: column; align-items: stretch; gap: 8px; margin-top: auto; padding: 10px 11px; border-radius: 10px; background: rgba(255, 255, 255, 0.72); }
+.v8-ai-chats .ai-delete p { overflow: visible; color: var(--ink); font: 400 var(--t-meta)/1.5 var(--font-sans); white-space: normal; }
+.v8-ai-chats .ai-delete .row3 { display: flex; gap: 6px; margin: 0; }
+html:root:not([data-skin='crayon']) .v8-ai-chats .ai-delete .btn3[data-danger] { color: var(--rose); }
+
+/* The conversation. */
+.v8-ai-stage { min-width: 0; min-height: 0; display: flex; flex-direction: column; border: 0.5px solid var(--line); border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.7); overflow: hidden; }
+.v8-ai-stage > .ai-thread { flex: 1; min-height: 0; scrollbar-width: none; }
+.v8-ai-stage > .ai-thread:focus-visible { box-shadow: inset 0 0 0 2px var(--slate-ring); border-radius: var(--r-panel) var(--r-panel) 0 0; }
+.v8-ai-stage .ai-messages { max-width: none; margin: 0; padding: 18px 22px; gap: 14px; }
+.v8-ai-stage .ai-empty { margin: 48px 0 0; color: var(--faint); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+.v8-ai-stage .ai-msg { color: var(--ink); font: 400 var(--t-body)/1.65 var(--font-sans); }
+.v8-ai-stage .ai-msg [lang='fr'] { font-family: var(--font-serif); font-size: 14.5px; line-height: 1.6; }
+.v8-ai-stage .ai-msg.is-user { max-width: 72%; padding: 10px 14px; border-radius: 14px; background: var(--slate-soft); }
+.v8-ai-stage .ai-msg.is-reply { align-self: flex-start; max-width: 78%; padding: 12px 14px; border: 0.5px solid var(--line); border-radius: 14px; background: var(--surface); }
+.v8-ai-stage .ai-msg-meta { color: var(--faint); font: 400 var(--t-micro)/1.4 var(--font-sans); }
+.v8-ai-stage .ai-typing { color: var(--muted); }
+.v8-ai-stage .ai-error { color: var(--rose); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+
+/* The composer: the stage's foot. */
+.v8-ai-stage > .ai-composer { flex: none; max-width: none; margin: 0; gap: 8px; padding: 10px 14px; border-top: 0.5px solid var(--line); background: rgba(243, 241, 236, 0.45); }
+.v8-ai-stage .ai-input { align-items: flex-end; gap: 8px; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+.v8-ai-stage .ai-input:focus-within { box-shadow: none; }
+html:root .main3 .page3 .v8-ai-stage .ai-input textarea { height: 34px; min-height: 34px; padding: 7px 12px; border: 1px solid var(--line-strong); border-radius: var(--r-control); background: rgba(255, 255, 255, 0.86); box-shadow: inset 0 1px 2.5px rgba(58, 54, 48, 0.055), 0 1px 0 rgba(255, 255, 255, 0.8); color: var(--ink); font: 400 var(--t-body)/1.5 var(--font-sans); }
+html:root .main3 .page3 .v8-ai-stage .ai-input textarea:focus-visible { outline: none; background: #fff; border-color: rgba(78, 95, 110, 0.5); box-shadow: 0 0 0 3px var(--slate-ring); }
+html:root .main3 .page3 .v8-ai-stage .ai-input textarea::placeholder { color: var(--faint); font-size: var(--t-meta); }
+.v8-ai-stage .ai-icon-button { width: 30px; height: 30px; margin-bottom: 2px; color: var(--muted); }
+.v8-ai-stage .ai-icon-button:hover:not(:disabled) { background: rgba(58, 54, 48, 0.06); color: var(--ink); }
+.v8-ai-stage .ai-input > .btn3 { flex: none; margin-bottom: 2px; }
+.v8-ai-stage :is(.ai-refusal, .ai-composer-note) { color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+.v8-ai-stage .ai-refusal { color: var(--rose); }
+.v8-ai-stage .ai-file { border: 0.5px solid var(--line); border-radius: 12px; background: rgba(255, 255, 255, 0.8); box-shadow: none; }
+
+@media (max-width: 1120px) { .v8-ai-split { grid-template-columns: 196px minmax(0, 1fr); gap: 12px; } }

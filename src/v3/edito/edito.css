@@ -1,0 +1,24 @@
+/* Édito B2: the book (PDF + tracks) and its dictation, on the tool frame (src/v3/pages/tools7.css).
+   The PDF fills the wide column; the tracks are the index on the right. One screen, no page scroll. */
+.main3 .rd-tool.edito3 { --rd-index: 260px; }
+.edito3-pdf { min-height: 0; overflow: hidden; padding: 0; }
+.edito3-pdf iframe { display: block; width: 100%; height: 100%; border: 0; border-radius: inherit; background: var(--ui-bg); }
+.edito3-pdf > .rd-empty { padding: var(--s-4); }
+.edito3 .rd-index .rd-row > small { margin-inline-start: auto; }
+
+/* Dictation: one surface, the textarea or the comparison in it. */
+.edito3-work { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: calc(var(--skin-surface-pad) + var(--s-2)); scrollbar-width: none; }
+html:root .app3 .main3 .edito3-work textarea { box-sizing: border-box; display: block; width: 100%; height: 100%; min-height: 160px; padding: var(--s-2) var(--s-3); border: 0; border-radius: var(--r-control);
+  background: var(--skin-control-bg); color: var(--ui-ink); font: 400 var(--t-read)/1.6 var(--ui-serif); resize: none; }
+html:root .app3 .main3 .edito3-work textarea:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+.edito3-score { margin: 0 0 var(--s-3); color: var(--ui-ink); font: var(--type-small); font-variant-numeric: tabular-nums; }
+.edito3-diff { margin: 0; color: var(--ui-ink); font: 400 var(--t-read)/1.9 var(--ui-serif); }
+.edito3-diff .is-wrong { color: var(--v-bad); text-decoration: underline wavy; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.edito3-diff .is-wrong s { color: var(--ui-muted); text-decoration-color: var(--ui-faint); }
+.edito3-diff .is-missing { color: var(--v-bad); text-decoration: underline dashed; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.edito3-diff .is-extra { color: var(--ui-muted); text-decoration-color: var(--ui-faint); }
+.edito3-original { margin-top: var(--s-4); }
+.edito3-original summary { color: var(--ui-muted); font: var(--type-small); cursor: default; }
+.edito3-text { margin-top: var(--s-2); font: 400 var(--t-read)/1.7 var(--ui-serif); }
+.edito3-text p { margin: 0 0 var(--s-2); }
+.edito3-missing { display: flex; align-items: center; gap: var(--s-2); margin: 0; color: var(--ui-muted); font: var(--type-body); }

@@ -1,0 +1,523 @@
+{
+  "batch": "grammar-15",
+  "title": "B1 补：作形容词或介词用的过去分词",
+  "createdAt": "2026-12-10",
+  "author": "claude-fable-5-2",
+  "levelBasis": "points.json 的等级（课本 L’atelier 与 CEFR 大纲）",
+  "items": [
+    {
+      "id": "g15-001",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ les circonstances, la réunion est annulée.",
+      "options": [
+        "Vu",
+        "Vues",
+        "Vus"
+      ],
+      "answer": "Vu",
+      "accept": [],
+      "explanationZh": "vu 放在名词前相当于介词（鉴于），不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-002",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Tout le monde est venu, ___ ses deux sœurs.",
+      "options": [
+        "exceptées",
+        "excepté",
+        "exceptés"
+      ],
+      "answer": "excepté",
+      "accept": [],
+      "explanationZh": "excepté 在名词前相当于介词（除了），不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "excepté",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-003",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Tout le monde est venu, ses deux sœurs ___.",
+      "options": [
+        "excepté",
+        "exceptés",
+        "exceptées"
+      ],
+      "answer": "exceptées",
+      "accept": [],
+      "explanationZh": "excepté 放在名词后是形容词，和 sœurs 配合：exceptées。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "exceptées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-004",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Le prix est de 50 euros, taxes ___.",
+      "options": [
+        "comprises",
+        "compris",
+        "comprise"
+      ],
+      "answer": "comprises",
+      "accept": [],
+      "explanationZh": "compris 在名词后要配合：taxes comprises。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "comprises",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-005",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Le prix est de 50 euros, y ___ les taxes.",
+      "options": [
+        "comprises",
+        "compris",
+        "comprise"
+      ],
+      "answer": "compris",
+      "accept": [],
+      "explanationZh": "y compris 在名词前不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "compris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-006",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___, la copie de mon diplôme.",
+      "options": [
+        "Ci-jointe",
+        "Ci-joints",
+        "Ci-joint"
+      ],
+      "answer": "Ci-joint",
+      "accept": [],
+      "explanationZh": "ci-joint 在句首不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Ci-joint",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-007",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Veuillez lire la lettre ___.",
+      "options": [
+        "ci-jointe",
+        "ci-joint",
+        "ci-joints"
+      ],
+      "answer": "ci-jointe",
+      "accept": [],
+      "explanationZh": "ci-joint 在名词后是形容词，和 la lettre 配合：ci-jointe。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ci-jointe",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-008",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les portes sont ___ à partir de vingt heures.",
+      "options": [
+        "fermé",
+        "fermées",
+        "fermés"
+      ],
+      "answer": "fermées",
+      "accept": [],
+      "explanationZh": "作表语的过去分词和主语配合：les portes sont fermées。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fermées",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-009",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "Les documents ___ sont à signer avant lundi.",
+      "options": [
+        "ci-joint",
+        "ci-jointes",
+        "ci-joints"
+      ],
+      "answer": "ci-joints",
+      "accept": [],
+      "explanationZh": "在名词后配合：documents 是阳性复数，ci-joints。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "ci-joints",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-010",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "choice",
+      "prompt": "___ leur âge, ces enfants sont très autonomes.",
+      "options": [
+        "Vu",
+        "Vus",
+        "Voyant"
+      ],
+      "answer": "Vu",
+      "accept": [],
+      "explanationZh": "vu + 名词表示「鉴于、考虑到」，不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Vu",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-011",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "___ à part ces deux erreurs, votre travail est excellent.",
+      "hint": "mettre → 过去分词",
+      "answer": "Mis",
+      "accept": [],
+      "explanationZh": "固定说法 mis à part 放在名词前不变：除了这两个错误。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "Mis",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原题干「___ ces deux erreurs」漏了 à part，不成句；改成「___ à part ces deux erreurs」，重新盲做答 Mis，一致。"
+      }
+    },
+    {
+      "id": "g15-012",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Ces deux erreurs ___ à part, votre travail est excellent.",
+      "hint": "mettre → 过去分词",
+      "answer": "mises",
+      "accept": [],
+      "explanationZh": "mis à part 在名词后要配合：erreurs 是阴性复数，mises。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "mises",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-013",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Une fois la porte ___, il s’est senti en sécurité.",
+      "hint": "fermer → 过去分词",
+      "answer": "fermée",
+      "accept": [],
+      "explanationZh": "分词从句里的过去分词和它的主语 la porte 配合：fermée。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "fermée",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-014",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Étant ___ la situation, nous préférons attendre.",
+      "hint": "donner → 过去分词",
+      "answer": "donné",
+      "accept": [
+        "donnée"
+      ],
+      "explanationZh": "étant donné 在名词前相当于介词，一般不变；配合成 donnée 也被接受。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "donné",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "盲做一致。étant donné 在名词前配合也被接受，donnée 列为可接受答案。"
+      }
+    },
+    {
+      "id": "g15-015",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Les vacances ___, tout le monde reprend le travail.",
+      "hint": "finir → 过去分词",
+      "answer": "finies",
+      "accept": [],
+      "explanationZh": "过去分词和 les vacances（阴性复数）配合：finies。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "finies",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    },
+    {
+      "id": "g15-016",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Merci de signer les deux pièces ci-___.",
+      "hint": "joindre → 过去分词",
+      "answer": "jointes",
+      "accept": [],
+      "explanationZh": "ci-joint 在名词后是形容词，和 les pièces 配合：ci-jointes。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "jointes",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原句 ci-joint 在 trouverez 后可看作副词不变；换成「Merci de signer les deux pièces ci-___」，重新盲做答 jointes，一致。"
+      }
+    },
+    {
+      "id": "g15-017",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Le magasin est ouvert tous les jours, les fêtes ___.",
+      "hint": "excepter → 过去分词",
+      "answer": "exceptées",
+      "accept": [],
+      "explanationZh": "在名词后配合：les fêtes 是阴性复数，exceptées。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "exceptées",
+          "agree": true
+        },
+        "decision": "accept",
+        "note": "原句 le dimanche 是阳性单数，考不出配合；换成 les fêtes，重新盲做答 exceptées，一致。"
+      }
+    },
+    {
+      "id": "g15-018",
+      "point": "participe-passe-preposition",
+      "level": "B1",
+      "type": "cloze",
+      "prompt": "Tous les frais sont remboursés, y ___ la nourriture.",
+      "hint": "comprendre → 过去分词",
+      "answer": "compris",
+      "accept": [],
+      "explanationZh": "y compris 在名词前不变。",
+      "source": "original",
+      "author": "claude-fable-5-2",
+      "status": "online",
+      "review": {
+        "reviewer": "fable-5.2",
+        "reviewedAt": "2026-12-10",
+        "ruleCheck": "pass",
+        "blind": {
+          "model": "claude-opus-5-5",
+          "effort": "medium",
+          "answer": "compris",
+          "agree": true
+        },
+        "decision": "accept"
+      }
+    }
+  ]
+}

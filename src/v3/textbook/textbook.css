@@ -1,0 +1,50 @@
+.textbook3-book { height: 100%; min-height: 0; display: flex; flex-direction: column; }
+.textbook3-outlet { flex: 1; min-height: 0; overflow: auto; }
+.textbook3-media-list { list-style: none; margin: 0; padding: 0; }
+.textbook3-sections { margin: 8px 0 0; padding-left: 24px; }
+.textbook3-sections li { margin: 6px 0; }
+.textbook3-sections [lang='fr'] { font-size: 18px; }
+.textbook3-media-list { display: flex; flex-wrap: wrap; gap: 4px; }
+.textbook3-contents .page3-head > a.btn3 { margin-top: 14px; }
+.textbook3-reader { height: 100%; display: flex; flex-direction: column; min-height: 0; }
+.textbook3-jump { display: flex; align-items: center; gap: 2px; }
+.textbook3-jump input { width: 54px; padding: 4px; font: 14px var(--v-mono); color: var(--v-ink); background: var(--v-paper); border: 1px solid var(--v-line); border-radius: 4px; }
+.textbook3-reading-area { flex: 1; min-height: 0; display: flex; }
+.textbook3-viewport { flex: 1; min-width: 0; min-height: 0; overflow: hidden; padding: 12px; display: flex; align-items: flex-start; justify-content: center; }
+.textbook3-viewport:focus-visible { outline-offset: -3px; }
+.textbook3-viewport.is-zoomed { overflow: auto; display: block; }
+.textbook3-spread { flex: none; display: flex; gap: 16px; position: relative; }
+.textbook3-page { overflow: hidden; flex: none; position: relative; background: var(--v-paper); }
+.textbook3-canvas { position: absolute; inset: 0 auto auto 0; transform-origin: top left; }
+.textbook3-canvas iframe, .textbook3-scan { display: block; position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; user-select: none; }
+.textbook3-hotspot { position: absolute; padding: 0; border: 0; background: transparent; border-radius: 0; }
+.textbook3-hotspot:focus-visible, .textbook3-paragraph:focus-visible { outline: calc(2px / var(--textbook-scale, 1)) solid var(--skin-focus-color); outline-offset: calc(2px / var(--textbook-scale, 1)); border-radius: 0; }
+.textbook3-picture { z-index: 1; }
+.textbook3-text { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.textbook3-paragraph { position: absolute; margin: 0; padding: 0; color: transparent; pointer-events: none; }
+.textbook3-line { position: absolute; display: block; width: max-content; white-space: pre; line-height: 1; color: transparent; transform-origin: top left; pointer-events: auto; cursor: text; user-select: text; }
+.textbook3-line::selection { color: transparent; }
+.textbook3-media { z-index: 3; }
+.textbook3-side { width: 180px; flex: none; overflow: auto; padding: 12px; border-left: 1px solid var(--v-line); }
+.textbook3-side h2 { font-size: 14px; margin: 0 0 8px; }
+.textbook3-side .textbook3-media-list { display: block; }
+.textbook3-warning { margin: 0; padding: 4px 16px; background: var(--v-paper); }
+.textbook3-page-error { position: absolute; inset: auto 0 0; z-index: 4; background: var(--v-paper); color: var(--v-bad); padding: 8px; font-size: 13px; }
+.textbook3-overlay { position: fixed; inset: 16px 16px 16px 224px; width: auto; height: auto; max-width: none; max-height: none; margin: 0; padding: 20px; border: 1px solid var(--v-line); background: var(--v-paper); color: var(--v-ink); overscroll-behavior: contain; }
+.textbook3-overlay::backdrop { background: transparent; }
+.textbook3-overlay-content { display: flex; flex-direction: column; gap: 16px; max-height: 100%; }
+.textbook3-overlay-content > .row3 { flex: none; }
+.textbook3-overlay-content > img, .textbook3-overlay-content > video { display: block; min-height: 0; max-height: calc(100dvh - 130px); width: 100%; object-fit: contain; }
+.textbook3-overlay-content > img { flex: 1; }
+@media (max-width: 1199px) {
+  .textbook3-reading-area { flex-direction: column; }
+  .textbook3-side { width: auto; max-height: 90px; border-left: 0; border-top: 1px solid var(--v-line); padding: 4px 12px; }
+  .textbook3-side h2 { font-size: 12px; margin: 0; }
+  .textbook3-side .textbook3-media-list { display: flex; }
+}
+
+.textbook3-unit-steps { padding: 0 16px 12px; }
+.textbook3-unit-steps ol { margin: 0; padding-left: 1.5em; }
+.textbook3-unit-steps li { padding: 5px 0; }
+.textbook3-unit-steps li > a { display: inline; padding: 0; }
+.textbook3-unit-steps .note3 { margin: 4px 0; }

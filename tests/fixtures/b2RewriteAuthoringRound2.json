@@ -1,0 +1,109 @@
+[
+  {
+    "legacyPrompt": "资料：公园代表认为过量用水必须改变，但维护预算尚未确定，因此不接受今天购买新设备。设备尚未安装，降低用水量只是厂家的预测。\n待改写的完整原文（三句）：\n« Je souscris à l’achat immédiat, mais pas à l’objectif d’économie d’eau. Selon le fabricant, cet équipement a réduit la consommation. Je ne soutiens pas l’achat immédiat parce que le budget d’entretien reste inconnu. »\n请整段改写，输出完整三句。须修正支持对象与效果表述，保留上述事实及句序。第一句仅交换两个完整对象；第二句将已实现的效果改为条件式预期，使用 pourrait réduire 替换原谓语；第三句原样保留。其他词语、标点不得改变。",
+    "authored": {
+      "id": "q18",
+      "type": "rewrite",
+      "prompt": "资料：公园代表认为过量用水必须改变，但维护预算尚未确定，因此不接受今天购买新设备。设备尚未安装，降低用水量只是厂家的预测。\n请整段改写，输出完整三句。须修正支持对象与效果表述，保留上述事实及句序。第一句仅交换两个完整对象；第二句将已实现的效果改为条件式预期，使用 pourrait réduire 替换原谓语；第三句原样保留。其他词语、标点不得改变。",
+      "options": [],
+      "answer": "Je souscris à l’objectif d’économie d’eau, mais pas à l’achat immédiat. Selon le fabricant, cet équipement pourrait réduire la consommation. Je ne soutiens pas l’achat immédiat parce que le budget d’entretien reste inconnu.",
+      "acceptableAnswers": [],
+      "explanation": "须同时修复立场范围与证据强度：支持节水目标不等于同意立即购买；尚未安装的设备不能被写成已经取得节水效果。第三句的预算理由已经正确解释购买上的保留，无须改动。",
+      "conceptKey": "表达同意与反对",
+      "difficulty": 4,
+      "rewriteSource": "Je souscris à l’achat immédiat, mais pas à l’objectif d’économie d’eau. Selon le fabricant, cet équipement a réduit la consommation. Je ne soutiens pas l’achat immédiat parce que le budget d’entretien reste inconnu."
+    }
+  },
+  {
+    "legacyPrompt": "记录：商店换用可重复使用的箱子后，包装垃圾由每周40公斤降至25公斤；同期供货量也由100箱降至60箱。现有记录无法分离这两项变化的影响。下一轮只安排一次比较，以检验箱子的独立作用。\n待改写的完整原文（三句）：\n« Les caisses ont réduit les déchets. L’effet propre des caisses est démontré parce que le volume des livraisons a aussi baissé. Il serait donc préférable de généraliser immédiatement leur usage. »\n将整段修订为符合记录的报告，输出完整三句，保留句序。第一句保留 les déchets，使用 diminuer 的复合过去时描述观察，不保留未经证实的原因。第二句仅在 est démontré／reste incertain 中选择，其余不变。第三句保留 Il serait donc préférable de，将后面的行动替换为以下一项：comparer des périodes avec et sans ces caisses à volume de livraisons identique／comparer des périodes avec des caisses et des volumes de livraisons différents／acheter davantage de caisses。所选行动内部不变，不添加其他内容。",
+    "authored": {
+      "id": "q19",
+      "type": "rewrite",
+      "prompt": "记录：商店换用可重复使用的箱子后，包装垃圾由每周40公斤降至25公斤；同期供货量也由100箱降至60箱。现有记录无法分离这两项变化的影响。下一轮只安排一次比较，以检验箱子的独立作用。\n将整段修订为符合记录的报告，输出完整三句，保留句序。第一句保留 les déchets，使用 diminuer 的复合过去时描述观察，不保留未经证实的原因。第二句仅在 est démontré／reste incertain 中选择，其余不变。第三句保留 Il serait donc préférable de，将后面的行动替换为以下一项：comparer des périodes avec et sans ces caisses à volume de livraisons identique／comparer des périodes avec des caisses et des volumes de livraisons différents／acheter davantage de caisses。所选行动内部不变，不添加其他内容。",
+      "options": [],
+      "answer": "Les déchets ont diminué. L’effet propre des caisses reste incertain parce que le volume des livraisons a aussi baissé. Il serait donc préférable de comparer des périodes avec et sans ces caisses à volume de livraisons identique.",
+      "acceptableAnswers": [],
+      "explanation": "第一层修复是区分观察与归因：垃圾确实减少，但供货量下降也可能有影响。第二层是让行动回应证据缺口：在供货量相同的条件下比较有无这些箱子的情况，而不是同时改变两项因素或直接增购。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 4,
+      "rewriteSource": "Les caisses ont réduit les déchets. L’effet propre des caisses est démontré parce que le volume des livraisons a aussi baissé. Il serait donc préférable de généraliser immédiatement leur usage."
+    }
+  },
+  {
+    "legacyPrompt": "资料：图书馆代表支持节能，但不接受立即取消晚间开放，因为晚间读者白天都在工作。分区照明测试必须在灯具检修后进行；检修已结束，测试尚未开始。代表要求先取得测试结果，再讨论是否调整开放时间，不能预先决定削减服务。\n待改写的完整原文（三句）：\n« Je souscris à l’objectif de réduction de la consommation d’énergie, mais pas à la suppression immédiate des ouvertures du soir. Les lecteurs du soir ne peuvent pas venir en journée parce que je conteste cette suppression. Il serait donc préférable de réduire les horaires, puis de tester un éclairage par zone. »\n请改写整个段落，输出完整三句。第一句原样保留；第二句保留 parce que 及两个分句内部词语，修正主句与原因从句的关系；第三句保留 Il serait donc préférable de，从下列行动中选两项必要的后续行动并排序，以“行动一, puis de 行动二”连接：faire réviser les lampes／tester un éclairage par zone／réexaminer les horaires à partir des résultats。除上述修改及必要的句首大小写外，不改变其他文字或标点。",
+    "authored": {
+      "id": "q20",
+      "type": "rewrite",
+      "prompt": "资料：图书馆代表支持节能，但不接受立即取消晚间开放，因为晚间读者白天都在工作。分区照明测试必须在灯具检修后进行；检修已结束，测试尚未开始。代表要求先取得测试结果，再讨论是否调整开放时间，不能预先决定削减服务。\n请改写整个段落，输出完整三句。第一句原样保留；第二句保留 parce que 及两个分句内部词语，修正主句与原因从句的关系；第三句保留 Il serait donc préférable de，从下列行动中选两项必要的后续行动并排序，以“行动一, puis de 行动二”连接：faire réviser les lampes／tester un éclairage par zone／réexaminer les horaires à partir des résultats。除上述修改及必要的句首大小写外，不改变其他文字或标点。",
+      "options": [],
+      "answer": "Je souscris à l’objectif de réduction de la consommation d’énergie, mais pas à la suppression immédiate des ouvertures du soir. Je conteste cette suppression parce que les lecteurs du soir ne peuvent pas venir en journée. Il serait donc préférable de tester un éclairage par zone, puis de réexaminer les horaires à partir des résultats.",
+      "acceptableAnswers": [],
+      "explanation": "须修正两项独立关系：读者白天无法到馆是反对取消晚间开放的理由，不是反对造成的结果；后续行动须结合实际进度，先测试，再根据结果重议时间，不能重复已经完成的检修或预先决定缩短开放。",
+      "conceptKey": "论证组织",
+      "difficulty": 4,
+      "rewriteSource": "Je souscris à l’objectif de réduction de la consommation d’énergie, mais pas à la suppression immédiate des ouvertures du soir. Les lecteurs du soir ne peuvent pas venir en journée parce que je conteste cette suppression. Il serait donc préférable de réduire les horaires, puis de tester un éclairage par zone."
+    }
+  },
+  {
+    "legacyPrompt": "资料：电子终端试用期间，纸张消耗下降，同期表格页数也减少了；记录无法分离两项变化的作用。代表赞同少用纸，但不接受立即取消纸质表格，因为部分用户还不会操作终端。终端已安装，培训尚未开展；实施规则要求先培训并确认这些用户能使用终端，再取消纸质表格。\n待改写的完整原文（四句）：\n« Je souscris à la suppression immédiate des formulaires papier, mais pas à l’objectif de réduction de la consommation de papier. Les bornes ont réduit la consommation de papier. L’effet propre des bornes est démontré parce que le nombre de pages des formulaires a aussi diminué. Certains usagers ne savent pas encore utiliser les bornes ; il serait donc préférable de supprimer les formulaires papier, puis de former ces usagers. »\n改写整个段落，输出完整四句，依次保留立场、观察、归因判断、行动建议。须修正支持范围、证据限度以及建议的范围和顺序。\n第一句只交换两个完整对象。第二句保留 la consommation de papier，以 diminuer 的复合过去时表达观察，不保留未经证实的归因。第三句仅在 est démontré／reste incertain 中选择，其余不变。第四句保留分号前的事实及 il serait donc préférable，从以下行动中选出符合资料的三项并排序：installer les bornes／former ces usagers／vérifier leur capacité à utiliser les bornes／supprimer les formulaires papier。每项前加 de，必要时省音；三项用“de 行动一, puis de 行动二, puis de 行动三”连接。所选行动内部不变，不添加其他内容；保留其余标点。",
+    "authored": {
+      "id": "q22",
+      "type": "rewrite",
+      "prompt": "资料：电子终端试用期间，纸张消耗下降，同期表格页数也减少了；记录无法分离两项变化的作用。代表赞同少用纸，但不接受立即取消纸质表格，因为部分用户还不会操作终端。终端已安装，培训尚未开展；实施规则要求先培训并确认这些用户能使用终端，再取消纸质表格。\n改写整个段落，输出完整四句，依次保留立场、观察、归因判断、行动建议。须修正支持范围、证据限度以及建议的范围和顺序。\n第一句只交换两个完整对象。第二句保留 la consommation de papier，以 diminuer 的复合过去时表达观察，不保留未经证实的归因。第三句仅在 est démontré／reste incertain 中选择，其余不变。第四句保留分号前的事实及 il serait donc préférable，从以下行动中选出符合资料的三项并排序：installer les bornes／former ces usagers／vérifier leur capacité à utiliser les bornes／supprimer les formulaires papier。每项前加 de，必要时省音；三项用“de 行动一, puis de 行动二, puis de 行动三”连接。所选行动内部不变，不添加其他内容；保留其余标点。",
+      "options": [],
+      "answer": "Je souscris à l’objectif de réduction de la consommation de papier, mais pas à la suppression immédiate des formulaires papier. La consommation de papier a diminué. L’effet propre des bornes reste incertain parce que le nombre de pages des formulaires a aussi diminué. Certains usagers ne savent pas encore utiliser les bornes ; il serait donc préférable de former ces usagers, puis de vérifier leur capacité à utiliser les bornes, puis de supprimer les formulaires papier.",
+      "acceptableAnswers": [],
+      "explanation": "须协调三层论证：支持减纸目标不等于支持立即撤掉纸表；用纸下降不能独立证明终端有效，因为表格也变短了；行动必须回应用户能力限制，先培训、再确认能够操作，最后才取消纸表。终端已经安装，不应重复安排。",
+      "conceptKey": "论证组织",
+      "difficulty": 5,
+      "rewriteSource": "Je souscris à la suppression immédiate des formulaires papier, mais pas à l’objectif de réduction de la consommation de papier. Les bornes ont réduit la consommation de papier. L’effet propre des bornes est démontré parce que le nombre de pages des formulaires a aussi diminué. Certains usagers ne savent pas encore utiliser les bornes ; il serait donc préférable de supprimer les formulaires papier, puis de former ces usagers."
+    }
+  },
+  {
+    "legacyPrompt": "资料：学校代表认为旧供暖系统需要更新，但采购规则规定，设备通过校内试用后才能购买。新设备尚未投入使用；节省燃料只是厂家的预测，没有实测结果。旧管道是否兼容仍未确定，必须先完成检查才能开始试用。本轮会议只决定试用前及试用阶段的行动，不作采购决定。\n待改写的完整原文（四句）：\n« Je souscris à l’achat immédiat de cet appareil, mais pas au renouvellement du système de chauffage. Selon le fabricant, cet appareil a réduit la consommation de combustible. Les conduites ne sont pas encore vérifiées parce que l’essai ne peut pas commencer. Il serait donc préférable d’acheter l’appareil, puis de tester l’appareil. »\n请改写整个段落，输出完整四句，保留句序，自行修正立场范围、证据强度、因果方向及当前行动范围。\n第一句只可交换两个对象，随对象保留 à l’achat／au renouvellement 的介词形式。第二句谓语只可在 a réduit／permettrait de réduire 中选择，其余不变。第三句保留两个分句内部词语及 parce que，自行判断哪个分句说明原因；允许采用“主句 parce que 原因从句.”或“Parce que 原因从句, 主句.”两种排列，相应调整句首大小写。第四句保留 Il serait donc préférable，从下列行动中选两项并自行排序：acheter l’appareil／tester l’appareil／faire vérifier les conduites。每项前使用 de，必要时省音，两项之间用逗号和 puis。\n除上述变换外，不增删词语，不改变其余标点。",
+    "authored": {
+      "id": "q23",
+      "type": "rewrite",
+      "prompt": "资料：学校代表认为旧供暖系统需要更新，但采购规则规定，设备通过校内试用后才能购买。新设备尚未投入使用；节省燃料只是厂家的预测，没有实测结果。旧管道是否兼容仍未确定，必须先完成检查才能开始试用。本轮会议只决定试用前及试用阶段的行动，不作采购决定。\n请改写整个段落，输出完整四句，保留句序，自行修正立场范围、证据强度、因果方向及当前行动范围。\n第一句只可交换两个对象，随对象保留 à l’achat／au renouvellement 的介词形式。第二句谓语只可在 a réduit／permettrait de réduire 中选择，其余不变。第三句保留两个分句内部词语及 parce que，自行判断哪个分句说明原因；允许采用“主句 parce que 原因从句.”或“Parce que 原因从句, 主句.”两种排列，相应调整句首大小写。第四句保留 Il serait donc préférable，从下列行动中选两项并自行排序：acheter l’appareil／tester l’appareil／faire vérifier les conduites。每项前使用 de，必要时省音，两项之间用逗号和 puis。\n除上述变换外，不增删词语，不改变其余标点。",
+      "options": [],
+      "answer": "Je souscris au renouvellement du système de chauffage, mais pas à l’achat immédiat de cet appareil. Selon le fabricant, cet appareil permettrait de réduire la consommation de combustible. L’essai ne peut pas commencer parce que les conduites ne sont pas encore vérifiées. Il serait donc préférable de faire vérifier les conduites, puis de tester l’appareil.",
+      "acceptableAnswers": [
+        "Je souscris au renouvellement du système de chauffage, mais pas à l’achat immédiat de cet appareil. Selon le fabricant, cet appareil permettrait de réduire la consommation de combustible. Parce que les conduites ne sont pas encore vérifiées, l’essai ne peut pas commencer. Il serait donc préférable de faire vérifier les conduites, puis de tester l’appareil."
+      ],
+      "explanation": "支持更新系统不等于支持立即采购。设备尚未使用，节能只是预测，因此给定形式中应选 permettrait de réduire。未完成管道检查是试用无法开始的原因；原因从句前置或后置都成立。当前建议须先检查、再试用，不能提前加入采购决定。",
+      "conceptKey": "论证组织",
+      "difficulty": 5,
+      "rewriteSource": "Je souscris à l’achat immédiat de cet appareil, mais pas au renouvellement du système de chauffage. Selon le fabricant, cet appareil a réduit la consommation de combustible. Les conduites ne sont pas encore vérifiées parce que l’essai ne peut pas commencer. Il serait donc préférable d’acheter l’appareil, puis de tester l’appareil."
+    }
+  },
+  {
+    "legacyPrompt": "资料：代表认为湿地需要修复，但要求游客活动避开筑巢区。修复后记录到鸟类数量上升；同期附近地区也开始禁猎，现有记录不能区分两者各自的影响。部分步道仍穿过筑巢区，保护区域尚未划定。管理规则要求先明确保护边界，只开放不进入保护区的步道。\n待改写的完整原文（四句）：\n« Je souscris à l’ouverture immédiate de tous les sentiers, mais pas à la restauration de la zone humide. Les travaux ont fait augmenter le nombre d’oiseaux. L’effet propre des travaux est démontré parce que la chasse a aussi été interdite à proximité. Certains sentiers traversent encore les zones de nidification ; il serait donc préférable d’ouvrir tous les sentiers, puis de délimiter les zones protégées. »\n请改写整个段落，输出完整四句并保留句序。须自行修复立场范围、证据限度以及行动的范围和先后。\n第一句只可交换两个完整对象。第二句保留 le nombre d’oiseaux，以 augmenter 的复合过去时描述已观察到的变化，删除资料不能支持的归因，不添加其他词语。第三句仅在 est démontré／reste incertain 中选择，其余文字及语序不变。第四句保留分号前的事实和 il serait donc préférable，从以下行动中选两项并自行排序：ouvrir tous les sentiers／ouvrir les sentiers hors des zones protégées／délimiter les zones protégées。每项前使用 de，必要时省音，中间用逗号和 puis。\n除上述变换及必要的句首大小写调整外，其他词语和标点不变。",
+    "authored": {
+      "id": "q24",
+      "type": "rewrite",
+      "prompt": "资料：代表认为湿地需要修复，但要求游客活动避开筑巢区。修复后记录到鸟类数量上升；同期附近地区也开始禁猎，现有记录不能区分两者各自的影响。部分步道仍穿过筑巢区，保护区域尚未划定。管理规则要求先明确保护边界，只开放不进入保护区的步道。\n请改写整个段落，输出完整四句并保留句序。须自行修复立场范围、证据限度以及行动的范围和先后。\n第一句只可交换两个完整对象。第二句保留 le nombre d’oiseaux，以 augmenter 的复合过去时描述已观察到的变化，删除资料不能支持的归因，不添加其他词语。第三句仅在 est démontré／reste incertain 中选择，其余文字及语序不变。第四句保留分号前的事实和 il serait donc préférable，从以下行动中选两项并自行排序：ouvrir tous les sentiers／ouvrir les sentiers hors des zones protégées／délimiter les zones protégées。每项前使用 de，必要时省音，中间用逗号和 puis。\n除上述变换及必要的句首大小写调整外，其他词语和标点不变。",
+      "options": [],
+      "answer": "Je souscris à la restauration de la zone humide, mais pas à l’ouverture immédiate de tous les sentiers. Le nombre d’oiseaux a augmenté. L’effet propre des travaux reste incertain parce que la chasse a aussi été interdite à proximité. Certains sentiers traversent encore les zones de nidification ; il serait donc préférable de délimiter les zones protégées, puis d’ouvrir les sentiers hors des zones protégées.",
+      "acceptableAnswers": [],
+      "explanation": "支持湿地修复不等于支持立即开放所有步道。鸟类数量增加是观察结果，但同期禁猎使工程的独立作用仍无法确定。第三句用 des travaux 明确归因对象，不依赖已被删除的复数先行词。建议既须先划定保护边界，又须限制开放范围；只调整顺序而仍开放全部步道不符合资料。",
+      "conceptKey": "原因与结果深化",
+      "difficulty": 5,
+      "rewriteSource": "Je souscris à l’ouverture immédiate de tous les sentiers, mais pas à la restauration de la zone humide. Les travaux ont fait augmenter le nombre d’oiseaux. L’effet propre des travaux est démontré parce que la chasse a aussi été interdite à proximité. Certains sentiers traversent encore les zones de nidification ; il serait donc préférable d’ouvrir tous les sentiers, puis de délimiter les zones protégées."
+    }
+  },
+  {
+    "legacyPrompt": "资料：协会代表认为废旧衣物应得到再利用，但不接受把所有衣物不经分拣直接出口。试运期间，仅运输环节的排放下降；清洗和再加工环节尚无数据，因此还不能评价整个流程的环境表现。当地维修店只接收已经分拣、适合修补的衣物，目前尚未分拣。本轮只安排向当地维修店交付衣物的准备与交付工作，不决定其余衣物的去向。\n待改写的完整原文（六句；以下法语引号内全部文字均为改写对象）：\n« Je souscris à l’exportation de tous les vêtements sans tri, mais pas à l’objectif de réemploi des textiles. Le bilan environnemental global s’est amélioré. Les émissions liées au transport ont diminué. Les données sur le nettoyage et la transformation manquent encore. Il serait préférable d’envoyer tous les vêtements aux ateliers locaux, puis de trier les vêtements. Les ateliers locaux acceptent uniquement les vêtements déjà triés et réparables. »\n请将上述完整段落改写为三句法语，答案必须包含改写后的全部三句，不是仅填写连接词或修改片段。三句依次处理立场、证据、行动；自行判断赞同范围、观察能支持什么结论，以及建议如何回应接收条件。\n① 第一句改写原文第一句：保留 Je souscris à… mais pas à…，只重新分配两个完整对象，mais 前加逗号。\n② 第二句合并原文第二至第四句，使用 certes、toutefois、car 各一次，自行判断连接位置。保留运输排放和缺失数据两个事实的全部词语；关于整体环境表现，只能使用 le bilan environnemental global 加上 s’est amélioré 或 ne peut pas encore être évalué，自行选择。certes、toutefois 均置于各自分句开头，car 引出的分句紧跟它所解释的判断。\n③ 第三句合并并改写原文第五、第六句，使用 par conséquent 一次，自行安排接收条件与建议的顺序。完整保留接收条件分句及 il serait préférable；从下列行动中选两项并排序：envoyer tous les vêtements aux ateliers locaux／trier les vêtements／envoyer les vêtements réparables aux ateliers locaux／exporter les vêtements restants。每项行动前使用 de，必要时省音，两项之间使用 puis。\n不得添加其他内容。统一标点：toutefois、par conséquent 前用分号、后用逗号；certes 后、car 前、puis 前用逗号；每句末用句号。仅作必要的句首大小写调整。",
+    "authored": {
+      "id": "q25",
+      "type": "rewrite",
+      "prompt": "资料：协会代表认为废旧衣物应得到再利用，但不接受把所有衣物不经分拣直接出口。试运期间，仅运输环节的排放下降；清洗和再加工环节尚无数据，因此还不能评价整个流程的环境表现。当地维修店只接收已经分拣、适合修补的衣物，目前尚未分拣。本轮只安排向当地维修店交付衣物的准备与交付工作，不决定其余衣物的去向。\n请将上述完整段落改写为三句法语，答案必须包含改写后的全部三句，不是仅填写连接词或修改片段。三句依次处理立场、证据、行动；自行判断赞同范围、观察能支持什么结论，以及建议如何回应接收条件。\n① 第一句改写原文第一句：保留 Je souscris à… mais pas à…，只重新分配两个完整对象，mais 前加逗号。\n② 第二句合并原文第二至第四句，使用 certes、toutefois、car 各一次，自行判断连接位置。保留运输排放和缺失数据两个事实的全部词语；关于整体环境表现，只能使用 le bilan environnemental global 加上 s’est amélioré 或 ne peut pas encore être évalué，自行选择。certes、toutefois 均置于各自分句开头，car 引出的分句紧跟它所解释的判断。\n③ 第三句合并并改写原文第五、第六句，使用 par conséquent 一次，自行安排接收条件与建议的顺序。完整保留接收条件分句及 il serait préférable；从下列行动中选两项并排序：envoyer tous les vêtements aux ateliers locaux／trier les vêtements／envoyer les vêtements réparables aux ateliers locaux／exporter les vêtements restants。每项行动前使用 de，必要时省音，两项之间使用 puis。\n不得添加其他内容。统一标点：toutefois、par conséquent 前用分号、后用逗号；certes 后、car 前、puis 前用逗号；每句末用句号。仅作必要的句首大小写调整。",
+      "options": [],
+      "answer": "Je souscris à l’objectif de réemploi des textiles, mais pas à l’exportation de tous les vêtements sans tri. Certes, les émissions liées au transport ont diminué ; toutefois, le bilan environnemental global ne peut pas encore être évalué, car les données sur le nettoyage et la transformation manquent encore. Les ateliers locaux acceptent uniquement les vêtements déjà triés et réparables ; par conséquent, il serait préférable de trier les vêtements, puis d’envoyer les vêtements réparables aux ateliers locaux.",
+      "acceptableAnswers": [],
+      "explanation": "整段六句须改写为完整三句。支持再利用目标不等于接受不经分拣全部出口；运输排放下降只是局部观察，缺失其他环节的数据限制了整体评价。维修店的接收条件构成行动建议的依据：先分拣，再只交付可修补衣物。本轮不决定剩余衣物的出口，也不能把全部衣物送往维修店。",
+      "conceptKey": "论证组织",
+      "difficulty": 5,
+      "rewriteSource": "Je souscris à l’exportation de tous les vêtements sans tri, mais pas à l’objectif de réemploi des textiles. Le bilan environnemental global s’est amélioré. Les émissions liées au transport ont diminué. Les données sur le nettoyage et la transformation manquent encore. Il serait préférable d’envoyer tous les vêtements aux ateliers locaux, puis de trier les vêtements. Les ateliers locaux acceptent uniquement les vêtements déjà triés et réparables."
+    }
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "documents": [
+    {
+      "id": "s-01",
+      "level": "B1",
+      "titleFr": "Téléphones interdits en salle",
+      "textFr": "Depuis le mois de septembre, un cinéma de quartier à Bordeaux demande aux spectateurs d’éteindre leur téléphone avant la séance. Ceux qui refusent peuvent laisser leur appareil à l’accueil. La direction explique que les écrans allumés dérangent les autres spectateurs et gâchent parfois les moments les plus forts du film. Certains clients trouvent la mesure normale : ils viennent au cinéma pour être tranquilles. D’autres protestent : ils ont des enfants à garder ou un travail qui demande d’être joignables. La direction promet d’en discuter avec ses clients avant de changer les règles.",
+      "questionFr": "Selon vous, cette interdiction est-elle une bonne idée ? Justifiez votre point de vue.",
+      "questionZh": "你认为电影院禁止使用手机是个好主意吗？请说明理由。",
+      "anglesZh": ["支持：影厅更安静，大家能专心看电影，也尊重其他观众。", "反对：有人要随时联系家人或处理工作，一刀切不方便。"]
+    },
+    {
+      "id": "s-02",
+      "level": "B1",
+      "titleFr": "Un club photo sans écran",
+      "textFr": "Dans un lycée de Chengdu, le club photo vient de changer ses règles : les débutants doivent travailler avec un appareil argentique et des pellicules. Impossible de voir le résultat avant de développer la pellicule. Le professeur explique que les élèves apprennent ainsi à réfléchir avant de déclencher. Certains parents trouvent l’idée intéressante, mais ils s’inquiètent du prix des pellicules et du temps nécessaire pour les faire développer. Des élèves regrettent aussi le téléphone, plus rapide pour essayer et partager. Le club prête un appareil aux élèves qui n’en ont pas, mais les pellicules restent à leur charge.",
+      "questionFr": "Selon vous, est-il préférable de débuter la photographie avec un appareil argentique ? Justifiez votre point de vue.",
+      "questionZh": "你认为初学摄影应该从胶片相机开始吗？请说明理由。",
+      "anglesZh": ["支持：拍得慢才会先想再按快门，也更认真看待每一张照片。", "反对：胶片和冲洗太贵，反馈又慢，手机同样能练构图。"]
+    },
+    {
+      "id": "s-03",
+      "level": "B1",
+      "titleFr": "Les marchés de nuit ferment plus tôt",
+      "textFr": "À Chengdu, la mairie a demandé aux marchés de nuit du centre de fermer à 22 h. Les habitants des rues voisines se plaignaient du bruit et des odeurs. Beaucoup dorment mieux depuis quelques semaines, et certains disent qu’ils n’osaient plus ouvrir leurs fenêtres le soir. Mais les vendeurs de brochettes et les petits commerçants disent qu’ils perdent leurs meilleurs clients, ceux qui sortent tard. Les étudiants aussi sont tristes : ces marchés étaient leur lieu de rencontre. La mairie promet une réunion avec les associations de quartier.",
+      "questionFr": "Selon vous, les marchés de nuit doivent-ils fermer plus tôt ? Justifiez votre point de vue.",
+      "questionZh": "你认为夜市应该提早收摊吗？请说明理由。",
+      "anglesZh": ["支持：居民需要安静和睡眠，卫生和噪音问题也该管。", "反对：小贩靠深夜客人挣钱，夜市也是城市生活的一部分。"]
+    },
+    {
+      "id": "s-04",
+      "level": "B1",
+      "titleFr": "Photos interdites au musée",
+      "textFr": "Le musée d’art moderne de Chengdu interdit désormais les photos dans ses salles. Les visiteurs doivent ranger leur téléphone et leur appareil. La direction veut protéger les œuvres, que les flashs abîment, et permettre à chacun de regarder tranquillement. Certains visiteurs comprennent : ils trouvent qu’on passe trop de temps à photographier au lieu de voir. D’autres sont déçus : une photo est un souvenir, et parfois le seul moyen de partager une exposition avec des amis. Le musée a reçu beaucoup de messages et réfléchit à un espace où les photos seraient autorisées.",
+      "questionFr": "Selon vous, faut-il interdire les photos dans les musées ? Justifiez votre point de vue.",
+      "questionZh": "你认为博物馆应该禁止拍照吗？请说明理由。",
+      "anglesZh": ["支持：不拍照才能真正看作品，也能保护画作和其他观众。", "反对：照片是纪念，也是和朋友分享展览的方式，禁止很难执行。"]
+    },
+    {
+      "id": "s-05",
+      "level": "B1",
+      "titleFr": "Une famille d’accueil trop stricte ?",
+      "textFr": "Je m’appelle Lina et j’ai passé un mois dans une famille française. Les repas étaient obligatoires et je devais rentrer avant 22 h. Le soir, la famille regardait la télévision ensemble et je devais éteindre mon téléphone à table. J’ai beaucoup parlé français et je me suis sentie en sécurité. Mais je n’ai pas pu visiter la ville le soir avec mes amis. Une amie, elle, a loué une chambre seule : plus libre, mais elle parlait moins français. Je ne sais pas quelle formule recommander aux futurs étudiants.",
+      "questionFr": "Selon vous, vivre dans une famille d’accueil est-il la meilleure formule pour un séjour linguistique ? Justifiez votre point de vue.",
+      "questionZh": "你认为语言游学住寄宿家庭是最好的选择吗？请说明理由。",
+      "anglesZh": ["支持：每天都要说法语，有人照顾，生活也有安全感。", "反对：规矩多、自由少，独自租房更独立但练习机会少。"]
+    },
+    {
+      "id": "s-06",
+      "level": "B1",
+      "titleFr": "Écouter un livre, est-ce lire ?",
+      "textFr": "Les livres audio ont beaucoup de succès en France. On peut écouter un roman dans le métro ou en marchant. Les éditeurs en vendent de plus en plus, notamment des romans policiers et des essais. Certains lecteurs disent qu’ils lisent plus qu’avant, surtout les longs classiques. D’autres pensent que ce n’est pas vraiment de la lecture : on ne voit pas l’orthographe, on va plus vite et on oublie les phrases. Une bibliothécaire propose de mélanger les deux : écouter un chapitre, puis lire le suivant. Le débat reste ouvert.",
+      "questionFr": "Selon vous, écouter un livre audio, est-ce vraiment lire ? Justifiez votre point de vue.",
+      "questionZh": "你认为听有声书算真正意义上的阅读吗？请说明理由。",
+      "anglesZh": ["支持：能读更多书，通勤时也能利用时间，对阅读困难的人很友好。", "反对：看不到拼写，容易走神，长篇内容也记不牢。"]
+    },
+    {
+      "id": "s-07",
+      "level": "B1",
+      "titleFr": "La semaine de quatre jours",
+      "textFr": "Une entreprise de Nantes a testé la semaine de quatre jours pendant six mois. Les employés travaillent plus longtemps chaque jour, mais ils ont un jour libre. Beaucoup se disent moins fatigués et plus efficaces. Pourtant, quelques clients se plaignent : ils ne trouvent plus personne le vendredi. Les responsables du service client ont dû changer leurs horaires, et certains employés trouvent la journée trop longue. Les salaires n’ont pas changé, mais les projets doivent avancer en quatre jours. L’entreprise doit décider si elle continue l’expérience.",
+      "questionFr": "Selon vous, la semaine de quatre jours est-elle une bonne idée pour toutes les entreprises ? Justifiez votre point de vue.",
+      "questionZh": "你认为四天工作制对所有企业都是好主意吗？请说明理由。",
+      "anglesZh": ["支持：多一天休息，效率更高，也更容易留住员工。", "反对：每天工时变长，客户周五找不到人，有些行业很难照搬。"]
+    },
+    {
+      "id": "s-08",
+      "level": "B1",
+      "titleFr": "Un cours de français sans chinois",
+      "textFr": "À Chengdu, une école de langues propose des cours de français entièrement en français, même pour les débutants. Le professeur utilise des images et des gestes. Les élèves qui essaient disent qu’ils ont peur au début, puis qu’ils progressent vite et qu’ils osent parler. Les professeurs répètent davantage et parlent plus lentement. Mais plusieurs abandonnent la première semaine, découragés. Une étudiante explique qu’elle avait besoin d’une explication en chinois pour comprendre la grammaire. L’école a reçu des avis très différents et pense à créer deux groupes.",
+      "questionFr": "Selon vous, faut-il enseigner le français uniquement en français dès le début ? Justifiez votre point de vue.",
+      "questionZh": "你认为法语课应该从一开始就全用法语教吗？请说明理由。",
+      "anglesZh": ["支持：沉浸式环境进步快，能逼自己开口，接近真实交流。", "反对：语法和抽象词难懂，初学者容易受挫甚至放弃。"]
+    },
+    {
+      "id": "s-09",
+      "level": "B1",
+      "titleFr": "Trottinettes : la ville durcit les règles",
+      "textFr": "À Chengdu, les trottinettes électriques en libre-service sont très pratiques pour rentrer chez soi. Mais elles roulent souvent sur les trottoirs et certaines restent au milieu du chemin. La ville veut maintenant obliger les utilisateurs à les garer dans des espaces prévus. Les associations de piétons sont contentes : elles racontent que des passants ont été frôlés plusieurs fois. Les utilisateurs trouvent la mesure compliquée, surtout le soir, quand les espaces sont loin. Les entreprises de trottinettes disent qu’elles ont besoin de temps. La ville doit voter le nouveau règlement le mois prochain.",
+      "questionFr": "Selon vous, faut-il mieux encadrer les trottinettes électriques en libre-service ? Justifiez votre point de vue.",
+      "questionZh": "你认为应该更严格地管理共享电动滑板车吗？请说明理由。",
+      "anglesZh": ["支持：人行道更安全，乱停乱放有人管，事故责任也更清楚。", "反对：最后一段路很方便，还车点太少、规则太麻烦会让人放弃。"]
+    },
+    {
+      "id": "s-10",
+      "level": "B1",
+      "titleFr": "Le retour du train de nuit",
+      "textFr": "En France, les trains de nuit reviennent. On peut partir de Paris le soir et arriver à Nice le matin, sans passer une nuit à l’hôtel. Beaucoup de voyageurs trouvent l’idée écologique et économique : le billet coûte souvent moins cher qu’une nuit d’hôtel. Mais le confort n’est pas toujours au rendez-vous : les couchettes sont petites et le train s’arrête souvent. Certains préfèrent l’avion, plus rapide, même si les aéroports sont loin du centre-ville. Les régions veulent ouvrir de nouvelles lignes, mais elles cherchent encore des voyageurs réguliers.",
+      "questionFr": "Selon vous, le train de nuit est-il une bonne façon de voyager ? Justifiez votre point de vue.",
+      "questionZh": "你认为夜火车是一种好的旅行方式吗？请说明理由。",
+      "anglesZh": ["支持：省一晚住宿，比飞机环保，早上直接到市中心。", "反对：睡不好，班次少，有时并不比机票便宜。"]
+    },
+    {
+      "id": "s-11",
+      "level": "B2",
+      "titleFr": "Un festival de cinéma ouvre une journée aux séries",
+      "textFr": "Le festival du film de Lyon a décidé de consacrer une journée entière aux séries télévisées. La direction justifie ce choix par l’évolution des usages : les jeunes spectateurs passent davantage de temps devant des séries que devant des films, et le festival veut les attirer. Si certains professionnels saluent cette ouverture, d’autres craignent une confusion des genres et une place réduite pour le cinéma. Les organisateurs rappellent que les séries sont déjà présentes dans d’autres festivals européens. Les spectateurs, eux, semblent curieux, même si quelques-uns regrettent que la sélection de films soit plus courte. Le débat sur la place des séries dans les festivals est loin d’être terminé.",
+      "questionFr": "Selon vous, les festivals de cinéma doivent-ils ouvrir leurs programmes aux séries ? Justifiez votre point de vue.",
+      "questionZh": "你认为电影节应该把剧集纳入节目单吗？请说明理由。",
+      "anglesZh": ["支持：跟上观众的观看习惯，吸引年轻人，剧集也是影像创作。", "反对：模糊电影与电视的界限，挤压电影场次，削弱电影节的专业性。"]
+    },
+    {
+      "id": "s-12",
+      "level": "B2",
+      "titleFr": "Faut-il signaler les photos retouchées ?",
+      "textFr": "Un projet de loi prévoit d’obliger les influenceurs à signaler clairement les photos retouchées. Les auteurs du texte estiment que les images trop parfaites nourrissent des complexes, en particulier chez les adolescentes. Les marques et certains créateurs de contenu jugent la mesure trop lourde : il faudrait indiquer chaque retouche, alors que le maquillage et la lumière naturelle transforment déjà les visages. Ils ajoutent qu’un tel avertissement risque de banaliser la retouche plutôt que de la limiter. Les influenceurs les plus suivis gagnent leur vie grâce à leur image et craignent de perdre des contrats. Les associations de parents, en revanche, demandent une règle simple et visible. Le Parlement doit examiner le texte à la rentrée.",
+      "questionFr": "Selon vous, faut-il obliger les influenceurs à signaler les photos retouchées ? Justifiez votre point de vue.",
+      "questionZh": "你认为应该强制网红标注经过修图的照片吗？请说明理由。",
+      "anglesZh": ["支持：保护青少年，减少容貌焦虑，让观众知道看到的不一定是真的。", "反对：修图很难界定，执行成本高，标注反而可能让修图变得正常。"]
+    },
+    {
+      "id": "s-13",
+      "level": "B2",
+      "titleFr": "Tourner dans la rue : un permis obligatoire",
+      "textFr": "La mairie d’un arrondissement parisien veut rendre obligatoire une autorisation pour tout tournage dans la rue, y compris pour les petits projets. Elle invoque la sécurité des passants et la tranquillité des habitants, souvent dérangés par les caméras et les groupes. Les réalisateurs indépendants dénoncent une mesure coûteuse et lente, qui favoriserait les grandes productions capables de payer. Selon eux, filmer dans la rue est justement ce qui donne au cinéma français sa liberté et son réalisme. Les habitants, de leur côté, ne sont pas tous d’accord entre eux : certains apprécient l’animation et les clients que les tournages amènent aux cafés. La mairie assure qu’elle écoutera les deux parties avant de voter.",
+      "questionFr": "Selon vous, faut-il demander une autorisation pour filmer dans la rue ? Justifiez votre point de vue.",
+      "questionZh": "你认为在街头拍摄应该申请许可吗？请说明理由。",
+      "anglesZh": ["支持：保障行人安全和居民安宁，也便于管理拍摄和肖像权。", "反对：独立创作者负担不起，行政手续拖慢拍摄，城市会失去活力。"]
+    },
+    {
+      "id": "s-14",
+      "level": "B2",
+      "titleFr": "Un quartier ancien devient créatif",
+      "textFr": "À Chengdu, un quartier ancien doit être transformé en « quartier créatif » : galeries, cafés et ateliers remplaceront peu à peu les petites boutiques et les logements vétustes. La ville parle de dynamisme, d’emplois culturels et de nouveaux visiteurs. Les artistes qui s’y installent apprécient les loyers encore modérés. Pourtant, les habitants de longue date redoutent de devoir partir si les prix montent, et certains commerçants craignent de perdre leur clientèle habituelle. La ville promet de reloger les habitants, mais les associations doutent que les nouveaux appartements restent abordables. Les architectes assurent que le projet préservera les façades et les cours intérieures. Le chantier doit commencer l’an prochain.",
+      "questionFr": "Selon vous, transformer un quartier ancien en quartier créatif est-il une bonne chose ? Justifiez votre point de vue.",
+      "questionZh": "你认为把老街区改造成创意街区是件好事吗？请说明理由。",
+      "anglesZh": ["支持：带来就业和文化活力，改善旧房，也能吸引游客。", "反对：租金上涨会赶走老居民，地方特色容易变成商业布景。"]
+    },
+    {
+      "id": "s-15",
+      "level": "B2",
+      "titleFr": "Des masters entièrement en anglais",
+      "textFr": "De plus en plus d’universités françaises proposent des masters entièrement en anglais afin d’attirer des étudiants étrangers. Les responsables y voient un moyen de renforcer l’attractivité des campus et de préparer les étudiants à travailler dans un contexte international. Certains enseignants s’inquiètent néanmoins de la place du français : si les cours se déroulent en anglais, les étudiants étrangers n’auront plus besoin de progresser dans la langue du pays. D’autres estiment au contraire que l’anglais n’empêche pas d’apprendre le français à côté. Les entreprises, elles, recrutent volontiers des diplômés habitués à travailler en anglais. La question divise aussi les étudiants, dont beaucoup hésitent entre l’exigence d’apprendre en français et le confort d’étudier en anglais.",
+      "questionFr": "Selon vous, les masters entièrement en anglais sont-ils une bonne idée ? Justifiez votre point de vue.",
+      "questionZh": "你认为全英文授课的硕士项目是个好主意吗？请说明理由。",
+      "anglesZh": ["支持：吸引留学生，提升学校国际竞争力，也贴近英语工作环境。", "反对：法语被边缘化，留学生更难融入，教学质量也可能受影响。"]
+    },
+    {
+      "id": "s-16",
+      "level": "B2",
+      "titleFr": "Une application à la place des cartels",
+      "textFr": "Le musée des Beaux-Arts de Bordeaux remplace progressivement ses cartels par une application de réalité augmentée. En pointant son téléphone vers une œuvre, le visiteur voit apparaître le titre, la date, mais aussi des commentaires audio et des détails agrandis. La direction promet une expérience plus riche et plus adaptée aux jeunes publics. Des historiens de l’art regrettent pourtant qu’il faille un écran pour comprendre un tableau, et craignent que les visiteurs ne regardent plus l’œuvre elle-même. Les visiteurs âgés, peu à l’aise avec les applications, se sentent parfois exclus. Des jeunes, eux, disent avoir enfin compris des œuvres difficiles grâce aux explications. Le musée prévoit de garder quelques panneaux, sans préciser combien.",
+      "questionFr": "Selon vous, les applications de réalité augmentée remplacent-elles utilement les cartels d’un musée ? Justifiez votre point de vue.",
+      "questionZh": "你认为增强现实应用能有效取代博物馆的展签吗？请说明理由。",
+      "anglesZh": ["支持：信息更丰富，互动性强，能吸引年轻观众。", "反对：屏幕抢走对作品的注意力，老人不便，还依赖设备和网络。"]
+    },
+    {
+      "id": "s-17",
+      "level": "B2",
+      "titleFr": "Les prix littéraires font-ils vendre ?",
+      "textFr": "Chaque automne, les prix littéraires transforment les ventes de quelques romans. Un lauréat peut écouler des centaines de milliers d’exemplaires en quelques semaines, alors que des livres remarqués par la critique restent confidentiels. Les éditeurs défendent un système qui donne de la visibilité à la littérature et permet aux libraires de vivre. D’autres voix dénoncent une mécanique commerciale : le jury imposerait ses goûts, et certains romans seraient choisis pour leur potentiel de vente plutôt que pour leur qualité. Les lecteurs, eux, avouent souvent acheter le lauréat sans connaître les autres sélectionnés. Certains lauréats racontent que le prix a changé leur vie. Le débat revient chaque année, sans que le système change.",
+      "questionFr": "Selon vous, les prix littéraires sont-ils utiles ? Justifiez votre point de vue.",
+      "questionZh": "你认为文学奖有存在的价值吗？请说明理由。",
+      "anglesZh": ["支持：给文学带来关注，带动书店生意，也让读者发现新作者。", "反对：更像商业操作，评委口味单一，其他好书反而被埋没。"]
+    },
+    {
+      "id": "s-18",
+      "level": "B2",
+      "titleFr": "Plus de courriels après 19 heures",
+      "textFr": "Une entreprise de la région parisienne a décidé de couper l’accès aux courriels professionnels entre 19 heures et 7 heures. La direction explique vouloir protéger la santé de ses salariés et éviter que le travail n’envahisse les soirées. Les syndicats saluent une mesure attendue, même s’ils doutent qu’elle suffise à faire baisser la charge de travail : ils réclament surtout moins de tâches, pas seulement une coupure technique. Certains employés, en revanche, se disent gênés : ceux qui travaillent avec l’Asie ont besoin de répondre tard, et les plus autonomes apprécient de pouvoir avancer le soir. L’entreprise promet des dérogations, sans en préciser les conditions. La mesure sera évaluée dans un an.",
+      "questionFr": "Selon vous, une entreprise doit-elle couper les courriels professionnels le soir ? Justifiez votre point de vue.",
+      "questionZh": "你认为公司应该在晚上切断工作邮件吗？请说明理由。",
+      "anglesZh": ["支持：保护休息时间，减轻压力，工作和生活界限更清楚。", "反对：跨国业务需要晚间回复，弹性工作的人也被限制了。"]
+    },
+    {
+      "id": "s-19",
+      "level": "B2",
+      "titleFr": "Les outils de traduction autorisés à l’examen",
+      "textFr": "Une université a décidé d’autoriser les outils de traduction automatique pendant les épreuves de langue. Les enseignants qui ont défendu cette réforme expliquent que les étudiants utiliseront de toute façon ces outils dans leur vie professionnelle : mieux vaut leur apprendre à les employer avec esprit critique. D’autres jugent l’idée absurde, puisque l’examen doit mesurer une compétence personnelle et non la qualité d’un logiciel. Les étudiants eux-mêmes sont partagés : certains y voient une simplification, d’autres craignent que le niveau baisse et que les diplômes perdent leur valeur. Les correcteurs devront en tout cas revoir leurs critères d’évaluation. Un groupe de travail doit rendre son rapport au printemps.",
+      "questionFr": "Selon vous, faut-il autoriser les outils de traduction pendant les examens de langue ? Justifiez votre point de vue.",
+      "questionZh": "你认为语言考试应该允许使用翻译工具吗？请说明理由。",
+      "anglesZh": ["支持：这是现实中的工具，正好考学生会不会批判地使用它。", "反对：考试测不出真实水平，学生会依赖软件，文凭也会贬值。"]
+    },
+    {
+      "id": "s-20",
+      "level": "B2",
+      "titleFr": "Le métro gratuit le week-end",
+      "textFr": "La ville de Chengdu envisage de rendre le métro gratuit le samedi et le dimanche. L’objectif serait de réduire les embouteillages et de permettre aux familles de se déplacer sans compter. Les commerçants du centre espèrent une hausse de la fréquentation. Pourtant, le coût pour la ville serait considérable, et les rames risquent d’être saturées aux heures de pointe du week-end. Les recettes du stationnement baisseraient, elles aussi. Il faudrait peut-être renoncer à d’autres projets, comme l’achat de nouvelles rames. Certains habitants préféreraient un abonnement moins cher pour les étudiants plutôt qu’une gratuité générale. Les élus doivent trancher avant la fin de l’année, et les avis restent très partagés.",
+      "questionFr": "Selon vous, la gratuité du métro le week-end est-elle une bonne mesure ? Justifiez votre point de vue.",
+      "questionZh": "你认为周末地铁免费是一项好政策吗？请说明理由。",
+      "anglesZh": ["支持：减少堵车，方便家庭出行，也能带动市中心消费。", "反对：财政负担大，周末更拥挤，不如先补贴学生和低收入人群。"]
+    }
+  ]
+}

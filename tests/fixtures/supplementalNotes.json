@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "notes": [
+    {
+      "id": "noun-gender",
+      "title": "自编名词阴阳性的规律",
+      "level": "A2–B1",
+      "mode": "use",
+      "placements": [
+        "unit:latelier-a1:2",
+        "unit:latelier-b1:0"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "adjective-agreement",
+      "title": "自编颜色形容词和复合形容词的配合",
+      "level": "B1",
+      "mode": "use",
+      "placements": [
+        "unit:latelier-b1:2"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "present-stems",
+      "title": "自编现在时的词干和词尾总表",
+      "level": "A1–A2",
+      "mode": "use",
+      "placements": [
+        "tense:present",
+        "verbs"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "literary-tenses",
+      "title": "自编简单过去时和文学时态（会认就行）",
+      "level": "B1–B2",
+      "mode": "recognition",
+      "placements": [
+        "tense:passe-simple",
+        "literature"
+      ],
+      "overview": "阅读时识别词形即可，不需要掌握变位。",
+      "points": [
+        {
+          "text": "先识别叙述形式，再理解它对应的过去事件。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "accents",
+      "title": "自编重音符号的拼写规则",
+      "level": "A2",
+      "mode": "use",
+      "placements": [
+        "writing:A2"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "spoken-shortening",
+      "title": "自编口语截短词",
+      "level": "B1",
+      "mode": "use",
+      "placements": [
+        "unit:latelier-b1:3"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "present-document",
+      "title": "自编DELF B2 口语：介绍文档的方法",
+      "level": "B2",
+      "mode": "use",
+      "placements": [
+        "exam:B2:po"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "debate-expressions",
+      "title": "自编DELF B2 口语常用表达和辩论用语",
+      "level": "B2",
+      "mode": "use",
+      "placements": [
+        "exam:B2:po",
+        "exam:B2:pe"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    },
+    {
+      "id": "telephone",
+      "title": "自编打电话的常用说法",
+      "level": "A2–B1",
+      "mode": "use",
+      "placements": [
+        "speaking:mainline-latelier-a1-8-speak"
+      ],
+      "overview": "这是一份用于界面验证的自编讲解。",
+      "points": [
+        {
+          "text": "先观察自编句子的主语。",
+          "examples": [
+            {
+              "fr": "Un ballon violet flotte près du hangar.",
+              "zh": "一个紫气球飘在机库旁。"
+            }
+          ]
+        },
+        {
+          "text": "再看动作发生的环境。",
+          "examples": [
+            {
+              "fr": "Mila prépare une maquette pour son voisin.",
+              "zh": "米拉为邻居准备一个模型。"
+            }
+          ]
+        },
+        {
+          "text": "最后核对句中的搭配。",
+          "examples": [
+            {
+              "fr": "Nos robots explorent cette île minuscule.",
+              "zh": "我们的机器人探索这座小岛。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Les fusées décolle demain.",
+          "rightFr": "Les fusées décollent demain.",
+          "reasonZh": "复数主语对应复数动词。"
+        }
+      ]
+    }
+  ]
+}

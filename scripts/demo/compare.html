@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benjour · 风格对比</title>
+  <!-- Demo only: the normal preview and 预览-蜡笔风格 side by side, on 今天 and on the player.
+       Each column is a real demo app in a window; nothing here changes the app itself.
+       「重做版」/「现在的」 used to switch ?redesign=off; since the v7 pages became the app's own (2026-11-11) the parameter does nothing and both show the same pages. -->
+  <style>
+    :root { color-scheme: light; --ink: #1d1d1f; --dim: #6e6e73; --gap: 24px; }
+    html, body { margin: 0; }
+    body { font: 13px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; color: var(--ink); background: #efeeeb; }
+    .page { box-sizing: border-box; min-height: 100vh; padding: 14px 16px 20px; display: grid; gap: 10px; align-content: start; }
+    header { display: flex; align-items: center; gap: 12px; }
+    h1 { margin: 0; font-size: 14px; font-weight: 600; }
+    header p { margin: 0; color: var(--dim); font-size: 12px; }
+    .versions { display: flex; gap: 2px; margin-left: auto; padding: 2px; border-radius: 8px; background: rgb(0 0 0 / .05); }
+    header button { all: unset; padding: 3px 10px; border-radius: 6px; color: var(--ink); font-size: 12px; cursor: default; }
+    header button:hover { background: rgb(0 0 0 / .06); }
+    .versions button[aria-pressed="true"] { background: #fff; font-weight: 600; box-shadow: 0 0 0 .5px rgb(0 0 0 / .08), 0 1px 2px rgb(0 0 0 / .08); }
+    header button:focus-visible { outline: 2px solid #0a84ff; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--gap); row-gap: 8px; }
+    .grid > h2 { margin: 0; font-size: 12px; font-weight: 600; color: var(--dim); }
+    .grid > h2 span { font-weight: 400; }
+    .grid > h3 { grid-column: 1 / -1; margin: 8px 0 0; font-size: 11px; font-weight: 500; color: var(--dim); letter-spacing: .02em; }
+    /* A small desk under each window, so the normal glass has its wallpaper and crayon its paper. */
+    .desk { position: relative; min-width: 0; padding: 12px; border-radius: 14px; overflow: hidden; }
+    .desk[data-skin="off"] {
+      background:
+        radial-gradient(55% 65% at 12% 18%, #c9dcf2 0%, transparent 62%),
+        radial-gradient(45% 55% at 88% 22%, #f3d6cb 0%, transparent 62%),
+        radial-gradient(60% 65% at 72% 92%, #d3e4d5 0%, transparent 62%),
+        radial-gradient(45% 50% at 22% 88%, #e6dcf1 0%, transparent 62%),
+        #eceef2;
+    }
+    .desk[data-skin="crayon"] { background: #f1ebdf; }
+    .view { position: relative; overflow: hidden; }
+    .window { position: absolute; left: 0; top: 0; width: 1040px; height: 700px; transform-origin: 0 0; border-radius: 26px; overflow: hidden;
+      box-shadow: 0 0 0 .5px rgb(0 0 0 / .24), 0 18px 48px rgb(0 0 0 / .2), 0 4px 12px rgb(0 0 0 / .08); }
+    .desk[data-skin="off"] .window { background: rgb(242 242 246 / .6); -webkit-backdrop-filter: blur(50px) saturate(1.8); backdrop-filter: blur(50px) saturate(1.8); }
+    .desk[data-skin="crayon"] .window { background: #fbf8f1; }
+    .window iframe { display: block; width: 100%; height: 100%; border: 0; background: transparent; }
+    .lights { position: absolute; left: 19px; top: 19px; display: flex; gap: 6px; z-index: 1; pointer-events: none; }
+    .lights span { width: 14px; height: 14px; border-radius: 50%; box-shadow: inset 0 0 0 .5px rgb(0 0 0 / .18); }
+    .lights span:nth-child(1) { background: #ff5f57; }
+    .lights span:nth-child(2) { background: #febc2e; }
+    .lights span:nth-child(3) { background: #28c840; }
+    /* The player row shows only the top of the window around the player, at full size. */
+    .view[data-crop] { border-radius: 10px; }
+    .view[data-crop] .window { box-shadow: 0 0 0 .5px rgb(0 0 0 / .18); }
+    .status { position: absolute; inset: 12px; display: grid; place-items: center; color: var(--dim); font-size: 12px; pointer-events: none; }
+    .status[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>风格对比</h1>
+      <p>左右是同一份演示数据，只差皮肤。窗口里可以直接点。</p>
+      <span class="versions" role="group" aria-label="版本">
+        <button type="button" data-redesign="on" aria-pressed="true">重做版</button>
+        <button type="button" data-redesign="off" aria-pressed="false">现在的</button>
+      </span>
+      <button type="button" id="reload">重新载入</button>
+    </header>
+    <section class="grid" aria-label="普通与蜡笔对比">
+      <h2>普通</h2>
+      <h2>预览-蜡笔风格</h2>
+      <h3>今天</h3>
+      <div class="desk" data-skin="off" data-scene="today"></div>
+      <div class="desk" data-skin="crayon" data-scene="today"></div>
+      <h3>播放器 · 课本音频，展开控制</h3>
+      <div class="desk" data-skin="off" data-scene="player"></div>
+      <div class="desk" data-skin="crayon" data-scene="player"></div>
+    </section>
+  </div>
+  <script>
+    const WINDOW = { width: 1040, height: 700 }
+    /* Crop for the player: the right of the toolbar, where the player sits, and the controls
+       under it. x is where the crop starts in the 1040 px window. */
+    const CROP = { x: 480, width: 560, height: 272 }
+    const SCENES = {
+      today: { hash: '#/' },
+      player: { hash: '#/library/textbooks/latelier-a1' },
+    }
+    const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+    async function until(read, timeout = 12_000) {
+      const end = Date.now() + timeout
+      while (Date.now() < end) {
+        try { const value = read(); if (value) return value } catch { /* The frame is still loading. */ }
+        await wait(100)
+      }
+      throw new Error('timeout')
+    }
+
+    /* Load a track, keep it silent and paused at 0:10, and keep its controls open. */
+    async function stagePlayer(frame) {
+      const win = frame.contentWindow, doc = frame.contentDocument
+      const play = win.HTMLMediaElement.prototype.play
+      win.HTMLMediaElement.prototype.play = function () { this.muted = true; return play.call(this) }
+      const start = await until(() => [...doc.querySelectorAll('main button')].find((button) => /播放\s*Piste 3/u.test(button.textContent)))
+      start.click()
+      const toggle = await until(() => doc.getElementById('global-play'))
+      await until(() => { const range = doc.querySelector('.player-progress, .rd-scrub'); return range && !range.disabled })
+      await wait(300)
+      if (toggle.dataset.motionPlay === 'pause') toggle.click()
+      await wait(200)
+      doc.querySelector('button[aria-label="前进 10 秒"]')?.click()
+      // Pinned with a stylesheet instead of a click: a click-opened popover closes as soon as
+      // the other frame takes focus, and both columns must stay open side by side.
+      const style = doc.createElement('style')
+      style.textContent = ':is(.player-popover, .rd-panel)[hidden] { display: block !important; } .player-track svg { transform: rotate(180deg); }'
+      doc.head.append(style)
+    }
+
+    const desks = [...document.querySelectorAll('.desk')]
+    let redesign = 'on'
+    const versions = [...document.querySelectorAll('[data-redesign]')]
+    for (const button of versions) button.addEventListener('click', () => {
+      redesign = button.dataset.redesign
+      for (const other of versions) other.setAttribute('aria-pressed', String(other === button))
+      load()
+    })
+    function build(desk) {
+      const { skin, scene } = desk.dataset
+      desk.replaceChildren()
+      const view = document.createElement('div')
+      view.className = 'view'
+      if (scene === 'player') view.dataset.crop = ''
+      const win = document.createElement('div')
+      win.className = 'window'
+      win.innerHTML = '<div class="lights" aria-hidden="true"><span></span><span></span><span></span></div>'
+      const frame = document.createElement('iframe')
+      frame.title = `${skin === 'crayon' ? '蜡笔' : '普通'} · ${scene === 'today' ? '今天' : '播放器'}`
+      const status = document.createElement('p')
+      status.className = 'status'
+      status.textContent = '正在打开…'
+      frame.addEventListener('load', () => {
+        if (scene !== 'player') { status.hidden = true; return }
+        stagePlayer(frame).then(() => { status.hidden = true }, () => { status.textContent = '没能载入音频，点「重新载入」再试' })
+      }, { once: true })
+      frame.src = `/?frame=mac&skin=${skin}&onboarding=0&redesign=${redesign}${SCENES[scene].hash}`
+      win.append(frame)
+      view.append(win)
+      desk.append(view, status)
+    }
+    function layout() {
+      for (const desk of desks) {
+        const view = desk.querySelector('.view'), win = desk.querySelector('.window')
+        const room = desk.clientWidth - 24
+        if (desk.dataset.scene === 'today') {
+          const scale = Math.min(1, room / WINDOW.width)
+          view.style.width = `${WINDOW.width * scale}px`; view.style.height = `${WINDOW.height * scale}px`
+          win.style.transform = `scale(${scale})`; win.style.left = '0px'
+        } else {
+          const scale = Math.min(1.25, room / CROP.width)
+          view.style.width = `${CROP.width * scale}px`; view.style.height = `${CROP.height * scale}px`
+          win.style.transform = `scale(${scale})`; win.style.left = `${-CROP.x * scale}px`
+        }
+      }
+    }
+    const load = () => { desks.forEach(build); layout() }
+    document.getElementById('reload').addEventListener('click', load)
+    addEventListener('resize', layout)
+    load()
+  </script>
+</body>
+</html>

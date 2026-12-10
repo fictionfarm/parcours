@@ -1,0 +1,17 @@
+/* 一局练习: what is particular to it beside the shared exercise frame (drill8.css): the list of
+   what the group practises and the answers already given, in the rail. */
+html:root .app3 .main3 .v8-session > .page5-head:not(:has(h1:not(.sr-only))) { position: absolute; width: 1px; height: 1px; min-height: 0; margin: 0; overflow: hidden; clip-path: inset(50%); }
+.v8-session-parts { flex: none; margin: 0; padding: 0; list-style: none; }
+.v8-session-parts li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 6px 0; color: var(--ink-2); font: 400 var(--t-meta)/1.45 var(--font-sans); }
+.v8-session-parts li + li { border-top: 0.5px solid var(--line); }
+.v8-session-parts li > span:first-child { color: var(--muted); }
+.v8-session-parts li[aria-current] > span:first-child { color: var(--ink); font-weight: 600; }
+.v8-session-parts li > span:last-child { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+.v8-session-past { flex: 1; min-height: 0; margin: 4px 0 0; padding: 0; list-style: none; overflow-y: auto; scrollbar-width: none; }
+.v8-session-past li { display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 8px; padding: 7px 10px; border-radius: 10px; color: var(--ink-2); font: 400 13.5px/1.45 var(--font-serif); }
+.v8-session-past li + li { margin-top: 4px; }
+.v8-session-past li { background: rgba(255, 255, 255, 0.65); }
+.v8-session-past li > span:first-child { color: var(--sage); font: 600 var(--t-micro)/1.7 var(--font-sans); }
+.v8-session-past li[data-correct='false'] > span:first-child { color: var(--rose); }
+html:root .app3 .main3 .v8-session .book-exercise3-context { margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--surface); }
+html:root .app3 .main3 .v8-session.summary3 > .panel5.session5-card { align-self: center; width: min(100%, 760px); }

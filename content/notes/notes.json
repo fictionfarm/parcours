@@ -1,0 +1,711 @@
+{
+  "schemaVersion": 1,
+  "notes": [
+    {
+      "id": "noun-gender",
+      "title": "名词阴阳性的规律",
+      "level": "A2–B1",
+      "mode": "use",
+      "placements": [
+        "unit:latelier-a1:2",
+        "unit:latelier-b1:0"
+      ],
+      "overview": "名词的性大多要记，但不少词尾和词义类别有规律可循，先记规律、再记例外会轻松很多。",
+      "points": [
+        {
+          "text": "以 -tion、-sion、-té、-ure、-ette 结尾的名词大多是阴性。",
+          "examples": [
+            {
+              "fr": "La situation reste compliquée.",
+              "zh": "情况仍然很复杂。"
+            },
+            {
+              "fr": "La liberté n’a pas de prix.",
+              "zh": "自由无价。"
+            }
+          ]
+        },
+        {
+          "text": "以 -ment、-age、-isme、-eau 结尾的大多是阳性，常见例外有 la plage、l’image、l’eau。",
+          "examples": [
+            {
+              "fr": "Le fromage de ce village est célèbre.",
+              "zh": "这个村子的奶酪很有名。"
+            },
+            {
+              "fr": "Nous avons passé la journée à la plage.",
+              "zh": "我们在海滩待了一整天。"
+            }
+          ]
+        },
+        {
+          "text": "以 -ée 结尾的大多是阴性，但 le musée、le lycée 是阳性。",
+          "examples": [
+            {
+              "fr": "Le musée ouvre à dix heures.",
+              "zh": "博物馆十点开门。"
+            }
+          ]
+        },
+        {
+          "text": "语言、树木、金属、星期和月份的名称大多是阳性。",
+          "examples": [
+            {
+              "fr": "Le français est une langue riche.",
+              "zh": "法语是一门丰富的语言。"
+            }
+          ]
+        },
+        {
+          "text": "少数名词换了性，意思也跟着变。",
+          "examples": [
+            {
+              "fr": "Il a acheté un livre et une livre de cerises.",
+              "zh": "他买了一本书和一斤樱桃。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Il a une problème.",
+          "rightFr": "Il a un problème.",
+          "reasonZh": "以 -ème 结尾的 problème、système、thème 都是阳性。"
+        },
+        {
+          "wrongFr": "C’est un plage magnifique.",
+          "rightFr": "C’est une plage magnifique.",
+          "reasonZh": "plage 是 -age 结尾里的阴性例外。"
+        }
+      ]
+    },
+    {
+      "id": "adjective-agreement",
+      "title": "颜色形容词和复合形容词的配合",
+      "level": "B1",
+      "mode": "use",
+      "placements": [
+        "unit:latelier-b1:2"
+      ],
+      "overview": "颜色词并不都和名词配合，关键看它是普通形容词、由名词转来的颜色词，还是由两个词组成。",
+      "points": [
+        {
+          "text": "普通颜色形容词（vert、noir、blanc 等）照常配合性数。",
+          "examples": [
+            {
+              "fr": "Elle porte des chaussures noires.",
+              "zh": "她穿着一双黑鞋。"
+            }
+          ]
+        },
+        {
+          "text": "由名词转来的颜色词（marron、orange、cerise 等）不配合，但 rose、mauve、fauve 例外，要配合。",
+          "examples": [
+            {
+              "fr": "J’ai acheté deux pulls marron.",
+              "zh": "我买了两件栗色毛衣。"
+            },
+            {
+              "fr": "Elle a les joues roses.",
+              "zh": "她的脸颊红扑扑的。"
+            }
+          ]
+        },
+        {
+          "text": "两个词组成的颜色（bleu clair、vert foncé、jaune citron）整体不变。",
+          "examples": [
+            {
+              "fr": "Il a les yeux bleu clair.",
+              "zh": "他的眼睛是浅蓝色的。"
+            }
+          ]
+        },
+        {
+          "text": "复合形容词里，起副词作用的部分不变，形容词部分照常配合。",
+          "examples": [
+            {
+              "fr": "Les jumelles nouveau-nées dorment beaucoup.",
+              "zh": "这对刚出生的双胞胎姐妹睡得很多。"
+            }
+          ]
+        },
+        {
+          "text": "两部分都是形容词时，两部分都要配合。",
+          "examples": [
+            {
+              "fr": "Ces pommes sont aigres-douces.",
+              "zh": "这些苹果酸甜可口。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Elle a les yeux marrons.",
+          "rightFr": "Elle a les yeux marron.",
+          "reasonZh": "marron 来自名词「栗子」，作颜色时不变。"
+        },
+        {
+          "wrongFr": "Il porte des chemises bleues claires.",
+          "rightFr": "Il porte des chemises bleu clair.",
+          "reasonZh": "两个词组成的颜色整体不变。"
+        }
+      ]
+    },
+    {
+      "id": "present-stems",
+      "title": "现在时的词干和词尾总表",
+      "level": "A1–A2",
+      "mode": "use",
+      "placements": [
+        "tense:present",
+        "verbs"
+      ],
+      "overview": "现在时可以拆成「词干 + 词尾」，掌握三类词尾和几种常见的词干变化，大多数动词都能推出来。",
+      "points": [
+        {
+          "text": "-er 动词去掉 -er，加 -e、-es、-e、-ons、-ez、-ent，其中 -e、-es、-ent 不发音。",
+          "examples": [
+            {
+              "fr": "Nous parlons français, ils parlent anglais.",
+              "zh": "我们说法语，他们说英语。"
+            }
+          ]
+        },
+        {
+          "text": "finir 这一类 -ir 动词，复数在词干后加 -iss-。",
+          "examples": [
+            {
+              "fr": "Les cours finissent à midi.",
+              "zh": "课中午结束。"
+            }
+          ]
+        },
+        {
+          "text": "很多不规则动词单数用 -s、-s、-t，复数常换成另一个词干。",
+          "examples": [
+            {
+              "fr": "Je bois du thé, nous buvons du café.",
+              "zh": "我喝茶，我们喝咖啡。"
+            },
+            {
+              "fr": "Il vient demain, ils viennent ce soir.",
+              "zh": "他明天来，他们今晚来。"
+            }
+          ]
+        },
+        {
+          "text": "pouvoir、vouloir 的单数词尾是 -x、-x、-t。",
+          "examples": [
+            {
+              "fr": "Tu peux venir si tu veux.",
+              "zh": "你想来就可以来。"
+            }
+          ]
+        },
+        {
+          "text": "être、avoir、aller、faire 最常用，也最不规则，要整个记住。",
+          "examples": [
+            {
+              "fr": "Ils sont là, ils ont faim et ils vont manger.",
+              "zh": "他们到了，饿了，准备去吃饭。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Ils finent leurs devoirs.",
+          "rightFr": "Ils finissent leurs devoirs.",
+          "reasonZh": "finir 这一类动词复数要加 -iss-。"
+        },
+        {
+          "wrongFr": "Vous faisez du sport ?",
+          "rightFr": "Vous faites du sport ?",
+          "reasonZh": "faire 的 vous 形式不规则，是 faites。"
+        },
+        {
+          "wrongFr": "Je peus venir demain.",
+          "rightFr": "Je peux venir demain.",
+          "reasonZh": "pouvoir 的 je、tu 形式以 -x 结尾，il 形式是 peut。"
+        }
+      ]
+    },
+    {
+      "id": "literary-tenses",
+      "title": "简单过去时和文学时态（会认就行）",
+      "level": "B1–B2",
+      "mode": "recognition",
+      "placements": [
+        "tense:passe-simple",
+        "literature"
+      ],
+      "overview": "阅读小说时认出这些文学时态即可，不必会变位，重点是知道它们各自相当于口语里的哪个常见时态。",
+      "points": [
+        {
+          "text": "简单过去时主要出现在书面叙事中，相当于口语的复合过去时，表示已完成的过去动作。",
+          "examples": [
+            {
+              "fr": "Il ferma la porte et partit.",
+              "zh": "他关上门就走了。"
+            },
+            {
+              "fr": "Elle écrivit une longue lettre.",
+              "zh": "她写了一封长信。"
+            }
+          ]
+        },
+        {
+          "text": "叙事里未完成过去时铺背景，简单过去时推进事件，两者常交替出现。",
+          "examples": [
+            {
+              "fr": "La nuit tombait quand il rentra.",
+              "zh": "他回来时天色正暗下来。"
+            }
+          ]
+        },
+        {
+          "text": "先过去时相当于愈过去时，表示另一个过去动作之前刚完成的动作，常跟在 quand、dès que 之后。",
+          "examples": [
+            {
+              "fr": "Dès qu'il eut mangé, il sortit.",
+              "zh": "他一吃完就出门了。"
+            }
+          ]
+        },
+        {
+          "text": "虚拟式未完成过去时相当于虚拟式现在时，只是主句为过去时，属文雅用法。",
+          "examples": [
+            {
+              "fr": "Il fallait qu'elle vînt plus tôt.",
+              "zh": "她得早点来才行。"
+            }
+          ]
+        },
+        {
+          "text": "虚拟式愈过去时和条件式过去时第二式形式相同，在 si 从句里相当于愈过去时，在主句里相当于条件式过去时。",
+          "examples": [
+            {
+              "fr": "S'il eût su, il eût parlé.",
+              "zh": "他要是早知道，就会说出来了。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Il fut ses devoirs.",
+          "rightFr": "Il fit ses devoirs.",
+          "reasonZh": "fit 来自 faire，fut 来自 être，两个形式很像，读的时候别认混。"
+        },
+        {
+          "wrongFr": "Il vit de Lyon le lendemain.",
+          "rightFr": "Il vint de Lyon le lendemain.",
+          "reasonZh": "vint 来自 venir（来），vit 来自 voir（看见），后面接 de 加地点的是 venir。"
+        },
+        {
+          "wrongFr": "Ils furent peur.",
+          "rightFr": "Ils eurent peur.",
+          "reasonZh": "eurent 来自 avoir，avoir peur 是固定搭配；furent 来自 être。"
+        }
+      ]
+    },
+    {
+      "id": "accents",
+      "title": "重音符号的拼写规则",
+      "level": "A2",
+      "mode": "use",
+      "placements": [
+        "writing:A2"
+      ],
+      "overview": "法语的重音符号既影响发音也区分词义，记住几条规律就能少犯拼写错误。",
+      "points": [
+        {
+          "text": "é 最常见，常出现在词首的 dé-、ré- 和过去分词的 -é 里。",
+          "examples": [
+            {
+              "fr": "J’ai réservé une table.",
+              "zh": "我订了一张桌子。"
+            }
+          ]
+        },
+        {
+          "text": "后一个音节含不发音的 e 时，前面的 e 常写成 è，比如 père、achète。",
+          "examples": [
+            {
+              "fr": "Mon frère achète du pain.",
+              "zh": "我哥哥在买面包。"
+            }
+          ]
+        },
+        {
+          "text": "ê 常常表示古法语里后面曾有一个 s，对照英语往往能看出来，比如 forêt 和 forest。",
+          "examples": [
+            {
+              "fr": "Nous nous promenons dans la forêt.",
+              "zh": "我们在森林里散步。"
+            }
+          ]
+        },
+        {
+          "text": "à、où、là 上的重音只用来区分同音词，不改发音。",
+          "examples": [
+            {
+              "fr": "Il est là, à côté de la porte.",
+              "zh": "他在那儿，就在门边。"
+            },
+            {
+              "fr": "Où vas-tu, au marché ou à la gare ?",
+              "zh": "你去哪儿，去市场还是车站？"
+            }
+          ]
+        },
+        {
+          "text": "ç 让 c 在 a、o、u 前读作 [s]；ë、ï 表示和前面的元音分开读。",
+          "examples": [
+            {
+              "fr": "Le garçon est un peu naïf.",
+              "zh": "那个男孩有点天真。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Il a acheté un cadeau pour sa mere.",
+          "rightFr": "Il a acheté un cadeau pour sa mère.",
+          "reasonZh": "mère 的 è 不能省，省了就读不对。"
+        },
+        {
+          "wrongFr": "Ou est la gare ?",
+          "rightFr": "Où est la gare ?",
+          "reasonZh": "表示「哪里」的 où 要加重音，不加就成了「或者」。"
+        }
+      ]
+    },
+    {
+      "id": "spoken-shortening",
+      "title": "口语截短词",
+      "level": "B1",
+      "mode": "use",
+      "placements": [
+        "unit:latelier-b1:3"
+      ],
+      "overview": "日常口语常把长词砍短，认识这些截短形式能帮你听懂真实对话。",
+      "points": [
+        {
+          "text": "截短词多保留词的开头，结尾常带 -o，听起来随意自然。",
+          "examples": [
+            {
+              "fr": "On se retrouve au resto après le ciné ?",
+              "zh": "看完电影后我们在餐馆碰头吗？"
+            },
+            {
+              "fr": "J'ai laissé mon dico sur le bureau.",
+              "zh": "我把词典落在书桌上了。"
+            }
+          ]
+        },
+        {
+          "text": "有些截短词已完全进入标准法语，不再显得随便。",
+          "examples": [
+            {
+              "fr": "Je prends le métro tous les matins.",
+              "zh": "我每天早上坐地铁。"
+            },
+            {
+              "fr": "Elle a garé son vélo devant la porte.",
+              "zh": "她把自行车停在门前。"
+            }
+          ]
+        },
+        {
+          "text": "少数词砍掉的是开头，这类形式数量较少。",
+          "examples": [
+            {
+              "fr": "Le bus arrive dans cinq minutes.",
+              "zh": "公交车五分钟后就到。"
+            }
+          ]
+        },
+        {
+          "text": "截短词也可指人，语气往往亲切或略带调侃。",
+          "examples": [
+            {
+              "fr": "Mon prof de maths est très sympa.",
+              "zh": "我的数学老师人很好。"
+            },
+            {
+              "fr": "Le kiné m'a donné des exercices.",
+              "zh": "理疗师给了我一些练习。"
+            }
+          ]
+        },
+        {
+          "text": "appart、resto 这类口语色彩明显的截短词，在正式书面语里最好写完整形式。",
+          "examples": [
+            {
+              "fr": "Dans ce rapport, écrivez « appartement », pas « appart ».",
+              "zh": "在这份报告里请写 appartement，不要写 appart。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "J’ai pris un photo de la tour.",
+          "rightFr": "J’ai pris une photo de la tour.",
+          "reasonZh": "截短词保留原词的性：la photographie 变成 la photo。"
+        },
+        {
+          "wrongFr": "J’ai deux dico à la maison.",
+          "rightFr": "J’ai deux dicos à la maison.",
+          "reasonZh": "截短词的复数照样加 s。"
+        }
+      ]
+    },
+    {
+      "id": "present-document",
+      "title": "DELF B2 口语：介绍文档的方法",
+      "level": "B2",
+      "mode": "use",
+      "placements": [
+        "exam:B2:po"
+      ],
+      "overview": "介绍文档时先交代类型、出处和日期，再点明主题和结构，最后引出一个可讨论的问题。",
+      "points": [
+        {
+          "text": "先说明文档类型和写作意图，让考官知道你在分析哪类材料。",
+          "examples": [
+            {
+              "fr": "Il s'agit d'un article informatif qui vise à éclairer le lecteur.",
+              "zh": "这是一篇旨在给读者提供信息的说明性文章。"
+            }
+          ]
+        },
+        {
+          "text": "接着交代出处与日期，把文档放回具体的时间和空间。",
+          "examples": [
+            {
+              "fr": "Cet article est paru dans un quotidien national en mai 2021.",
+              "zh": "这篇文章于2021年5月刊登在一家全国性日报上。"
+            }
+          ]
+        },
+        {
+          "text": "用合适的动词点明主题，动词本身已透露作者的立场。",
+          "examples": [
+            {
+              "fr": "L'auteur analyse les causes du chômage des jeunes.",
+              "zh": "作者分析了青年失业的原因。"
+            },
+            {
+              "fr": "Le texte dénonce les inégalités salariales.",
+              "zh": "文章揭露了工资不平等。"
+            }
+          ]
+        },
+        {
+          "text": "引用标题并简述结构，说明各部分如何衔接。",
+          "examples": [
+            {
+              "fr": "Le document s'intitule « Vivre autrement » et se divise en deux parties.",
+              "zh": "文档题为《另一种生活》，分为两部分。"
+            }
+          ]
+        },
+        {
+          "text": "介绍完文档后提出一个可讨论的问题，作为自己陈述的出发点。",
+          "examples": [
+            {
+              "fr": "On peut donc se demander si le télétravail améliore vraiment la qualité de vie.",
+              "zh": "因此可以思考：远程办公是否真的提高了生活质量。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "L’article parle sur la pollution.",
+          "rightFr": "L’article parle de la pollution.",
+          "reasonZh": "parler 后面接 de；想说得更正式可以用 traiter de。"
+        },
+        {
+          "wrongFr": "Il s'agit un texte argumentatif.",
+          "rightFr": "Il s'agit d'un texte argumentatif.",
+          "reasonZh": "无人称短语 il s'agit 后必须加 de。"
+        },
+        {
+          "wrongFr": "Le texte est composé en trois parties.",
+          "rightFr": "Le texte est composé de trois parties.",
+          "reasonZh": "表示“由……组成”用 composé de。"
+        }
+      ]
+    },
+    {
+      "id": "debate-expressions",
+      "title": "DELF B2 常用表达和辩论用语",
+      "level": "B2",
+      "mode": "use",
+      "placements": [
+        "exam:B2:po",
+        "exam:B2:pe"
+      ],
+      "overview": "口语陈述、与考官讨论和写作论证时，按表态、举例、让步、反驳、总结各准备几句常用说法，表达会更有条理。",
+      "points": [
+        {
+          "text": "表态时别只说 je pense，换几种说法更有层次。",
+          "examples": [
+            {
+              "fr": "À mon avis, le télétravail présente surtout des avantages.",
+              "zh": "在我看来，远程办公主要是利大于弊。"
+            },
+            {
+              "fr": "Il me semble évident que l’école doit enseigner le numérique.",
+              "zh": "我觉得学校显然应该教数字技能。"
+            }
+          ]
+        },
+        {
+          "text": "举例时除了 par exemple，还可以用 prenons le cas de。",
+          "examples": [
+            {
+              "fr": "Prenons le cas des grandes villes, où la circulation est saturée.",
+              "zh": "以大城市为例，那里的交通已经饱和。"
+            }
+          ]
+        },
+        {
+          "text": "先让步、再反驳，是 B2 论证的关键结构。",
+          "examples": [
+            {
+              "fr": "Certes, ce projet coûte cher, mais il créera des emplois.",
+              "zh": "诚然，这个项目花费很大，但它会创造就业。"
+            }
+          ]
+        },
+        {
+          "text": "回应考官的反对意见时，先表示理解，再说自己的看法。",
+          "examples": [
+            {
+              "fr": "Je comprends votre point de vue, cependant je ne le partage pas entièrement.",
+              "zh": "我理解您的观点，不过我并不完全同意。"
+            }
+          ]
+        },
+        {
+          "text": "结尾用一句话回到自己的立场。",
+          "examples": [
+            {
+              "fr": "En définitive, les avantages l’emportent sur les inconvénients.",
+              "zh": "总的来说，利大于弊。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Selon moi, je pense que c’est utile.",
+          "rightFr": "Selon moi, c’est utile.",
+          "reasonZh": "selon moi 和 je pense 意思重复，二选一即可。"
+        },
+        {
+          "wrongFr": "Bien que c’est cher, je l’achète.",
+          "rightFr": "Bien que ce soit cher, je l’achète.",
+          "reasonZh": "bien que 后面要用虚拟式。"
+        },
+        {
+          "wrongFr": "Je suis d’accord à cette idée.",
+          "rightFr": "Je suis d’accord avec cette idée.",
+          "reasonZh": "être d’accord 后面接 avec。"
+        }
+      ]
+    },
+    {
+      "id": "telephone",
+      "title": "打电话的常用说法",
+      "level": "A2–B1",
+      "mode": "use",
+      "placements": [
+        "speaking:mainline-latelier-a1-8-speak"
+      ],
+      "overview": "按接听、找人、留言、听不清到挂断的顺序，掌握电话里的礼貌套话。",
+      "points": [
+        {
+          "text": "接起电话先报单位或姓名，确认对方找对了地方。",
+          "examples": [
+            {
+              "fr": "Bonjour, librairie du Port, à votre écoute.",
+              "zh": "您好，港口书店，请讲。"
+            },
+            {
+              "fr": "Bonjour, c'est bien le numéro de Mme Vidal ?",
+              "zh": "您好，这是维达尔女士的号码吗？"
+            }
+          ]
+        },
+        {
+          "text": "请对方稍候或转接时，用固定说法让对方安心等待。",
+          "examples": [
+            {
+              "fr": "Restez en ligne, je vous mets en relation.",
+              "zh": "请别挂，我给您接通。"
+            },
+            {
+              "fr": "Deux secondes, je cherche son poste.",
+              "zh": "稍等，我找一下她的分机。"
+            }
+          ]
+        },
+        {
+          "text": "对方不在就说明原因，并主动提议记录信息。",
+          "examples": [
+            {
+              "fr": "Il vient de sortir, voulez-vous laisser un message ?",
+              "zh": "他刚出去，您要留个言吗？"
+            }
+          ]
+        },
+        {
+          "text": "听不清时请对方放慢或拼读，比反复说 pardon 更清楚。",
+          "examples": [
+            {
+              "fr": "Je n’ai pas bien compris, pouvez-vous épeler votre nom ?",
+              "zh": "我没听清，您能拼一下您的名字吗？"
+            },
+            {
+              "fr": "Parlez un peu moins vite, s'il vous plaît.",
+              "zh": "请说慢一点。"
+            }
+          ]
+        },
+        {
+          "text": "挂断前致谢并道别，语气保持客气。",
+          "examples": [
+            {
+              "fr": "Merci pour ces précisions, bonne fin de journée.",
+              "zh": "谢谢您的说明，祝您今天顺利。"
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrongFr": "Qui es-tu ?",
+          "rightFr": "Pardon, qui est à l’appareil ?",
+          "reasonZh": "对陌生来电者不要用 tu，问对方是谁常说 qui est à l’appareil。"
+        },
+        {
+          "wrongFr": "Je veux parler à Madame Roy.",
+          "rightFr": "Pourrais-je parler à Madame Roy, s’il vous plaît ?",
+          "reasonZh": "直接说 je veux 显得生硬，电话里常用条件式提出请求。"
+        },
+        {
+          "wrongFr": "Répète !",
+          "rightFr": "Pourriez-vous répéter, s’il vous plaît ?",
+          "reasonZh": "用 tu 的命令式 répète 又不加 s’il vous plaît，对陌生来电者太冲，请对方重复要用客气的问句。"
+        }
+      ]
+    }
+  ]
+}

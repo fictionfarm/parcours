@@ -1,0 +1,140 @@
+{
+  "source": "Claude 2026-11-04，按 L'atelier + B2 课本「Tableau des contenus」（印刷 p.6–11）的 Grammaire 一栏整理，按左页单元行的纵坐标对齐到单元；只列语法和栏内列出的动词。B2 课本开头的 On agit / On coopère / On apprend（p.12–14）不算单元，从第 1 单元起。",
+  "book": "latelier-b2",
+  "units": {
+    "1": {
+      "title": "Bienveillant(e)",
+      "grammar": [
+        "Le subjonctif présent et passé",
+        "La reprise nominale et pronominale"
+      ],
+      "verbs": [],
+      "points": [
+        "subjonctif-present"
+      ]
+    },
+    "2": {
+      "title": "Inattendu(e)",
+      "grammar": [
+        "Le participe présent, le gérondif et l’adjectif verbal",
+        "La mise en relief"
+      ],
+      "verbs": [],
+      "points": [
+        "gerondif-participe-present",
+        "mise-en-relief-nominalisation"
+      ]
+    },
+    "3": {
+      "title": "Ambitieux(euse)",
+      "grammar": [
+        "Les temps du passé et les accords du participe passé",
+        "Les pronoms en, y et le"
+      ],
+      "verbs": [],
+      "points": [
+        "passe-compose-imparfait-recit",
+        "plus-que-parfait",
+        "passe-simple-reconnaissance",
+        "pronoms-complements"
+      ]
+    },
+    "4": {
+      "title": "Astucieux(euse)",
+      "grammar": [
+        "Les temps du futur",
+        "La cause et la conséquence"
+      ],
+      "verbs": [],
+      "points": [
+        "futur-simple",
+        "futur-anterieur"
+      ]
+    },
+    "5": {
+      "title": "Passionnant(e)",
+      "grammar": [
+        "Les verbes d’opinion",
+        "Les différentes formes de l’interrogation"
+      ],
+      "verbs": [],
+      "points": []
+    },
+    "6": {
+      "title": "Physique",
+      "grammar": [
+        "La négation et la restriction",
+        "La comparaison et le superlatif"
+      ],
+      "verbs": [],
+      "points": []
+    },
+    "7": {
+      "title": "Accessible",
+      "grammar": [
+        "Le conditionnel présent et passé",
+        "La voix passive"
+      ],
+      "verbs": [],
+      "points": [
+        "conditionnel-present",
+        "conditionnel-passe",
+        "passif"
+      ]
+    },
+    "8": {
+      "title": "Engagé(e)",
+      "grammar": [
+        "L’opposition et la concession",
+        "La condition"
+      ],
+      "verbs": [],
+      "points": [
+        "subjonctif-concession-but",
+        "conditionnel-present"
+      ]
+    },
+    "9": {
+      "title": "Flexible",
+      "grammar": [
+        "Les propositions relatives au subjonctif",
+        "Les expressions de temps"
+      ],
+      "verbs": [],
+      "points": [
+        "relatives-subjonctif",
+        "expressions-temps-b2"
+      ]
+    },
+    "10": {
+      "title": "Appétissant(e)",
+      "grammar": [
+        "La probabilité",
+        "L’ajout d’informations"
+      ],
+      "verbs": [],
+      "points": []
+    },
+    "11": {
+      "title": "Rassurant(e)",
+      "grammar": [
+        "Le doute et la certitude",
+        "Les doubles pronoms"
+      ],
+      "verbs": [],
+      "points": []
+    },
+    "12": {
+      "title": "Éclairant(e)",
+      "grammar": [
+        "Le but",
+        "Le discours indirect au passé"
+      ],
+      "verbs": [],
+      "points": [
+        "subjonctif-concession-but",
+        "concordance-discours-indirect-passe"
+      ]
+    }
+  }
+}

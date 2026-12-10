@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benjour · 新方向</title>
+  <!-- Concept only: four key screens of a from-scratch direction. Static mock-ups, not wired to
+       the app. All French text here is invented placeholder. Open with ?s=today|study|read|den. -->
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fbf9f4; --ink: #24211e; --grey: #8b857c; --hair: rgb(36 33 30 / .1);
+      --sage: #b9c4b1; --blue: #b3c0cb; --clay: #d3b9a8; --mauve: #c2b5c4;
+      --serif: 'New York', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', sans-serif;
+      --hand: 'Bradley Hand', 'Kaiti SC', 'STKaiti', cursive;
+      --tint: var(--sage);
+    }
+    html, body { margin: 0; }
+    body { background: #e9e6e0; color: var(--ink); font: 13px/1.5 var(--sans); }
+    .bar { display: flex; align-items: center; gap: 12px; padding: 12px 16px; }
+    .bar h1 { margin: 0; font-size: 13px; font-weight: 600; }
+    .pick { display: flex; gap: 2px; padding: 2px; border-radius: 8px; background: rgb(0 0 0 / .06); }
+    .pick button { all: unset; padding: 3px 12px; border-radius: 6px; font-size: 12px; cursor: default; }
+    .pick button[aria-pressed="true"] { background: #fff; font-weight: 600; box-shadow: 0 1px 2px rgb(0 0 0 / .1); }
+    .stage { display: grid; place-items: start center; padding: 0 16px 24px; }
+    .fit { position: relative; }
+    .win { position: absolute; left: 0; top: 0; width: 1040px; height: 700px; transform-origin: 0 0; overflow: hidden; border-radius: 26px; background: var(--paper);
+      box-shadow: 0 0 0 .5px rgb(0 0 0 / .2), 0 24px 60px rgb(0 0 0 / .16); }
+    .screen { position: absolute; inset: 0; display: none; }
+    .screen[data-on] { display: block; }
+    /* A wash of the day's colour, low on the page: the only colour that isn't crayon. */
+    .wash { position: absolute; inset: auto -10% -46% -10%; height: 86%; border-radius: 50%; background: radial-gradient(closest-side, var(--tint), transparent); opacity: .5; pointer-events: none; }
+    .lights { position: absolute; left: 20px; top: 20px; display: flex; gap: 8px; }
+    .lights i { width: 12px; height: 12px; border-radius: 50%; background: rgb(36 33 30 / .14); }
+    nav.top { position: absolute; top: 14px; left: 0; right: 0; display: flex; justify-content: center; gap: 28px; font-size: 13px; color: var(--grey); }
+    nav.top b { color: var(--ink); font-weight: 600; }
+    .key { position: absolute; top: 14px; right: 24px; color: var(--grey); font-size: 12px; }
+    .key kbd { font: inherit; padding: 1px 6px; border: 1px solid var(--hair); border-radius: 5px; }
+    .crayon { filter: url(#crayon); }
+    .pig { position: absolute; mix-blend-mode: multiply; }
+    .btn { display: inline-grid; place-items: center; height: 40px; padding: 0 28px; border-radius: 20px; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 600; }
+    .cap { color: var(--grey); font-size: 12px; letter-spacing: .02em; }
+
+    /* 今天 */
+    #today .center { position: absolute; inset: 132px 0 auto; text-align: center; }
+    #today h2 { margin: 10px 0 12px; font: 400 68px/1.05 var(--serif); letter-spacing: -.02em; }
+    #today .sub { color: var(--grey); font-size: 14px; }
+    #today .path { position: absolute; left: 170px; top: 392px; width: 700px; height: 150px; }
+    #today .stop { position: absolute; top: 470px; width: 120px; margin-left: -60px; text-align: center; font-size: 13px; color: var(--grey); }
+    #today .stop[data-now] { color: var(--ink); font-weight: 600; }
+    #today .pig { left: 190px; top: 350px; width: 68px; rotate: -3deg; }
+    #today .go { position: absolute; left: 0; right: 0; top: 560px; text-align: center; }
+    #today .foot { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; }
+
+    /* 做题中 */
+    #study { --tint: var(--blue); }
+    #study .line { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--hair); }
+    #study .line i { display: block; width: 30%; height: 100%; background: var(--ink); }
+    #study .quit { position: absolute; top: 18px; right: 24px; color: var(--grey); font-size: 12px; }
+    #study .center { position: absolute; inset: 168px 0 auto; text-align: center; }
+    #study h2 { margin: 26px 0 0; font: 400 52px/1.2 var(--serif); letter-spacing: -.015em; }
+    #study .blank { display: inline-block; min-width: 250px; padding: 0 8px; }
+    #study .blank span { font-style: italic; }
+    #study .rule { display: block; margin: -6px auto 0; width: 270px; height: 12px; }
+    #study .hint { margin-top: 30px; color: var(--grey); font-size: 14px; }
+    #study .accents { margin-top: 44px; display: flex; justify-content: center; gap: 6px; }
+    #study .accents span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; font: 16px var(--serif); color: var(--grey); background: rgb(36 33 30 / .045); }
+    #study .go { margin-top: 30px; }
+    #study .pig { right: 48px; bottom: 34px; width: 58px; rotate: 4deg; }
+    #study .say { position: absolute; right: 112px; bottom: 96px; font: 17px var(--hand); color: var(--grey); rotate: -5deg; }
+
+    /* 阅读 */
+    #read { --tint: var(--clay); }
+    #read .head { position: absolute; top: 16px; left: 0; right: 0; text-align: center; }
+    #read .line { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--hair); }
+    #read .line i { display: block; width: 40%; height: 100%; background: var(--ink); }
+    #read .page { position: absolute; left: 190px; top: 88px; width: 500px; font: 400 20px/1.75 var(--serif); }
+    #read .page p { margin: 0 0 1.1em; text-wrap: pretty; hanging-punctuation: first; }
+    #read .page h2 { margin: 0 0 28px; font: 400 34px/1.2 var(--serif); letter-spacing: -.01em; }
+    #read .n { position: absolute; left: -44px; color: var(--grey); font: 12px/35px var(--sans); font-variant-numeric: tabular-nums; }
+    #read mark { background: none; color: inherit; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12' preserveAspectRatio='none'%3E%3Cpath d='M2 7C30 4 60 9 118 6' stroke='%23e58a3a' stroke-opacity='.55' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: 0 92%; background-size: 100% 11px; }
+    #read mark.b { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='12' preserveAspectRatio='none'%3E%3Cpath d='M2 6C40 9 70 4 118 7' stroke='%235b8fd6' stroke-opacity='.5' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"); }
+    #read .note { position: absolute; left: 730px; width: 230px; font: 18px/1.35 var(--hand); color: #5a534b; rotate: -1.5deg; }
+    #read .note small { display: block; margin-top: 4px; font: 11px/1.4 var(--sans); color: var(--grey); letter-spacing: .02em; }
+    #read .note i { font-style: normal; color: #c26a1e; }
+    #read .note.b i { color: #3f73ba; }
+    #read .play { position: absolute; left: 190px; bottom: 26px; display: flex; align-items: center; gap: 12px; color: var(--grey); font-size: 12px; }
+    #read .play b { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 10px; }
+    #read .play u { display: block; width: 300px; height: 2px; background: linear-gradient(90deg, var(--ink) 36%, var(--hair) 0); text-decoration: none; }
+    #read .pig { right: 44px; bottom: 30px; width: 50px; rotate: 5deg; opacity: .9; }
+
+    /* 猪窝 */
+    #den { --tint: var(--mauve); }
+    #den .room { position: absolute; left: 60px; top: 84px; width: 580px; height: 560px; }
+    #den .pig { left: 265px; top: 262px; width: 150px; rotate: -2deg; }
+    #den .tag { position: absolute; text-align: center; font-size: 12px; color: var(--grey); width: 110px; margin-left: -55px; }
+    #den .tag b { display: block; color: var(--ink); font: 400 22px/1.2 var(--serif); }
+    #den .who { position: absolute; left: 60px; top: 60px; }
+    #den .who h2 { margin: 2px 0 0; font: 400 40px/1.1 var(--serif); letter-spacing: -.015em; }
+    #den .then { position: absolute; left: 690px; top: 132px; width: 290px; }
+    #den .then h3 { margin: 0 0 18px; font: 400 22px/1.2 var(--serif); }
+    #den .row { display: grid; grid-template-columns: 1fr auto auto auto; align-items: baseline; gap: 10px; padding: 15px 0; border-top: 1px solid var(--hair); }
+    #den .row span { color: var(--grey); }
+    #den .row s { text-decoration: none; color: var(--grey); font: 18px var(--serif); font-variant-numeric: tabular-nums; }
+    #den .row em { font-style: normal; color: var(--grey); }
+    #den .row b { font: 400 28px/1 var(--serif); font-variant-numeric: tabular-nums; }
+    #den .more { margin-top: 22px; display: flex; gap: 22px; color: var(--grey); }
+    #den .more b { color: var(--ink); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="5" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="9" result="p"/>
+      <feColorMatrix in="p" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3.2 0 0 0 -.8" result="t"/>
+      <feComposite in="d" in2="t" operator="in"/>
+    </filter>
+  </svg>
+  <div class="bar">
+    <h1>新方向 · 四张关键画面</h1>
+    <span class="pick" role="group" aria-label="画面">
+      <button type="button" data-s="today" aria-pressed="true">今天</button>
+      <button type="button" data-s="study">做题中</button>
+      <button type="button" data-s="read">阅读</button>
+      <button type="button" data-s="den">猪窝</button>
+    </span>
+  </div>
+  <div class="stage"><div class="fit"><div class="win">
+
+    <section class="screen" id="today" data-on>
+      <div class="wash"></div>
+      <div class="lights"><i></i><i></i><i></i></div>
+      <nav class="top"><b>今天</b><span>书房</span><span>猪窝</span></nav>
+      <div class="key"><kbd>⌘K</kbd></div>
+      <div class="center">
+        <div class="cap">Unité 3 · 第 2 天</div>
+        <h2 lang="fr">Le jardin inventé</h2>
+        <div class="sub">读两页，听一段，写四十个词</div>
+      </div>
+      <svg class="path crayon" viewBox="0 0 700 150" fill="none" stroke-linecap="round">
+        <path d="M40 64C150 30 190 96 250 66S380 26 450 62 590 100 660 60" stroke="#8f8579" stroke-opacity=".55" stroke-width="4"/>
+        <circle cx="40" cy="64" r="15" fill="#f28a2e" fill-opacity=".5" stroke="#f28a2e" stroke-width="4"/>
+        <circle cx="250" cy="66" r="13" stroke="#8f8579" stroke-opacity=".8" stroke-width="3.5" fill="#fbf9f4"/>
+        <circle cx="450" cy="62" r="13" stroke="#8f8579" stroke-opacity=".8" stroke-width="3.5" fill="#fbf9f4"/>
+        <circle cx="660" cy="60" r="13" stroke="#8f8579" stroke-opacity=".8" stroke-width="3.5" fill="#fbf9f4"/>
+      </svg>
+      <img class="pig" src="../../src/v3/learn/pig.png" alt="">
+      <div class="stop" data-now style="left:210px">输入</div>
+      <div class="stop" style="left:420px">语言聚焦</div>
+      <div class="stop" style="left:620px">输出</div>
+      <div class="stop" style="left:830px">流利度</div>
+      <div class="go"><span class="btn">开始</span></div>
+      <div class="foot cap">第 12 天</div>
+    </section>
+
+    <section class="screen" id="study">
+      <div class="wash"></div>
+      <div class="line"><i></i></div>
+      <div class="quit">结束</div>
+      <div class="center">
+        <div class="cap">语言聚焦 · 3 / 10</div>
+        <h2 lang="fr">Hier, nous <span class="blank"><span>sommes allés</span>
+          <svg class="rule crayon" viewBox="0 0 270 12" fill="none"><path d="M4 6C80 3 180 9 266 5" stroke="#5b8fd6" stroke-opacity=".8" stroke-width="4" stroke-linecap="round"/></svg></span> au marché.</h2>
+        <div class="hint">aller · 复合过去时</div>
+        <div class="accents"><span>é</span><span>è</span><span>ê</span><span>à</span><span>â</span><span>î</span><span>ô</span><span>û</span><span>ç</span><span>œ</span></div>
+        <div class="go"><span class="btn">检查</span></div>
+      </div>
+      <div class="say">慢慢来</div>
+      <img class="pig" src="../../src/v3/learn/pig.png" alt="">
+    </section>
+
+    <section class="screen" id="read">
+      <div class="wash" style="opacity:.28"></div>
+      <div class="line"><i></i></div>
+      <div class="head cap">Un jardin inventé · 16 / 40</div>
+      <article class="page" lang="fr">
+        <h2>Un jardin inventé</h2>
+        <span class="n">16</span>
+        <p>Camille regarde la petite maison <mark>près du</mark> jardin. Le matin, la lumière entre doucement par la fenêtre et tout le monde dort encore.</p>
+        <span class="n">17</span>
+        <p>Elle <mark class="b">se souvient</mark> d'un été très long, quand les jours ne finissaient pas et que personne ne comptait les heures.</p>
+        <span class="n">18</span>
+        <p>Aujourd'hui, le jardin est plus petit qu'avant. Ou bien c'est elle qui a grandi.</p>
+      </article>
+      <div class="note" style="top:176px"><i>près de</i> 靠近，在…旁边<small>第 2 次查 · 已进复习</small></div>
+      <div class="note b" style="top:336px"><i>se souvenir de</i> 想起，记得<small>自反动词 · 后面接 de</small></div>
+      <div class="play"><b>▶</b><u></u><span>−1:42</span></div>
+      <img class="pig" src="../../src/v3/learn/pig.png" alt="">
+    </section>
+
+    <section class="screen" id="den">
+      <div class="wash"></div>
+      <div class="lights"><i></i><i></i><i></i></div>
+      <nav class="top"><span>今天</span><span>书房</span><b>猪窝</b></nav>
+      <div class="key"><kbd>⌘K</kbd></div>
+      <div class="who"><div class="cap">本本猪 · 第 3 级</div></div>
+      <svg class="room crayon" viewBox="0 0 580 560" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 470C160 462 420 476 560 466" stroke="#8f8579" stroke-opacity=".6" stroke-width="4"/>
+        <!-- 听: a little radio -->
+        <g stroke="#33b6dc" stroke-width="4"><rect x="48" y="120" width="96" height="66" rx="12" fill="#33b6dc" fill-opacity=".18"/><circle cx="78" cy="153" r="14"/><path d="M106 140h24M106 153h24M106 166h24M70 120 96 92"/></g>
+        <!-- 读: a stack of books -->
+        <g stroke="#5bb43a" stroke-width="4"><rect x="424" y="96" width="104" height="22" rx="4" fill="#5bb43a" fill-opacity=".2"/><rect x="434" y="118" width="96" height="22" rx="4"/><rect x="420" y="140" width="110" height="22" rx="4" fill="#5bb43a" fill-opacity=".2"/><rect x="430" y="162" width="92" height="22" rx="4"/></g>
+        <!-- 写: a pencil and sheet -->
+        <g stroke="#7b54cf" stroke-width="4"><path d="M52 372h84v92H52z" fill="#7b54cf" fill-opacity=".14"/><path d="M68 396h52M68 414h52M68 432h30M150 356l-36 70-4 18 14-12 36-70z"/></g>
+        <!-- 说: a speech bubble -->
+        <g stroke="#ea4c96" stroke-width="4"><path d="M436 362h88a14 14 0 0 1 14 14v40a14 14 0 0 1-14 14h-46l-22 22v-22h-20a14 14 0 0 1-14-14v-40a14 14 0 0 1 14-14z" fill="#ea4c96" fill-opacity=".14"/><path d="M452 388h56M452 406h36"/></g>
+      </svg>
+      <img class="pig" src="../../src/v3/learn/pig.png" alt="" style="left:262px;top:330px">
+      <div class="tag" style="left:156px;top:286px"><b>听 5</b>盲听 38 段</div>
+      <div class="tag" style="left:536px;top:286px"><b>读 6</b>读过 214 页</div>
+      <div class="tag" style="left:156px;top:566px"><b>写 3</b>写了 17 篇</div>
+      <div class="tag" style="left:536px;top:566px"><b>说 4</b>说了 2 小时</div>
+      <div class="then">
+        <h3>一个月前，和现在</h3>
+        <div class="row"><span>每千词要查</span><s>42</s><em>→</em><b>27</b></div>
+        <div class="row"><span>一次想起来</span><s>61%</s><em>→</em><b>78%</b></div>
+        <div class="row"><span>重读同一页</span><s>2:10</s><em>→</em><b>1:38</b></div>
+        <div class="row"><span>听力答对</span><s>54%</s><em>→</em><b>70%</b></div>
+        <div class="more"><span><b>312</b> 个词</span><span><b>86</b> 句</span><span>写作对比</span></div>
+      </div>
+    </section>
+
+  </div></div></div>
+  <script>
+    const fit = document.querySelector('.fit'), win = document.querySelector('.win')
+    const buttons = [...document.querySelectorAll('.pick button')]
+    function show(name) {
+      for (const screen of document.querySelectorAll('.screen')) screen.toggleAttribute('data-on', screen.id === name)
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.s === name))
+    }
+    for (const button of buttons) button.addEventListener('click', () => show(button.dataset.s))
+    function layout() {
+      const scale = Math.min(1, (innerWidth - 32) / 1040, (innerHeight - 80) / 700)
+      win.style.transform = `scale(${scale})`
+      fit.style.width = `${1040 * scale}px`; fit.style.height = `${700 * scale}px`
+    }
+    addEventListener('resize', layout); layout()
+    const wanted = new URLSearchParams(location.search).get('s')
+    if (wanted && document.getElementById(wanted)) show(wanted)
+  </script>
+</body>
+</html>

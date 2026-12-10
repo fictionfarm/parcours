@@ -1,0 +1,76 @@
+/* AI: one screen. The page (.page5-fixed) does not scroll; the bar and the composer keep their
+   height and only .ai-thread scrolls. Light, small type, no card inside a card. */
+.ai-delete { display: flex; align-items: center; gap: var(--s-2); min-width: 0; }
+.ai-delete p { margin: 0; overflow: hidden; font: var(--type-body); white-space: nowrap; text-overflow: ellipsis; }
+.ai-error { margin: 0; color: var(--v-bad); font: var(--type-small); }
+.ai-no-model { margin: 0; color: var(--ui-muted); font: var(--type-small); }
+.ai-no-model a { color: inherit; text-decoration-color: var(--ui-faint); text-underline-offset: 3px; }
+
+/* Pull-down menus: the context menu's surface (contextMenu.css), dropped under its button. */
+.ai-menu { position: relative; min-width: 0; }
+.ai-menu-button { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-height: 28px; padding: 0 var(--s-2); border: 0; border-radius: var(--r-control);
+  background: transparent; color: var(--ui-ink); font: var(--type-body); cursor: default; }
+.ai-menu-button:hover:not(:disabled), .ai-menu-button[aria-expanded="true"] { background: var(--skin-control-bg); }
+.ai-menu-button:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+.ai-menu-button:disabled { color: var(--ui-muted); }
+.ai-menu-button svg { flex: none; color: var(--ui-muted); }
+.ai-menu-value { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ai-menu-value[data-unusable] { color: var(--ui-muted); text-decoration: line-through; text-decoration-color: var(--ui-faint); }
+.menu1-surface.ai-menu-surface { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; width: max-content; min-width: 220px; max-width: min(360px, 80vw); max-height: min(420px, 60vh); }
+.menu1-surface.ai-menu-surface[data-align="end"] { left: auto; right: 0; }
+.ai-menu-surface .menu1-item:hover, .ai-menu-surface .menu1-item:focus { background: var(--skin-control-hover) !important; outline: none; }
+.ai-menu-surface .menu1-item[aria-checked="true"]::after { content: '✓'; margin-inline-start: auto; padding-inline-start: var(--s-3); color: var(--ui-muted); }
+.ai-menu-label { padding: 4px 10px 2px; color: var(--ui-muted); font: 600 var(--t-caption)/1.35 var(--ui-font); }
+.ai-menu-note { max-width: 320px; margin: 0; padding: 3px 10px; color: var(--ui-muted); font: var(--type-small); }
+.ai-menu-note.is-error { color: var(--v-bad); }
+
+/* Messages: yours on the right on a light grey, replies on the left with no fill. */
+.ai-thread { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgb(0 0 0 / .16) transparent; }
+.ai-thread:focus-visible { outline: none; box-shadow: var(--skin-focus-inset); border-radius: var(--r-control); }
+.ai-messages { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--s-4); max-width: 760px; margin: 0 auto; padding: var(--s-3) var(--s-2); }
+.ai-empty { margin: var(--s-6) 0 0; color: var(--ui-muted); font: var(--type-small); text-align: center; }
+.ai-msg { min-width: 0; overflow-wrap: anywhere; font: var(--t-body)/1.6 var(--ui-font); }
+.ai-msg :is(p, ul, ol) { margin: 0; }
+.ai-msg :is(p, ul, ol) + :is(p, ul, ol) { margin-top: var(--s-2); }
+.ai-msg :is(ul, ol) { padding-inline-start: 1.4em; }
+.ai-msg [lang="fr"] { font-family: var(--ui-serif); font-size: var(--t-read); line-height: 1.55; }
+.ai-msg.is-user { align-self: flex-end; max-width: 78%; padding: 6px 12px; border-radius: 14px; background: var(--skin-control-bg); white-space: pre-wrap; }
+.ai-msg.is-reply { align-self: stretch; max-width: 100%; }
+.ai-msg-meta { margin-top: var(--s-1) !important; color: var(--ui-muted); font: var(--type-caption); }
+.ai-typing { color: var(--ui-muted); }
+.ai-msg .ai-error { margin-top: var(--s-1); }
+
+/* The composer and, above it, the file card and any refusal. */
+.ai-composer { flex: none; box-sizing: border-box; display: grid; gap: var(--s-2); width: 100%; max-width: 760px; margin: 0 auto; }
+.ai-refusal { margin: 0; color: var(--v-bad); font: var(--type-small); }
+.ai-composer-note { margin: 0; color: var(--ui-muted); font: var(--type-small); }
+.ai-input { display: flex; align-items: flex-end; gap: var(--s-1); padding: 4px; border-radius: 14px; background: var(--skin-surface-bg); box-shadow: inset 0 0 0 .5px var(--ui-line); }
+.ai-input:focus-within { box-shadow: var(--skin-focus); }
+html:root .main3 .page3 .ai-input textarea { flex: 1; min-width: 0; box-sizing: border-box; height: 28px; max-height: 168px; padding: 4px 6px; resize: none; overflow-y: auto;
+  border: 0; background: transparent; box-shadow: none; color: var(--ui-ink); font: var(--t-body)/1.5 var(--ui-font); }
+html:root .main3 .page3 .ai-input textarea:focus-visible { box-shadow: none; }
+.ai-icon-button { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--ui-muted); cursor: default; }
+.ai-icon-button:hover:not(:disabled) { background: var(--skin-control-bg); color: var(--ui-ink); }
+.ai-icon-button:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+.ai-icon-button:disabled { opacity: .4; }
+
+/* The file card: one plain block, its own height kept small so the page still fits one screen. */
+.ai-file { display: grid; gap: 6px; max-height: 30vh; overflow: auto; padding: var(--s-2) var(--s-3); border-radius: 12px; background: var(--skin-surface-bg); box-shadow: inset 0 0 0 .5px var(--ui-line); }
+.ai-file-head { display: flex; align-items: baseline; gap: var(--s-2); min-width: 0; }
+.ai-file-name { min-width: 0; overflow: hidden; font: var(--type-label); white-space: nowrap; text-overflow: ellipsis; }
+.ai-file-meta { flex: none; color: var(--ui-muted); font: var(--type-small); }
+.ai-file-close { flex: none; align-self: center; display: inline-grid; place-items: center; width: 18px; height: 18px; margin-inline-start: auto; padding: 0; border: 0; border-radius: 50%;
+  background: var(--skin-control-bg); color: var(--ui-muted); cursor: default; }
+.ai-file-close:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+.ai-file-actions, .ai-file-row { display: flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; }
+.ai-file-row { justify-content: space-between; }
+.ai-file-note, .ai-file-sends { margin: 0; color: var(--ui-muted); font: var(--type-small); }
+.ai-file-sends { color: var(--ui-ink); }
+.ai-file-note.is-error { color: var(--v-bad); }
+.ai-file-note.is-done { color: var(--ui-ink); }
+.ai-file-note a { color: inherit; text-underline-offset: 3px; }
+.ai-file-confirm { display: grid; gap: 6px; }
+.ai-file-steps { display: flex; gap: var(--s-2); margin: 0; padding: 0; list-style: none; color: var(--ui-muted); font: var(--type-small); }
+.ai-file-steps li + li::before { content: '→'; margin-inline-end: var(--s-2); color: var(--ui-faint); }
+.ai-file-steps li[aria-current="step"] { color: var(--ui-ink); font-weight: 600; }
+.ai-file-note a.ai-file-secondary { color: var(--ui-muted); }

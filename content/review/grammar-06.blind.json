@@ -1,0 +1,616 @@
+{
+  "batch": "grammar-06",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "via": "subagent",
+  "items": 101,
+  "disagreements": 0,
+  "results": [
+    {
+      "id": "g6-001",
+      "key": "une",
+      "answer": "une",
+      "agree": true
+    },
+    {
+      "id": "g6-002",
+      "key": "le",
+      "answer": "le",
+      "agree": true
+    },
+    {
+      "id": "g6-003",
+      "key": "la",
+      "answer": "la",
+      "agree": true
+    },
+    {
+      "id": "g6-004",
+      "key": "une",
+      "answer": "une",
+      "agree": true
+    },
+    {
+      "id": "g6-005",
+      "key": "Les",
+      "answer": "Les",
+      "agree": true
+    },
+    {
+      "id": "g6-006",
+      "key": "des",
+      "answer": "des",
+      "agree": true
+    },
+    {
+      "id": "g6-007",
+      "key": "L’hôtel",
+      "answer": "L’hôtel",
+      "agree": true
+    },
+    {
+      "id": "g6-008",
+      "key": "la",
+      "answer": "la",
+      "agree": true
+    },
+    {
+      "id": "g6-009",
+      "key": "un",
+      "answer": "un",
+      "agree": true
+    },
+    {
+      "id": "g6-010",
+      "key": "Le",
+      "answer": "Le",
+      "agree": true
+    },
+    {
+      "id": "g6-011",
+      "key": "un",
+      "answer": "un",
+      "agree": true
+    },
+    {
+      "id": "g6-012",
+      "key": "les",
+      "answer": "les",
+      "agree": true
+    },
+    {
+      "id": "g6-013",
+      "key": "une",
+      "answer": "une",
+      "agree": true
+    },
+    {
+      "id": "g6-014",
+      "key": "la",
+      "answer": "la",
+      "agree": true
+    },
+    {
+      "id": "g6-015",
+      "key": "des",
+      "answer": "des",
+      "agree": true
+    },
+    {
+      "id": "g6-016",
+      "key": "au",
+      "answer": "au",
+      "agree": true
+    },
+    {
+      "id": "g6-017",
+      "key": "aux",
+      "answer": "aux",
+      "agree": true
+    },
+    {
+      "id": "g6-018",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g6-019",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g6-020",
+      "key": "à l’école",
+      "answer": "à l’école",
+      "agree": true
+    },
+    {
+      "id": "g6-021",
+      "key": "des",
+      "answer": "des",
+      "agree": true
+    },
+    {
+      "id": "g6-022",
+      "key": "au",
+      "answer": "au",
+      "agree": true
+    },
+    {
+      "id": "g6-023",
+      "key": "aux",
+      "answer": "aux",
+      "agree": true
+    },
+    {
+      "id": "g6-024",
+      "key": "de la",
+      "answer": "de la",
+      "agree": true
+    },
+    {
+      "id": "g6-025",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g6-026",
+      "key": "à la",
+      "answer": "à la",
+      "agree": true
+    },
+    {
+      "id": "g6-027",
+      "key": "des",
+      "answer": "des",
+      "agree": true
+    },
+    {
+      "id": "g6-028",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g6-029",
+      "key": "de l’eau",
+      "answer": "de l’eau",
+      "agree": true
+    },
+    {
+      "id": "g6-030",
+      "key": "de la",
+      "answer": "de la",
+      "agree": true
+    },
+    {
+      "id": "g6-031",
+      "key": "des",
+      "answer": "des",
+      "agree": true
+    },
+    {
+      "id": "g6-032",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-033",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-034",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-035",
+      "key": "d’eau",
+      "answer": "d’eau",
+      "agree": true
+    },
+    {
+      "id": "g6-036",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-037",
+      "key": "de la",
+      "answer": "de la",
+      "agree": true
+    },
+    {
+      "id": "g6-038",
+      "key": "de la",
+      "answer": "de la",
+      "agree": true
+    },
+    {
+      "id": "g6-039",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g6-040",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g6-041",
+      "key": "de la",
+      "answer": "de la",
+      "agree": true
+    },
+    {
+      "id": "g6-042",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-043",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-044",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-045",
+      "key": "du",
+      "answer": "du",
+      "agree": true
+    },
+    {
+      "id": "g6-046",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-047",
+      "key": "de",
+      "answer": "de",
+      "agree": true
+    },
+    {
+      "id": "g6-048",
+      "key": "C’est",
+      "answer": "C’est",
+      "agree": true
+    },
+    {
+      "id": "g6-049",
+      "key": "Il est",
+      "answer": "Il est",
+      "agree": true
+    },
+    {
+      "id": "g6-050",
+      "key": "C’est",
+      "answer": "C’est",
+      "agree": true
+    },
+    {
+      "id": "g6-051",
+      "key": "elle est",
+      "answer": "elle est",
+      "agree": true
+    },
+    {
+      "id": "g6-052",
+      "key": "Ce sont",
+      "answer": "Ce sont",
+      "agree": true
+    },
+    {
+      "id": "g6-053",
+      "key": "Il est",
+      "answer": "Il est",
+      "agree": true
+    },
+    {
+      "id": "g6-054",
+      "key": "c’est",
+      "answer": "c’est",
+      "agree": true
+    },
+    {
+      "id": "g6-055",
+      "key": "C’est",
+      "answer": "C’est",
+      "agree": true
+    },
+    {
+      "id": "g6-056",
+      "key": "Elle est",
+      "answer": "Elle est",
+      "agree": true
+    },
+    {
+      "id": "g6-057",
+      "key": "C’est",
+      "answer": "C’est",
+      "agree": true
+    },
+    {
+      "id": "g6-058",
+      "key": "il est",
+      "answer": "il est",
+      "agree": true
+    },
+    {
+      "id": "g6-059",
+      "key": "C’est",
+      "answer": "C’est",
+      "agree": true
+    },
+    {
+      "id": "g6-060",
+      "key": "Il y a",
+      "answer": "Il y a",
+      "agree": true
+    },
+    {
+      "id": "g6-061",
+      "key": "il fait",
+      "answer": "il fait",
+      "agree": true
+    },
+    {
+      "id": "g6-062",
+      "key": "Il pleut",
+      "answer": "Il pleut",
+      "agree": true
+    },
+    {
+      "id": "g6-063",
+      "key": "Il est",
+      "answer": "Il est",
+      "agree": true
+    },
+    {
+      "id": "g6-064",
+      "key": "il faut",
+      "answer": "il faut",
+      "agree": true
+    },
+    {
+      "id": "g6-065",
+      "key": "y",
+      "answer": "y",
+      "agree": true
+    },
+    {
+      "id": "g6-066",
+      "key": "fait",
+      "answer": "fait",
+      "agree": true
+    },
+    {
+      "id": "g6-067",
+      "key": "faut",
+      "answer": "faut",
+      "agree": true
+    },
+    {
+      "id": "g6-068",
+      "key": "neige",
+      "answer": "neige",
+      "agree": true
+    },
+    {
+      "id": "g6-069",
+      "key": "a",
+      "answer": "a",
+      "agree": true
+    },
+    {
+      "id": "g6-070",
+      "key": "grande",
+      "answer": "grande",
+      "agree": true
+    },
+    {
+      "id": "g6-071",
+      "key": "faciles",
+      "answer": "faciles",
+      "agree": true
+    },
+    {
+      "id": "g6-072",
+      "key": "italienne",
+      "answer": "italienne",
+      "agree": true
+    },
+    {
+      "id": "g6-073",
+      "key": "gentilles",
+      "answer": "gentilles",
+      "agree": true
+    },
+    {
+      "id": "g6-074",
+      "key": "vraie",
+      "answer": "vraie",
+      "agree": true
+    },
+    {
+      "id": "g6-075",
+      "key": "calmes",
+      "answer": "calmes",
+      "agree": true
+    },
+    {
+      "id": "g6-076",
+      "key": "sportive",
+      "answer": "sportive",
+      "agree": true
+    },
+    {
+      "id": "g6-077",
+      "key": "heureux",
+      "answer": "heureux",
+      "agree": true
+    },
+    {
+      "id": "g6-078",
+      "key": "belle",
+      "answer": "belle",
+      "agree": true
+    },
+    {
+      "id": "g6-079",
+      "key": "blanche",
+      "answer": "blanche",
+      "agree": true
+    },
+    {
+      "id": "g6-080",
+      "key": "contents",
+      "answer": "contents",
+      "agree": true
+    },
+    {
+      "id": "g6-081",
+      "key": "bonne",
+      "answer": "bonne",
+      "agree": true
+    },
+    {
+      "id": "g6-082",
+      "key": "vieille",
+      "answer": "vieille",
+      "agree": true
+    },
+    {
+      "id": "g6-083",
+      "key": "neuves",
+      "answer": "neuves",
+      "agree": true
+    },
+    {
+      "id": "g6-084",
+      "key": "chaude",
+      "answer": "chaude",
+      "agree": true
+    },
+    {
+      "id": "g6-085",
+      "key": "françaises",
+      "answer": "françaises",
+      "agree": true
+    },
+    {
+      "id": "g6-086",
+      "key": "sérieuse",
+      "answer": "sérieuse",
+      "agree": true
+    },
+    {
+      "id": "g6-087",
+      "key": "ouverte",
+      "answer": "ouverte",
+      "agree": true
+    },
+    {
+      "id": "g6-088",
+      "key": "jeunes",
+      "answer": "jeunes",
+      "agree": true
+    },
+    {
+      "id": "g6-089",
+      "key": "fatiguée",
+      "answer": "fatiguée",
+      "agree": true
+    },
+    {
+      "id": "g6-090",
+      "key": "une petite maison",
+      "answer": "une petite maison",
+      "agree": true
+    },
+    {
+      "id": "g6-091",
+      "key": "une chemise bleue",
+      "answer": "une chemise bleue",
+      "agree": true
+    },
+    {
+      "id": "g6-092",
+      "key": "un bon restaurant",
+      "answer": "un bon restaurant",
+      "agree": true
+    },
+    {
+      "id": "g6-093",
+      "key": "une voiture japonaise",
+      "answer": "une voiture japonaise",
+      "agree": true
+    },
+    {
+      "id": "g6-094",
+      "key": "ce beau paysage",
+      "answer": "ce beau paysage",
+      "agree": true
+    },
+    {
+      "id": "g6-095",
+      "key": "un nouveau",
+      "answer": "un nouveau",
+      "agree": true
+    },
+    {
+      "id": "g6-096",
+      "key": "un vieil",
+      "answer": "un vieil",
+      "agree": true
+    },
+    {
+      "id": "g6-097",
+      "key": "un livre intéressant",
+      "answer": "un livre intéressant",
+      "agree": true
+    },
+    {
+      "id": "g6-098",
+      "key": "un grand jardin",
+      "answer": "un grand jardin",
+      "agree": true
+    },
+    {
+      "id": "g6-099",
+      "key": "une table ronde",
+      "answer": "une table ronde",
+      "agree": true
+    },
+    {
+      "id": "g6-100",
+      "key": "un bel",
+      "answer": "un bel",
+      "agree": true
+    },
+    {
+      "id": "g6-101",
+      "key": "une jolie place",
+      "answer": "une jolie place",
+      "agree": true
+    }
+  ]
+}

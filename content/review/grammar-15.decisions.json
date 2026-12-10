@@ -1,0 +1,12 @@
+{
+  "batch": "grammar-15",
+  "reviewer": "fable-5.2",
+  "reviewedAt": "2026-12-10",
+  "summary": "B1 补一个点 18 题（作形容词或介词用的过去分词），Claude Fable 5.2 起草。规则检查 0 问题。Opus 5.5（medium，子代理，只看到题目）第一轮指出 3 题有问题：g15-011 题干漏了 à part，g15-016 的 ci-joint 在动词后也可以不变，g15-017 阳性单数看不出配合。三题改了题干后重新盲做，18/18 一致。起草者和审核者是同一个模型，独立性只来自盲做。",
+  "items": [
+    { "id": "g15-011", "decision": "accept", "note": "原题干「___ ces deux erreurs」漏了 à part，不成句；改成「___ à part ces deux erreurs」，重新盲做答 Mis，一致。" },
+    { "id": "g15-016", "decision": "accept", "note": "原句 ci-joint 在 trouverez 后可看作副词不变；换成「Merci de signer les deux pièces ci-___」，重新盲做答 jointes，一致。" },
+    { "id": "g15-017", "decision": "accept", "note": "原句 le dimanche 是阳性单数，考不出配合；换成 les fêtes，重新盲做答 exceptées，一致。" },
+    { "id": "g15-014", "decision": "accept", "note": "盲做一致。étant donné 在名词前配合也被接受，donnée 列为可接受答案。" }
+  ]
+}

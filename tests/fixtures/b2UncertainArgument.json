@@ -1,0 +1,179 @@
+{
+  "note": "Observed generated B2 q10 and its two semantic-uncertainty reviews. Tests rebind the hash to their controlled unit; other test verdicts are protocol fixtures, not teaching certification.",
+  "question": {
+    "id": "q10",
+    "type": "fill-blank",
+    "difficulty": 3,
+    "prompt": "将三个片段各用一次组成空格内容，只能添加 car 和 toutefois 各一次。连接词放在对应分句开头，分句间用分号，不改变片段内部文字。A：je soutiens la création d’un atelier de réparation；B：cet atelier prolongerait la durée de vie des appareils；C：son accès resterait difficile pour les habitants éloignés。完整语境：Voici ma position : ___ ; une permanence mobile serait donc utile.",
+    "options": [],
+    "answer": "je soutiens la création d’un atelier de réparation ; car cet atelier prolongerait la durée de vie des appareils ; toutefois, son accès resterait difficile pour les habitants éloignés",
+    "acceptableAnswers": [
+      "je soutiens la création d’un atelier de réparation ; car cet atelier prolongerait la durée de vie des appareils ; toutefois, son accès resterait difficile pour les habitants éloignés",
+      "je soutiens la création d’un atelier de réparation ; toutefois, son accès resterait difficile pour les habitants éloignés ; car cet atelier prolongerait la durée de vie des appareils"
+    ],
+    "explanation": "支持立场的理由是延长寿命，距离问题则构成限制。car 必须解释支持而不能解释距离；toutefois 引出限制。第二种顺序可把 car 理解为返回补充支持理由，最后的流动服务仍回应距离问题；不能用 car 把距离问题说成延长寿命的原因。",
+    "conceptKey": "论证组织"
+  },
+  "audits": [
+    {
+      "questionId": "q10",
+      "verdict": "uncertain",
+      "perspective": {
+        "status": "explicit",
+        "cueSpans": [
+          {
+            "start": 0,
+            "end": 16,
+            "quote": "将三个片段各用一次组成空格内容，"
+          }
+        ],
+        "counterReading": {
+          "answer": "son accès resterait difficile pour les habitants éloignés ; toutefois, je soutiens la création d’un atelier de réparation ; car cet atelier prolongerait la durée de vie des appareils",
+          "compatibleWithVisibleTask": null,
+          "reason": "限制—立场—理由的论证可成立，但开头 son 是否能自然前指尚未引入的 atelier 存疑，不能确定它是遗漏的合法答案。"
+        }
+      },
+      "alternatives": [
+        {
+          "candidateIndex": 0,
+          "status": "supported",
+          "cueIndexes": [
+            0
+          ],
+          "reason": "三个片段各用一次，car 说明支持理由，toutefois 引出距离限制，并直接支持流动服务建议。"
+        },
+        {
+          "candidateIndex": 1,
+          "status": "uncertain",
+          "cueIndexes": [
+            0
+          ],
+          "reason": "形式限制满足；但 car 紧接距离困难，需跨越该分句回指支持立场，其远距离解释范围是否自然成立尚不确定。"
+        }
+      ],
+      "demand": {
+        "assessedBand": 3,
+        "scopeFit": "supported",
+        "operations": [
+          {
+            "kind": "clause-integration",
+            "promptSpan": {
+              "start": 0,
+              "end": 16,
+              "quote": "将三个片段各用一次组成空格内容，"
+            },
+            "answerSpan": {
+              "start": 53,
+              "end": 56,
+              "quote": "car"
+            }
+          }
+        ]
+      },
+      "explanationSupport": {
+        "status": "uncertain",
+        "unsupportedClaim": "第二种顺序中的 car 能自然越过距离限制，返回解释支持立场，且末尾 donc 仍明确承接距离问题，尚不能确定。"
+      },
+      "issueCodes": [
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    {
+      "questionId": "q10",
+      "verdict": "uncertain",
+      "perspective": {
+        "status": "explicit",
+        "cueSpans": [
+          {
+            "start": 0,
+            "end": 95,
+            "quote": "将三个片段各用一次组成空格内容，只能添加 car 和 toutefois 各一次。连接词放在对应分句开头，分句间用分号，不改变片段内部文字。A：je soutiens la création"
+          },
+          {
+            "start": 95,
+            "end": 191,
+            "quote": " d’un atelier de réparation；B：cet atelier prolongerait la durée de vie des appareils；C：son accès"
+          },
+          {
+            "start": 191,
+            "end": 285,
+            "quote": " resterait difficile pour les habitants éloignés。完整语境：Voici ma position : ___ ; une permanence"
+          },
+          {
+            "start": 285,
+            "end": 311,
+            "quote": " mobile serait donc utile."
+          }
+        ],
+        "counterReading": {
+          "answer": "son accès resterait difficile pour les habitants éloignés ; toutefois, je soutiens la création d’un atelier de réparation ; car cet atelier prolongerait la durée de vie des appareils",
+          "compatibleWithVisibleTask": null,
+          "reason": "限制—支持—理由的论证顺序成立，也未被指令排除；但句首 son accès 能否自然后指尚未引入的 atelier，以及 donc 的远距承接，仍不足以确定。"
+        }
+      },
+      "alternatives": [
+        {
+          "candidateIndex": 0,
+          "status": "supported",
+          "cueIndexes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "reason": "三个片段各用一次；car 解释支持理由，toutefois 引出可达性限制，后续流动服务直接回应限制；语法与指代成立。"
+        },
+        {
+          "candidateIndex": 1,
+          "status": "uncertain",
+          "cueIndexes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "reason": "形式限制均满足；car 紧接可达性困难时不能提供其原因，但可能远距解释支持立场。此处回接及随后 donc 的论证范围不够明确，不能仅凭不自然判错。"
+        }
+      ],
+      "demand": {
+        "assessedBand": 3,
+        "scopeFit": "supported",
+        "operations": [
+          {
+            "kind": "logical-relation",
+            "promptSpan": {
+              "start": 95,
+              "end": 191,
+              "quote": " d’un atelier de réparation；B：cet atelier prolongerait la durée de vie des appareils；C：son accès"
+            },
+            "answerSpan": {
+              "start": 0,
+              "end": 97,
+              "quote": "je soutiens la création d’un atelier de réparation ; car cet atelier prolongerait la durée de vie"
+            }
+          },
+          {
+            "kind": "clause-integration",
+            "promptSpan": {
+              "start": 191,
+              "end": 285,
+              "quote": " resterait difficile pour les habitants éloignés。完整语境：Voici ma position : ___ ; une permanence"
+            },
+            "answerSpan": {
+              "start": 97,
+              "end": 182,
+              "quote": " des appareils ; toutefois, son accès resterait difficile pour les habitants éloignés"
+            }
+          }
+        ]
+      },
+      "explanationSupport": {
+        "status": "uncertain",
+        "unsupportedClaim": "第一种顺序的解释有依据；第二种顺序中 car 返回解释支持、donc 再回接距离限制的读法可以设想，但尚不能确认其在该完整句中足够清晰成立。"
+      },
+      "issueCodes": [
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    }
+  ]
+}

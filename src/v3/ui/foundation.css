@@ -1,0 +1,100 @@
+/* UI v7 foundation. One set of sizes for every page, and the few things a skin may change.
+   A skin sets variables only (see the `--skin-*` block); it adds no layout and no text.
+   Spec: docs/design-v7-foundation.md. Colours (--ui-ink, --ui-muted …) stay in shell.css. */
+:root {
+  /* Type: five sizes. Sans for interface text, serif for French being read. */
+  --t-caption: 11px;
+  --t-small: 12px;
+  --t-body: 13px;
+  --t-read: 15px;
+  --t-title: 20px;
+  --t-display: 26px;
+  --type-caption: 400 var(--t-caption)/1.35 var(--ui-font);
+  --type-small: 400 var(--t-small)/1.4 var(--ui-font);
+  --type-body: 400 var(--t-body)/1.5 var(--ui-font);
+  --type-label: 600 var(--t-body)/1.5 var(--ui-font);
+  --type-read: 400 var(--t-read)/1.55 var(--ui-serif);
+  --type-title: 400 var(--t-title)/1.3 var(--ui-serif);
+  --type-display: 600 var(--t-display)/1 var(--ui-font);
+
+  /* Space: a 4px step. Inside a surface 16, between surfaces 12, page edge 24. */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  /* Shape: bars and day squares, controls, surfaces. Pills use their own half height. */
+  --r-mark: 4px;
+  --r-control: 8px;
+  --r-surface: 18px;
+
+  /* Motion: one curve; quick for state, slower for things that move. */
+  --ease: cubic-bezier(.32, .72, 0, 1);
+  --dur-state: 150ms;
+  --dur-move: 300ms;
+
+  /* ---- What a skin may change ---- */
+  /* A surface: one block of content on the page. */
+  --skin-surface-bg: rgb(0 0 0 / .025);
+  --skin-surface-hover: rgb(0 0 0 / .05);
+  --skin-surface-border: 0 solid transparent;
+  --skin-surface-frame: none;
+  --skin-surface-frame-primary: none;
+  --skin-surface-pad: var(--s-4);
+  /* The one thing on screen that matters most (primary button, current step). */
+  --skin-accent: var(--ui-ink);
+  --skin-on-accent: var(--ui-bg);
+  /* A bar being filled: track, fill, thickness. */
+  --skin-bar-track: var(--ui-line);
+  --skin-bar-fill: var(--ui-ink);
+  --skin-bar-done: var(--ui-good);
+  --skin-bar-size: 4px;
+  --skin-bar-radius: 2px;
+  /* How a selected word or item is marked. */
+  --skin-mark: none;
+  /* Controls that sit on the page: segmented controls, search fields, menus, secondary buttons.
+     `-on` is the chosen segment; `-frame` is a border-image a skin may draw round a button. */
+  --skin-control-bg: rgb(0 0 0 / .05);
+  --skin-control-hover: rgb(0 0 0 / .08);
+  --skin-control-on: #fff;
+  /* Text on the control fill: a step darker than --ui-muted, which is 4.3:1 there. */
+  --skin-control-ink: #636366;
+  --skin-control-frame: none;
+  /* A row under the pointer: lighter than a selected one (--skin-surface-hover). */
+  --skin-row-hover: rgb(0 0 0 / .035);
+  /* Keyboard focus: a soft ring, never a black box. `-inset` is for rows and cells, where a ring
+     drawn outside would be clipped by the list that scrolls them. */
+  --skin-focus: 0 0 0 2px var(--ui-bg), 0 0 0 4px rgb(73 58 51 / .32);
+  /* The same ring as an outline, for the older rules that draw focus with `outline`. */
+  --skin-focus-color: rgb(73 58 51 / .32);
+  --skin-focus-inset: inset 0 0 0 2px rgb(73 58 51 / .55);
+}
+
+/* A surface. `data-primary` is the one that leads the page; `data-tone` names its colour for
+   skins that colour things in. */
+.surface {
+  box-sizing: border-box;
+  padding: var(--skin-surface-pad);
+  border: var(--skin-surface-border);
+  border-image: var(--skin-surface-frame);
+  border-radius: var(--r-surface);
+  background: var(--skin-surface-bg);
+}
+.surface[data-primary] { border-image: var(--skin-surface-frame-primary); }
+
+/* ---- Buttons: three kinds, one look everywhere ----
+   .btn3.primary  the one action a screen leads with: filled with the accent.
+   .btn3          a secondary action: the control fill, no outline.
+   .btn3.quiet    a text or icon action: no fill until the pointer is on it.
+   One height (28px); rows and lists may set the compact 24px, nothing else. Skins draw round
+   them through --skin-control-frame (crayon.css). */
+html:root .btn3 { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 28px; padding: 2px 12px; border: 1px solid transparent; border-image: var(--skin-control-frame); border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); font: 500 var(--t-body)/1.5 var(--ui-font); text-decoration: none; white-space: nowrap; cursor: default; transition: background-color var(--dur-state) var(--ease), color var(--dur-state) var(--ease); }
+html:root .btn3:hover:not(:disabled) { background: var(--skin-control-hover); }
+html:root .btn3.primary { border-color: var(--skin-accent); border-image: none; background: var(--skin-accent); color: var(--skin-on-accent); }
+html:root .btn3.primary:hover:not(:disabled) { background: var(--skin-accent); opacity: .88; }
+html:root .btn3.quiet { padding-inline: var(--s-2); border-image: none; background: none; color: var(--ui-muted); font-weight: 400; }
+html:root .btn3.quiet:hover:not(:disabled) { background: var(--skin-row-hover); color: var(--ui-ink); }
+html:root .btn3:disabled { opacity: .45; }
+html:root .btn3:focus-visible { outline: none; box-shadow: var(--skin-focus); }

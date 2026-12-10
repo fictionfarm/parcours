@@ -1,0 +1,259 @@
+{
+  "note": "Recorded original teaching content from the isolated Codex run. A classification regression fixture, not an independent guarantee of French quality.",
+  "unit": {
+    "level": "B1",
+    "kind": "grammar",
+    "concepts": [
+      "复合过去时深化",
+      "未完成过去时深化",
+      "叙事视角"
+    ],
+    "learnerContext": {
+      "scope": "unit",
+      "durationMinutes": 25,
+      "targetQuestionCount": 25,
+      "skillStates": [],
+      "recentFingerprints": [],
+      "recentPrompts": [],
+      "pendingErrors": [],
+      "learnerLevel": "B1",
+      "targetedErrorCount": 0,
+      "generationReason": "建立B1单元的第一组能力基线",
+      "contextHash": "1cpqvgw",
+      "questionTypePlan": {
+        "multiple-choice": 9,
+        "fill-blank": 8,
+        "rewrite": 8
+      },
+      "difficultyPlan": {
+        "3": 13,
+        "4": 12
+      },
+      "questionPlan": [
+        {
+          "position": 1,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 2,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 3,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 4,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 5,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 6,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 7,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 8,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 9,
+          "requiredType": "multiple-choice",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 10,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 11,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 12,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 13,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 3
+        },
+        {
+          "position": 14,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 15,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 16,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 17,
+          "requiredType": "fill-blank",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 18,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 19,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 20,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 21,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 22,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 23,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 24,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        },
+        {
+          "position": 25,
+          "requiredType": "rewrite",
+          "requiredDifficulty": 4
+        }
+      ]
+    }
+  },
+  "question": {
+    "id": "q03",
+    "type": "multiple-choice",
+    "prompt": "仅比较PC与IMP：回忆当时每晚看账本的习惯，再引出某天发现错误这一具体事件。À cette époque, ___.",
+    "options": [
+      "je relisais les comptes chaque soir, mais un jour, je découvrais une erreur",
+      "j'ai relu les comptes chaque soir, mais un jour, j'ai découvert une erreur",
+      "j'ai relu les comptes chaque soir, mais un jour, je découvrais une erreur",
+      "je relisais les comptes chaque soir, mais un jour, j'ai découvert une erreur"
+    ],
+    "answer": "je relisais les comptes chaque soir, mais un jour, j'ai découvert une erreur",
+    "acceptableAnswers": [],
+    "explanation": "relisais展开当时的习惯，ai découvert引入具体发现。第一项没有把发现呈现为新事件；第二项把看账本改成对重复经历的整体总结；第三项两处均偏离指定视角。重复动作也能用PC，但这里明确要求展开习惯。",
+    "conceptKey": "未完成过去时深化",
+    "difficulty": 3
+  },
+  "audit": {
+    "questionId": "q03",
+    "candidateHash": "2863849c53610b00495dbaba5384c1acb6b6080433dc7a547f2a1f190ad36145",
+    "verdict": "revise",
+    "perspective": {
+      "status": "ambiguous",
+      "cueSpans": [
+        {
+          "start": 10,
+          "end": 38,
+          "quote": "回忆当时每晚看账本的习惯，再引出某天发现错误这一具体事件"
+        }
+      ],
+      "counterReading": {
+        "answer": "j'ai relu les comptes chaque soir, mais un jour, j'ai découvert une erreur",
+        "compatibleWithVisibleTask": true,
+        "reason": "回忆习惯并未明确要求从内部展开；PC可整体回顾当时每晚的重复活动，再引出一次发现。"
+      }
+    },
+    "alternatives": [
+      {
+        "candidateIndex": 0,
+        "status": "uncertain",
+        "cueIndexes": [
+          0
+        ],
+        "reason": "语法成立；常规读法未把发现作为新事件，但题干未明确排除叙事性IMP呈现具体发现。"
+      },
+      {
+        "candidateIndex": 1,
+        "status": "supported",
+        "cueIndexes": [
+          0
+        ],
+        "reason": "回填语法正确；PC可总结重复活动，题干没有明说禁止整体回顾习惯。"
+      },
+      {
+        "candidateIndex": 2,
+        "status": "uncertain",
+        "cueIndexes": [
+          0
+        ],
+        "reason": "语法成立；前半可总结重复活动，后半若取叙事性IMP也可能呈现具体发现，但缺少更明确视角。"
+      },
+      {
+        "candidateIndex": 3,
+        "status": "supported",
+        "cueIndexes": [
+          0
+        ],
+        "reason": "回填语法正确；IMP展开习惯，PC引出具体发现，是符合题干的常规读法。"
+      }
+    ],
+    "demand": {
+      "assessedBand": 3,
+      "scopeFit": "supported",
+      "operations": [
+        {
+          "kind": "aspect-relation",
+          "promptSpan": {
+            "start": 10,
+            "end": 38,
+            "quote": "回忆当时每晚看账本的习惯，再引出某天发现错误这一具体事件"
+          },
+          "answerSpan": {
+            "start": 0,
+            "end": 11,
+            "quote": "je relisais"
+          }
+        }
+      ]
+    },
+    "explanationSupport": {
+      "status": "contradicted",
+      "unsupportedClaim": "“这里明确要求展开习惯”超出题干；题干只要求回忆习惯，不能据此排除PC对重复经历的整体总结。"
+    },
+    "issueCodes": [
+      "PERSPECTIVE_MISSING",
+      "MULTIPLE_VALID_ANSWERS",
+      "EXPLANATION_ADDS_CONTEXT"
+    ]
+  }
+}

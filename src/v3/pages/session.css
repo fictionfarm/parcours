@@ -1,0 +1,29 @@
+/* 一局练习 (Session.tsx): one question at a time in a surface, the footer under it.
+   Sizes, fields and buttons come from drills7.css (the drill pages on the v7 foundation). */
+.session5 { max-width: none; }
+.session5-card { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative; }
+/* The next card peeks out above this one while questions remain. */
+.session5-card.has-next::before { content: ''; position: absolute; height: 6px; top: -6px; left: var(--s-3); right: var(--s-3); border-radius: var(--r-surface) var(--r-surface) 0 0; background: var(--skin-surface-bg); }
+.session5-scroll { min-height: 0; flex: 1; overflow: auto; overscroll-behavior: contain; padding: 2px; overflow-wrap: anywhere; scrollbar-width: none; }
+.session5-scroll::-webkit-scrollbar { display: none; }
+html:root .app3 .main3 .session5 .panel5.session5-card { padding: calc(var(--skin-surface-pad) + var(--s-2)); }
+html:root .app3 .main3 .session5 .options3 { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: 0 0 var(--s-2); outline: none; }
+html:root .app3 .main3 .session5 .options3 button { display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2); min-width: 72px; min-height: 28px; padding: 2px var(--s-3); border: 0; border-radius: var(--r-control); background: var(--skin-control-bg); color: var(--ui-ink); font: 400 var(--t-read)/1.4 var(--ui-serif); overflow-wrap: anywhere; }
+html:root .app3 .main3 .session5 .options3 button:hover:not(:disabled) { background: var(--skin-control-hover); }
+html:root .app3 .main3 .session5 .options3 button:focus-visible { outline: none; box-shadow: var(--skin-focus); }
+html:root .app3 .main3 .session5 .options3 button:disabled { opacity: 1; }
+html:root .app3 .main3 .session5 .options3 button:disabled:not(.is-answer, .is-wrong) { color: var(--ui-muted); }
+html:root .app3 .main3 .session5 .options3 .is-answer { color: var(--ui-good); box-shadow: inset 0 0 0 1.5px var(--ui-good); }
+html:root .app3 .main3 .session5 .options3 .is-wrong { color: var(--v-bad); text-decoration: none; }
+html:root .app3 .main3 .session5 .prompt3 .blank { color: var(--ui-muted); }
+html:root .app3 .main3 .session5 .prompt3 .is-answer { opacity: 1; color: var(--ui-good); border-color: var(--ui-good); }
+.session5-chosen { color: var(--v-bad); font: var(--type-small); }
+.session5 .book-exercise3-context { margin: 0 0 var(--s-3); }
+.session5 .book-exercise3-context p { margin: 0 0 var(--s-1); }
+.session5-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-2); flex: none; margin-top: var(--s-3); padding-top: var(--s-3); box-shadow: inset 0 .5px 0 var(--ui-line); }
+.session5-footer > .btn3.primary:last-child { margin-left: auto; }
+.session5-footer.row3 { justify-content: flex-start; }
+.session5-footer .note3 { margin: 0; }
+html:root .app3 .main3 .session5 .flag3 { display: grid; gap: var(--s-2); margin-top: var(--s-2); }
+html:root .app3 .main3 .page3.session5 .flag3 textarea { min-height: 56px; }
+html:root .app3 .main3 .session5 .writing3-review h2 { margin-bottom: var(--s-2); }

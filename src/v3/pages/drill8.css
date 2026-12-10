@@ -1,0 +1,235 @@
+/* 过程页 (Neon's session / fluency / writing / speaking): the work in a white stage with its
+   actions in a foot bar, and a soft panel beside it. The question starts at the top of the stage.
+   Loaded after drills7.css and session.css; `.rd-drill.v8-drill` outweighs their rules. */
+html:root .app3 .main3 .page3.rd-drill.v8-drill { gap: 0; padding: 16px var(--v8-page-x); color: var(--ink); font: 400 var(--t-body)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill p { margin: 0; }
+
+/* The head: one quiet line over the stage, only where it has something the toolbar does not. */
+html:root .app3 .main3 .rd-drill.v8-drill > .page5-head { min-height: 24px; margin: 0 2px 10px; gap: 10px; }
+html:root .app3 .main3 .rd-drill.v8-drill > .page5-head:not(:has(h1:not(.sr-only), .page5-subtitle, .page5-head-right > *)) { position: absolute; width: 1px; height: 1px; min-height: 0; margin: 0; overflow: hidden; clip-path: inset(50%); }
+html:root .app3 .main3 .rd-drill.v8-drill > .page5-head h1 { color: var(--ink); font: 600 var(--t-body)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill > .page5-head :is(.page5-subtitle, .page5-info, label) { color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill > .page5-head .btn3 { height: 26px; padding: 0 10px; font-size: var(--t-meta); }
+html:root .app3 .main3 .rd-drill.v8-drill > .error3 { flex: none; margin: 0 0 10px; }
+
+/* ---------- The split ---------- */
+html:root .app3 .main3 .rd-drill.v8-drill :is(.workspace5, .v8-drill-split) { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 296px; grid-template-rows: minmax(0, 1fr); gap: 16px; }
+html:root .app3 .main3 .rd-drill.v8-drill[data-wide] .workspace5 { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); }
+
+/* ---------- The stage ---------- */
+html:root .app3 .main3 .rd-drill.v8-drill :is(.panel5.session5-card, .workspace5 > section.page5-stack:first-child, .rd-drill > .page5-stack) { box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-start; gap: 0; min-height: 0; padding: 0; border: 0.5px solid var(--line); border-image: none; border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.7); box-shadow: none; overflow: hidden; }
+html:root .app3 .main3 .rd-drill.v8-drill > :is(.panel5.session5-card, .page5-stack) { flex: 1; }
+html:root .app3 .main3 .rd-drill.v8-drill .session5-card::before { content: none; }
+/* A stage is as tall as its exercise, never stretched to the window; a floor keeps room for the verdict
+   so the foot bar rarely moves between question and answer. Writing is the exception: its card is the sheet. */
+html:root .app3 .main3 .rd-drill.v8-drill:not(.writing3-editor) :is(.panel5.session5-card, .workspace5 > section.page5-stack:first-child, .rd-drill > .page5-stack) { align-self: start; max-height: 100%; min-height: min(100%, 340px); }
+/* The second :is() repeats the list above so this rule outweighs it: a stage that is the page's own child
+   takes the page's width (a summary would otherwise shrink to its longest line). */
+html:root .app3 .main3 .rd-drill.v8-drill:not(.writing3-editor) > :is(.panel5.session5-card, .page5-stack):is(.panel5.session5-card, .workspace5 > section.page5-stack:first-child, .rd-drill > .page5-stack) { flex: 0 1 auto; align-self: stretch; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.session5-card > .session5-scroll, .workspace5 > section.page5-stack:first-child > .page5-scroll, .rd-drill > .page5-stack > .page5-scroll) { box-sizing: border-box; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: 14px; width: 100%; max-width: none; min-height: 0; padding: 20px 24px; align-self: stretch; border-radius: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.session5-card, .page5-stack) > :is(.session5-scroll, .page5-scroll) > * { flex: none; max-width: 720px; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.session5-card > .session5-footer, .workspace5 > section.page5-stack:first-child > .page5-footer, .rd-drill > .page5-stack > .page5-footer) { box-sizing: border-box; flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; width: 100%; max-width: none; min-height: 55px; margin: 0; padding: 12px 20px; align-self: stretch; border-top: 0.5px solid var(--line); background: rgba(243, 241, 236, 0.45); box-shadow: none; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.session5-footer, .page5-footer):empty { display: none !important; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.session5-footer, .page5-footer) > :is(.btn3.quiet, .note3, .v8-foot-note):first-child { margin-right: auto; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.session5-footer, .page5-footer) :is(p, .row3) { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.session5-footer, .page5-footer) .btn3.primary { order: 9; }
+
+/* ---------- The panel beside it ---------- */
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 { align-self: start; max-height: 100%; margin: 0; box-sizing: border-box; display: flex; flex-direction: column; min-height: 0; padding: 16px 18px; border: 0.5px solid var(--line); border-image: none; border-radius: var(--r-panel); background: var(--surface); color: var(--ink); }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 > .page5-scroll { display: flex; flex-direction: column; gap: 10px; }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 > .page5-scroll > * { flex: none; }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5:has(> .panel5 > .page5-scroll:empty) { grid-template-columns: minmax(0, 1fr); }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5:has(> .page5-scroll:empty) { display: none; }
+.v8-rail { display: flex; flex-direction: column; gap: 12px; min-width: 0; min-height: 0; }
+.v8-rail > .v8-zone { flex: none; display: flex; flex-direction: column; gap: 8px; }
+.v8-rail > .v8-zone[data-fill] { flex: 0 1 auto; min-height: 0; overflow: hidden; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.v8-rail, .workspace5 > .panel5) :is(h2, h3, .v8-zone-title) { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 :is(h2, h3):not(:first-child) { margin-top: 8px; }
+html:root .app3 .main3 .rd-drill.v8-drill .v8-rail .v8-zone-title > span { color: var(--ink-2); font-weight: 500; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.v8-rail-note { color: var(--muted); font: 400 var(--t-micro)/1.5 var(--font-sans); }
+.v8-rail-box { padding: 10px 12px; border-radius: 10px; background: rgba(255, 255, 255, 0.65); color: var(--ink-2); font: 400 var(--t-meta)/1.55 var(--font-sans); }
+.v8-rail-box > strong { display: block; margin-bottom: 3px; color: var(--ink); font-weight: 600; }
+.v8-rail-box [lang='fr'] { color: var(--ink); font: 400 13.5px/1.5 var(--font-serif); }
+
+/* The run of questions: one bar each. */
+.v8-dots { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 5px; margin: 0; padding: 0; list-style: none; }
+.v8-dots > li { height: 6px; border-radius: var(--r-pill); background: rgba(58, 54, 48, 0.1); transition: background-color 200ms ease; }
+.v8-dots > li[data-state='done'] { background: rgba(58, 54, 48, 0.28); }
+.v8-dots > li[data-state='right'] { background: var(--sage); }
+.v8-dots > li[data-state='wrong'] { background: var(--rose-mid); }
+.v8-dots > li[data-state='now'] { background: var(--slate); }
+.v8-clock { color: var(--ink); font: 500 32px/1.1 var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.v8-clock > small { color: var(--muted); font: 400 var(--t-meta)/1 var(--font-sans); letter-spacing: 0; }
+.v8-limit { height: 5px; border-radius: var(--r-pill); background: rgba(58, 54, 48, 0.08); overflow: hidden; }
+.v8-limit > span { display: block; height: 100%; border-radius: var(--r-pill); background: var(--slate); transition: width 100ms linear; }
+.v8-limit[data-over] > span { background: var(--rose-mid); }
+.v8-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 0; list-style: none; }
+.v8-tags .v8-tag[lang='fr'] { font: 400 12.5px/1 var(--font-serif); }
+
+/* ---------- Inside the stage ---------- */
+html:root .app3 .main3 .rd-drill.v8-drill .v8-kicker { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 8px; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.ask, .point, .kicker, .writing3-label, .note3, .sub) { margin: 0; color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill :where(.session5-scroll, .workspace5 > section:first-child > .page5-scroll, .rd-drill > .page5-stack > .page5-scroll) :is(h2, h3) { margin: 0; color: var(--ink); font: 600 var(--t-body)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill :where(.session5-scroll, .workspace5 > section:first-child > .page5-scroll, .rd-drill > .page5-stack > .page5-scroll) h3 { color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+html:root .app3 .main3 .rd-drill.v8-drill h2[lang='fr'] { font: 500 17px/1.4 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.prompt3, .what, .fluency3-question) { margin: 0; color: var(--ink); font: 500 17px/1.5 var(--font-sans); text-wrap: pretty; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.prompt3, .what)[lang='fr'], html:root .app3 .main3 .rd-drill.v8-drill .fluency3-question [lang='fr'] { font: 400 19px/1.65 var(--font-serif); letter-spacing: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill .fluency3-sentence .prompt3[lang='fr'] { font: 400 22px/1.6 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill .prompt3 mark { padding: 1px 6px; border-radius: 6px; background: var(--rose-soft); color: var(--rose); box-shadow: inset 0 0 0 0.5px var(--rose-line); text-decoration: none; }
+html:root .app3 .main3 .rd-drill.v8-drill .prompt3 .blank { display: inline-block; min-width: 56px; margin: 0 3px; border-bottom: 1.5px solid var(--slate); color: var(--slate); text-align: center; }
+html:root .app3 .main3 .rd-drill.v8-drill .prompt3 .blank.is-answer { color: var(--sage); border-color: var(--sage); }
+html:root .app3 .main3 .rd-drill.v8-drill .prompt3 .hint { color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .form3 { display: flex; flex-direction: column; gap: 10px; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.speaking3-text, .speaking3-quote, .writing3-consigne, .writing3-text, .fluency3-text p, .missed3 .fr, .feedback3 .key, .feedback3 .fr, .book-exercise3-context p, .form3 > p.fr) { color: var(--ink); font: 400 15.5px/1.7 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.speaking3-title, .fluency3-text h2) { margin: 0; color: var(--ink); font: 500 17px/1.4 var(--font-serif); }
+
+/* Fields: white, a hairline, a slate ring when in use. */
+html:root .app3 .main3 .rd-drill.v8-drill :is(input:not([type='checkbox'], [type='radio'], [type='range'], [type='file']), textarea) { box-sizing: border-box; border: 1px solid var(--line-strong); border-radius: var(--r-control); background: var(--field-bg, rgba(255, 255, 255, 0.86)); color: var(--ink); box-shadow: inset 0 1px 2.5px rgba(58, 54, 48, 0.055), 0 1px 0 rgba(255, 255, 255, 0.8); transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease; }
+html:root .app3 .main3 .rd-drill.v8-drill input:not([type='checkbox'], [type='radio'], [type='range'], [type='file']) { height: 40px; min-height: 0; padding: 0 14px; font: 400 16px/1.4 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.form3 > input, .writing3-review > input) { width: min(100%, 480px); }
+html:root .app3 .main3 .page3.rd-drill.v8-drill .prompt3 input { height: 32px; min-height: 0; padding: 0 8px; border-radius: 8px; font: 400 19px/30px var(--font-serif); vertical-align: baseline; }
+html:root .app3 .main3 .page3.rd-drill.v8-drill .prompt3 input.is-answer { border-color: var(--sage); color: var(--sage); }
+html:root .app3 .main3 .page3.rd-drill.v8-drill textarea { min-height: 96px; padding: 11px 13px; font: 400 15px/1.6 var(--font-serif); resize: none; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(input, textarea):focus-visible { outline: none; background: #fff; border-color: rgba(78, 95, 110, 0.5); box-shadow: 0 0 0 3px var(--slate-ring), inset 0 1px 2px rgba(58, 54, 48, 0.03); }
+html:root .app3 .main3 .rd-drill.v8-drill :is(input, textarea)::placeholder { color: var(--faint); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill :is(input, textarea):disabled { color: var(--ink-2); }
+html:root .app3 .main3 .rd-drill.v8-drill select { height: 28px; padding: 0 26px 0 11px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); background-color: rgba(255, 255, 255, 0.86); color: var(--ink); font: 500 var(--t-meta)/1 var(--font-sans); }
+
+/* The accent keys. */
+html:root .app3 .main3 .rd-drill.v8-drill .accents3 { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill .accents3 button { min-width: 30px; height: 28px; padding: 0 6px; border: 0; border-radius: 8px; background: linear-gradient(180deg, #fff, #f3f1ec); color: var(--ink); box-shadow: var(--glass-edge); font: 400 15px/28px var(--font-serif); transition: transform 120ms ease, background-color 120ms ease; }
+html:root .app3 .main3 .rd-drill.v8-drill .accents3 button:hover:not(:disabled) { background: #fff; }
+html:root .app3 .main3 .rd-drill.v8-drill .accents3 button:active { transform: scale(0.96); }
+
+/* Choices: two columns of lettered options. */
+html:root .app3 .main3 .rd-drill.v8-drill .options3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; counter-reset: opt; }
+html:root .app3 .main3 .rd-drill.v8-drill .options3 button { display: flex; align-items: center; justify-content: flex-start; gap: 10px; min-width: 0; min-height: 44px; padding: 9px 14px; border: 1px solid var(--line-strong); border-radius: 11px; background: rgba(255, 255, 255, 0.7); color: var(--ink); box-shadow: none; font: 400 15.5px/1.4 var(--font-serif); text-align: left; counter-increment: opt; transition: border-color 140ms ease, background-color 140ms ease; }
+html:root .app3 .main3 .rd-drill.v8-drill .options3 button::before { content: counter(opt, upper-alpha); flex: none; width: 20px; color: var(--faint); font: 500 var(--t-micro)/1 var(--font-mono); }
+html:root .app3 .main3 .rd-drill.v8-drill .options3 button:hover:not(:disabled) { border-color: rgba(78, 95, 110, 0.45); background: #fff; }
+html:root .app3 .main3 .rd-drill.v8-drill .options3 button.is-answer { border-color: var(--sage); background: var(--sage-soft); color: var(--sage); box-shadow: none; }
+html:root .app3 .main3 .rd-drill.v8-drill .options3 button.is-wrong { border-color: var(--rose); background: var(--rose-soft); color: var(--rose); }
+html:root .app3 .main3 .rd-drill.v8-drill .options3 button > span { order: 2; margin-left: auto; font: 500 var(--t-meta)/1 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .session5-chosen { color: var(--rose); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+
+/* The verdict on an answer. */
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 12px 14px; border: 0.5px solid var(--line); border-radius: 11px; background: var(--surface); box-shadow: none; animation: v8-verdict 200ms var(--ease-push) both; }
+@keyframes v8-verdict { from { opacity: 0; transform: translateX(12px); } }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3.is-right { border-color: var(--sage-line); background: var(--sage-soft); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3.is-wrong { border-color: var(--rose-line); background: var(--rose-soft); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 .verdict { margin: 0; color: var(--ink); font: 600 var(--t-body)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3.is-right .verdict { color: var(--sage); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3.is-wrong .verdict { color: var(--rose); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 .key { margin: 0; color: var(--ink); font: 400 15.5px/1.5 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 .mine { display: inline; margin: 0 8px 0 0; color: var(--muted); font-size: inherit; text-decoration: line-through; text-decoration-color: var(--rose-mid); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 .why { margin: 0; color: var(--ink-2); font: 400 var(--t-meta)/1.55 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 .flag3 { display: grid; gap: 8px; margin-top: 6px; }
+html:root .app3 .main3 .page3.rd-drill.v8-drill .feedback3 textarea { min-height: 56px; font: 400 var(--t-body)/1.5 var(--font-sans); }
+
+/* A group that is finished: what it came to, then what was missed. */
+.v8-settle { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 0.5px solid var(--sage-line); border-radius: 12px; background: var(--sage-soft); }
+.v8-settle[data-tone='oat'] { border-color: var(--line); background: var(--oat-soft); }
+.v8-settle > div { min-width: 0; flex: 1; }
+html:root .app3 .main3 .rd-drill.v8-drill .v8-settle h2 { margin: 0 0 3px; color: var(--ink); font: 600 16px/1.3 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill.v8-drill .v8-settle p { color: var(--sage); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .v8-settle[data-tone='oat'] p { color: var(--ink-2); }
+html:root .app3 .main3 .rd-drill.v8-drill .score { margin: 0; color: var(--ink); font: 500 28px/1.1 var(--font-mono); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill.v8-drill .fluency3-score { margin: 0; color: var(--ink); font: 600 var(--t-body)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.missed3, .days3, .writing3-corrections) { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(.missed3, .days3) > li { padding: 10px 12px; border: 0.5px solid var(--line); border-radius: 11px; background: var(--surface); box-shadow: none; }
+html:root .app3 .main3 .rd-drill.v8-drill .missed3 .zh { margin: 2px 0 0; color: var(--muted); font: 400 var(--t-micro)/1.5 var(--font-sans); }
+
+@media (max-width: 1120px) {
+  html:root .app3 .main3 .rd-drill.v8-drill :is(.workspace5, .v8-drill-split) { grid-template-columns: minmax(0, 1fr) 264px; gap: 14px; }
+  html:root .app3 .main3 .rd-drill.v8-drill[data-wide] .workspace5 { grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { html:root .app3 .main3 .rd-drill.v8-drill .feedback3 { animation: none; } .v8-dots > li { transition: none; } }
+html[data-reduced-motion='on'] .rd-drill.v8-drill .feedback3 { animation: none !important; }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 mark.key { padding: 1px 4px; border-radius: 5px; background: rgba(255, 255, 255, 0.7); color: inherit; }
+html:root .app3 .main3 .rd-drill.v8-drill .feedback3 > p { color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 .feedback3 { padding: 12px 14px; }
+html:root .app3 .main3 .rd-drill.v8-drill :is(h1, h2):focus { outline: none; box-shadow: none; }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-clock { margin: 0; color: var(--ink); font: 500 32px/1.1 var(--font-mono); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-select { display: flex; flex-direction: column; gap: 6px; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-select select { width: 100%; max-width: 100%; }
+
+/* ---------- 写作 ---------- */
+html:root .app3 .main3 .rd-drill.v8-drill.writing3-editor .workspace5 > .panel5 { align-self: stretch; }
+html:root .app3 .main3 .rd-drill.v8-drill.writing3-editor .page5-scroll > form { flex: 1 0 auto; display: flex; flex-direction: column; gap: 10px; max-width: none; min-height: 100%; }
+html:root .app3 .main3 .page3.rd-drill.v8-drill.writing3-editor .page5-scroll > form textarea { flex: 1 0 180px; min-height: 180px; }
+.v8-write-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+html:root .app3 .main3 .rd-drill.v8-drill .v8-write-head > .writing3-label { margin: 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+html:root .app3 .main3 .rd-drill.v8-drill .v8-write-head > .note3 { color: var(--faint); font-size: var(--t-micro); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-connecteurs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-connecteurs .btn3 { height: 26px; min-height: 0; padding: 0 10px; border-radius: 8px; background: var(--oat-soft); color: var(--ink); box-shadow: inset 0 0 0 0.5px rgba(58, 54, 48, 0.12); font: 400 13.5px/1 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-connecteurs .btn3:hover:not(:disabled) { background: #fff; }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-connector-help { margin: 0; color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-connector-help [lang='fr'] { color: var(--ink); font: 400 13.5px/1.5 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-details { margin: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-details > summary.btn3 { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; font-size: var(--t-meta); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-details > :not(summary) { margin-top: 8px; color: var(--ink-2); font: 400 var(--t-meta)/1.6 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-blocks h3 { margin: 10px 0 6px; }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-sujet { color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-consigne { color: var(--ink); font: 400 17px/1.5 var(--font-serif); text-wrap: pretty; }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-requirement { margin: 0; color: var(--ink-2); font: 400 var(--t-meta)/1.6 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-outline { display: grid; gap: 8px; }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-outline label { display: grid; gap: 4px; color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-outline input { width: 100%; height: 32px; font-size: 14px; }
+html:root .app3 .main3 .rd-drill.v8-drill .writing3-clock { color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill.v8-drill > :is(.note3, .error3):last-child:empty { display: none; }
+
+/* ---------- 口语答辩 / 复述 ---------- */
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 h2[lang='fr'] { display: block; color: var(--ink); font: 500 17px/1.4 var(--font-serif); letter-spacing: 0; text-wrap: pretty; }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 details > summary { color: var(--slate); font: 400 var(--t-meta)/1.5 var(--font-sans); cursor: default; }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 details > :not(summary) { margin-top: 6px; color: var(--ink-2); font: 400 var(--t-meta)/1.6 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .workspace5 > .panel5 details ul { margin: 6px 0 0; padding-left: 16px; list-style: disc; }
+/* The four steps of a debate, in the toolbar. */
+.v8-steps { display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.v8-steps > li { display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 9px; border-radius: var(--r-pill); color: var(--faint); font: 400 var(--t-micro)/1 var(--font-sans); white-space: nowrap; }
+.v8-steps > li > span { display: inline-grid; place-items: center; width: 13px; height: 13px; border-radius: 50%; box-shadow: inset 0 0 0 0.75px currentColor; font: 500 9px/1 var(--font-sans); }
+.v8-steps > li[data-done] { color: var(--muted); }
+.v8-steps > li[aria-current] { background: var(--mauve-soft); color: var(--ink); font-weight: 550; }
+.topbar:has(.v8-steps) .step-progress { visibility: hidden; }
+@media (max-width: 1240px) { .v8-steps > li:not([aria-current]) { padding: 0 4px; font-size: 0; gap: 0; } }
+.topbar:has(.v8-steps) .v8-toolbar-lead { position: absolute; left: 50%; transform: translateX(-50%); }
+
+/* 口语的结构检查: a short list of findings, each quoted line set off by a rule
+   so the learner's own words read apart from the comment on them. */
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure { display: grid; gap: 6px; }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure > p { margin: 0; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure > p [lang='fr'] { color: var(--ink); font: 400 15px/1.5 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure h3 { margin: 6px 0 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure ol { display: grid; gap: 8px; margin: 0; padding-inline-start: 18px; color: var(--muted); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure li > p { margin: 0; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure .speaking3-quote { margin: 2px 0 2px; padding-left: 10px; color: var(--ink); font: 400 15px/1.55 var(--font-serif); box-shadow: inset 2px 0 0 var(--line-strong); }
+html:root .app3 .main3 .rd-drill.v8-drill .speaking3-structure > .note3 { margin-top: 2px; color: var(--muted); font: 400 var(--t-micro)/1.5 var(--font-sans); }
+
+/* 录音分析（Google Gemini）：就地展示在回放下方，和结构检查保持同一层次与留白。 */
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3 { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-result { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; border: 0.5px solid var(--line); border-radius: var(--r-control); background: var(--surface); }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-result h4 { margin: 4px 0 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 6px 12px; margin: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-metrics > div { display: flex; flex-direction: column; gap: 2px; }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-metrics dt { color: var(--muted); font: 500 var(--t-micro)/1.3 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-metrics dd { margin: 0; color: var(--ink); font: 500 var(--t-body)/1.4 var(--font-sans); font-variant-numeric: tabular-nums; }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-list { display: flex; flex-direction: column; gap: 6px; margin: 0; padding-inline-start: 18px; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill ul.audio-analysis3-list { list-style: none; padding-inline-start: 0; }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-list [lang='fr'] { color: var(--ink); font: 400 14.5px/1.5 var(--font-serif); }
+html:root .app3 .main3 .rd-drill.v8-drill .audio-analysis3-suggestions { display: flex; flex-direction: column; gap: 4px; margin: 0; padding-inline-start: 18px; list-style: disc; color: var(--ink-2); font: 400 var(--t-meta)/1.55 var(--font-sans); }
+html:root .app3 .main3 .rd-drill.v8-drill .fluency3-recording { display: flex; flex-direction: column; gap: 8px; padding-top: 8px; border-top: 0.5px solid var(--line); }
+
+/* A process page that cannot start: one line saying why, and the way out. */
+html:root .app3 .main3 .page3.rd-drill-status { box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 560px; padding: 22px var(--v8-page-x, 24px); color: var(--ink-2); font: 400 var(--t-body)/1.6 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-drill-status > h1 { margin: 0; color: var(--ink); font: 600 16px/1.35 var(--font-sans); }
+html:root .app3 .main3 .page3.rd-drill-status > p { margin: 0; }
+html:root .app3 .main3 .page3.rd-drill-status > .row3 { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+html:root .app3 .main3 .page3.rd-drill-status > .row3 > a.btn3.quiet { margin-left: -10px; }
+html:root .app3 .main3 .page3.rd-drill-status > .row3 > .btn3 + a.btn3.quiet { margin-left: 0; }
+
+/* 考试作文 · 选题: the same white list panel as the practice lists, rows under hairlines. */
+html:root .app3 .main3 .rd-drill.v8-drill .paged5 { box-sizing: border-box; padding: 2px 18px 6px; border: 0.5px solid var(--line); border-image: none; border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.6); box-shadow: none; }
+html:root .app3 .main3 .rd-drill.v8-drill .paged5 .list5 > li { padding-block: 0; border: 0; box-shadow: none; }
+html:root .app3 .main3 .rd-drill.v8-drill .paged5 .list5 > li + li { box-shadow: inset 0 0.5px 0 var(--line); }
+html:root .app3 .main3 .rd-drill.v8-drill .paged5 .page5-index-row { box-sizing: border-box; min-height: 72px; padding-block: 10px; }
+html:root .app3 .main3 .rd-drill.v8-drill .paged5 .page5-index-row [lang='fr'] { color: var(--ink); font: 500 15px/1.4 var(--font-serif); text-wrap: pretty; }
+html:root .app3 .main3 .rd-drill.v8-drill .paged5 .page5-index-row small { display: block; margin-top: 2px; color: var(--muted); font: 400 var(--t-micro)/1.5 var(--font-sans); font-variant-numeric: tabular-nums; }

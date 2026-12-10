@@ -1,0 +1,51 @@
+/* 练习 (Neon's practice.html): a tab is a list of what can be started on the left (.v8-hub) and a
+   soft panel of what is waiting on the right. The same two columns at every width. */
+html:root .main3 .page3.v8-page.v8-practice { gap: 14px; padding: 14px var(--v8-page-x) 16px; color: var(--ink); font: 400 var(--t-body)/1.5 var(--font-sans); }
+.v8-practice-bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 30px; }
+.v8-split2 { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); grid-template-rows: minmax(0, 1fr); gap: 16px; }
+
+/* The list: rows under hairlines in one white panel. */
+/* It is as tall as its rows, and scrolls inside once they pass the window. */
+.v8-hub { align-self: start; max-height: 100%; min-height: 0; border: 0.5px solid var(--line); border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.6); overflow-y: auto; }
+.v8-hub > ul { margin: 0; padding: 0; list-style: none; }
+.v8-hub > ul > li + li { border-top: 0.5px solid var(--line); }
+.v8-hub > ul > li:first-child > .v8-hub-row { border-radius: var(--r-panel) var(--r-panel) 0 0; }
+.v8-hub > ul > li:last-child > .v8-hub-row { border-radius: 0 0 var(--r-panel) var(--r-panel); }
+.v8-hub > ul > li:only-child > .v8-hub-row { border-radius: var(--r-panel); }
+html:root .main3 .v8-hub-row { box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 16px; color: inherit; text-decoration: none; cursor: default; transition: background-color 140ms ease; }
+html:root .main3 a.v8-hub-row:hover { background: var(--surface); }
+.v8-hub-row:focus-visible { outline: none; box-shadow: inset 0 0 0 2px var(--slate-ring); }
+.v8-hub-row[aria-current='true'] { background: var(--slate-soft); }
+.v8-hub-row[data-idle] { color: var(--muted); }
+.v8-hub-main { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.v8-hub-main > strong { color: var(--ink); font: 550 var(--t-body)/1.4 var(--font-sans); text-wrap: pretty; }
+.v8-hub-row[data-idle] .v8-hub-main > strong { color: var(--muted); font-weight: 450; }
+.v8-hub-main > small { color: var(--muted); font: 400 var(--t-micro)/1.5 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-hub-row > .v8-tag { flex: none; }
+
+/* The panel beside it. */
+.v8-practice-side { align-self: start; max-height: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; }
+html:root .app3 .main3 .v8-practice-side > h2.v8-zone-title { flex: none; min-height: 20px; margin: 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
+html:root .main3 .v8-practice-side > .v8-zone-title a { color: var(--slate); font-weight: 450; letter-spacing: 0; text-decoration: none; }
+html:root .main3 .v8-practice-side > .v8-zone-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.v8-practice-none { margin: 0; padding: 8px 12px; color: var(--faint); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+.v8-practice-rows { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; overflow-y: auto; }
+.v8-practice-rows > li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 12px; border-radius: 10px; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); }
+.v8-practice-rows > li:hover { background: rgba(58, 54, 48, 0.035); }
+.v8-practice-rows strong { color: var(--ink); font: 500 13.5px/1.4 var(--font-serif); }
+.v8-practice-fix { min-width: 0; overflow: hidden; color: var(--ink); font: 400 14px/1.4 var(--font-serif); text-overflow: ellipsis; white-space: nowrap; }
+.v8-practice-fix del { color: var(--muted); text-decoration-color: var(--rose-mid, var(--rose)); text-decoration-thickness: 1px; }
+.v8-practice-rows > li > .v8-tag { flex: none; }
+.v8-practice-foot { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 10px; border-top: 0.5px solid var(--line); color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+
+/* 写与说: the subjects as small white cards. */
+.v8-practice-cards { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; overflow-y: auto; }
+html:root .main3 .v8-practice-card { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border: 0.5px solid var(--line); border-radius: 10px; background: rgba(255, 255, 255, 0.72); color: inherit; text-decoration: none; cursor: default; transition: background-color 140ms ease, box-shadow 160ms ease; }
+html:root .main3 .v8-practice-card:hover { background: #fff; box-shadow: 0 1px 4px rgba(45, 42, 38, 0.05); }
+.v8-practice-card:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--slate-ring); }
+.v8-practice-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.v8-practice-card-head > [lang='fr'] { min-width: 0; color: var(--ink); font: 500 13.5px/1.35 var(--font-serif); text-wrap: pretty; }
+.v8-practice-card-head > .v8-tag { flex: none; }
+.v8-practice-card > small { color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); }
+
+@media (max-width: 1120px) { .v8-split2 { gap: 12px; } }

@@ -1,0 +1,11 @@
+.pruning5 { min-width: 0; overflow-wrap: anywhere; }
+.pruning5 h2 { margin-top: 0; }
+.pruning5-decisions { list-style: none; padding: 0; }
+.pruning5-decisions li { border-bottom: 1px solid var(--v-line); padding: 16px 0; }
+.pruning5-decisions li p { margin: 0 0 8px; }
+.pruning5-decisions time { color: var(--v-dim); font-size: 13px; }
+.pruning5-sources { width: 100%; border-collapse: collapse; font-size: 13px; }
+.pruning5-sources caption { text-align: left; padding-bottom: 12px; }
+.pruning5-sources th, .pruning5-sources td { padding: 12px 8px; text-align: right; border-bottom: 1px solid var(--v-line); }
+.pruning5-sources th:first-child { text-align: left; }
+.pruning5-sources td { font-variant-numeric: tabular-nums; white-space: nowrap; }

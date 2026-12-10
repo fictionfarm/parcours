@@ -1,0 +1,14 @@
+[
+  {
+    "key": "imparfait",
+    "labelZh": "未完成过去时",
+    "engineTense": "imparfait",
+    "level": "A2",
+    "points": ["imparfait-formation"],
+    "formationZh": "测试讲解：取现在时 nous 的词干，再加未完成过去时词尾。être 用 ét-。",
+    "formationExamples": ["nous portons → je portais", "nous parlons → elle parlait", "être → nous étions"],
+    "uses": [{ "zh": "描述过去的习惯。", "exampleFr": "Le soir, nous regardions les photos.", "exampleZh": "晚上，我们常常看照片。" }],
+    "contrastZh": "这里描述习惯；复合过去时常用来叙述已完成的事件。",
+    "pitfalls": [{ "wrongFr": "Nous était au café.", "rightFr": "Nous étions au café.", "whyZh": "主语是 nous，要使用相应词尾。" }]
+  }
+]
