@@ -55,7 +55,8 @@ export function useShelfBooks() {
   const items: ShelfItem[] = (books ?? []).map((book) => {
     const seen = progress[book.id]
     // No line on a textbook's cover: its page count is already under the title.
-    return { id: book.id, kind: 'book', image: catalogApi.coverUrl(book.id), title: book.sourceRef.label,
+    // 书库's catalogue names a bundled textbook `textbook-<id>` (libraryCatalog.mjs); the cover is asked for under that name.
+    return { id: book.id, kind: 'book', image: catalogApi.coverUrl(`textbook-${book.id}`), title: book.sourceRef.label,
       meta: !book.pageCount ? '练习册音频' : seen?.lastPage ? `看到 p.${seen.lastPage} · 共 ${book.pageCount} 页` : `${book.pageCount} 页`,
       to: seen?.lastPage && book.pageCount ? pageUrl(book.id, seen.lastPage) : `/library/textbooks/${book.id}`,
       done: seen?.lastPage && book.pageCount ? Math.min(1, seen.lastPage / book.pageCount) : 0, at: seen?.lastPage ? seen.at : undefined }

@@ -169,7 +169,8 @@ html:root .main3 .page5-scroll { scrollbar-width: thin; scrollbar-color: rgb(0 0
 .rd-settings-row:has(> .rd-settings-path) > div { flex: none; }
 .main3 .rd-settings select { height: 26px; padding: 0 var(--s-2); border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
 .rd-settings input[type="range"] { width: 140px; accent-color: var(--skin-accent); }
-.main3 .rd-settings .rd-settings-secret { box-sizing: border-box; width: 220px; height: 30px; padding: 0 12px; line-height: 30px; border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
+/* Settings opens in a sheet as well as in the page, so no `.main3` here: inside the sheet the old selector never applied. */
+.app3 .rd-settings input.rd-settings-secret { box-sizing: border-box; width: 220px; height: 30px; padding: 0 12px; line-height: 30px; border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
 /* A segmented control (Segmented.tsx): 2px of track round 22px segments, 26px in all; the top row
    of a tool page makes the segments 24 so the control is 28 like the fields beside it. */
 .rd-seg { flex: none; display: inline-grid; grid-auto-flow: column; grid-auto-columns: minmax(44px, auto); padding: 2px; border-radius: var(--r-control); background: var(--skin-control-bg); }
@@ -262,4 +263,4 @@ html:root .main3 .page5-scroll { scrollbar-width: thin; scrollbar-color: rgb(0 0
 .rd-cover[data-image] .rd-cover-image { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .rd-cover-image { transition: none; } }
 /* The key fields are capsules: 12px keeps the text off the rounded end, and the placeholder sits on the field's middle line. */
-.main3 .rd-settings .rd-settings-secret::placeholder { line-height: 30px; font-size: var(--t-meta); }
+.app3 .rd-settings input.rd-settings-secret::placeholder { line-height: 30px; font-size: var(--t-meta); }
