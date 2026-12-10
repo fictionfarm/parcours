@@ -145,3 +145,8 @@ html:root .main3 .v8-ref-page.t7 .tasks10-requirements li [lang='fr'] { font: 50
 html:root .main3 .v8-ref-page.t7 .tasks10-requirements li:last-child { background: var(--slate-soft); color: var(--slate); }
 html:root .main3 .v8-ref-page .rd-detail:empty { border: 0; background: none; }
 @media (max-width: 1120px) { html:root .main3 .page3.rd-tool.v8-md.v8-ref-page { --rd-index: 188px; gap: 12px; } .v8-ref-page .rd-split { gap: 12px; } }
+
+/* Tense names run long (最近将来时（aller + 不定式）): two lines in the index, not an ellipsis (2026-12-10). */
+.rd-tenses .rd-index .rd-row { align-items: baseline; height: auto; padding-block: 5px; }
+.rd-tenses .rd-index .rd-row > span { white-space: normal; overflow: visible; text-wrap: pretty; }
+.rd-tenses .rd-index .rd-row > small { flex: none; }

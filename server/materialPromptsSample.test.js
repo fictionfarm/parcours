@@ -51,7 +51,8 @@ it('keeps insufficient and failed outcomes separate and continues through source
   const result = await runSample({ ...parseArguments(['--selection', join(root, 'selection.json')]), settingsFrom: settings, output: join(root, 'review') }, {
     loadMaterial: (input) => { if (input.id === 'fails') throw new Error('private source diagnostics'); return loadPhase8bMaterial(input) },
     provider: { complete: async () => response(fixtureCandidates()) },
-    checkProvider: { complete: async ({ messages }) => response({ answers: JSON.parse(messages[1].content).questions.map(() => 0) }) },
+    // The answer check disagrees with every key, so no choice question is left.
+    checkProvider: { complete: async ({ messages }) => { const data = JSON.parse(messages[1].content); return response({ answers: data.questions.map(() => data.text ? 1 : 0) }) } },
   })
   runs.push(join(result.directory, '..'))
   expect(result.failed).toBe(1)

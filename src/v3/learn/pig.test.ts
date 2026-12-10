@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest'
 import { emptyRecords } from '@/learn/mainlineFixture'
-import { pigOf, skillDays } from './pig'
+import { pigOf, pigStage, pigTimePeriod, skillDays } from './pig'
 import type { LearnRecords } from './types'
 
 const at = (day: number) => new Date(2026, 11, day, 10).toISOString()
@@ -17,4 +17,19 @@ it('counts the days the day summary counts, lighting a skill only where there is
   expect([...days.get('2026-12-07')!]).toEqual(['写'])
   // A day with only a ladder task is a day studied: the pig is not waiting, and nothing is lit.
   expect(pigOf(records, '2026-12-09')).toEqual({ mood: 'happy', away: 0, today: { 听: false, 说: false, 读: false, 写: false } })
+})
+
+it('classifies morning/afternoon/evening periods and idle/partial/done/tired stages without levels or scores', () => {
+  expect(pigTimePeriod(new Date(2026, 11, 9, 7, 30))).toBe('morning')
+  expect(pigTimePeriod(new Date(2026, 11, 9, 14, 0))).toBe('afternoon')
+  expect(pigTimePeriod(new Date(2026, 11, 9, 21, 0))).toBe('evening')
+  expect(pigTimePeriod(new Date(2026, 11, 9, 2, 0))).toBe('evening')
+
+  const none = { 听: false, 说: false, 读: false, 写: false }
+  const all = { 听: true, 说: true, 读: true, 写: true }
+  expect(pigStage({ mood: 'waiting', away: 0, today: none })).toBe('idle')
+  expect(pigStage({ mood: 'tired', away: 4, today: none })).toBe('tired')
+  expect(pigStage({ mood: 'happy', away: 0, today: { ...none, 读: true } })).toBe('partial')
+  expect(pigStage({ mood: 'happy', away: 0, today: { ...none, 读: true } }, true)).toBe('done')
+  expect(pigStage({ mood: 'happy', away: 0, today: all })).toBe('done')
 })

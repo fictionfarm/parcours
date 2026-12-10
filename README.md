@@ -55,9 +55,9 @@ pnpm mac:dmg
 出题、重新讲解和「再估一次」等生成任务使用「设置 › AI 服务」里选定的服务，都走各家官方 API、用自己的密钥：
 
 - **DeepSeek**（新档案默认，2026-11-27 起）：出题用 `deepseek-v4-pro`，答案核对和盲猜检查用 `deepseek-flash`。密钥可以在「设置 › AI 服务」或首次引导里粘贴（存入钥匙串 `Parcours DeepSeek API`）；读取顺序是钥匙串项 `Parcours DSH DeepSeek API`、环境变量 `DEEPSEEK_API_KEY`、再到粘贴的这一项，前两者存在时设置页会写明在用哪一处，不再提供输入框。设置页显示最近一次调用成功或失败的类型，不为此额外发请求。
-- **Claude**：使用 `claude-opus-5-5`，密钥在「设置 › AI 服务」粘贴后存入钥匙串 `Parcours Claude API`；答案核对和盲猜检查仍用 DeepSeek flash。
-- **OpenAI**：官方 Responses API，默认 `gpt-6.2-astra`，密钥在「设置 › AI 服务」粘贴后存入钥匙串 `Parcours OpenAI API`；答案核对和盲猜检查仍用 DeepSeek flash。
-- **Gemini**：官方 Gemini API（`generateContent`），默认 `gemini-4-carbon`，密钥存入钥匙串 `Parcours Gemini API`，只放在请求头里，不进网址；答案核对和盲猜检查仍用 DeepSeek flash。流利度（跟读、重复朗读、4/3/2 限时复述）和口语（陈述与追问）的录音分析也固定使用 Gemini，只在用户主动点「分析录音」时发送学习者自己的录音和必要参考文本。
+- **Claude**：使用 `claude-opus-5-5`，密钥在「设置 › AI 服务」粘贴后存入钥匙串 `Parcours Claude API`；出题、答案核对和盲猜检查都用它，不再经过 DeepSeek（用户 2026-12-10 定：选哪个服务就全用哪个）。
+- **OpenAI**：官方 Responses API，默认 `gpt-6.2-astra`，密钥在「设置 › AI 服务」粘贴后存入钥匙串 `Parcours OpenAI API`；答案核对和盲猜检查也用它。
+- **Gemini**：官方 Gemini API（`generateContent`），默认 `gemini-4-carbon`，密钥存入钥匙串 `Parcours Gemini API`，只放在请求头里，不进网址；答案核对和盲猜检查也用它。流利度（跟读、重复朗读、4/3/2 限时复述）和口语（陈述与追问）的录音分析也固定使用 Gemini，只在用户主动点「分析录音」时发送学习者自己的录音和必要参考文本。
 - **Codex**（界面不再提供）：以前通过本机 Codex App Server 使用 ChatGPT 订阅、固定 `gpt-6-astra`。选过它的档案会被提示重选；代码保留。
 
 默认模型名取自各家官方模型页（2026-12-09 核对），账户里没有该模型时「检查连接」会直接说明。AI 侧栏可以从账户的模型列表里另选。

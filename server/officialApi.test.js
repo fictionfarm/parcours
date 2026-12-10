@@ -142,7 +142,7 @@ describe('keys, status and routes', () => {
   test('the drafting connection and the settings status go through the chosen service only', async () => {
     const fetch = vi.fn(async () => reply({ candidates: [{ finishReason: 'STOP', content: { parts: [{ text: '{}' }] } }] }))
     const made = await createGenerationConnection({ service: 'gemini' }, { gemini: deps(fetch) })
-    expect(made).toMatchObject({ model: GEMINI_MODEL, checkModel: 'deepseek-flash', source: 'gemini' })
+    expect(made).toMatchObject({ model: GEMINI_MODEL, checkModel: GEMINI_MODEL, source: 'gemini' })
     await made.connection.complete({ model: GEMINI_MODEL, messages: [{ role: 'user', content: 'x' }] })
     expect(fetch).toHaveBeenCalledTimes(1)
     await expect(createGenerationConnection({ service: 'openai' }, { openai: { readKey: async () => null } })).rejects.toMatchObject({ service: 'openai', statusCode: 503 })

@@ -16,7 +16,7 @@ import { getPrivateMaterialCatalog, getPrivateMaterialLesson, PrivateMaterialErr
 import { fetchRfiFeed, fetchRfiTranscript } from './listening.mjs'
 import { fetchPublicArticle } from './library.mjs'
 import { buildDailyListening, DAILY_LISTENING_SOURCES } from './daily-listening.mjs'
-import { nextBlindListening, withProgrammeLevel, ListeningError } from './blindListening.mjs'
+import { listBlindEpisodes, nextBlindListening, withProgrammeLevel, ListeningError } from './blindListening.mjs'
 import { MaterialAttemptError } from './materialAttempts.mjs'
 import { materialQuestions, submitMaterialAttempt } from './materialQuestions.mjs'
 import { materialPrompts, readMaterialPrompt } from './materialPrompts.mjs'
@@ -353,6 +353,9 @@ async function api(request, response, url) {
   if (url.pathname === '/api/listening/material' && request.method === 'GET') {
     const position = await mainlineStore.position()
     json(response, 200, (await resolveTextbookTrack({ textbook: url.searchParams.get('textbook'), media: url.searchParams.get('media') }, { directory: learnStore.directory, level: position.current?.level ?? position.units.at(-1)?.level ?? 'A1' })).material); return true
+  }
+  if (url.pathname === '/api/listening/episodes' && request.method === 'GET') {
+    json(response, 200, { episodes: await listBlindEpisodes((await learnStore.records()).listening ?? [], url.searchParams.get('source')) }); return true
   }
   if (url.pathname === '/api/listening/next' && request.method === 'GET') {
     // `preview=1` only looks (listeningNext.mjs): no activity pick, nothing remembered.

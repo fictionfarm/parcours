@@ -18,6 +18,9 @@
 .ai-menu-value[data-unusable] { color: var(--ui-muted); text-decoration: line-through; text-decoration-color: var(--ui-faint); }
 .menu1-surface.ai-menu-surface { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; width: max-content; min-width: 220px; max-width: min(360px, 80vw); max-height: min(420px, 60vh); }
 .menu1-surface.ai-menu-surface[data-align="end"] { left: auto; right: 0; }
+/* Opaque: the menu opens from the toolbar, whose own blur keeps the menu's glass from blurring the page below, so the
+   page's buttons showed through the model names (2026-12-10). */
+.menu1-surface.ai-menu-surface { background: var(--paper, #fbfaf8); }
 .ai-menu-surface .menu1-item:hover, .ai-menu-surface .menu1-item:focus { background: var(--skin-control-hover) !important; outline: none; }
 .ai-menu-surface .menu1-item[aria-checked="true"]::after { content: '✓'; margin-inline-start: auto; padding-inline-start: var(--s-3); color: var(--ui-muted); }
 .ai-menu-label { padding: 4px 10px 2px; color: var(--ui-muted); font: 600 var(--t-caption)/1.35 var(--ui-font); }

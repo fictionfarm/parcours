@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { ArrowCounterClockwise, FileText, Headphones, PencilSimpleLine, Play, Sparkle } from '@phosphor-icons/react'
-import { listeningApi } from '@/v3/api'
+import { listeningApi, type RadioEpisode } from '@/v3/api'
 import { listeningPlayLimit, listeningResultUrl, textbookListeningUrl, type BlindListening, type ListeningBook } from '@/v3/learn/listening'
 import { useRecords } from '@/v3/learn/recordsContext'
 import { useTodayPlan } from '@/v3/learn/useTodayPlan'
@@ -23,9 +23,16 @@ type Tab = 'textbook' | 'rfi' | 'edito'
 const TABS = [['textbook', '课本音轨'], ['rfi', 'RFI 电台'], ['edito', 'Édito 听写']] as const
 const PROGRAMMES = [
   { key: 'daily', label: '每日盲听', lang: undefined, to: '/listening?mode=practice', source: undefined, facts: '短节目轮换' },
-  { key: 'journal', label: 'Journal en français facile', lang: 'fr', to: '/listening?mode=practice&source=rfi-journal-facile', source: 'rfi-journal-facile', facts: '全真计时 · 约 10 分钟' },
+  { key: 'journal', label: 'Journal en français facile', lang: 'fr', to: '/listening?mode=practice&source=rfi-journal-facile', source: 'rfi-journal-facile', facts: '每天一期 · 约 10 分钟' },
+  { key: 'puce', label: 'La Puce à l’oreille', lang: 'fr', to: '/listening?mode=practice&source=rfi-la-puce', source: 'rfi-la-puce', facts: '约 5 分钟' },
+  { key: 'mot', label: 'Un mot, une histoire', lang: 'fr', to: '/listening?mode=practice&source=rfi-un-mot', source: 'rfi-un-mot', facts: '3–4 分钟' },
+  { key: '12bis', label: 'Des nouvelles du 12 bis', lang: 'fr', to: '/listening?mode=practice&source=rfi-nouvelles-12-bis', source: 'rfi-nouvelles-12-bis', facts: 'A2–B1 · 3–5 分钟' },
+  { key: 'mots', label: 'Les mots de l’actualité', lang: 'fr', to: '/listening?mode=practice&source=rfi-mots-actualite', source: 'rfi-mots-actualite', facts: '已停更 · 约 3 分钟' },
 ] as const
 type Programme = typeof PROGRAMMES[number]
+/** A feed episode's data-track and picked value; a history row uses its session id. */
+const EPISODE = 'episode:'
+const dateOf = (value?: string) => { const time = Date.parse(value ?? ''); return Number.isNaN(time) ? undefined : dayOf(new Date(time).toISOString()) }
 /** The « 下一期 » row's data-track: not a session id, a media id or an Édito episode id. */
 const NEXT_EPISODE = 'rfi:next'
 
@@ -76,7 +83,22 @@ export function ListeningCatalogue() {
   const programme = tab === 'rfi' ? PROGRAMMES.find((item) => item.key === group) ?? PROGRAMMES[0] : undefined
   const history = programme ? (records?.listening ?? []).filter((row) => programme.source ? row.sourceId === programme.source : row.sourceId.startsWith('rfi-') && row.sourceId !== 'rfi-journal-facile')
     .sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).filter((row, index, all) => all.findIndex((other) => other.episodeId === row.episodeId) === index).slice(0, 30) : []
-  const past = history.find((row) => row.sessionId === picked)
+  // A programme's recent episodes, read from RFI when the programme is opened; the daily rotation has no list of its own.
+  const feedSource = programme?.source
+  const [feeds, setFeeds] = useState<Record<string, { episodes?: RadioEpisode[]; error?: string }>>({})
+  useEffect(() => {
+    if (!feedSource) return
+    const controller = new AbortController()
+    listeningApi.episodes(feedSource, controller.signal)
+      .then((episodes) => { if (!controller.signal.aborted) setFeeds((all) => ({ ...all, [feedSource]: { episodes } })) })
+      .catch((reason: unknown) => { if (!controller.signal.aborted) setFeeds((all) => ({ ...all, [feedSource]: { error: reason instanceof Error ? reason.message : '节目列表读不到。' } })) })
+    return () => controller.abort()
+  }, [feedSource])
+  const feed = feedSource ? feeds[feedSource] : undefined
+  const listed = new Set(feed?.episodes?.map((item) => item.id))
+  const chosenEpisode = picked?.startsWith(EPISODE) ? feed?.episodes?.find((item) => item.id === picked.slice(EPISODE.length)) : undefined
+  // A listed episode already practised opens its saved session, like a history row.
+  const past = history.find((row) => row.sessionId === picked) ?? (chosenEpisode ? history.find((row) => row.episodeId === chosenEpisode.id) : undefined)
   const editoBook = tab === 'edito' ? editoBooks.find((item) => item.kind === group) ?? editoBooks[0] : undefined
   const episode = editoBook?.collection.episodes.find((item) => item.id === picked) ?? editoBook?.collection.episodes[0]
   const lastSession = (item: BlindListening) => records?.listening.filter((row) => row.sourceId === item.source.id && row.episodeId === item.episode.id)
@@ -159,11 +181,19 @@ export function ListeningCatalogue() {
         {programme && <>
           <header className="v8-listen-head"><h2 lang={programme.lang}>{programme.label}</h2><span>{programme.facts}</span></header>
           <ul className="v8-scroll" aria-label="节目列表">
-            <li><button type="button" className="v8-track" data-track={NEXT_EPISODE} aria-pressed={!past} onClick={() => setPicked(undefined)}>
+            <li><button type="button" className="v8-track" data-track={NEXT_EPISODE} aria-pressed={!past && !chosenEpisode} onClick={() => setPicked(undefined)}>
               <span className="v8-track-main"><span className="v8-track-title">下一期</span><small>开始时从 RFI 读取最新一期</small></span>
               <span className="v8-tag" data-tone="slate">新</span>
             </button></li>
-            {history.map((row) => <li key={row.sessionId}><button type="button" className="v8-track" data-track={row.sessionId} aria-pressed={row === past} onClick={() => setPicked(row.sessionId)}
+            {feedSource && !feed && <li><p className="v8-listen-empty" role="status">正在读取节目列表…</p></li>}
+            {feed?.error && <li><p className="v8-listen-empty" role="alert">{feed.error}</p></li>}
+            {feed?.episodes?.map((item) => { const done = history.find((row) => row.episodeId === item.id); return <li key={item.id}>
+              <button type="button" className="v8-track" data-track={`${EPISODE}${item.id}`} aria-pressed={item === chosenEpisode} onClick={() => setPicked(`${EPISODE}${item.id}`)}
+                onDoubleClick={() => void navigate(done ? resultUrl(done.sessionId) : with_(programme.to, { episode: item.id, questions: 'auto' }))}>
+                <span className="v8-track-main"><span className="v8-track-title" lang="fr">{item.title}</span><small>{[dateOf(item.publishedAt), item.duration].filter(Boolean).join(' · ')}</small></span>
+                {done ? <span className="v8-tag" data-tone="sage">上次 {done.correct} / {done.total}</span> : <span className="v8-tag">没练过</span>}
+              </button></li> })}
+            {history.filter((row) => !listed.has(row.episodeId)).map((row) => <li key={row.sessionId}><button type="button" className="v8-track" data-track={row.sessionId} aria-pressed={row === past} onClick={() => setPicked(row.sessionId)}
               onDoubleClick={() => void navigate(resultUrl(row.sessionId))}>
               <span className="v8-track-main"><span className="v8-track-title" lang="fr">{row.title}</span><small>{dayOf(row.at)}{row.level ? ` · ${row.level}` : ''}</small></span>
               <span className="v8-tag" data-tone="sage">上次 {row.correct} / {row.total}</span>
@@ -183,7 +213,7 @@ export function ListeningCatalogue() {
 
       <aside className="v8-ready" aria-label="就绪">
         {tab === 'textbook' && track && book && unit && <TrackReady key={`${book.id}:${track.media}`} book={book} unit={unitName(unit)} track={track} session={lastSession(track)} />}
-        {programme && !past && <ProgrammeReady programme={programme} />}
+        {programme && !past && <ProgrammeReady programme={programme} episode={chosenEpisode} />}
         {programme && past && <PastReady programme={programme} record={past} />}
         {editoBook && episode && <Ready tags={<span className="v8-tag" data-tone="mauve">Édito B2 · 本机听写</span>} title={editoTrackLabel(episode, editoBook.kind)} note={EDITO_BOOK_NAMES[editoBook.kind].replace('Édito B2 · ', '')}
           facts={[['方式', '逐句听写'], ['对照', editoBook.kind === 'student' ? episode.transcriptAvailable ? '教材转录' : '没有教材转录' : '本机转写']]}
@@ -246,12 +276,14 @@ function TrackReady({ book, unit, track, session }: { book: ListeningBook; unit:
 }
 
 /** A radio programme: the next episode is fetched from RFI when you start, so there is nothing to choose yet. */
-function ProgrammeReady({ programme }: { programme: Programme }) {
-  return <Ready tags={<span className="v8-tag" data-tone="mauve">RFI · {programme.facts}</span>} title={programme.label} titleLang={programme.lang} note="下一期"
+function ProgrammeReady({ programme, episode }: { programme: Programme; episode?: RadioEpisode }) {
+  const to = episode ? with_(programme.to, { episode: episode.id }) : programme.to
+  return <Ready tags={<span className="v8-tag" data-tone="mauve">RFI · {programme.facts}</span>} title={episode?.title ?? programme.label} titleLang={episode ? 'fr' : programme.lang}
+    note={episode ? [programme.label, dateOf(episode.publishedAt), episode.duration].filter(Boolean).join(' · ') : '下一期'}
     facts={[['来源', 'RFI 官方节目'], ['题组', '开始后出新题']]}
     actions={<>
-      <Link className="btn3 primary v8-ready-start" to={with_(programme.to, { questions: 'auto' })} aria-label={`开始${programme.label}`}>开始盲听</Link>
-      <span className="v8-ready-more"><Link className="btn3" to={with_(programme.to, { listen: '1' })}>先只听</Link></span>
+      <Link className="btn3 primary v8-ready-start" to={with_(to, { questions: 'auto' })} aria-label={`开始${episode?.title ?? programme.label}`}>开始盲听</Link>
+      <span className="v8-ready-more"><Link className="btn3" to={with_(to, { listen: '1' })}>先只听</Link></span>
     </>} />
 }
 

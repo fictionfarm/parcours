@@ -81,7 +81,7 @@ describe('reading provider settings', () => {
     expect(screen.getByText('划词翻译与段落讲解')).toBeInTheDocument()
     expect(screen.getByText('DeepSeek flash')).toBeInTheDocument()
     expect(screen.getByText('出题、批改与重新讲解')).toBeInTheDocument()
-    expect(screen.getByText(/DeepSeek 只看节目名和候选题做筛选/)).toBeInTheDocument()
+    expect(screen.getByText(/DeepSeek 再只看节目名和候选题做一遍盲猜筛选/)).toBeInTheDocument()
     expect(screen.queryByText('材料练习记录')).not.toBeInTheDocument()
     expect(await screen.findByText(configured ? '已找到密钥；联网和额度尚未验证。' : '没有找到 DeepSeek 密钥，暂时不能翻译或讲解。')).toBeInTheDocument()
     // The effort row is shown only for a service that takes one: DeepSeek does not.

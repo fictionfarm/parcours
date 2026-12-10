@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import { exercisePool } from '@/learn/unitExercises.mjs'
 import { ITEMS_BY_ID } from '../learn/bank'
 import { DAY_TONES, daySummary } from '../learn/daySummary'
-import { pigOf, MOOD_LABEL, skillDays } from '../learn/pig'
+import { pigOf, pigStage, usePigTime, MOOD_LABEL, skillDays } from '../learn/pig'
 import pigUrl from '../learn/pig.png'
 import { useRecords } from '../learn/recordsContext'
 import { localDate } from '../learn/schedule'
@@ -109,10 +109,11 @@ function Month({ records }: { records: LearnRecords }) {
   const studied = cells.filter((cell) => cell !== undefined && skills.has(cell)).length
   const words = records.reading.filter((record) => Number.isFinite(Date.parse(record.at)) && localDate(record.at).startsWith(month)).reduce((sum, record) => sum + record.words, 0)
   const pig = pigOf(records, today), streak = studyStreak(records)
+  const pigTime = usePigTime()
   const lines = daySummary(records, day, names)
   return <section className="v8-zone v8-cal" aria-label={`打卡月历，连续 ${streak} 天`}>
     <header className="v8-cal-head">
-      <img className="v8-cal-pig" data-mood={pig.mood} src={pigUrl} alt="" title={`本本猪，${MOOD_LABEL[pig.mood]}`} />
+      <img className="v8-cal-pig" data-mood={pig.mood} data-stage={pigStage(pig)} data-time={pigTime} src={pigUrl} alt="" title={`本本猪，${MOOD_LABEL[pig.mood]}`} />
       <div className="v8-cal-title"><strong>{Number(month.slice(0, 4))} 年 {Number(month.slice(5))} 月</strong>
         <small>{studied > 0 ? `本月已学 ${studied} 天` : '这个月还没有记录'}{words > 0 ? ` · 读 ${words.toLocaleString('en-US')} 词` : ''}</small></div>
       <span className="v8-cal-nav">

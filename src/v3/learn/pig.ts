@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { localDate } from '@/v3/learn/schedule'
 import type { LearnRecords } from '@/v3/learn/types'
 
@@ -8,6 +9,8 @@ import type { LearnRecords } from '@/v3/learn/types'
 export const SKILLS = ['听', '说', '读', '写'] as const
 export type Skill = typeof SKILLS[number]
 export type PigMood = 'happy' | 'waiting' | 'tired'
+export type PigTime = 'morning' | 'afternoon' | 'evening'
+export type PigStage = 'idle' | 'partial' | 'done' | 'tired'
 export interface Pig {
   today: Record<Skill, boolean>
   mood: PigMood
@@ -55,3 +58,40 @@ export function pigOf(records: LearnRecords, today: string): Pig {
 
 /** For screen readers only; the pig's pose says the same on screen. */
 export const MOOD_LABEL: Record<PigMood, string> = { happy: '今天学过了', waiting: '今天还没学', tired: '好几天没来' }
+
+/** Local part of day driving 本本猪's subtle CSS cadence (早 05–11, 午 12–17, 晚 18–04). */
+export function pigTimePeriod(date: Date = new Date()): PigTime {
+  const hour = date.getHours()
+  if (hour >= 5 && hour < 12) return 'morning'
+  if (hour >= 12 && hour < 18) return 'afternoon'
+  return 'evening'
+}
+
+/** Visual animation stage for 本本猪: idle (今天还没学), partial (学了一部分), done (全部完成), tired (好几天没来). */
+export function pigStage(pig: Pig, settled = false): PigStage {
+  if (settled || SKILLS.every((skill) => pig.today[skill])) return 'done'
+  if (pig.mood === 'tired') return 'tired'
+  if (pig.mood === 'happy') return 'partial'
+  return 'idle'
+}
+
+/** Tracks the current time-of-day period and only updates React state when 早/午/晚 actually transitions. */
+export function usePigTime(): PigTime {
+  const [time, setTime] = useState<PigTime>(() => pigTimePeriod())
+  useEffect(() => {
+    const sync = () => {
+      const next = pigTimePeriod()
+      setTime((current) => (current === next ? current : next))
+    }
+    const timer = window.setInterval(sync, 60_000)
+    const onVisible = () => { if (document.visibilityState === 'visible') sync() }
+    window.addEventListener('focus', sync)
+    document.addEventListener('visibilitychange', onVisible)
+    return () => {
+      window.clearInterval(timer)
+      window.removeEventListener('focus', sync)
+      document.removeEventListener('visibilitychange', onVisible)
+    }
+  }, [])
+  return time
+}

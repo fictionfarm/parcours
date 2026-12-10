@@ -5,9 +5,9 @@ html[data-motion="on"] {
   --ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
   --ease-overshoot: cubic-bezier(0.34, 1.56, 0.64, 1);
   --ease-spring: var(--ease-out-strong);
-  --duration-sm: 200ms;
-  --duration-md: 300ms;
-  --duration-lg: 400ms;
+  --duration-sm: 150ms;
+  --duration-md: 200ms;
+  --duration-lg: 220ms;
   --duration-press: 120ms;
   --duration-content: 140ms;
   /* The sidebar's width and its toggle move together: 240ms on the shell curve (v8.css --dur-slide, --ease-shell). */
@@ -52,7 +52,7 @@ html[data-motion="on"]
   ) {
   scale: 1;
   transition:
-    scale calc(var(--duration-sm) * 1.5) var(--ease-spring),
+    scale calc(var(--duration-sm) * 1.2) var(--ease-spring),
     opacity var(--duration-sm) var(--ease-out);
 }
 html[data-motion="on"]
@@ -105,8 +105,8 @@ html[data-motion="on"]
    Closing runs the same way, faster, with the entries leaving first. */
 html[data-motion="on"] .sidebar {
   --nav-ease: cubic-bezier(0.32, 0.72, 0, 1);
-  --nav-open: 340ms;
-  --nav-close: 260ms;
+  --nav-open: 220ms;
+  --nav-close: 180ms;
 }
 html[data-motion="on"] .nav-children {
   opacity: 1;
@@ -214,10 +214,7 @@ html[data-motion="on"] button[data-motion-chain="on"]::before {
   pointer-events: none;
   transform: scaleX(calc(1 / var(--motion-shape, 1)));
   opacity: 1;
-  filter: blur(0);
-  transition:
-    opacity var(--duration-content) var(--ease-out-strong) 80ms,
-    filter var(--duration-content) var(--ease-out-strong) 80ms;
+  transition: opacity var(--duration-content) var(--ease-out-strong) 60ms;
 }
 html[data-motion="on"] button[data-motion-chain="on"]::after {
   content: "";
@@ -245,7 +242,6 @@ html[data-motion="on"]
     [data-motion-phase="success"]
   )::before {
   opacity: 0;
-  filter: blur(2px);
   transition-delay: 0s;
 }
 /* The glyph outlives the phase: when a loader or tick hands back to the label it keeps
@@ -301,7 +297,7 @@ html[data-motion="on"]
 html[data-motion="on"] input[data-motion-range]::-webkit-slider-thumb {
   transform: translateX(var(--motion-rubber, 0px));
   scale: 1;
-  transition: scale calc(var(--duration-sm) * 1.5) var(--ease-spring);
+  transition: scale var(--duration-md) var(--ease-spring);
 }
 html[data-motion="on"]
   input[data-motion-dragging="true"]::-webkit-slider-runnable-track {
@@ -318,7 +314,7 @@ html[data-motion="on"] input[data-motion-range]::-moz-range-track {
 html[data-motion="on"] input[data-motion-range]::-moz-range-thumb {
   transform: translateX(var(--motion-rubber, 0px));
   scale: 1;
-  transition: scale calc(var(--duration-sm) * 1.5) var(--ease-spring);
+  transition: scale var(--duration-md) var(--ease-spring);
 }
 html[data-motion="on"]
   input[data-motion-dragging="true"]::-moz-range-track {
@@ -374,7 +370,7 @@ html[data-motion="on"]
   :is(audio, video)::-webkit-media-controls-fullscreen-button {
   transition:
     transform var(--duration-press) var(--ease-out),
-    filter var(--duration-press) var(--ease-out);
+    opacity var(--duration-press) var(--ease-out);
 }
 html[data-motion="on"]
   :is(audio, video)::-webkit-media-controls-play-button:active,

@@ -7,7 +7,7 @@ import { useLibraryItems } from '@/v3/learn/library'
 import { chunkCountLabel, chunkRoundCounts, planChunks } from '@/v3/learn/chunks'
 import { bestRereads, cellItem, cellKey, dailyFluency, missedConjugations, subjectOf, TENSE_LABELS } from '@/v3/learn/fluency'
 import { useRecords } from '@/v3/learn/recordsContext'
-import { answeredItemStates, itemStates, localDate, pointProgress } from '@/v3/learn/schedule'
+import { answeredItemStates, itemStates, lastFirstAnswers, localDate, pointProgress } from '@/v3/learn/schedule'
 import { durationLabel, nextSpeakingDocument, recentSpeaking } from '@/v3/learn/speaking'
 import type { BankItem } from '@/v3/learn/types'
 import { useTodayPlan } from '@/v3/learn/useTodayPlan'
@@ -77,7 +77,7 @@ export function PracticePage() {
   const wrong = [...answered.values()].filter((entry) => !entry.lastCorrect && !flagged.has(entry.itemId)).sort((a, b) => b.lastAt.localeCompare(a.lastAt))
   const items = new Map<string, BankItem>([...library.items.map((item) => [item.id, item] as const), ...ITEMS_BY_ID, ...(current ? exercisePool(records, current.bookId, current.unit, current.level).map((item) => [item.id, item] as const) : []),
     ...writingReviewItems(records.writing).map((item) => [item.id, item] as const)])
-  const lastAnswer = new Map(records.attempts.map((attempt) => [attempt.itemId, attempt.answer]))
+  const lastAnswer = lastFirstAnswers(records.attempts)
   const book = plan.books.find((entry) => entry.id === current?.bookId), unit = book?.units.find((entry) => entry.unit === current?.unit)
   const quiz = book && unit ? unitStepLinks(book, unit, plan, records, 'practice')?.steps.find(({ step }) => step.id === 'quiz') : undefined
 

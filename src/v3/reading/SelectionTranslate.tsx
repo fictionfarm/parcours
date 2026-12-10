@@ -329,8 +329,12 @@ export function SelectionTranslate({ root, services, contextMenus = false, skip 
     document.addEventListener('keyup', capture)
     document.addEventListener('scroll', reposition, { capture: true, passive: true })
     window.addEventListener('resize', reposition)
+    // The text also reflows without a window resize (sidebar folded, a side panel opened): follow the selection then too.
+    const reflow = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(reposition)
+    if (root.current) reflow?.observe(root.current)
     return () => {
       asked()
+      reflow?.disconnect()
       document.removeEventListener('pointerup', capture)
       document.removeEventListener('keyup', capture)
       document.removeEventListener('scroll', reposition, true)

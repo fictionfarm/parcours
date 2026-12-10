@@ -16,14 +16,15 @@
   display: flex;
   gap: 2px;
   padding: 3px;
-  border: 0.5px solid var(--ui-line);
+  /* Nearly opaque with a visible edge: over a page of text the thin glass read as part of the line above (2026-12-10). */
+  border: 0.5px solid rgb(0 0 0 / .16);
   border-radius: 9px;
-  background: var(--ui-glass);
+  background: rgb(251 251 249 / .96);
   -webkit-backdrop-filter: blur(22px) saturate(180%);
   backdrop-filter: blur(22px) saturate(180%);
   /* Page-level button rules use color: inherit; set the ink here. */
   color: var(--ui-ink);
-  box-shadow: 0 6px 18px rgb(0 0 0 / .08), var(--ui-glass-control-light-edge);
+  box-shadow: 0 6px 18px rgb(0 0 0 / .14), 0 1px 3px rgb(0 0 0 / .08), var(--ui-glass-control-light-edge);
 }
 .st-trigger button {
   font: 500 13px/1 var(--st-ui);

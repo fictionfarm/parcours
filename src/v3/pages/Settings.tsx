@@ -115,6 +115,8 @@ export function SettingsPage() {
   const saved: GenerationService = generationServiceOf(records.settings)
   const service = saved === 'codex' ? undefined : saved
   const drafter = service ? generationServiceName(service) : '所选的服务'
+  // DeepSeek checks with its second model; Claude, OpenAI and Gemini check with the model that drafts.
+  const checker = !service || service === 'deepseek' ? 'DeepSeek' : drafter
   const serviceNotes = Object.fromEntries(OFFERED.map((key) => [key, generationError ?? generation?.[key]?.message ?? '正在检查…'])) as Record<Offered, string>
   const notReady = OFFERED.filter((key) => !generation?.[key]?.configured)
 
@@ -152,8 +154,8 @@ export function SettingsPage() {
           {service && service !== 'deepseek' && <ClaudeEffortRow name={generationServiceName(service)} saved={records.settings.reasoningEffort} onChange={effort} />}
           <details className="rd-settings-more"><summary>会发送什么</summary>
             <p>点「翻译」时，选中的文字和所在段落发给 DeepSeek；点「讲解」且本机没有缓存时，发送这一段和文章标题。密钥状态只在本机检查。</p>
-            <p>进入盲听且本机没有题目缓存时，该期节目的官方文稿发给 {drafter} 出题。DeepSeek 只看节目名和候选题做筛选，不接收文稿和答案。</p>
-            <p>在文学或电影手册点「开始出题」或「换一组」后，该节或文章节选发给 {drafter} 出题、DeepSeek 核对答案。OCR 材料仅供自评。</p>
+            <p>进入盲听且本机没有题目缓存时，该期节目的官方文稿发给 {drafter} 出题。{checker} 再只看节目名和候选题做一遍盲猜筛选，这一步不带文稿和答案。</p>
+            <p>在文学或电影手册点「开始出题」或「换一组」后，该节或文章节选发给 {drafter} 出题，再由 {checker} 核对答案。OCR 材料仅供自评。</p>
             <p>录音分析用 Gemini，录音只在点「分析录音」时发送；本机语音转写仍在本机完成。Édito 和私有教材的音频不会发送。</p>
             {service === 'deepseek' && <p>选 DeepSeek 时，起草用 deepseek-v4-pro（没有时用 deepseek-reasoner），核对用 flash；起草和核对不用同一个模型，账户里没有起草模型时不出题。</p>}
           </details>

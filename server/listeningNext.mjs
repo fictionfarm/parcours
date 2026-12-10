@@ -13,7 +13,9 @@ export async function listeningNext(params, { records, next, material, remember 
   const preview = params.get('preview') === '1'
   const activityId = preview ? null : params.get('activity')
   const source = params.get('source')
-  const found = activityId ? await material(activityId, next) : await next(records.listening, source, { decisions: records.pruning, manual: Boolean(source) })
+  // One episode chosen by hand from a programme's list; only with its programme, never for a mainline activity.
+  const episodeId = source && !activityId ? params.get('episode') || undefined : undefined
+  const found = activityId ? await material(activityId, next) : await next(records.listening, source, { decisions: records.pruning, manual: Boolean(source), ...(episodeId ? { episodeId } : {}) })
   if (!preview) await remember(found)
   return found
 }

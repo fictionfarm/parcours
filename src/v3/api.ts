@@ -109,9 +109,12 @@ export const listeningApi = {
   material: (textbook: string, media: string, signal?: AbortSignal) => fetchJson<BlindListening>(`/api/listening/material?${new URLSearchParams({ textbook, media })}`, { signal }),
   /** What the next free pick would be, without choosing it: the server writes nothing (`preview=1`). */
   preview: (signal?: AbortSignal) => fetchJson<BlindListening>('/api/listening/next?preview=1', { signal }),
-  next: (sourceId?: string, signal?: AbortSignal, activityId?: string) => {
+  /** A programme's recent episodes, newest first, as its RFI feed lists them. */
+  episodes: (sourceId: string, signal?: AbortSignal) => fetchJson<{ episodes: RadioEpisode[] }>(`/api/listening/episodes?${new URLSearchParams({ source: sourceId })}`, { signal }).then((result) => result.episodes),
+  next: (sourceId?: string, signal?: AbortSignal, activityId?: string, episodeId?: string) => {
     const params = new URLSearchParams()
     if (sourceId) params.set('source', sourceId)
+    if (sourceId && episodeId) params.set('episode', episodeId)
     if (activityId) params.set('activity', activityId)
     return fetchJson<BlindListening>(`/api/listening/next${params.size ? `?${params}` : ''}`, { signal })
   },
@@ -350,3 +353,5 @@ export const examplesApi = {
     method: 'POST', body: JSON.stringify({ date, sessionId, at: new Date().toISOString(), fallback, mainline: true }),
   }),
 }
+
+export interface RadioEpisode { id: string; title: string; publishedAt?: string; duration?: string; practiced: boolean }

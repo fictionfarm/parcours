@@ -11,7 +11,7 @@ afterEach(() => { cleanup(); vi.restoreAllMocks(); vi.unstubAllGlobals() })
 // A made-up value; the page never shows it again once saved.
 const KEY = 'sk-ant-test-000000000000000000000000'
 const missing = { configured: false, message: '还没有 Claude 密钥' }
-const found = { configured: true, message: '已找到密钥 · 起草用 claude-opus-5-5，核对用 DeepSeek flash' }
+const found = { configured: true, message: '已找到密钥 · 起草和核对都用 claude-opus-5-5' }
 
 function Harness({ initial }: { initial: api.ClaudeKeyStatus }) {
   const [status, setStatus] = useState(initial)

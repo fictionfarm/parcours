@@ -14,7 +14,7 @@ export function ModelPicker({ state, onChoose }: { state: AiModels; onChoose: (c
   if (state.error) return <p className="ai-no-model" role="alert">{state.error}</p>
   const shown = choice ? `${serviceName(catalog, choice.service)} › ${modelLabel(models, choice.service, choice.model)}` : state.loading ? '正在读取模型…' : '选择模型'
   return <Menu label="模型" buttonLabel={<span className="ai-menu-value" data-unusable={!state.usable && !state.loading ? '' : undefined}>{shown}</span>}
-    open={open} onOpenChange={setOpen} align="end" disabled={!catalog}>
+    open={open} onOpenChange={setOpen} align="start" disabled={!catalog}>
     {catalog?.services.filter((entry) => entry.available).map(({ service, name }, index) => {
       const list = models[service]
       return <div key={service} role="group" aria-label={name}>

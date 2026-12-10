@@ -224,8 +224,8 @@ export function claudeStatus(found, profile = defaultKeychain.label) {
   const presence = found && typeof found === 'object' ? found : { profile: Boolean(found), shared: false }
   const configured = Boolean(presence.profile || presence.shared)
   const scope = presence.profile ? 'profile' : presence.shared ? 'shared' : undefined
-  return { configured, ...(scope ? { scope } : {}), profile, model: CLAUDE_MODEL, checkModel: READING_MODEL,
-    message: configured ? `已找到密钥 · 起草用 ${CLAUDE_MODEL}，核对用 DeepSeek flash` : '还没有 Claude 密钥' }
+  return { configured, ...(scope ? { scope } : {}), profile, model: CLAUDE_MODEL, checkModel: CLAUDE_MODEL,
+    message: configured ? `已找到密钥 · 起草和核对都用 ${CLAUDE_MODEL}` : '还没有 Claude 密钥' }
 }
 
 /**
