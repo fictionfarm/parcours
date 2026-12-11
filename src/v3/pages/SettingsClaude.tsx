@@ -46,11 +46,11 @@ export function ApiKeyRow({ service, name, status, onChange }: { service: KeyedS
     </span>
   </Row>
   // A key found elsewhere on this Mac (a named Keychain item, an environment variable) is in use; one pasted here replaces it for this profile.
-  if (status.configured && status.fixed) return <Row name={`${name} 密钥`} note={check ?? `在用${status.fixed}里的密钥 · 在这里粘贴的密钥会优先使用`} error={error}>
+  if (status.configured && status.fixed) return <Row stacked name={`${name} 密钥`} note={check ?? `在用${status.fixed}里的密钥 · 在这里粘贴的密钥会优先使用`} error={error}>
     {checkButton}{form}
   </Row>
   // The shared key (saved before keys were per profile) is used, but not removed from here; a key pasted here is this profile's own.
-  if (status.configured && status.scope === 'shared') return <Row name={`${name} 密钥`} note={check ?? '在用所有档案共用的密钥 · 可在这里另存本档案的密钥'} error={error}>
+  if (status.configured && status.scope === 'shared') return <Row stacked name={`${name} 密钥`} note={check ?? '在用所有档案共用的密钥 · 可在这里另存本档案的密钥'} error={error}>
     {checkButton}{form}
   </Row>
   if (status.configured) return <Row name={`${name} 密钥`} note={check ?? (status.profile ? `已找到密钥 · ${status.profile}` : '已找到密钥')} error={error}>

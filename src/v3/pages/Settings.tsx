@@ -164,11 +164,12 @@ export function SettingsPage() {
             value={records.settings.startLevel ?? 'A1'} onChange={(value) => save({ startLevel: value })} /></Row>
         </Group>
         <Group name="语音与朗读">
-          <Row stacked name="语音转写" note={listener === 'google' ? '你自己的录音发给 Google 转写' : undefined} error={listener === 'google' && geminiMissing ? noGeminiKey : undefined}>
-            <Segmented<VoiceService> label="语音转写" items={[['local', `本机 ${LOCAL_TRANSCRIPTION_LABEL}`], ['google', `Google ${GOOGLE_TRANSCRIBE_MODEL}`]]} value={listener}
+          {/* The segments say where; the note names the model in use (two long model names side by side ran into each other). */}
+          <Row name="语音转写" note={listener === 'google' ? `${GOOGLE_TRANSCRIBE_MODEL} · 你自己的录音发给 Google` : LOCAL_TRANSCRIPTION_LABEL} error={listener === 'google' && geminiMissing ? noGeminiKey : undefined}>
+            <Segmented<VoiceService> label="语音转写" items={[['local', '本机'], ['google', 'Google']]} value={listener}
               muted={geminiMissing ? ['google'] : undefined} onChange={(value) => save({ transcriptionService: value })} /></Row>
-          <Row stacked name="法语朗读" note={reader === 'google' ? '点朗读时，文字发给 Google 生成语音' : undefined} error={reader === 'google' && geminiMissing ? noGeminiKey : undefined}>
-            <Segmented<VoiceService> label="法语朗读" items={[['local', `本机 ${LOCAL_SPEECH_LABEL}`], ['google', `Google ${GOOGLE_SPEECH_MODEL}`]]} value={reader}
+          <Row name="法语朗读" note={reader === 'google' ? `${GOOGLE_SPEECH_MODEL} · 点朗读时文字发给 Google` : LOCAL_SPEECH_LABEL} error={reader === 'google' && geminiMissing ? noGeminiKey : undefined}>
+            <Segmented<VoiceService> label="法语朗读" items={[['local', '本机'], ['google', 'Google']]} value={reader}
               muted={geminiMissing ? ['google'] : undefined} onChange={chooseReader} /></Row>
           <TranscriptionSettings /><SpeechSettings />
           <Row name="朗读默认速度" note="录音和朗读都从这个速度开始"><Segmented label="朗读默认速度" items={[[0.75, '0.75×'], [1, '1×'], [1.25, '1.25×']]} value={rate} onChange={chooseRate} /></Row>
@@ -219,7 +220,7 @@ export function SettingsPage() {
             </div>
           })()}
           <Row name="从零开始" note="抹掉学习进度，像第一次打开一样重新开始" error={wipe.phase === 'idle' ? wipe.error : undefined}>
-            <button type="button" className="btn3 quiet" disabled={restoring || backingUp || wipe.phase !== 'idle'} onClick={() => setWipe({ phase: 'asking', typed: ['', '', ''] })}>抹掉学习记录…</button>
+            {wipe.phase === 'idle' && <button type="button" className="btn3 quiet" disabled={restoring || backingUp} onClick={() => setWipe({ phase: 'asking', typed: ['', '', ''] })}>抹掉学习记录…</button>}
           </Row>
           {(wipe.phase === 'asking' || wipe.phase === 'wiping') && <form className="rd-settings-restore rd-settings-wipe" aria-label="确认抹掉学习记录" onSubmit={(event) => { event.preventDefault(); void confirmWipe() }}>
             <p>学习进度、做题记录、生词和设置都会清空。书库里的书、密钥和内置教材不动。</p>

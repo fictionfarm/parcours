@@ -171,7 +171,7 @@ html:root .main3 .page5-scroll { scrollbar-width: thin; scrollbar-color: rgb(0 0
 .rd-settings input[type="range"] { width: 140px; accent-color: var(--skin-accent); }
 /* Settings opens in a sheet as well as in the page, so no `.main3` here: inside the sheet the old selector never applied. */
 /* The label keeps its width and the field gives way: at 220px fixed the label wrapped to four lines in the sheet. */
-.rd-settings-row:has(.rd-settings-secret) > div { flex: none; }
+.rd-settings-row:not(.is-stacked):has(.rd-settings-secret) > div { flex: none; }
 .rd-settings-row > form.rd-settings-actions:has(.rd-settings-secret) { flex: 0 1 auto; min-width: 0; }
 .app3 .rd-settings input.rd-settings-secret { box-sizing: border-box; flex: 0 1 220px; min-width: 0; width: 220px; height: 30px; padding: 0 12px; line-height: 30px; border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
 /* A segmented control (Segmented.tsx): 2px of track round 22px segments, 26px in all; the top row
@@ -191,8 +191,8 @@ html:root .main3 .page5-scroll { scrollbar-width: thin; scrollbar-color: rgb(0 0
 .rd-settings-restore p { margin: 0; }
 .rd-settings-restore small { color: var(--ui-muted); font: var(--type-caption); }
 .rd-settings-restore .rd-settings-actions { margin-top: var(--s-2); }
-/* 从零开始: three fields in a row; a field that matches the sentence turns quiet green. */
-.rd-settings-wipe-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); margin-top: var(--s-2); }
+/* 从零开始: three fields, one under the other (side by side they cut the sentence short); a field that matches turns quiet green. */
+.rd-settings-wipe-fields { display: grid; grid-template-columns: minmax(0, 260px); gap: var(--s-2); margin-top: var(--s-2); }
 .app3 .rd-settings .rd-settings-wipe-fields input { box-sizing: border-box; min-width: 0; height: 30px; padding: 0 10px; border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
 .app3 .rd-settings .rd-settings-wipe-fields input[data-ok] { background: color-mix(in oklab, var(--v-good, #5b7a62) 16%, transparent); }
 /* The two speech blocks are the app's own; here they read as rows of the same list. */
