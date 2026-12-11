@@ -16,7 +16,7 @@ import { getPrivateMaterialCatalog, getPrivateMaterialLesson, PrivateMaterialErr
 import { fetchRfiFeed, fetchRfiTranscript } from './listening.mjs'
 import { fetchPublicArticle } from './library.mjs'
 import { buildDailyListening, DAILY_LISTENING_SOURCES } from './daily-listening.mjs'
-import { nextBlindListening, withProgrammeLevel, ListeningError } from './blindListening.mjs'
+import { listBlindEpisodes, nextBlindListening, withProgrammeLevel, ListeningError } from './blindListening.mjs'
 import { MaterialAttemptError } from './materialAttempts.mjs'
 import { materialQuestions, submitMaterialAttempt } from './materialQuestions.mjs'
 import { materialPrompts, readMaterialPrompt } from './materialPrompts.mjs'
@@ -26,7 +26,8 @@ import { listeningTasks } from './listeningTasks.mjs'
 import { listeningRetell, readListeningFeedback } from './listeningRetell.mjs'
 import { listeningResponse } from './listeningResponse.mjs'
 import { listeningCatalogue, resolveTextbookTrack } from './listeningMaterials.mjs'
-import { speechStatus, synthesizeFrench, closeSpeechEngine } from './speech.mjs'
+import { speechStatus, closeSpeechEngine } from './speech.mjs'
+import { readAloud } from './readAloud.mjs'
 import { refreshCahiersIndexInWorker } from './cahiersRefreshWorker.mjs'
 import { translateSelection, TranslateError } from './selectionTranslate.mjs'
 import { createLearnStore, LearnError } from './learn.mjs'
@@ -223,6 +224,14 @@ async function api(request, response, url) {
       json(response, 200, await learnRestore[action](typeof id === 'string' ? id : undefined)); return true
     } finally { release() }
   }
+  // 设置 › 从零开始 (learnRestore.reset): the same lock and the same pause as a restore.
+  if (url.pathname === '/api/learn/reset' && request.method === 'POST') {
+    const release = maintenanceLock.acquire('restore')
+    try {
+      const { phrases } = await bodyJson(request)
+      json(response, 200, await learnRestore.reset(phrases)); return true
+    } finally { release() }
+  }
   if (url.pathname === '/api/learn/backup' && request.method === 'POST') {
     const release = maintenanceLock.acquire('export')
     try { json(response, 201, await backupExport.run()); return true } finally { release() }
@@ -354,6 +363,9 @@ async function api(request, response, url) {
     const position = await mainlineStore.position()
     json(response, 200, (await resolveTextbookTrack({ textbook: url.searchParams.get('textbook'), media: url.searchParams.get('media') }, { directory: learnStore.directory, level: position.current?.level ?? position.units.at(-1)?.level ?? 'A1' })).material); return true
   }
+  if (url.pathname === '/api/listening/episodes' && request.method === 'GET') {
+    json(response, 200, { episodes: await listBlindEpisodes((await learnStore.records()).listening ?? [], url.searchParams.get('source')) }); return true
+  }
   if (url.pathname === '/api/listening/next' && request.method === 'GET') {
     // `preview=1` only looks (listeningNext.mjs): no activity pick, nothing remembered.
     const material = await listeningNext(url.searchParams, {
@@ -473,7 +485,7 @@ async function api(request, response, url) {
     const disconnected = () => { if (!response.writableEnded) controller.abort(new DOMException('朗读已取消。', 'AbortError')) }
     response.once('close', disconnected)
     let result
-    try { result = await synthesizeFrench(payload.text, payload.speed, { signal: controller.signal }) }
+    try { result = await readAloud(payload, { signal: controller.signal, settings: () => learnStore.settings() }) }
     finally { response.off('close', disconnected) }
     if (response.destroyed) return true
     response.writeHead(200, {
@@ -507,7 +519,7 @@ async function api(request, response, url) {
   const retired = retiredRoute(request.method, url.pathname)
   if (retired) { json(response, 410, { error: retired }); return true }
   if (url.pathname === '/api/speaking/transcribe' && request.method === 'POST') {
-    json(response, 200, await transcribeSpeech(await readSpeechBody(request))); return true
+    json(response, 200, await transcribeSpeech(await readSpeechBody(request), { settingsDirectory: learnStore.directory })); return true
   }
   if (url.pathname === '/api/audio/status' || url.pathname === '/api/audio/analyze') {
     const controller = new AbortController()

@@ -95,11 +95,11 @@ async function selectParagraph(page: Page, number: number) {
   await tabTo(page, translate); await page.keyboard.press('Enter')
   await expect(page.getByRole('textbox', { name: '修改划选文字' })).toBeFocused()
 }
-/** 今日例句 sits at the foot of 今天's 今日复利 zone (redesign 1206; no widget screen any more). */
+/** 今日例句 is its own card on 今天's rail, above 今日复利 (12-11; no widget screen any more). */
 async function openTodayWidgets(page: Page) {
   const compound = page.getByRole('region', { name: '今日复利' })
   await expect(compound).toBeVisible()
-  return compound.getByRole('region', { name: '今日例句' })
+  return page.getByRole('region', { name: '今日例句' })
 }
 async function shot(page: Page, name: string) {
   await waitForSidebarSettled(page)

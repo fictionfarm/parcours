@@ -140,17 +140,17 @@ html[data-reduced-motion="on"] .menu1-highlight {
   color: color-mix(in srgb, var(--v-bad, #7f4f4b) 40%, var(--ui-glass-ink));
 }
 .menu1-surface .menu1-embedded {
-  animation: menu1-content calc(var(--duration-sm) * 0.7) var(--ease-out-strong)
-    calc(var(--duration-sm) * 0.2) both;
+  animation: menu1-content var(--duration-content, 140ms) var(--ease-out-strong)
+    24ms both;
 }
 @keyframes menu1-content {
   from {
     opacity: 0;
-    filter: blur(6px);
+    transform: translate3d(0, 3px, 0);
   }
   to {
     opacity: 1;
-    filter: blur(0);
+    transform: translate3d(0, 0, 0);
   }
 }
 @keyframes menu1-content-fade {

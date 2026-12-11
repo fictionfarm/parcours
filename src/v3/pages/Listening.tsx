@@ -47,7 +47,8 @@ export function ListeningPage() {
   if (params.get('mode') === 'practice' && !params.has('source') && !params.has('activity')) {
     return records ? <DailyListening key={records.directory} records={records} start={start} /> : <ListeningLoadStatus error={error} />
   }
-  return <ListeningLoader key={`${today}:${source ?? 'daily'}`} ready={Boolean(records)} error={error} today={today} source={source} start={start} />
+  const chosen = source ? params.get('episode') ?? undefined : undefined
+  return <ListeningLoader key={`${today}:${source ?? 'daily'}:${chosen ?? ''}`} ready={Boolean(records)} error={error} today={today} source={source} episode={chosen} start={start} />
 }
 
 function RepeatListening({ cacheKey, mode }: { cacheKey: string; mode: 'redo' | 'new' }) {
@@ -97,10 +98,10 @@ function TextbookListeningLoader({ textbook, media, today, start }: { textbook: 
   return <div className="page3 rd-listen"><h1 className={today ? undefined : 'sr-only'}>盲听</h1>{error ? <p role="alert">{error} <button className="btn3" onClick={() => setAttempt((n) => n + 1)}>重试读取音频</button></p> : <p role="status">正在读取教材音频…</p>}</div>
 }
 
-function ListeningLoader({ ready, error, today, source, daily, start }: { ready: boolean; error?: string; today: boolean; source?: string; daily?: ListeningSlot<BlindListening | undefined>; start?: Start }) {
+function ListeningLoader({ ready, error, today, source, episode, daily, start }: { ready: boolean; error?: string; today: boolean; source?: string; episode?: string; daily?: ListeningSlot<BlindListening | undefined>; start?: Start }) {
   const activity = useActivity()
   const [resumed] = useState(() => daily?.get())
-  const { material: loaded, error: issue, retry } = useListeningMaterial(ready && !resumed, source, '', activity.task?.activityId)
+  const { material: loaded, error: issue, retry } = useListeningMaterial(ready && !resumed, source, '', activity.task?.activityId, episode)
   const material = resumed ?? loaded
   useEffect(() => { if (daily && material) daily.set(material) }, [daily, material])
   if (material && activity.ready) return <ListeningSession key={material.episode.id} material={material} today={today} dailyPractice={Boolean(daily)} start={start}

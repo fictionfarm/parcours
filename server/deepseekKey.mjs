@@ -10,8 +10,8 @@ const FIXED = { 'dsh-keychain': '钥匙串项「Parcours DSH DeepSeek API」', e
 
 /**
  * What 设置 shows next to DeepSeek's key; presence only. `source`: where the key in use comes from
- * (getReadingCredential). The DSH item and the environment variable come before any key pasted here, so while
- * one of them exists the row says so (`fixed`) and offers no field: a pasted key would not be the one used.
+ * (getReadingCredential). A key pasted here for this profile comes before every other source (12-11), so the row
+ * always offers the field; while the DSH item or the environment variable is the one in use, `fixed` names it.
  */
 export function deepSeekKeyStatus(found, source, profile = deepSeekProfileLabel) {
   if (FIXED[source]) return { configured: true, scope: 'shared', fixed: FIXED[source], profile }
@@ -38,7 +38,6 @@ export async function deepSeekKeyRoute({ pathname, method, body, contentType }, 
   }
   if (method === 'POST') {
     const key = typeof (await body())?.key === 'string' ? (await body()).key.trim() : ''
-    if (FIXED[await source()]) return { status: 409, payload: { error: `这台 Mac 在用${FIXED[await source()]}里的密钥，它排在这里粘贴的密钥前面；要换密钥请改那一处。` } }
     if (!KEY_PATTERN.test(key)) return { status: 400, payload: { error: '这不像 DeepSeek API 密钥，请从 DeepSeek 开放平台重新复制。' } }
     try { await (deps.save ?? saveDeepSeekKey)(key) } catch { return { status: 500, payload: { error: '没有把 DeepSeek 密钥保存到钥匙串，请重试。' } } }
     return { status: 200, payload: await state() }

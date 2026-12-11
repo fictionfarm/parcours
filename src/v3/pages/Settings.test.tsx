@@ -81,7 +81,7 @@ describe('reading provider settings', () => {
     expect(screen.getByText('划词翻译与段落讲解')).toBeInTheDocument()
     expect(screen.getByText('DeepSeek flash')).toBeInTheDocument()
     expect(screen.getByText('出题、批改与重新讲解')).toBeInTheDocument()
-    expect(screen.getByText(/DeepSeek 只看节目名和候选题做筛选/)).toBeInTheDocument()
+    expect(screen.getByText(/DeepSeek 再只看节目名和候选题做一遍盲猜筛选/)).toBeInTheDocument()
     expect(screen.queryByText('材料练习记录')).not.toBeInTheDocument()
     expect(await screen.findByText(configured ? '已找到密钥；联网和额度尚未验证。' : '没有找到 DeepSeek 密钥，暂时不能翻译或讲解。')).toBeInTheDocument()
     // The effort row is shown only for a service that takes one: DeepSeek does not.
@@ -183,12 +183,46 @@ describe('settings added in v7', () => {
     expect(await screen.findByText('备份没有导出成功，「下载」里没有留下文件。')).toHaveAttribute('role', 'alert')
   })
 
+  describe('starting again from nothing', () => {
+    it('wipes only after the sentence is typed three times, then reloads the app', async () => {
+      const reset = vi.spyOn(api.settingsApi, 'resetLearning').mockResolvedValue({ reset: true, safetyBackup: { name: 'x.zip', path: '/x.zip' }, previous: 'learn.before-reset-1' })
+      const reload = vi.spyOn(api.appReload, 'toRoot').mockImplementation(() => undefined)
+      const user = setup()
+      await user.click(screen.getByRole('button', { name: '抹掉重来' }))
+      const form = screen.getByRole('form', { name: '确认抹掉学习记录' })
+      const field = () => within(form).getByRole('textbox')
+      const submit = () => within(form).getByRole('button', { name: /确认 \d \/ 3|抹掉并重新开始/u })
+      expect(submit()).toBeDisabled()
+      await user.type(field(), "Je suis d'accord{Enter}")
+      expect(field()).toHaveValue('')
+      expect(within(form).getByText('已输入 1 / 3 次')).toBeInTheDocument()
+      await user.type(field(), 'je suis d’accord{Enter}')
+      await user.type(field(), 'oui')
+      expect(within(form).getByRole('button', { name: '抹掉并重新开始' })).toBeDisabled()
+      expect(reset).not.toHaveBeenCalled()
+      await user.clear(field())
+      await user.type(field(), "Je suis d'accord")
+      await user.click(submit())
+      expect(reset).toHaveBeenCalledWith(["Je suis d'accord", 'je suis d’accord', "Je suis d'accord"])
+      expect(await screen.findByText(/已抹掉，原记录已导出为 x\.zip/u)).toBeInTheDocument()
+      await vi.waitFor(() => expect(reload).toHaveBeenCalledOnce(), { timeout: 3000 })
+    })
+    it('cancelling asks nothing of the service', async () => {
+      const reset = vi.spyOn(api.settingsApi, 'resetLearning')
+      const user = setup()
+      await user.click(screen.getByRole('button', { name: '抹掉重来' }))
+      await user.click(within(screen.getByRole('form', { name: '确认抹掉学习记录' })).getByRole('button', { name: '取消' }))
+      expect(screen.queryByRole('form', { name: '确认抹掉学习记录' })).not.toBeInTheDocument()
+      expect(reset).not.toHaveBeenCalled()
+    })
+  })
+
   describe('restoring from a backup', () => {
     const counts = { attempts: 12, listening: 3, reading: 0, writing: 0, speaking: 0, fluency: 0, words: 40, exams: 0 }
     const preview: api.RestorePreview = { id: 'r-1', fileName: 'Parcours 学习记录 2026-11-20 0930.zip', backupAt: new Date(2026, 10, 20, 9, 30).toISOString(), backupAtFrom: 'name', counts, current: { ...counts, attempts: 20, words: 41 } }
     const zip = () => new File(['PK'], 'Parcours 学习记录 2026-11-20 0930.zip', { type: 'application/zip' })
     const choose = async (user: ReturnType<typeof setup>, file: File) => {
-      await user.click(screen.getByRole('button', { name: '选择备份…' }))
+      await user.click(screen.getByRole('button', { name: '选择备份' }))
       await user.upload(screen.getByLabelText('选择备份文件'), file)
     }
 
@@ -207,7 +241,7 @@ describe('settings added in v7', () => {
       expect(within(box).getByText(/2026年11月20日/u)).toBeInTheDocument()
       // Nothing else touches the records while a preview waits.
       expect(screen.getByRole('button', { name: '导出一份备份' })).toBeDisabled()
-      expect(screen.getByRole('button', { name: '选择备份…' })).toBeDisabled()
+      expect(screen.getByRole('button', { name: '选择备份' })).toBeDisabled()
       const replace = within(box).getByRole('button', { name: '用这份备份替换当前学习记录' })
       let confirmsBeforeHold = -1
       queue.hold.mockImplementation(() => { confirmsBeforeHold = confirm.mock.calls.length; return { release: queue.release } })
@@ -234,7 +268,7 @@ describe('settings added in v7', () => {
       expect(confirm).not.toHaveBeenCalled()
       expect(screen.queryByRole('group', { name: '备份内容' })).not.toBeInTheDocument()
       expect(screen.getByRole('button', { name: '导出一份备份' })).toBeEnabled()
-      expect(screen.getByRole('button', { name: '选择备份…' })).toBeEnabled()
+      expect(screen.getByRole('button', { name: '选择备份' })).toBeEnabled()
     })
 
     it('says why a file is refused, and why a restore stopped, on the row', async () => {
@@ -254,7 +288,7 @@ describe('settings added in v7', () => {
       // Nothing was replaced: the held records go back into the queue.
       expect(queue.release).toHaveBeenCalledOnce()
       expect(screen.queryByRole('group', { name: '备份内容' })).not.toBeInTheDocument()
-      expect(screen.getByRole('button', { name: '选择备份…' })).toBeEnabled()
+      expect(screen.getByRole('button', { name: '选择备份' })).toBeEnabled()
       expect(reload).not.toHaveBeenCalled()
     })
   })
@@ -279,5 +313,49 @@ describe('settings added in v7', () => {
     expect(await screen.findByText('新增 2 期、7 篇')).toBeInTheDocument()
     await user.click(button)
     expect(await screen.findByText('杂志索引更新意外中止（1）。')).toHaveAttribute('role', 'alert')
+  })
+})
+
+describe('语音与朗读: this Mac or Google', () => {
+  const render2 = (settings: object, gemini: { configured: boolean; message?: string }) => {
+    vi.spyOn(api.speakingApi, 'status').mockResolvedValue({ engine: { available: true }, models: [], download: null })
+    vi.spyOn(api, 'readingProviderStatus').mockResolvedValue({ configured: true, model: 'deepseek-flash', message: '已找到密钥' })
+    vi.spyOn(api, 'generationServicesStatus').mockResolvedValue({ ...generationStatus, gemini })
+    vi.spyOn(api.audioAnalysisApi, 'status').mockResolvedValue({ configured: gemini.configured, provider: 'gemini', model: 'gemini-test-model', maxSeconds: 420, maxBytes: 1, message: '' })
+    const save = vi.fn().mockResolvedValue(undefined)
+    const page = (value: object) => <RecordsContext.Provider value={{
+      records: { directory: '/tmp/settings-voice-test', settings: value, attempts: [], flags: [], fluency: [], reading: [], listening: [], writing: [], speaking: [] },
+      recordMaterialAttempt: vi.fn(), recordAttempt: vi.fn(), recordFluency: vi.fn(), recordReading: vi.fn(), recordListening: vi.fn(), recordWriting: vi.fn(), recordSpeaking: vi.fn(), flagItem: vi.fn(), reload: vi.fn(), flush: vi.fn(), saveSettings: save,
+    }}><SettingsPage /></RecordsContext.Provider>
+    const view = render(page(settings))
+    return { save, rerender: (value: object) => view.rerender(page(value)) }
+  }
+
+  it('starts on this Mac, names each model, and saves either choice', async () => {
+    const { save, rerender } = render2({}, { configured: true })
+    const listen = screen.getByRole('radiogroup', { name: '语音转写' }), read = screen.getByRole('radiogroup', { name: '法语朗读' })
+    expect(within(listen).getAllByRole('radio').map((radio) => radio.textContent)).toEqual(['本机', 'Google'])
+    expect(within(read).getAllByRole('radio').map((radio) => radio.textContent)).toEqual(['本机', 'Google'])
+    expect(within(listen).getByRole('radio', { name: '本机' })).toBeChecked()
+    expect(within(read).getByRole('radio', { name: '本机' })).toBeChecked()
+    const user = userEvent.setup()
+    await user.click(within(listen).getByRole('radio', { name: 'Google' }))
+    expect(save).toHaveBeenLastCalledWith({ transcriptionService: 'google' })
+    await user.click(within(read).getByRole('radio', { name: 'Google' }))
+    expect(save).toHaveBeenLastCalledWith({ speechService: 'google' })
+    rerender({ transcriptionService: 'google', speechService: 'google' })
+    expect(within(screen.getByRole('radiogroup', { name: '法语朗读' })).getByRole('radio', { name: 'Google' })).toBeChecked()
+    expect(screen.queryByText('还没有 Gemini 密钥')).not.toBeInTheDocument()
+    // The recording-analysis row names its model too.
+    expect(await screen.findByText('Google gemini-test-model')).toBeInTheDocument()
+  })
+
+  it('Google stays offered without a Gemini key, and its row says the key is missing once chosen', async () => {
+    const { rerender } = render2({}, { configured: false, message: '还没有 Gemini 密钥' })
+    const listen = screen.getByRole('radiogroup', { name: '语音转写' })
+    await vi.waitFor(() => expect(within(listen).getByRole('radio', { name: 'Google' })).toHaveAttribute('data-muted', 'true'))
+    expect(screen.queryAllByRole('alert').filter((node) => node.textContent === '还没有 Gemini 密钥')).toHaveLength(0)
+    rerender({ transcriptionService: 'google', speechService: 'google' })
+    expect(screen.getAllByRole('alert').filter((node) => node.textContent === '还没有 Gemini 密钥')).toHaveLength(2)
   })
 })

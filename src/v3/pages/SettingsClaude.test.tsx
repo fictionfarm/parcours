@@ -11,7 +11,7 @@ afterEach(() => { cleanup(); vi.restoreAllMocks(); vi.unstubAllGlobals() })
 // A made-up value; the page never shows it again once saved.
 const KEY = 'sk-ant-test-000000000000000000000000'
 const missing = { configured: false, message: '还没有 Claude 密钥' }
-const found = { configured: true, message: '已找到密钥 · 起草用 claude-opus-5-5，核对用 DeepSeek flash' }
+const found = { configured: true, message: '已找到密钥 · 起草和核对都用 claude-opus-5-5' }
 
 function Harness({ initial }: { initial: api.ClaudeKeyStatus }) {
   const [status, setStatus] = useState(initial)
@@ -39,7 +39,7 @@ it('pastes a key into a password field, saves it without showing it again, then 
   expect(check).toHaveBeenCalledOnce()
   expect(await screen.findByText('连接正常 · 密钥可用')).toBeInTheDocument()
   // Removing asks first and names whose key goes.
-  await user.click(screen.getByRole('button', { name: '移除密钥…' }))
+  await user.click(screen.getByRole('button', { name: '移除密钥' }))
   expect(removeKey).not.toHaveBeenCalled()
   expect(screen.getByText('移除这个档案的 Claude 密钥？其他档案的密钥不受影响。')).toBeVisible()
   await user.click(screen.getByRole('button', { name: '移除' }))
@@ -52,11 +52,11 @@ it('names the profile before removing its key, and cancelling removes nothing', 
   const user = userEvent.setup()
   render(<Harness initial={{ ...found, scope: 'profile', profile: '隔离档案「Parcours-Trial」' }} />)
   expect(screen.getByText('已找到密钥 · 隔离档案「Parcours-Trial」')).toBeVisible()
-  await user.click(screen.getByRole('button', { name: '移除密钥…' }))
+  await user.click(screen.getByRole('button', { name: '移除密钥' }))
   expect(screen.getByText('移除隔离档案「Parcours-Trial」的 Claude 密钥？其他档案的密钥不受影响。')).toBeVisible()
   await user.click(screen.getByRole('button', { name: '取消' }))
   expect(removeKey).not.toHaveBeenCalled()
-  expect(screen.getByRole('button', { name: '移除密钥…' })).toBeVisible()
+  expect(screen.getByRole('button', { name: '移除密钥' })).toBeVisible()
 })
 
 it('a shared key (saved before keys were per profile) is used but not removed here; a key pasted here is this profile\'s', async () => {

@@ -51,6 +51,7 @@ const MAX_MODEL_BYTES = 2_500_000_000
 
 // sourceUrl 必须固定到上游提交号，不能用 resolve/main：上游会在 main 上替换同名文件，
 // 导致下载到的文件与 expectedBytes / expectedSha256 不符，完整性校验必然失败。
+// 只留一个本机模型（用户 2026-12-11 定）。以前下载的 whisper-base-Q5_K_M.gguf 留在磁盘上，不再列出也不再使用。
 export const TRANSCRIPTION_MODELS = [
   {
     id: 'whisper-large-v3-turbo-q5',
@@ -61,16 +62,6 @@ export const TRANSCRIPTION_MODELS = [
     expectedSha256: '065dce9c5c13c6b5f5b92b926a519ad3b4416ecbbe701a247835bda529d4b2a9',
     sourceUrl: 'https://huggingface.co/handy-computer/whisper-large-v3-turbo-gguf/resolve/d222c9f621c1128299248f2ded4d8a1820519780/whisper-large-v3-turbo-Q5_K_M.gguf',
     recommended: true,
-  },
-  {
-    id: 'whisper-base-q5',
-    label: 'Whisper Base · Q5',
-    description: '轻量测试模型。下载更快，但不建议把它直接当作学习批改标准。',
-    fileName: 'whisper-base-Q5_K_M.gguf',
-    expectedBytes: 63_786_048,
-    expectedSha256: '8e0feb7bc35780353cf31821018e601bb7b7cff6c9a0e17ada5a5db23f4db867',
-    sourceUrl: 'https://huggingface.co/handy-computer/whisper-base-gguf/resolve/42fcd2077de47c36d779309e0e91b76ec620f56d/whisper-base-Q5_K_M.gguf',
-    recommended: false,
   },
 ]
 

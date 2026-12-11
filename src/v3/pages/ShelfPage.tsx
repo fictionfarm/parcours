@@ -19,6 +19,7 @@ import { unitStepLinks } from '../textbook/unitStepLinks'
 import { TodayPlanContext } from '../learn/useTodayPlan'
 import './shelf8.css'
 import { SettingsLink } from '../shell/settingsLink'
+import { catalogApi } from '../learn/catalog'
 
 /* 书架 (Neon, 2026-12-06). One page, four tabs drawn by the toolbar: 课本, 文学, 电影手册, 书库.
    The first three share one layout: on the left the one being read as a strip (where it was left,
@@ -174,7 +175,7 @@ function Shelf({ kind, items, query, lead, selected, choose, tag, leadTitle, lea
   return <div className="v8-shelf-split" ref={root}>
     <div className="v8-shelf-left">
       <section className="v8-zone v8-ribbon" aria-label="正在读" data-shelf-id={lead.id}>
-        <Cover id={lead.id} title={lead.title} line={lead.line} kind={lead.kind} />
+        <Cover id={lead.id} title={lead.title} line={lead.line} kind={lead.kind} image={lead.image} />
         <div className="v8-ribbon-info">
           {tag && <span className="v8-tag" data-tone={tag.tone}>{tag.text}</span>}
           <p className="v8-ribbon-title" lang="fr">{leadTitle}</p>
@@ -185,8 +186,8 @@ function Shelf({ kind, items, query, lead, selected, choose, tag, leadTitle, lea
       </section>
       {shown.length === 0 ? <Empty title="没有符合的书" /> : <ul className="v8-covers" aria-label={`全部${NAMES[kind]}`}>{shown.map((item) => <li key={item.id} data-shelf-id={item.id}>
         <button type="button" className="v8-cover-pick" aria-pressed={item === selected} onClick={() => choose(item.id)} onDoubleClick={() => { void navigate(item.to) }}>
-          <Cover id={item.id} title={item.title} line={item.line} kind={item.kind} />
-          <span className="v8-cover-title" lang="fr">{item.caption ?? item.title}</span>
+          <Cover id={item.id} title={item.title} line={item.line} kind={item.kind} image={item.image} />
+          <span className="v8-cover-title" lang="fr">{item.coverCaption ?? item.caption ?? item.title}</span>
           <span className="v8-meta">{[tagOf?.(item), item.meta].filter(Boolean).join(' · ')}</span>
         </button>
       </li>)}</ul>}
@@ -222,7 +223,9 @@ function Cahiers({ query }: { query: string }) {
     const pieces = readable(entry), read = pieces.filter((piece) => readAt.has(piece.id))
     const last = [...read].sort((a, b) => readAt.get(b.id)!.localeCompare(readAt.get(a.id)!))[0]
     const next = last ?? pieces[0]
-    return { issue: entry, id: entry.id, kind: 'magazine', title: pieces[0]?.title ?? entry.title, line: line(entry), caption: entry.number ? `${entry.title} · N° ${entry.number}` : entry.title,
+    return { issue: entry, id: entry.id, kind: 'magazine', image: catalogApi.coverUrl(entry.id), title: pieces[0]?.title ?? entry.title, line: line(entry), caption: entry.number ? `${entry.title} · N° ${entry.number}` : entry.title,
+      // Every cover here is the same magazine: its name pushed the month and number out of the two lines (2026-12-10).
+      coverCaption: [entry.title.replace(/^Cahiers du cin[ée]ma\s*[·—–-]\s*/iu, ''), entry.number && `N° ${entry.number}`].filter(Boolean).join(' · '),
       meta: `${pieces.length} 篇${read.length ? ` · 读过 ${read.length} 篇` : ''}`, to: next ? `/library/cahiers/${encodeURIComponent(next.id)}` : '/library/cahiers',
       done: pieces.length ? read.length / pieces.length : 0, at: last ? readAt.get(last.id) : undefined }
   })

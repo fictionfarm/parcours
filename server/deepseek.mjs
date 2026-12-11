@@ -118,6 +118,11 @@ const deepSeekKeychain = createProfileKeychain({
 /** `{ profile, shared }` for this profile's own item and the shared one; never the key. */
 export const deepSeekKeyPresence = () => deepSeekKeychain.presence()
 export const deepSeekProfileLabel = deepSeekKeychain.label
+/** The key pasted for this profile in 设置 (never the shared one); it comes before every other source. */
+export async function getProfileDeepSeekCredential() {
+  const key = await deepSeekKeychain.readOwn()
+  return key ? { key, source: 'profile-keychain' } : null
+}
 async function readKeychainKey() {
   return (await deepSeekKeychain.read())?.key ?? null
 }

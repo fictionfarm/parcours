@@ -109,9 +109,12 @@ export const listeningApi = {
   material: (textbook: string, media: string, signal?: AbortSignal) => fetchJson<BlindListening>(`/api/listening/material?${new URLSearchParams({ textbook, media })}`, { signal }),
   /** What the next free pick would be, without choosing it: the server writes nothing (`preview=1`). */
   preview: (signal?: AbortSignal) => fetchJson<BlindListening>('/api/listening/next?preview=1', { signal }),
-  next: (sourceId?: string, signal?: AbortSignal, activityId?: string) => {
+  /** A programme's recent episodes, newest first, as its RFI feed lists them. */
+  episodes: (sourceId: string, signal?: AbortSignal) => fetchJson<{ episodes: RadioEpisode[] }>(`/api/listening/episodes?${new URLSearchParams({ source: sourceId })}`, { signal }).then((result) => result.episodes),
+  next: (sourceId?: string, signal?: AbortSignal, activityId?: string, episodeId?: string) => {
     const params = new URLSearchParams()
     if (sourceId) params.set('source', sourceId)
+    if (sourceId && episodeId) params.set('episode', episodeId)
     if (activityId) params.set('activity', activityId)
     return fetchJson<BlindListening>(`/api/listening/next${params.size ? `?${params}` : ''}`, { signal })
   },
@@ -138,6 +141,12 @@ export interface RestoreCounts { attempts: number; listening: number; reading: n
 /** `backupAtFrom`: the time comes from the exported file name, or else from the newest file inside. */
 export interface RestorePreview { id: string; fileName: string; backupAt: string; backupAtFrom: 'name' | 'files'; counts: RestoreCounts; current: RestoreCounts | null }
 export interface RestoreResult { restored: true; safetyBackup: { name: string; path: string } | null; previous: string | null; counts: RestoreCounts; library?: { restored: true; books: number; previous: string | null } | null }
+export interface ResetResult { reset: true; safetyBackup: { name: string; path: string } | null; previous: string | null }
+/** The sentence typed three times before the records are wiped (server/learnRestore.mjs checks it again). */
+export const RESET_PHRASE = "Je suis d'accord"
+export const RESET_PHRASE_TIMES = 3
+const foldPhrase = (value: string) => value.normalize('NFC').trim().replace(/[’ʼ`´]/gu, "'").replace(/\s+/gu, ' ').toLowerCase()
+export const isResetPhrase = (value: string) => foldPhrase(value) === foldPhrase(RESET_PHRASE)
 export const MAX_RESTORE_BYTES = 1024 * 1024 * 1024
 /** After a restore the whole app starts again from 今天, so nothing shows the replaced records. */
 export const appReload = { toRoot: () => { window.location.replace('/') } }
@@ -152,6 +161,8 @@ export const settingsApi = {
   }),
   confirmRestore: (id: string) => fetchJson<RestoreResult>('/api/learn/restore/confirm', { method: 'POST', body: JSON.stringify({ id }) }),
   cancelRestore: (id: string) => fetchJson<{ cancelled: true }>('/api/learn/restore/cancel', { method: 'POST', body: JSON.stringify({ id }) }),
+  /** 从零开始 (learnRestore.reset): the records are exported, the folder is renamed beside itself, an empty one takes its place. */
+  resetLearning: (phrases: string[]) => fetchJson<ResetResult>('/api/learn/reset', { method: 'POST', body: JSON.stringify({ phrases }) }),
   refreshCahiers: () => fetchJson<CahiersRefresh>('/api/library/cahiers/refresh', { method: 'POST' }),
 }
 
@@ -215,10 +226,12 @@ const keyApi = (service: KeyedService) => ({
 export const keyApis: Record<KeyedService, ReturnType<typeof keyApi>> = { deepseek: keyApi('deepseek'), claude: keyApi('claude'), openai: keyApi('openai'), gemini: keyApi('gemini') }
 export const claudeApi = keyApis.claude
 
-export async function frenchSpeech(text: string, speed = 1, signal?: AbortSignal): Promise<Blob> {
+/** `onDemand`: the learner clicked to hear this text. Only then may the server use Google when it is chosen in
+    设置 › 语音与朗读; automatic reading and prefetching leave it out and are read on this Mac. */
+export async function frenchSpeech(text: string, speed = 1, signal?: AbortSignal, onDemand = false): Promise<Blob> {
   let response: Response
   try {
-    response = await fetch('/api/speech/french', { method: 'POST', signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, speed }) })
+    response = await fetch('/api/speech/french', { method: 'POST', signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, speed, ...(onDemand ? { onDemand } : {}) }) })
   } catch (error) {
     throw new Error('本机朗读服务没有响应。', { cause: error })
   }
@@ -237,7 +250,7 @@ export function translateServices(startLookup?: () => () => void): TranslateServ
       if (!signal?.aborted) completed?.()
       return result
     },
-    speak: (text) => frenchSpeech(text),
+    speak: (text) => frenchSpeech(text, 1, undefined, true),
   }
 }
 
@@ -350,3 +363,5 @@ export const examplesApi = {
     method: 'POST', body: JSON.stringify({ date, sessionId, at: new Date().toISOString(), fallback, mainline: true }),
   }),
 }
+
+export interface RadioEpisode { id: string; title: string; publishedAt?: string; duration?: string; practiced: boolean }

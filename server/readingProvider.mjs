@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs'
 import { userInfo } from 'node:os'
 import { join } from 'node:path'
 import { promisify } from 'node:util'
-import { deepSeekFetch, getDeepSeekCredential, readDeepSeekJson } from './deepseek.mjs'
+import { deepSeekFetch, getDeepSeekCredential, getProfileDeepSeekCredential, readDeepSeekJson } from './deepseek.mjs'
 import { deepSeekHealth, deepSeekHealthMessage } from './deepseekHealth.mjs'
 import { realKeychainBlocked, SECURITY_TIMEOUT_MS } from './profileKeychain.mjs'
 
@@ -17,8 +17,11 @@ export class ReadingProviderError extends Error {
   }
 }
 
-/** Read-only lookup. The DSH item takes precedence over the existing fallback. */
+/** Read-only lookup. The key pasted for this profile in 设置 comes first (12-11: DeepSeek's key is entered like the
+    other services'); then the DSH item, then the older fallbacks. */
 export async function getReadingCredential() {
+  const pasted = await getProfileDeepSeekCredential().catch(() => null)
+  if (pasted) return pasted
   if (process.platform === 'darwin' && !realKeychainBlocked(execFileAsync)) {
     try {
       // The isolated trial runs with a stand-in HOME; name the real login keychain the way googleDrive.mjs does.

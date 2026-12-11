@@ -97,3 +97,17 @@ describe('grade', () => {
     expect(localDate(new Date(2026, 9, 17, 23, 30))).toBe('2026-10-17')
   })
 })
+
+describe('lastFirstAnswers', () => {
+  it('keeps the wrong first answer, not the right retry made after the key was shown', async () => {
+    const { lastFirstAnswers } = await import('./schedule')
+    const answers = lastFirstAnswers([
+      { itemId: 'a', kind: 'first', at: '2026-12-10T08:00:00.000Z', answer: "tu t'appelle" },
+      { itemId: 'a', kind: 'retry', at: '2026-12-10T08:00:20.000Z', answer: "tu t'appelles" },
+      { itemId: 'b', kind: 'first', at: '2026-12-09T08:00:00.000Z', answer: 'vais' },
+      { itemId: 'b', kind: 'first', at: '2026-12-10T09:00:00.000Z', answer: 'veus' },
+    ])
+    expect(answers.get('a')).toBe("tu t'appelle")
+    expect(answers.get('b')).toBe('veus')
+  })
+})

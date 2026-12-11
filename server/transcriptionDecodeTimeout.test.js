@@ -38,9 +38,9 @@ describe('audio decoding deadline', () => {
     const { script, input } = hangingDecoder()
     const model = { transcribe: async () => ({ text: 'Bonjour.', language: 'fr', segments: [{ text: 'Bonjour.', t0Ms: 0, t1Ms: 1_000 }], truncated: false }),
       variant: 'whisper-base', backend: 'metal', device: { kind: 'metal', name: 'MTL0', description: 'Apple GPU' } }
-    const hung = transcribeAudioPath(input, 'whisper-base-q5', { model,
+    const hung = transcribeAudioPath(input, 'whisper-large-v3-turbo-q5', { model,
       decodeAudio: (path) => decodeAudioToFloat32(path, { audioDecoder: { available: true, kind: 'ffmpeg' }, ffmpegPath: script, decodeTimeoutMs: 150 }) })
-    const next = transcribeAudioPath('inventé', 'whisper-base-q5', { model, decodeAudio: async () => ({ pcm: new Float32Array(16_000).fill(0.2), durationSeconds: 1 }) })
+    const next = transcribeAudioPath('inventé', 'whisper-large-v3-turbo-q5', { model, decodeAudio: async () => ({ pcm: new Float32Array(16_000).fill(0.2), durationSeconds: 1 }) })
     await expect(hung).rejects.toThrow('音频转换超时')
     await expect(next).resolves.toMatchObject({ text: 'Bonjour.' })
   })

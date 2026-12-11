@@ -230,6 +230,12 @@ export function backupTimeFromName(fileName) {
   return Number.isNaN(date.getTime()) || date.getMonth() !== month - 1 ? undefined : date
 }
 
+/** 从零开始: this sentence, typed three times. Case, outer spaces and the kind of apostrophe do not matter. */
+export const RESET_PHRASE = "Je suis d'accord"
+export const RESET_PHRASE_TIMES = 3
+const foldPhrase = (value) => String(value ?? '').normalize('NFC').trim().replace(/[’ʼ`´]/gu, "'").replace(/\s+/gu, ' ').toLowerCase()
+export const isResetPhrase = (value) => typeof value === 'string' && foldPhrase(value) === foldPhrase(RESET_PHRASE)
+
 export function createLearnRestore({
   directory,
   exportBackup,
@@ -395,9 +401,9 @@ export function createLearnRestore({
       }
     }
   }
-  const aside = (target) => {
-    let previous = `${target}.before-restore-${stamp(now())}`
-    for (let copy = 2; existsSync(previous); copy++) previous = `${target}.before-restore-${stamp(now())}-${copy}`
+  const aside = (target, word = 'restore') => {
+    let previous = `${target}.before-${word}-${stamp(now())}`
+    for (let copy = 2; existsSync(previous); copy++) previous = `${target}.before-${word}-${stamp(now())}-${copy}`
     return previous
   }
 
@@ -479,6 +485,44 @@ export function createLearnRestore({
     return { restored: true, safetyBackup: safety ? { name: safety.name, path: safety.path } : null, previous: previous && basename(previous), counts: staged.preview.counts, library, overrides }
   }
 
+  /**
+   * 设置 › 从零开始: the learning records are exported to 下载, the folder is renamed beside itself
+   * (learn.before-reset-<time>, never deleted) and an empty one takes its place. 书库 and OCR 校对 stay.
+   * `phrases`: the sentence typed three times in 设置; checked here as well, so no other caller can reset by accident.
+   * Without the export nothing is touched.
+   */
+  async function reset(phrases) {
+    if (!Array.isArray(phrases) || phrases.length !== RESET_PHRASE_TIMES || !phrases.every(isResetPhrase)) {
+      throw new LearnFolderError(`要抹掉学习记录，请输入三次「${RESET_PHRASE}」。学习记录没有改动。`, 400)
+    }
+    begin('confirming')
+    try {
+      let resume
+      try { resume = await quiesce?.() } catch (error) {
+        if (error instanceof LearnFolderError) throw error
+        throw new LearnFolderError('后台还有任务在写入学习记录，没有抹掉，学习记录没有改动。请稍后再试。', 409)
+      }
+      try {
+        if (!existsSync(directory)) { await mkdir(directory, { recursive: true }); return { reset: true, safetyBackup: null, previous: null } }
+        let safety
+        try { safety = await exportBackup() } catch {
+          throw new LearnFolderError('当前学习记录没有先导出到「下载」，没有抹掉，学习记录没有改动。', 500)
+        }
+        const previous = aside(directory, 'reset')
+        try { await move(directory, previous) } catch {
+          throw new LearnFolderError('没有挪开当前学习记录，没有抹掉，学习记录没有改动。', 500)
+        }
+        try { await mkdir(directory, { recursive: true }) } catch {
+          try { await move(previous, directory) } catch {
+            throw new LearnFolderError(`没有建好新的学习记录，原学习记录还在 ${basename(previous)}，请在访达中把它改回 ${name}。`, 500)
+          }
+          throw new LearnFolderError('没有建好新的学习记录，已换回原来的学习记录。', 500)
+        }
+        return { reset: true, safetyBackup: { name: safety.name, path: safety.path }, previous: basename(previous) }
+      } finally { resume?.() }
+    } finally { phase = 'idle' }
+  }
+
   async function cancel(id) {
     if (phase === 'confirming') throw new LearnFolderError('正在恢复学习记录，请稍候。', 409)
     if (pending && (id === undefined || pending.id === id)) await clear()
@@ -486,7 +530,7 @@ export function createLearnRestore({
   }
 
   return {
-    prepare, confirm, cancel,
+    prepare, confirm, cancel, reset,
     /** Preparing or replacing: no other restore and no export meanwhile. */
     busy: () => phase !== 'idle',
     /** Replacing the folder: nothing else may write to the learn folder meanwhile. */

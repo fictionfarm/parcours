@@ -35,7 +35,9 @@ it('uses the production flow with fake providers and writes review rows only out
   const candidates = (await readFile(join(result.output, 'candidates.jsonl'), 'utf8')).trim().split('\n').map(JSON.parse)
   expect(candidates).toHaveLength(18)
   expect(candidates[0]).toMatchObject({ raw: fixtureCandidates().questions[0], answers: { answer: 0, blind: 1 }, checks: { blind: 'passed', selected: true } })
-  expect(candidates.filter((row) => row.question?.kind !== 'rewrite').every((row) => row.answers.blind === 1)).toBe(true)
+  // Word-meaning questions are not guessed blind; every comprehension question is.
+  expect(candidates.filter((row) => row.question?.kind === 'comprehension').every((row) => row.answers.blind === 1)).toBe(true)
+  expect(candidates.filter((row) => row.question?.kind === 'vocabulary').every((row) => row.answers.blind === undefined && row.checks.blind === 'skipped')).toBe(true)
   expect(candidates.filter((row) => !row.checks.selected)).toHaveLength(12)
   expect(await readFile(join(result.output, 'questions.md'), 'utf8')).toContain('阶段 8a 抽查')
   expect((await createLearnStore(source).records()).materialAttempts).toEqual([])

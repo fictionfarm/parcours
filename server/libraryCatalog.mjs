@@ -541,7 +541,8 @@ export function createLibraryCatalog({ learnDirectory, books, covers, sources = 
 
   async function textbookCoverFile(book) {
     const first = book.manifest?.pages?.[0]
-    const candidates = [join(book.dir, 'pages', '0001.png'), ...(first?.key ? [join(book.dir, 'pages', `${first.key}.png`)] : [])]
+    // `cover.jpg` beside the manifest wins: a book kept as HTML pages or as audio only has no page to show.
+    const candidates = [...['cover.jpg', 'cover.jpeg', 'cover.png'].map((name) => join(book.dir, name)), join(book.dir, 'pages', '0001.png'), ...(first?.key ? [join(book.dir, 'pages', `${first.key}.png`)] : [])]
     for (const path of candidates) if (existsSync(path)) return path
     const assets = join(book.dir, 'assets')
     const walk = async (folder, depth) => {
@@ -804,7 +805,7 @@ export function createLibraryCatalogRoutes(catalog) {
       if (action === 'cover' && request.method === 'GET') {
         const jpeg = await catalog.cover(id)
         if (!jpeg) { send(response, 404, { error: '这一项没有封面。' }); return true }
-        response.writeHead(200, { 'Content-Type': 'image/jpeg', 'Content-Length': jpeg.length, 'Cache-Control': 'private, max-age=86400', 'X-Content-Type-Options': 'nosniff' })
+        response.writeHead(200, { 'Content-Type': 'image/jpeg', 'Content-Length': jpeg.length, 'Cache-Control': 'private, no-cache', 'X-Content-Type-Options': 'nosniff' })
         response.end(jpeg); return true
       }
       if (action === 'authors' && request.method === 'GET') { send(response, 200, await catalog.authorsPreview(id)); return true }

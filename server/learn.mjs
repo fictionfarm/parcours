@@ -7,6 +7,7 @@ import { readPruningDecisions } from './pruning-store.mjs'
 import { createMaterialAttemptsStore } from './materialAttempts.mjs'
 import { readTaskEvents } from './taskStore.mjs'
 import { isGenerationService } from './generationPreferences.mjs'
+import { isVoiceService } from './voicePreferences.mjs'
 import { readFile, rm } from 'node:fs/promises'
 import { appendLineSafe as appendFile, damagedFiles, ensureDirectory, readJsonTolerant, serialized, writeFileAtomic } from './safeFiles.mjs'
 import { homedir, tmpdir } from 'node:os'
@@ -653,6 +654,12 @@ export function createLearnStore(directory = learnDirectory(), { now = () => new
     if (payload.generationService !== undefined) {
       if (!isGenerationService(payload.generationService)) throw new LearnError('出题服务无效，请在设置中重新选择。')
       next.generationService = payload.generationService
+    }
+    // 设置 › 语音与朗读: this Mac or Google for the learner's own recordings and for clicked read-aloud (voicePreferences.mjs).
+    for (const [field, label] of [['transcriptionService', '语音转写'], ['speechService', '法语朗读']]) {
+      if (payload[field] === undefined) continue
+      if (!isVoiceService(payload[field])) throw new LearnError(`${label}的服务无效，请在设置中重新选择。`)
+      next[field] = payload[field]
     }
     // Where the main line begins; changing it rewrites no learning record.
     if (payload.startLevel !== undefined) {

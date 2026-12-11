@@ -8,7 +8,7 @@ import { chosenEffort, DEFAULT_GENERATION_SERVICE, GENERATION_SERVICE_NAMES, isG
 import { gemini } from './gemini.mjs'
 import { OfficialApiError } from './officialApi.mjs'
 import { openAi } from './openai.mjs'
-import { friendlyReadingError, getReadingCredential, READING_MODEL } from './readingProvider.mjs'
+import { createReadingConnection, friendlyReadingError, getReadingCredential, READING_MODEL } from './readingProvider.mjs'
 
 /** Services reached through their official API with the learner's own key, besides Claude and DeepSeek. */
 export const OFFICIAL_APIS = { openai: openAi, gemini }
@@ -16,7 +16,8 @@ export const OFFICIAL_APIS = { openai: openAi, gemini }
 export { GENERATION_SERVICES, GENERATION_SERVICE_NAMES, DEFAULT_GENERATION_SERVICE, generationServiceOf, isGenerationService } from './generationPreferences.mjs'
 export { CLAUDE_KEYCHAIN_ACCOUNT, CLAUDE_KEYCHAIN_SERVICE, CLAUDE_MODEL, CLAUDE_NO_KEY, claudeKeyPresent } from './claude.mjs'
 
-/** Blind guessing and answer checks stay on DeepSeek flash, whoever drafts. */
+/** DeepSeek's (and Codex's) model for blind guessing and answer checks. Claude, OpenAI and Gemini check with their
+ * own model (checkingConnection): the learner's chosen service does all the work (用户 2026-12-10 定). */
 export const CHECK_MODEL = READING_MODEL
 /** DeepSeek drafts with a second model, so that drafting and checking are never the same model. */
 export const DEEPSEEK_DRAFT_MODELS = ['deepseek-v4-pro', 'deepseek-reasoner']
@@ -127,13 +128,13 @@ export async function createGenerationConnection({ service, effort, signal, code
     return { connection, model: chosenModel ?? CODEX_MODEL, checkModel: CHECK_MODEL, source: 'codex' }
   }
   if (service === 'claude') {
-    // Claude drafts; answer checks and blind guessing stay on DeepSeek flash (CHECK_MODEL), as when Codex drafts.
+    // Claude drafts, and also checks answers and guesses blind (checkingConnection), with the same model.
     const connection = await createClaudeConnection({ effort, signal, maxTokens: Math.max(maxTokens ?? 0, CLAUDE_DEFAULT_MAX_TOKENS), timeoutMs: timeoutMs ?? codexOptions?.answerTimeoutMs,
       ...(chosenModel ? { model: chosenModel, capabilities: modelCapabilities } : {}) }, deps.claude)
-    return { connection, model: chosenModel ?? CLAUDE_MODEL, checkModel: CHECK_MODEL, source: 'claude' }
+    return { connection, model: chosenModel ?? CLAUDE_MODEL, checkModel: CLAUDE_MODEL, source: 'claude' }
   }
   if (OFFICIAL_APIS[service]) {
-    // As with Claude: this service drafts; answer checks and blind guessing stay on DeepSeek flash (CHECK_MODEL).
+    // As with Claude: this service drafts, checks answers and guesses blind.
     const api = OFFICIAL_APIS[service]
     let connection
     try {
@@ -143,7 +144,7 @@ export async function createGenerationConnection({ service, effort, signal, code
       if (signal?.aborted || error?.name === 'AbortError') throw error
       throw new GenerationProviderError(api.friendlyError(error), service, error instanceof OfficialApiError ? error.statusCode : 502)
     }
-    return { connection, model: chosenModel ?? api.model, checkModel: CHECK_MODEL, source: service }
+    return { connection, model: chosenModel ?? api.model, checkModel: api.model, source: service }
   }
   const credential = await (deps.getCredential ?? getReadingCredential)()
   if (!credential) throw new GenerationProviderError('没有找到 DeepSeek 密钥，暂时不能用 DeepSeek 出题。', 'deepseek', 503)
@@ -171,6 +172,28 @@ export function redoEffort(service, savedEffort) {
   return { send, record: claudeEffort(send) ?? 'default' }
 }
 
+/** Whether this service drafts and checks with two different models: DeepSeek and Codex do, the others use one. */
+export function usesTwoModels(service) {
+  return service !== 'claude' && !OFFICIAL_APIS[service]
+}
+
+/**
+ * The connection that checks answers and guesses blind, on the learner's chosen service: `{ connection, model }`.
+ * DeepSeek (and Codex) use DeepSeek flash; Claude, OpenAI and Gemini use their own model, the one that drafts.
+ * `injected` (tests, sampling scripts) is used as it is. Nothing here falls back to another service.
+ */
+export async function checkingConnection(options, { service, signal, effort, temperature } = {}, injected) {
+  if (injected) return { connection: injected, model: injected.model ?? CHECK_MODEL }
+  service = validateGenerationService(service)
+  const deps = options?.generationDeps ?? {}
+  if (service === 'claude') return { connection: await createClaudeConnection({ effort, signal }, deps.claude), model: CLAUDE_MODEL }
+  if (OFFICIAL_APIS[service]) {
+    const api = OFFICIAL_APIS[service]
+    return { connection: await api.createConnection({ effort, signal }, deps[service]), model: api.model }
+  }
+  return { connection: await createReadingConnection(signal, { thinking: 'disabled', ...(temperature === undefined ? {} : { temperature }) }), model: CHECK_MODEL }
+}
+
 /** Call sites keep accepting an injected `options.provider` (tests, sampling scripts) as the drafting connection. */
 export async function draftingConnection(options, request) {
   const service = validateGenerationService(request.service)
@@ -196,7 +219,7 @@ export function friendlyGenerationError(service, error) {
 /** Local checks only: keychain presence, no network request and no model call. Codex has its own /api/ai/codex/status; Claude's 检查连接 is checkClaudeConnection. */
 export async function generationServicesStatus(deps = {}) {
   const official = Object.fromEntries(await Promise.all(Object.entries(OFFICIAL_APIS).map(async ([id, api]) =>
-    [id, api.status(await (deps[`${id}KeyPresent`] ?? api.keyPresent)().catch(() => false), undefined, CHECK_MODEL)])))
+    [id, api.status(await (deps[`${id}KeyPresent`] ?? api.keyPresent)().catch(() => false), undefined, api.model)])))
   const [found, claude, health] = await Promise.all([
     (deps.getCredential ?? getReadingCredential)().catch(() => null),
     (deps.claudeKeyPresent ?? claudeKeyPresent)().catch(() => false),

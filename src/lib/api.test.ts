@@ -151,10 +151,10 @@ describe('Parcours local API client', () => {
         knownLimitation: 'segment timestamps',
       }))
       if (url === '/api/transcription/models/download') return Promise.resolve(jsonResponse({
-        download: { modelId: 'whisper-base-q5', state: init?.method === 'DELETE' ? 'cancelling' : 'downloading', receivedBytes: 0, totalBytes: 1, startedAt: '2026-07-19T00:00:00.000Z' },
+        download: { modelId: 'whisper-large-v3-turbo-q5', state: init?.method === 'DELETE' ? 'cancelling' : 'downloading', receivedBytes: 0, totalBytes: 1, startedAt: '2026-07-19T00:00:00.000Z' },
       }))
       if (url === '/api/transcription/edito') return Promise.resolve(jsonResponse({
-        text: 'Bonjour.', language: 'fr', segments: [], truncated: false, modelId: 'whisper-base-q5',
+        text: 'Bonjour.', language: 'fr', segments: [], truncated: false, modelId: 'whisper-large-v3-turbo-q5',
         modelLabel: 'Whisper Base', modelVariant: 'base', backend: 'metal', device: 'Apple GPU',
         engineVersion: '0.1.3', audioSeconds: 1, inferenceMs: 100, createdAt: '2026-07-19T00:00:00.000Z', source: 'local-machine-draft',
       }))
@@ -176,9 +176,9 @@ describe('Parcours local API client', () => {
     await expect(api.transcript('https://rfi.test/episode')).resolves.toMatchObject({ transcript: 'Bonjour.' })
     await expect(api.editoTranscript(1)).resolves.toMatchObject({ transcript: 'Salut.', page: 13 })
     await expect(api.transcriptionStatus()).resolves.toMatchObject({ engine: { backend: 'metal' } })
-    await api.downloadTranscriptionModel('whisper-base-q5')
+    await api.downloadTranscriptionModel('whisper-large-v3-turbo-q5')
     await api.cancelTranscriptionDownload()
-    await expect(api.transcribeEdito('workbook', 1, 'whisper-base-q5')).resolves.toMatchObject({ text: 'Bonjour.', source: 'local-machine-draft' })
+    await expect(api.transcribeEdito('workbook', 1, 'whisper-large-v3-turbo-q5')).resolves.toMatchObject({ text: 'Bonjour.', source: 'local-machine-draft' })
     await expect(api.publicArticle('https://pressbooks.test/chapter')).resolves.toMatchObject({ title: 'Cours' })
 
     expect(fetchMock).toHaveBeenCalledTimes(15)
@@ -187,9 +187,9 @@ describe('Parcours local API client', () => {
     expect(JSON.parse(requestBody(fetchMock.mock.calls[3][1])) as unknown).toEqual({ model: 'gpt-6-astra', reasoningEffort: 'low', input: { body: 'Bonjour' } })
     expect(JSON.parse(requestBody(fetchMock.mock.calls[8][1])) as unknown).toEqual({ url: 'https://rfi.test/episode' })
     expect(JSON.parse(requestBody(fetchMock.mock.calls[9][1])) as unknown).toEqual({ trackNumber: 1 })
-    expect(JSON.parse(requestBody(fetchMock.mock.calls[11][1])) as unknown).toEqual({ modelId: 'whisper-base-q5' })
+    expect(JSON.parse(requestBody(fetchMock.mock.calls[11][1])) as unknown).toEqual({ modelId: 'whisper-large-v3-turbo-q5' })
     expect(fetchMock.mock.calls[12][1]).toMatchObject({ method: 'DELETE' })
-    expect(JSON.parse(requestBody(fetchMock.mock.calls[13][1])) as unknown).toEqual({ collection: 'workbook', trackNumber: 1, modelId: 'whisper-base-q5' })
+    expect(JSON.parse(requestBody(fetchMock.mock.calls[13][1])) as unknown).toEqual({ collection: 'workbook', trackNumber: 1, modelId: 'whisper-large-v3-turbo-q5' })
     expect(fetchMock.mock.calls.every((call) => new Headers(call[1]?.headers).get('Content-Type') === 'application/json')).toBe(true)
   })
 
@@ -198,19 +198,19 @@ describe('Parcours local API client', () => {
       void _input
       void _init
       return Promise.resolve(jsonResponse({
-        modelId: 'whisper-base-q5', installed: true, installedBytes: 1_000_100,
+        modelId: 'whisper-large-v3-turbo-q5', installed: true, installedBytes: 1_000_100,
       }, 201))
     })
     vi.stubGlobal('fetch', fetchMock)
     const file = new File([new Uint8Array([71, 71, 85, 70])], 'whisper-base.gguf')
 
-    await expect(api.importTranscriptionModel('whisper-base-q5', file)).resolves.toMatchObject({ installed: true })
+    await expect(api.importTranscriptionModel('whisper-large-v3-turbo-q5', file)).resolves.toMatchObject({ installed: true })
 
     const init = fetchMock.mock.calls[0][1] as RequestInit
     const headers = new Headers(init.headers)
     expect(init).toMatchObject({ method: 'POST', body: file })
     expect(headers.get('Content-Type')).toBe('application/octet-stream')
-    expect(headers.get('X-Parcours-Model-Id')).toBe('whisper-base-q5')
+    expect(headers.get('X-Parcours-Model-Id')).toBe('whisper-large-v3-turbo-q5')
   })
 
   it('validates generated exercises, applies schema defaults, and limits source length', async () => {

@@ -2,6 +2,8 @@ import { draftingConnection, friendlyGenerationError, generationServiceName, gen
 import { createLearnStore, learnDirectory } from './learn.mjs'
 import { acceptModelIssue, detectSpeakingErrors, SPEAKING_RULES, SPEAKING_RULE_IDS } from './speakingRules.mjs'
 import { preferredInstalledModelId, TranscriptionNoSpeechError, transcribeWaveBuffer } from './transcription.mjs'
+import { googleTranscribeWave } from './googleVoice.mjs'
+import { transcriptionServiceOf } from './voicePreferences.mjs'
 
 const MAX_SPEECH_SECONDS = 10 * 60
 export const MAX_SPEECH_BYTES = 44 + 16_000 * 4 * MAX_SPEECH_SECONDS
@@ -46,7 +48,17 @@ export function stripSubtitleCredits(text) {
   return /[\p{L}\p{N}]/u.test(rest) ? rest : ''
 }
 
-export async function transcribeSpeech(buffer, options = {}) {
+/** The learner's own recording only: 设置 › 语音与朗读 › 语音转写 decides between this Mac and Google.
+    `settingsDirectory`: the learn folder whose settings to read; `service` overrides it (tests). A Google failure is
+    reported as is, never retried on this Mac. Textbook, Édito and library audio never comes through here. */
+export async function transcribeSpeech(buffer, { service, settingsDirectory, google = googleTranscribeWave, ...options } = {}) {
+  const chosen = service ?? transcriptionServiceOf(await createLearnStore(settingsDirectory ?? learnDirectory()).settings().catch(() => ({})))
+  if (chosen === 'google') {
+    const result = await google(buffer, { signal: options.signal })
+    const text = stripSubtitleCredits(result.text)
+    if (!text) return { text: '', segments: [], noSpeech: true, modelId: result.model, modelLabel: `Google ${result.model}`, truncated: false }
+    return { text, segments: [], modelId: result.model, modelLabel: `Google ${result.model}`, audioSeconds: result.audioSeconds, truncated: false }
+  }
   const modelId = options.modelId ?? preferredInstalledModelId()
   if (!modelId) throw new SpeakingError('还没有安装本机转写模型。请到 设置 → 语音转写 下载或导入。', 409)
   let result

@@ -78,5 +78,7 @@ it('uses v4 filtering unchanged, reuses cache and persists RFI attempts without 
   expect(records.materialAttempts).toEqual([saved]); expect(records.mainline).toEqual([]); expect(records.attempts).toEqual([])
   checkProvider.complete.mockImplementation(async ({ messages }) => response({ answers: JSON.parse(messages[1].content).questions.map(() => 0) }))
   const failed = await materialQuestions({ ...input, refresh: true }, setup)
-  expect(failed).toMatchObject({ status: 'insufficient', counts: { blindRejected: 15, retained: 0 } })
+  // Every comprehension question is guessed (9). The 6 word-meaning questions are not guessed blind, so 2 of them and
+  // the rewrite question are kept.
+  expect(failed).toMatchObject({ status: 'ready', counts: { blindRejected: 9, retained: 3 } })
 })

@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react'
+import { useState, type CSSProperties } from 'react'
 
 /* Covers are drawn from the title, never taken from the material. A book is a paper cover in a
    muted tone: the author on top, the title in the middle, a short rule at the foot. A magazine is
@@ -10,10 +10,12 @@ function tone(id: string) {
   for (const char of id) hash = (hash * 31 + char.codePointAt(0)!) >>> 0
   return hash % COVER_TONES.length
 }
-/** `monogram`: 书库 only (LibraryParts.tsx), a few letters its row-size cover shows instead of the face. */
-export function Cover({ id, title, line, kind, monogram }: { id: string; title: string; line?: string; kind: 'book' | 'magazine'; monogram?: string }) {
+/** `monogram`: 书库 only (LibraryParts.tsx), a few letters its row-size cover shows instead of the face.
+ * `image`: the real cover made on this Mac (libraryCovers.mjs); the drawing stays until it loads, and if it never does. */
+export function Cover({ id, title, line, kind, monogram, image }: { id: string; title: string; line?: string; kind: 'book' | 'magazine'; monogram?: string; image?: string }) {
   const at = tone(id)
-  return <span className="rd-cover" data-kind={kind} data-tone={at} style={{ '--cover': COVER_TONES[at] } as CSSProperties} aria-hidden="true">
+  const [loaded, setLoaded] = useState(false)
+  return <span className="rd-cover" data-kind={kind} data-tone={at} data-image={image && loaded ? '' : undefined} style={{ '--cover': COVER_TONES[at] } as CSSProperties} aria-hidden="true">
     {/* The face carries the padding: cqw resolves against the cover only for its descendants. */}
     <span className="rd-cover-face">
       {line && <span className="rd-cover-line">{line}</span>}
@@ -21,5 +23,6 @@ export function Cover({ id, title, line, kind, monogram }: { id: string; title: 
       {kind === 'book' && <span className="rd-cover-mark" />}
     </span>
     {monogram && <span className="rd-cover-monogram" lang="fr">{monogram}</span>}
+    {image && <img className="rd-cover-image" src={image} alt="" loading="lazy" decoding="async" onLoad={() => setLoaded(true)} onError={() => setLoaded(false)} />}
   </span>
 }

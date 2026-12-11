@@ -27,13 +27,12 @@ test('saving and removing answer the status, never the key', async () => {
   expect(await deepSeekKeyRoute({ pathname: '/api/ai/deepseek/other', method: 'POST', contentType: json }, deps)).toBeUndefined()
 })
 
-test('a key that outranks a pasted one is named, and pasting is refused instead of silently unused', async () => {
+test('a key found elsewhere on this Mac is named, and one pasted here is still saved', async () => {
   const { deps } = world('dsh-keychain')
   expect(deepSeekKeyStatus({ profile: false, shared: false }, 'dsh-keychain', '正式档案')).toEqual({ configured: true, scope: 'shared', fixed: '钥匙串项「Parcours DSH DeepSeek API」', profile: '正式档案' })
-  const refused = await deepSeekKeyRoute({ pathname: '/api/ai/deepseek/key', method: 'POST', contentType: json, body: async () => ({ key: KEY }) }, deps)
-  expect(refused.status).toBe(409)
-  expect(refused.payload.error).toContain('Parcours DSH DeepSeek API')
-  expect(deps.save).not.toHaveBeenCalled()
+  const saved = await deepSeekKeyRoute({ pathname: '/api/ai/deepseek/key', method: 'POST', contentType: json, body: async () => ({ key: KEY }) }, deps)
+  expect(saved.status).toBe(200)
+  expect(deps.save).toHaveBeenCalledWith(KEY)
 })
 
 test('检查连接 lists the models once; without a key nothing is sent', async () => {

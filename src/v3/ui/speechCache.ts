@@ -13,13 +13,16 @@ export function speechChunks(text: string) {
   if (rest) chunks.push(rest)
   return chunks
 }
+/** 设置 › 法语朗读 switched service: what was read by the other one is not replayed. */
+export function clearSpeechCache() { cache.clear() }
+/** Every caller is a button or menu item the learner clicked, so the request is on demand. */
 export function cachedSpeech(text: string) {
   const key = text.trim()
   let request = cache.get(key)
   if (!request) {
     request = (async () => {
       const blobs: Blob[] = []
-      for (const chunk of speechChunks(key)) blobs.push(await frenchSpeech(chunk))
+      for (const chunk of speechChunks(key)) blobs.push(await frenchSpeech(chunk, 1, undefined, true))
       return blobs
     })().catch((error: unknown) => { cache.delete(key); throw error })
     cache.set(key, request)

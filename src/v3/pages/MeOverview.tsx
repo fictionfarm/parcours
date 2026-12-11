@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import { exercisePool } from '@/learn/unitExercises.mjs'
 import { ITEMS_BY_ID } from '../learn/bank'
 import { DAY_TONES, daySummary } from '../learn/daySummary'
-import { pigOf, MOOD_LABEL, skillDays } from '../learn/pig'
+import { pigOf, pigStage, usePigTime, MOOD_LABEL, SKILLS, skillDays } from '../learn/pig'
 import pigUrl from '../learn/pig.png'
 import { useRecords } from '../learn/recordsContext'
 import { localDate } from '../learn/schedule'
@@ -69,8 +69,9 @@ export function MeProgress() {
   const { records } = useRecords()
   if (!records) return null
   return <div className="v8-me-grid">
-    <div className="v8-me-col"><Month records={records} /><Compare records={records} /></div>
-    <div className="v8-me-col"><Sides records={records} /></div>
+    {/* The month takes the left column to its foot (its day list grows); the measures, the four skills and the two pieces share the right one. */}
+    <div className="v8-me-col"><Month records={records} /></div>
+    <div className="v8-me-col"><Compare records={records} /><FourSkills records={records} /><Sides records={records} /></div>
     <Kept records={records} />
   </div>
 }
@@ -109,10 +110,11 @@ function Month({ records }: { records: LearnRecords }) {
   const studied = cells.filter((cell) => cell !== undefined && skills.has(cell)).length
   const words = records.reading.filter((record) => Number.isFinite(Date.parse(record.at)) && localDate(record.at).startsWith(month)).reduce((sum, record) => sum + record.words, 0)
   const pig = pigOf(records, today), streak = studyStreak(records)
+  const pigTime = usePigTime()
   const lines = daySummary(records, day, names)
   return <section className="v8-zone v8-cal" aria-label={`打卡月历，连续 ${streak} 天`}>
     <header className="v8-cal-head">
-      <img className="v8-cal-pig" data-mood={pig.mood} src={pigUrl} alt="" title={`本本猪，${MOOD_LABEL[pig.mood]}`} />
+      <img className="v8-cal-pig" data-mood={pig.mood} data-stage={pigStage(pig)} data-time={pigTime} src={pigUrl} alt="" title={`本本猪，${MOOD_LABEL[pig.mood]}`} />
       <div className="v8-cal-title"><strong>{Number(month.slice(0, 4))} 年 {Number(month.slice(5))} 月</strong>
         <small>{studied > 0 ? `本月已学 ${studied} 天` : '这个月还没有记录'}{words > 0 ? ` · 读 ${words.toLocaleString('en-US')} 词` : ''}</small></div>
       <span className="v8-cal-nav">
@@ -140,6 +142,21 @@ function Month({ records }: { records: LearnRecords }) {
           <ul>{lines.map((line, index) => <li key={index}><span className="v8-tag" data-tone={DAY_TONES[line.kind]}>{line.kind}</span>
             {line.to ? <Link to={line.to} lang={line.lang}>{line.text}</Link> : <span lang={line.lang}>{line.text}</span>}</li>)}</ul></>}
     </div>
+  </section>
+}
+
+const SKILL_WEEKS = 4
+/** 听说读写: on how many of the last 28 days each was studied, counted from the same days the calendar marks. */
+function FourSkills({ records }: { records: LearnRecords }) {
+  const [today] = useState(() => localDate(new Date()))
+  const from = new Date(`${today}T12:00:00`); from.setDate(from.getDate() - (SKILL_WEEKS * 7 - 1))
+  const since = localDate(from), total = SKILL_WEEKS * 7
+  const counts = new Map<string, number>()
+  for (const [day, skills] of skillDays(records)) if (day >= since && day <= today) for (const skill of skills) counts.set(skill, (counts.get(skill) ?? 0) + 1)
+  return <section className="v8-zone v8-me-skills" aria-label="听说读写">
+    <header className="v8-kicker"><h2>听说读写</h2><span>近 {SKILL_WEEKS} 周各学了几天</span></header>
+    <ul>{SKILLS.map((skill) => { const days = counts.get(skill) ?? 0
+      return <li key={skill}><span>{skill}</span><i aria-hidden="true"><b style={{ width: `${days / total * 100}%` }} data-none={days === 0 || undefined} /></i><span>{days} 天</span></li> })}</ul>
   </section>
 }
 

@@ -81,7 +81,7 @@ export function MaterialExercises({ input, onLocate, requestQuestions = requestM
   const pages = (from: number, to: number) => `${imported ? 'PDF ' : ''}第 ${from === to ? from : `${from}–${to}`} 页`
   return <div className="material5-scroll" tabIndex={0} aria-label="材料练习内容">
       <p className="note3">{range ? range.unit === 'page' ? pages(range.from, range.to) : range.unit === 'paragraph' ? `第 ${range.from}–${range.to} 段` : `${input.kind === 'rfi' ? '文稿' : '文章'}第 1–${range.to} 字符` : input.range ? `第 ${input.range.from}–${input.range.to} 段` : input.kind === 'textbook' ? imported ? pages(input.pages[0], input.pages.at(-1)!) : `第 ${input.pages.join('、')} 页` : input.kind === 'rfi' ? '本期官方文稿' : '当前文章'}{result?.material.truncated ? ' · 长文节选，仅使用上述范围' : ''}</p>
-      {ready ? <p className="note3">AI 出题 · 已核对原文依据</p> : !retired && <p className="note3">点击开始后，本节或本篇文字会发给 {drafter} 出题、DeepSeek 核对。</p>}
+      {ready ? <p className="note3">AI 出题 · 已核对原文依据</p> : !retired && <p className="note3">点击开始后，本节或本篇文字会发给 {drafter} 出题{service === 'deepseek' ? '、核对' : '并核对'}。</p>}
       {retired && <CodexRetired then={ready ? '可以换一组' : '可以出题'} />}
       {result?.accuracy === 'ocr' && <p className="note3">{input.kind === 'textbook' && !imported ? '课本识别文字 · 依据行置信度均达到 0.9 的题自动判分，其余自评' : '识别文字，待核对 · 不自动判分'}</p>}
       {taskMode && ready && result.questions!.filter((q) => q.grading === 'auto').length < 3 && <p role="status">自动判分题不足 3 道，请换一份材料。</p>}

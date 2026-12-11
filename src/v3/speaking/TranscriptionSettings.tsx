@@ -28,13 +28,13 @@ export function TranscriptionSettings() {
     finally { setPending(false) }
   }
   const downloading = status?.download && ['downloading', 'verifying'].includes(status.download.state)
-  return <fieldset id="transcription"><legend>语音转写</legend>
-    <p className="note3">录音只在本机转成文字；首次使用先下载模型。</p>
+  return <fieldset id="transcription"><legend>本机转写模型</legend>
+    <p className="note3">课本和 Édito 的音频总在本机转写；首次使用先下载模型。</p>
     {status && !status.engine.available && <p className="error3">{status.engine.message ?? '本机转写引擎不可用，请检查应用安装。'}</p>}
     {error && <p className="error3" role="alert">{error}</p>}
     {!status && !error && <p role="status">正在检查转写模型…</p>}
     {status?.models.map((model) => <div key={model.id}><p>{model.label} · {model.installed ? '已安装' : `约 ${Math.round(model.expectedBytes / 1_000_000)} MB`}</p>
-      {!model.installed && <button type="button" className="btn3" data-motion-busy={pending || Boolean(downloading && status?.download?.modelId === model.id)} disabled={pending || Boolean(downloading)} onClick={() => void action(model.id)}>下载{model.recommended ? '推荐' : '轻量'}模型</button>}</div>)}
+      {!model.installed && <button type="button" className="btn3" data-motion-busy={pending || Boolean(downloading && status?.download?.modelId === model.id)} disabled={pending || Boolean(downloading)} onClick={() => void action(model.id)}>下载模型</button>}</div>)}
     {downloading && <p role="status">{status.download?.state === 'verifying' ? '正在核验模型…' : `已下载 ${Math.round((status.download?.receivedBytes ?? 0) / 1_000_000)} MB`} <button type="button" className="btn3 quiet" disabled={pending} onClick={() => void action()}>取消下载</button></p>}
     {status?.download?.state === 'failed' && <p className="error3" role="alert">{status.download.error ?? '模型下载失败，请重试。'}</p>}
     <p><button type="button" className="btn3 quiet" disabled={pending} onClick={() => setGeneration((value) => value + 1)}>重新检查转写模型</button></p>

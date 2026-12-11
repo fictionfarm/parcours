@@ -9,6 +9,19 @@ import type { ItemState } from '../../learn/schedule.mjs'
 export { itemStates, answeredItemStates, localDate } from '../../learn/schedule.mjs'
 export type { ItemState } from '../../learn/schedule.mjs'
 
+/**
+ * What the learner wrote the last time an item was answered for the first time in a session, by item id. The mistakes
+ * list shows this beside the key: a retry made after the key was shown is right by construction, so showing the latest
+ * attempt crossed out the correct answer itself.
+ */
+export function lastFirstAnswers(attempts: { itemId: string; kind: string; at: string; answer?: string }[]): Map<string, string> {
+  const answers = new Map<string, string>()
+  for (const attempt of [...attempts].filter((entry) => entry.kind === 'first').sort((x, y) => x.at.localeCompare(y.at))) {
+    if (attempt.answer) answers.set(attempt.itemId, attempt.answer); else answers.delete(attempt.itemId)
+  }
+  return answers
+}
+
 /** Phase 4: every grammar group has ten items, independent of old settings. */
 export const sessionSize = () => 10
 

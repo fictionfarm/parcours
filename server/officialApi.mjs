@@ -234,7 +234,7 @@ export function createOfficialApi(spec) {
     const configured = Boolean(presence.profile || presence.shared)
     const scope = presence.profile ? 'profile' : presence.shared ? 'shared' : undefined
     return { configured, ...(scope ? { scope } : {}), profile, model: spec.model, ...(checkModel ? { checkModel } : {}),
-      message: configured ? `已找到密钥 · 起草用 ${spec.model}，核对用 DeepSeek flash` : `还没有 ${name} 密钥` }
+      message: configured ? `已找到密钥 · 起草和核对都用 ${spec.model}` : `还没有 ${name} 密钥` }
   }
 
   /**

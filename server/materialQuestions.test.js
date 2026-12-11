@@ -249,8 +249,8 @@ describe('generation, checking, cache and scoring', () => {
       return response({ answers: data.questions.map((_, index) => data.text ? 0 : index % 3) })
     })
     const result = await materialQuestions(input, setup)
-    // Fixture keys are all 0: blind indices 0, 3, 6 (comprehension) and 9, 12 (vocabulary) hit them.
-    expect(result.counts).toMatchObject({ blindRejected: 5, retained: 6 })
+    // Fixture keys are all 0: blind indices 0, 3, 6 (comprehension) hit them. Word-meaning questions are not guessed.
+    expect(result.counts).toMatchObject({ blindRejected: 3, retained: 6 })
     expect(result.audit.slice(0, 3).map((row) => ({ blind: row.answers.blind, check: row.checks.blind }))).toEqual([
       { blind: 0, check: 'rejected' }, { blind: 1, check: 'passed' }, { blind: 2, check: 'passed' },
     ])
@@ -273,10 +273,11 @@ describe('generation, checking, cache and scoring', () => {
   it('returns an uncached retry message if fewer than two checked choices survive', async () => {
     const setup = options({ checkProvider: { complete: vi.fn(async ({ messages }) => {
       const data = JSON.parse(messages[1].content)
-      return response({ answers: data.questions.map(() => data.text ? 0 : 0) })
+      // The answer check disagrees with every key (all 0): nothing is left, word-meaning questions included.
+      return response({ answers: data.questions.map(() => data.text ? 1 : 0) })
     }) } })
     const result = await materialQuestions(input, setup)
-    expect(result).toMatchObject({ status: 'insufficient', questions: [], counts: { blindRejected: 15 } })
+    expect(result).toMatchObject({ status: 'insufficient', questions: [], counts: { answerRejected: 15 } })
     expect(result.message).toContain('可以重试')
     await expect(readdir(join(directory, 'private-bank/material-questions'))).rejects.toMatchObject({ code: 'ENOENT' })
   })

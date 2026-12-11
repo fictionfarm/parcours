@@ -1,6 +1,7 @@
 /* 今天 (Neon). Two columns from the top of the window: the session card and what else is open today
    on the left; 本本猪 with the rhythm, then 今日复利 with the daily sentence, on the right. Every card
-   is as tall as what it holds (a short window makes the card's own list scroll); nothing is stretched. */
+   is as tall as what it holds (a short window makes the card's own list scroll). What is left of the
+   window's height goes to 今天还能做 on the left (its covers grow) and to the daily sentence on the right. */
 .v8-today-date { white-space: nowrap; }
 .v8-today-where { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .v8-today-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 316px; gap: 16px; }
@@ -96,15 +97,17 @@ html:root .main3 .v8-today .v8-settle-banner h2 { margin: 0 0 3px; color: var(--
 .v8-rhythm-count strong { color: var(--ink); }
 .v8-rhythm .v8-zone-title { margin: 0 0 6px; }
 .v8-rhythm .v8-zone-title a { color: var(--slate); font-weight: 450; text-decoration: none; }
-.v8-days14 { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 4px; margin: 0; padding: 0; list-style: none; }
-.v8-days14 li { box-sizing: border-box; aspect-ratio: 1; border-radius: 4px; background: rgba(58, 54, 48, 0.08); }
+/* Five weeks, seven days across, the newest at the bottom right. */
+.v8-days14 { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin: 0; padding: 0; list-style: none; }
+.v8-days14 li { box-sizing: border-box; height: 13px; border-radius: 4px; background: rgba(58, 54, 48, 0.08); }
+.v8-days-short { display: none; }
 .v8-days14 li[data-level='studied'] { background: var(--sage-mid); }
 .v8-days14 li[data-level='strong'] { background: var(--sage); }
 .v8-days14 li[data-today]:not([data-level]) { border: 1.5px dashed var(--sage); background: transparent; }
 .v8-days14 li[data-today][data-level] { background: var(--sage); }
 
 /* 今日复利. */
-.v8-compound { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; }
+.v8-compound { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; }
 .v8-compound .v8-zone-title { margin: 0; }
 .v8-compound .v8-zone-title span + span { color: var(--faint); font-weight: 500; }
 .v8-compound-list { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; overflow-y: auto; scrollbar-width: none; }
@@ -118,22 +121,29 @@ html:root .main3 .v8-today .v8-settle-banner h2 { margin: 0 0 3px; color: var(--
 .v8-compound-empty p:first-child { color: var(--ink-2); font-size: var(--t-meta); }
 
 /* The daily sentence, at the foot of 今日复利. */
-.v8-today-sentence { flex: none; padding-top: 10px; border-top: 0.5px solid var(--line); }
+/* 每日一句: its own small card above 今日复利, as tall as the sentence. */
+.v8-today-sentence { flex: none; padding: 12px 16px; }
 .v8-today-sentence:not(:has(.example3-daily)) { display: none; }
 .v8-today-sentence .example3-daily { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 2px 8px; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
 .v8-today-sentence .example3-daily::before { content: '每日一句'; grid-column: 1; align-self: center; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
 .v8-today-sentence .example3-daily > :is(p, .example3-daily-translation, .example3-daily-copy) { grid-column: 1 / -1; }
-.v8-today-sentence .example3-daily-copy { max-height: 6.2em; overflow: auto; scrollbar-width: none; }
-.v8-today-sentence .example3-fr { margin: 3px 0 2px; color: var(--ink); font: 400 14.5px/1.55 var(--font-serif); text-wrap: pretty; }
+.v8-today-sentence .example3-daily-copy { max-height: 4.6em; overflow: auto; scrollbar-width: none; }
+.v8-today-sentence .example3-fr { margin: 3px 0 2px; color: var(--ink); font: 400 16px/1.5 var(--font-serif); text-wrap: pretty; }
 .v8-today-sentence .example3-daily-actions { grid-column: 2; grid-row: 1; display: flex; gap: 0; margin: -4px -4px 0 0; }
 .v8-today-sentence .example3-daily-actions .btn3 { width: 26px; min-height: 26px; padding: 3px; justify-content: center; }
 .v8-today-sentence .example3-daily-actions svg { width: 16px; height: 16px; }
+/* The speaker is drawn inside its 24-unit box with more margin than the star and the translate glyph beside it. */
+/* `flex: none`: the button is 26px wide with a 6px gap and a hidden status beside the glyph, which squeezed it to a few pixels. */
+.v8-today-sentence .example3-daily-actions .speak5-button { gap: 0; }
+.v8-today-sentence .example3-daily-actions .speak5-button svg { flex: none; width: 18px; height: 18px; }
 .v8-today-sentence .example3-daily-translation { max-height: 3.2em; overflow: auto; color: var(--muted); font: 400 var(--t-micro)/1.5 var(--font-sans); }
 .v8-today-sentence .example3-daily-translation p { margin: 0; }
 
 /* What else is open today. */
-.v8-continue { flex: none; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; }
-.v8-continue-item { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 11px 14px; border: 0.5px solid var(--line); border-radius: var(--r-panel); background: var(--surface); color: inherit; text-decoration: none; transition: background-color 150ms ease; --motion-hover: var(--surface-hover); }
+/* The row takes what the session card leaves, up to a poster's height; each card is a container, so a tall one
+   shows a large cover and lets its title run over three lines. */
+.v8-continue { flex: 1 1 66px; min-height: 66px; max-height: 232px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; }
+.v8-continue-item { container: today-item / size; display: flex; align-items: center; gap: 12px; min-width: 0; padding: 11px 14px; border: 0.5px solid var(--line); border-radius: var(--r-panel); background: var(--surface); color: inherit; text-decoration: none; transition: background-color 150ms ease; --motion-hover: var(--surface-hover); }
 .v8-continue-item:hover { background: var(--surface-hover); }
 .v8-continue-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .v8-today-kind { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font: 400 var(--t-micro)/1.4 var(--font-sans); }
@@ -144,6 +154,24 @@ html:root .main3 .v8-today .v8-settle-banner h2 { margin: 0 0 3px; color: var(--
 .v8-today-tile { display: grid; place-items: center; width: 100%; aspect-ratio: 3 / 4; border-radius: 5px 8px 8px 5px; background: var(--mauve); color: rgba(255, 255, 255, 0.86); font: 500 10px/1 var(--font-mono); letter-spacing: 0.04em; }
 .v8-today-tile[data-tone='sage'] { background: var(--sage); }
 
+@container today-item (min-height: 118px) {
+  /* As tall as the card allows at the cover's own 5:7, and never more than two fifths of the card's width. */
+  .v8-today-thumb { flex: none; width: min(40cqw, 100cqh * 5 / 7); }
+  .v8-today-thumb .rd-cover { width: 100%; }
+  .v8-today-thumb .v8-today-tile { width: 100%; aspect-ratio: 5 / 7; }
+  .v8-today-tile { font-size: 13px; }
+  .v8-continue-text { gap: 5px; }
+  .v8-today-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; white-space: normal; font-size: 16.5px; line-height: 1.28; text-wrap: balance; }
+  .v8-continue-meta { white-space: normal; }
+}
+/* A short window: two weeks in one line, as before. */
+@media (max-height: 760px) {
+  .v8-days14 { grid-template-columns: repeat(14, minmax(0, 1fr)); }
+  .v8-days14 li { height: auto; aspect-ratio: 1; }
+  .v8-days14 li:nth-last-child(n + 15) { display: none; }
+  .v8-days-wide { display: none; }
+  .v8-days-short { display: inline; }
+}
 @media (max-width: 1120px) {
   .v8-today-grid { grid-template-columns: minmax(0, 1fr) 288px; gap: 14px; }
   .v8-today-card { padding: 16px 16px; }
@@ -160,3 +188,15 @@ html:root .main3 .v8-today .v8-settle-banner h2 { margin: 0 0 3px; color: var(--
 html:root .app3 .main3 .v8-today-stalled { display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 16px 18px; }
 html:root .app3 .main3 .v8-today-stalled > .error3 { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0; padding: 0; border: 0; background: none; color: var(--rose); font: 400 var(--t-meta)/1.5 var(--font-sans); }
 html:root .app3 .main3 .v8-today-stalled > .v8-loading { margin: 0; }
+
+/* 今天做过: today's lines under 今日复利, at the card's foot; it scrolls inside when the day was long. */
+.v8-today-done { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 0.5px solid var(--line); overflow-y: auto; scrollbar-width: none; }
+.v8-today-done .v8-zone-title { margin: 0; }
+.v8-today-done .v8-zone-title a { color: var(--faint); font-weight: 500; text-decoration: none; }
+.v8-today-done .v8-zone-title a:hover { color: var(--slate); }
+.v8-today-done ul { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.v8-today-done li { display: grid; grid-template-columns: 50px minmax(0, 1fr); align-items: baseline; gap: 8px; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-today-done li .v8-tag { justify-self: start; }
+.v8-today-done li a { color: inherit; text-decoration: none; }
+.v8-today-done li a:hover { color: var(--slate); }
+@media (max-height: 700px) { .v8-today-done { display: none; } }

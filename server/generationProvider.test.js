@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { createCodexConnection } from './codex.mjs'
-import { CLAUDE_MODEL, CLAUDE_NO_KEY, createGenerationConnection, DEEPSEEK_TWO_MODELS, friendlyGenerationError, generationServicesStatus,
+import { checkingConnection, CLAUDE_MODEL, CLAUDE_NO_KEY, createGenerationConnection, DEEPSEEK_TWO_MODELS, friendlyGenerationError, generationServicesStatus,
   GenerationProviderError, pickDeepSeekDraftModel, requireDistinctModels, validateGenerationService } from './generationProvider.mjs'
 
 vi.mock('./codex.mjs', async (original) => ({ ...await original(), createCodexConnection: vi.fn() }))
@@ -71,21 +71,29 @@ describe('generation connection factory', () => {
     await expect(createGenerationConnection({ service: 'deepseek' }, deps)).rejects.toThrow('没有找到 DeepSeek 密钥')
     expect(deps.listModels).not.toHaveBeenCalled()
   })
-  it('claude: drafts on claude-opus-5-5 with the chosen effort, while checks stay on DeepSeek flash', async () => {
+  it('claude: drafts on claude-opus-5-5 with the chosen effort, and checks with the same model', async () => {
     noNetwork()
     const message = { model: CLAUDE_MODEL, stop_reason: 'end_turn', content: [{ type: 'text', text: '{"ok":true}' }] }
     const client = { messages: { stream: vi.fn(() => ({ finalMessage: async () => message })) } }
     const claude = { readKey: vi.fn(async () => 'sk-ant-test-000000000000000000000000'), createClient: vi.fn(() => client) }
     const deps = { ...deepseek(['deepseek-flash', 'deepseek-v4-pro']), claude }
     const generation = await createGenerationConnection({ service: 'claude', effort: 'ultra' }, deps)
-    expect(generation).toMatchObject({ model: 'claude-opus-5-5', checkModel: 'deepseek-flash', source: 'claude' })
-    expect(() => requireDistinctModels(generation.model, generation.checkModel)).not.toThrow()
+    expect(generation).toMatchObject({ model: 'claude-opus-5-5', checkModel: 'claude-opus-5-5', source: 'claude' })
     const result = await generation.connection.complete({ model: CLAUDE_MODEL, messages: [{ role: 'system', content: 'Consigne.' }, { role: 'user', content: 'Texte.' }] }, undefined, { type: 'object', properties: { ok: { type: 'boolean' } } })
     expect(JSON.parse(result.choices[0].message.content)).toEqual({ ok: true })
     expect(client.messages.stream.mock.calls[0][0]).toMatchObject({ model: CLAUDE_MODEL, system: 'Consigne.', output_config: { effort: 'max' } })
     // Nothing reaches DeepSeek or Codex when Claude drafts.
     expect(deps.getCredential).not.toHaveBeenCalled(); expect(deps.fetch).not.toHaveBeenCalled(); expect(createCodexConnection).not.toHaveBeenCalled()
     expect(globalThis.fetch).not.toHaveBeenCalled()
+    // Answer checks and blind guessing go to Claude too (用户 2026-12-10 定), not to DeepSeek.
+    const check = await checkingConnection({ generationDeps: deps }, { service: 'claude' })
+    expect(check.model).toBe(CLAUDE_MODEL)
+    await check.connection.complete({ model: check.model, messages: [{ role: 'user', content: 'Texte.' }] })
+    expect(client.messages.stream).toHaveBeenCalledTimes(2)
+    expect(deps.getCredential).not.toHaveBeenCalled(); expect(deps.fetch).not.toHaveBeenCalled(); expect(globalThis.fetch).not.toHaveBeenCalled()
+    // An injected checker (tests, sampling scripts) is used as it is.
+    const injected = { complete: vi.fn() }
+    expect(await checkingConnection({}, { service: 'claude' }, injected)).toEqual({ connection: injected, model: 'deepseek-flash' })
   })
   it('claude without a key says so and never switches to another service', async () => {
     noNetwork()
@@ -110,7 +118,7 @@ describe('generation connection factory', () => {
     expect(status.deepseek).toMatchObject({ configured: true, checkModel: 'deepseek-flash' })
     expect(status.claude).toMatchObject({ configured: false, model: 'claude-opus-5-5', message: '还没有 Claude 密钥' })
     expect((await generationServicesStatus({ getCredential: async () => null, claudeKeyPresent: async () => true })).claude)
-      .toMatchObject({ configured: true, message: '已找到密钥 · 起草用 claude-opus-5-5，核对用 DeepSeek flash' })
+      .toMatchObject({ configured: true, message: '已找到密钥 · 起草和核对都用 claude-opus-5-5' })
     expect(JSON.stringify(status)).not.toContain(credential.key)
     expect(globalThis.fetch).not.toHaveBeenCalled()
   })

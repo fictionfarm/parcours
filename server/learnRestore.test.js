@@ -232,6 +232,36 @@ describe('restoring a learning-record backup', () => {
   })
 })
 
+describe('starting again from nothing', () => {
+  const THREE = ["Je suis d'accord", ' je suis d’accord ', "JE SUIS D'ACCORD"]
+  it('exports the records, keeps the old folder beside and leaves an empty one', async () => {
+    const paths = setup({ current: 2 })
+    const exportBackup = vi.fn(async () => ({ path: join(paths.downloads, 'x.zip'), name: 'x.zip', bytes: 1 }))
+    const { restore } = restorer(paths, { exportBackup })
+    const before = readdirSync(paths.directory)
+    const result = await restore.reset(THREE)
+    expect(exportBackup).toHaveBeenCalledOnce()
+    expect(result).toMatchObject({ reset: true, safetyBackup: { name: 'x.zip' }, previous: expect.stringMatching(/^learn\.before-reset-/u) })
+    expect(readdirSync(paths.directory)).toEqual([])
+    expect(readdirSync(join(paths.directory, '..', result.previous)).sort()).toEqual(before.sort())
+    expect(restore.busy()).toBe(false)
+  })
+  it('touches nothing unless the sentence was typed three times, or when the export fails', async () => {
+    const paths = setup({ current: 2 })
+    const exportBackup = vi.fn(async () => { throw new Error('disk') })
+    const { restore } = restorer(paths, { exportBackup })
+    const before = readdirSync(paths.directory)
+    for (const phrases of [undefined, [], THREE.slice(0, 2), [...THREE.slice(0, 2), 'oui'], [...THREE, THREE[0]]]) {
+      await expect(restore.reset(phrases)).rejects.toThrow('请输入三次')
+    }
+    expect(exportBackup).not.toHaveBeenCalled()
+    await expect(restore.reset(THREE)).rejects.toThrow('没有抹掉')
+    expect(readdirSync(paths.directory)).toEqual(before)
+    expect(readdirSync(join(paths.directory, '..')).filter((entry) => entry.includes('before-reset'))).toEqual([])
+    expect(restore.busy()).toBe(false)
+  })
+})
+
 describe('zip checks', () => {
   const zipFile = (bytes) => {
     const root = mkdtempSync(join(tmpdir(), 'parcours-zip-check-')); made.push(root)
