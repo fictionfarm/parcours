@@ -25,6 +25,8 @@ function setup({ provider, settings = { generationService: 'deepseek' }, generat
   const issuePdf = join(assets, 'revue.pdf'); writeFileSync(issuePdf, 'pdf inventé')
   const editoPdf = join(assets, 'edito.pdf'); writeFileSync(editoPdf, 'pdf inventé')
   const textbookDir = join(assets, 'latelier-b1'); mkdirSync(join(textbookDir, 'pages'), { recursive: true }); writeFileSync(join(textbookDir, 'pages', '0001.png'), 'png inventé')
+  // A book with no page to show (audio only, or HTML pages) carries its cover beside the manifest.
+  mkdirSync(join(assets, 'none-1'), { recursive: true }); writeFileSync(join(assets, 'none-1', 'cover.jpg'), 'jpg inventé')
   const sources = {
     cahiers: async () => issues ?? [
       { id: BUNDLED_NOV, title: 'Cahiers du cinéma · Novembre 2026', number: '836', pageCount: 100, month: 202611, path: issuePdf, articles: [
@@ -428,6 +430,7 @@ describe('covers', () => {
     expect(await catalog.cover(BUNDLED_OCT)).toBeUndefined()
     expect(await catalog.cover('textbook-latelier-a1')).toBeUndefined()
     expect((await catalog.cover('textbook-latelier-b1')).subarray(2).toString()).toBe('png inventé')
+    expect((await catalog.cover('textbook-latelier-a1-cahier')).subarray(2).toString()).toBe('jpg inventé')
     const failing = createLibraryCatalog({ learnDirectory: () => temp(), covers, render: { firstPage: async () => { throw new Error('illisible') }, edgeTexts: async () => [], jpeg: async (bytes) => bytes },
       sources: { cahiers: async () => [{ id: 'cahiers-cccccccccccc', title: 'T', number: '', month: 0, path: join(temp(), 'missing.pdf'), articles: [] }], literature: async () => [], textbooks: async () => [],
         edito: async () => [{ kind: 'workbook', title: 'Édito', pdf: setup().issuePdf, tracks: [] }], credits: async () => ({}) } })

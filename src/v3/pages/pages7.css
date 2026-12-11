@@ -192,7 +192,8 @@ html:root .main3 .page5-scroll { scrollbar-width: thin; scrollbar-color: rgb(0 0
 .rd-settings-restore small { color: var(--ui-muted); font: var(--type-caption); }
 .rd-settings-restore .rd-settings-actions { margin-top: var(--s-2); }
 /* 从零开始: three fields, one under the other (side by side they cut the sentence short); a field that matches turns quiet green. */
-.rd-settings-wipe-fields { display: grid; grid-template-columns: minmax(0, 260px); gap: var(--s-2); margin-top: var(--s-2); }
+.rd-settings-wipe-fields { display: flex; align-items: center; gap: var(--s-3); margin-top: var(--s-2); }
+.rd-settings-wipe-fields input { flex: 0 1 240px; min-width: 0; }
 .app3 .rd-settings .rd-settings-wipe-fields input { box-sizing: border-box; min-width: 0; height: 30px; padding: 0 10px; border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
 .app3 .rd-settings .rd-settings-wipe-fields input[data-ok] { background: color-mix(in oklab, var(--v-good, #5b7a62) 16%, transparent); }
 /* The two speech blocks are the app's own; here they read as rows of the same list. */

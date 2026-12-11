@@ -541,11 +541,10 @@ export function createLibraryCatalog({ learnDirectory, books, covers, sources = 
 
   async function textbookCoverFile(book) {
     const first = book.manifest?.pages?.[0]
-    const candidates = [join(book.dir, 'pages', '0001.png'), ...(first?.key ? [join(book.dir, 'pages', `${first.key}.png`)] : [])]
+    // `cover.jpg` beside the manifest wins: a book kept as HTML pages or as audio only has no page to show.
+    const candidates = [...['cover.jpg', 'cover.jpeg', 'cover.png'].map((name) => join(book.dir, name)), join(book.dir, 'pages', '0001.png'), ...(first?.key ? [join(book.dir, 'pages', `${first.key}.png`)] : [])]
     for (const path of candidates) if (existsSync(path)) return path
     const assets = join(book.dir, 'assets')
-    // A book kept as HTML pages (L'atelier B1, B2) has no cover file: its first page is drawn from several layers
-    // and fonts, and the one picture on it is only a layer (tried 12-11: a white sheet with a fragment). It keeps the drawn cover.
     const walk = async (folder, depth) => {
       for (const entry of await readdir(folder, { withFileTypes: true }).catch(() => [])) {
         const path = join(folder, entry.name)

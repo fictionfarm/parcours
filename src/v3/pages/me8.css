@@ -29,12 +29,12 @@ html:root .main3 .v8-me .v8-cal-day[aria-pressed='true'] { box-shadow: 0 0 0 1.5
 html:root .main3 .v8-me .v8-cal-day[aria-pressed='true']:not([data-level]) { background: #fff; color: var(--ink); }
 
 .v8-day { flex: 1 1 auto; min-height: 56px; overflow-y: auto; scrollbar-width: none; padding: 10px 12px; border-radius: var(--r-control); background: rgba(255, 255, 255, 0.72); box-shadow: inset 0 0 0 0.5px var(--line); }
-.v8-day-date { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; color: var(--ink); font: 400 var(--t-meta)/1.4 var(--font-sans); }
+.v8-day-date { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 2px 0 12px; color: var(--ink); font: 400 var(--t-meta)/1.4 var(--font-sans); }
 .v8-day ul { display: flex; flex-direction: column; gap: 6px; }
 .v8-day li { display: grid; grid-template-columns: 50px minmax(0, 1fr); align-items: baseline; gap: 8px; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); font-variant-numeric: tabular-nums; }
 .v8-day li .v8-tag { justify-self: start; }
 .v8-day li a { color: inherit; text-decoration: none; }
-.v8-day li a:hover { color: var(--slate); text-decoration: underline; text-underline-offset: 2px; }
+.v8-day li a:hover { color: var(--slate); }
 .v8-day-none { color: var(--muted); font: 400 var(--t-meta)/1.6 var(--font-sans); }
 
 /* The measures: as tall as their rows, no more. */

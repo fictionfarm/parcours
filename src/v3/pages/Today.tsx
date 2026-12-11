@@ -12,7 +12,10 @@ import { ITEMS_BY_ID, POINTS_BY_KEY } from '@/v3/learn/bank'
 import { compoundOf, evidenceOf, type CompoundItem } from '@/v3/learn/compound'
 import { textbookListeningUrl, type BlindListening } from '@/v3/learn/listening'
 import { exerciseSummary } from '@/v3/learn/mainline'
-import { importedReadingApi, LITERATURE, paragraphsRead, type ImportedMagazineDaily, type ImportedReadingText } from '@/v3/learn/reading'
+import { importedReadingApi, LITERATURE, paragraphsRead, readingTitle, type ImportedMagazineDaily, type ImportedReadingText } from '@/v3/learn/reading'
+import { DAY_TONES, daySummary, type DayNames } from '@/v3/learn/daySummary'
+import { SPEAKING_DOCUMENTS } from '@/v3/learn/speaking'
+import { pieceTitle } from '@/v3/learn/writing'
 import { RecordsContext } from '@/v3/learn/recordsContext'
 import type { LearnRecords } from '@/v3/learn/types'
 import { useTodayPagePlan } from '@/v3/learn/useTodayPagePlan'
@@ -147,6 +150,7 @@ export function TodayPage() {
       </div>
       <aside className="v8-today-rail" aria-label="节奏与复利">
         {pig && records && <Rhythm pig={pig} records={records} today={today} />}
+        <DailySentence />
         {records && <Compound plan={plan} records={records} />}
       </aside>
     </div>}
@@ -200,11 +204,20 @@ const TODAY_REVIEW = '/session?mode=today'
 const WARM_UP = '/fluency?mode=conjugation&from=today'
 const DUE_CHUNKS = '/fluency?mode=chunks&due=1&from=today'
 
-/** 今日复利, counted from the records; the daily sentence sits at its foot. */
+/** 今日复利, counted from the records; under it, what today's records say was done (the same lines as 我的 › 进步's day). */
 function Compound({ plan, records }: { plan: Plan; records: LearnRecords }) {
   const { today, tasks, dueReviews } = plan
   const focus = tasks.find((task) => task.line === 'focus')
   const { shown, rest, total } = compoundOf(records, today, dueReviews)
+  // With nothing done yet today, the last day of study stands there instead, under its date.
+  const names: DayNames = {
+    reading: (docId) => { const title = readingTitle(docId, plan.importedLiterature, plan.libraryBooks); return title === docId ? '一篇文学阅读' : title },
+    writing: pieceTitle, speaking: (id) => SPEAKING_DOCUMENTS.find((doc) => doc.id === id)?.titleFr ?? '口语陈述',
+  }
+  const lastDay = [...skillDays(records).keys()].filter((day) => day <= today).sort().at(-1) ?? today
+  const todays = daySummary(records, today, names)
+  const done = todays.length > 0 ? todays : daySummary(records, lastDay, names)
+  const doneTitle = todays.length > 0 ? '今天做过' : `上次学习 · ${Number(lastDay.slice(5, 7))} 月 ${Number(lastDay.slice(8))} 日`
   // Today's 语言聚焦 takes the due reviews and corrections first; once it is done, or after the last
   // textbook, a grammar round (reviews first, corrections from writing among them) does.
   const reviewUrl = focus && focus.saved && focus.available && !focus.done ? focus.to : TODAY_REVIEW
@@ -231,7 +244,11 @@ function Compound({ plan, records }: { plan: Plan; records: LearnRecords }) {
       <p>还没有进入复习的词或改错句</p>
       <p>阅读里查过两次的词、写作里接受的批改，会自动出现在这里。</p>
     </div>}
-    <DailySentence />
+    {done.length > 0 && <div className="v8-today-done" role="group" aria-label={doneTitle}>
+      <p className="v8-zone-title"><span>{doneTitle}</span><Link to="/me">月历 ›</Link></p>
+      <ul>{done.map((line, index) => <li key={index}><span className="v8-tag" data-tone={DAY_TONES[line.kind]}>{line.kind}</span>
+        {line.to ? <Link to={line.to} lang={line.lang}>{line.text}</Link> : <span lang={line.lang}>{line.text}</span>}</li>)}</ul>
+    </div>}
   </section>
 }
 
@@ -258,7 +275,7 @@ export function DailySentence() {
       { id: 'examples', label: '去例句', run: () => { void navigate('/examples') } },
     ]
   })
-  return <div ref={root} className="v8-today-sentence"><DailyExample /></div>
+  return <div ref={root} className="v8-zone v8-today-sentence"><DailyExample /></div>
 }
 
 /* ---------- 核心一局 ---------- */

@@ -56,7 +56,7 @@ export function ApiKeyRow({ service, name, status, onChange }: { service: KeyedS
   if (status.configured) return <Row name={`${name} 密钥`} note={check ?? (status.profile ? `已找到密钥 · ${status.profile}` : '已找到密钥')} error={error}>
     <span className="rd-settings-actions">
       {checkButton}
-      <button type="button" className="btn3 quiet" disabled={busy} onClick={() => { setError(undefined); setAsking(true) }}>移除密钥…</button>
+      <button type="button" className="btn3 quiet" disabled={busy} onClick={() => { setError(undefined); setAsking(true) }}>移除密钥</button>
     </span>
   </Row>
   return <Row name={`${name} 密钥`} note="保存在本机钥匙串" error={error}>{form}</Row>

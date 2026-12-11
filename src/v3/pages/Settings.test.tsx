@@ -188,17 +188,21 @@ describe('settings added in v7', () => {
       const reset = vi.spyOn(api.settingsApi, 'resetLearning').mockResolvedValue({ reset: true, safetyBackup: { name: 'x.zip', path: '/x.zip' }, previous: 'learn.before-reset-1' })
       const reload = vi.spyOn(api.appReload, 'toRoot').mockImplementation(() => undefined)
       const user = setup()
-      await user.click(screen.getByRole('button', { name: '抹掉学习记录…' }))
+      await user.click(screen.getByRole('button', { name: '抹掉重来' }))
       const form = screen.getByRole('form', { name: '确认抹掉学习记录' })
-      const submit = within(form).getByRole('button', { name: '抹掉并重新开始' })
-      expect(submit).toBeDisabled()
-      await user.type(within(form).getByLabelText('第 1 次输入'), "Je suis d'accord")
-      await user.type(within(form).getByLabelText('第 2 次输入'), 'je suis d’accord')
-      await user.type(within(form).getByLabelText('第 3 次输入'), 'oui')
-      expect(submit).toBeDisabled()
-      await user.clear(within(form).getByLabelText('第 3 次输入'))
-      await user.type(within(form).getByLabelText('第 3 次输入'), "Je suis d'accord")
-      await user.click(submit)
+      const field = () => within(form).getByRole('textbox')
+      const submit = () => within(form).getByRole('button', { name: /确认 \d \/ 3|抹掉并重新开始/u })
+      expect(submit()).toBeDisabled()
+      await user.type(field(), "Je suis d'accord{Enter}")
+      expect(field()).toHaveValue('')
+      expect(within(form).getByText('已输入 1 / 3 次')).toBeInTheDocument()
+      await user.type(field(), 'je suis d’accord{Enter}')
+      await user.type(field(), 'oui')
+      expect(within(form).getByRole('button', { name: '抹掉并重新开始' })).toBeDisabled()
+      expect(reset).not.toHaveBeenCalled()
+      await user.clear(field())
+      await user.type(field(), "Je suis d'accord")
+      await user.click(submit())
       expect(reset).toHaveBeenCalledWith(["Je suis d'accord", 'je suis d’accord', "Je suis d'accord"])
       expect(await screen.findByText(/已抹掉，原记录已导出为 x\.zip/u)).toBeInTheDocument()
       await vi.waitFor(() => expect(reload).toHaveBeenCalledOnce(), { timeout: 3000 })
@@ -206,7 +210,7 @@ describe('settings added in v7', () => {
     it('cancelling asks nothing of the service', async () => {
       const reset = vi.spyOn(api.settingsApi, 'resetLearning')
       const user = setup()
-      await user.click(screen.getByRole('button', { name: '抹掉学习记录…' }))
+      await user.click(screen.getByRole('button', { name: '抹掉重来' }))
       await user.click(within(screen.getByRole('form', { name: '确认抹掉学习记录' })).getByRole('button', { name: '取消' }))
       expect(screen.queryByRole('form', { name: '确认抹掉学习记录' })).not.toBeInTheDocument()
       expect(reset).not.toHaveBeenCalled()
@@ -218,7 +222,7 @@ describe('settings added in v7', () => {
     const preview: api.RestorePreview = { id: 'r-1', fileName: 'Parcours 学习记录 2026-11-20 0930.zip', backupAt: new Date(2026, 10, 20, 9, 30).toISOString(), backupAtFrom: 'name', counts, current: { ...counts, attempts: 20, words: 41 } }
     const zip = () => new File(['PK'], 'Parcours 学习记录 2026-11-20 0930.zip', { type: 'application/zip' })
     const choose = async (user: ReturnType<typeof setup>, file: File) => {
-      await user.click(screen.getByRole('button', { name: '选择备份…' }))
+      await user.click(screen.getByRole('button', { name: '选择备份' }))
       await user.upload(screen.getByLabelText('选择备份文件'), file)
     }
 
@@ -237,7 +241,7 @@ describe('settings added in v7', () => {
       expect(within(box).getByText(/2026年11月20日/u)).toBeInTheDocument()
       // Nothing else touches the records while a preview waits.
       expect(screen.getByRole('button', { name: '导出一份备份' })).toBeDisabled()
-      expect(screen.getByRole('button', { name: '选择备份…' })).toBeDisabled()
+      expect(screen.getByRole('button', { name: '选择备份' })).toBeDisabled()
       const replace = within(box).getByRole('button', { name: '用这份备份替换当前学习记录' })
       let confirmsBeforeHold = -1
       queue.hold.mockImplementation(() => { confirmsBeforeHold = confirm.mock.calls.length; return { release: queue.release } })
@@ -264,7 +268,7 @@ describe('settings added in v7', () => {
       expect(confirm).not.toHaveBeenCalled()
       expect(screen.queryByRole('group', { name: '备份内容' })).not.toBeInTheDocument()
       expect(screen.getByRole('button', { name: '导出一份备份' })).toBeEnabled()
-      expect(screen.getByRole('button', { name: '选择备份…' })).toBeEnabled()
+      expect(screen.getByRole('button', { name: '选择备份' })).toBeEnabled()
     })
 
     it('says why a file is refused, and why a restore stopped, on the row', async () => {
@@ -284,7 +288,7 @@ describe('settings added in v7', () => {
       // Nothing was replaced: the held records go back into the queue.
       expect(queue.release).toHaveBeenCalledOnce()
       expect(screen.queryByRole('group', { name: '备份内容' })).not.toBeInTheDocument()
-      expect(screen.getByRole('button', { name: '选择备份…' })).toBeEnabled()
+      expect(screen.getByRole('button', { name: '选择备份' })).toBeEnabled()
       expect(reload).not.toHaveBeenCalled()
     })
   })
