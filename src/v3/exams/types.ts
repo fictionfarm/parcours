@@ -54,7 +54,7 @@ export interface EstimateCriterion { nameFr: string; nameZh: string; maxPoints: 
 export interface EstimateExercise { itemId: string; exercise: string; maxPoints: number; criteria: EstimateCriterion[]; adviceZh: string }
 export interface ExamAIMetadata { provider: ExamAIProvider; model: string; reasoningEffort: string; cached: boolean; attempts: number; rewritten: boolean; at: string }
 export interface WritingEstimate extends ExamAIMetadata { estimateId: string; exercises: EstimateExercise[] }
-export interface OralTranscript { text: string; model: string | null; edited: boolean; at: string; source?: 'whisper' | 'manual' | 'live' }
+export interface OralTranscript { text: string; model: string | null; edited: boolean; at: string }
 export interface OralFeedback extends ExamAIMetadata {
   transcriptText: string
   feedback: { coverage: { coveredZh: string[]; missingZh: string[] }; structureZh: string; improvements: { adviceZh: string; exampleFr: string }[] }

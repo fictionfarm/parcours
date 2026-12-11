@@ -37,7 +37,6 @@ export function createExamRoutes({ content = contentDirectory(), directory, stor
         const actions = { '/api/learn/exams/start': store.start, '/api/learn/exams/submit': store.submit, '/api/learn/exams/self-grade': store.selfGrade,
           '/api/learn/exams/writing-estimate': store.writingEstimate, '/api/learn/exams/oral-feedback': store.oralFeedback,
           '/api/learn/exams/oral-transcribe': store.oralTranscribe, '/api/learn/exams/oral-transcript': store.oralTranscript, '/api/learn/exams/oral-exam': store.oralExam,
-          '/api/learn/exams/oral-live-token': store.oralLiveToken, '/api/learn/exams/oral-live-transcript': store.oralLiveTranscript,
           '/api/learn/exams/mock-start': store.mockStart, '/api/learn/exams/mock-action': store.mockAction }
         if (request.method !== 'POST' || !actions[path]) throw new ExamError('学习记录接口不存在。', 405)
         json(response, 200, await actions[path](await body(request))); return true

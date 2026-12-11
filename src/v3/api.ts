@@ -18,7 +18,6 @@ import type { Textbook } from './textbook/types'
 import type { AcfleItem } from '@/learn/acfle.mjs'
 import type { BookItem } from '@/learn/books.mjs'
 import type { Exam, ExamCatalogue, ExamResult, SectionCode, MockState, WritingEstimate, OralTranscript, OralFeedback, CriterionConfirmation } from './exams/types'
-import type { LiveTicket, LiveTurn } from './exams/liveSession'
 
 /** The local service said no: its message, and the HTTP status that says what kind of no
     (409: something is not set up yet). */
@@ -71,9 +70,6 @@ export const examsApi = {
   oralTranscribe: (activityId: string) => fetchJson<OralTranscript>('/api/learn/exams/oral-transcribe', { method: 'POST', body: JSON.stringify({ activityId }) }),
   oralTranscript: (activityId: string, text: string) => fetchJson<OralTranscript>('/api/learn/exams/oral-transcript', { method: 'POST', body: JSON.stringify({ activityId, text }) }),
   oralExam: (activityId: string) => fetchJson<{ at: string }>('/api/learn/exams/oral-exam', { method: 'POST', body: JSON.stringify({ activityId }) }),
-  // The live examiner (设置 › 语音与朗读 › 口语考官): a single-use token for one connection to Google, then both sides as transcribed.
-  oralLiveToken: (activityId: string, handle?: string) => fetchJson<LiveTicket>('/api/learn/exams/oral-live-token', { method: 'POST', body: JSON.stringify({ activityId, ...(handle ? { handle } : {}) }) }),
-  oralLiveTranscript: (activityId: string, partId: string, turns: LiveTurn[]) => fetchJson<OralTranscript>('/api/learn/exams/oral-live-transcript', { method: 'POST', body: JSON.stringify({ activityId, partId, turns }) }),
   practiceRecording: (activityId: string, blob: Blob) => fetchJson<{ recording: string }>(`/api/learn/exams/practice-recording?activity=${encodeURIComponent(activityId)}`, { method: 'POST', body: blob, headers: { 'Content-Type': 'audio/wav' } }),
   mock: (mockId: string, signal?: AbortSignal) => fetchJson<MockState>(`/api/learn/exams/mock?mock=${encodeURIComponent(mockId)}`, { signal }),
   mockStart: (mockId: string, sourceRef: SourceRef) => fetchJson<MockState>('/api/learn/exams/mock-start', { method: 'POST', body: JSON.stringify({ mockId, sourceRef }) }),

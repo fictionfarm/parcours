@@ -94,8 +94,7 @@ artifacts/speech-runtime/python/bin/python3.12 script/prepare_speech_model.py
 - **语音转写**：本机 Whisper large-v3-turbo，或 Google `gemini-transcribe-1`（Gemini API 的 Interactions 接口，语言固定 `fr-FR`）。改选 Google 后，只有学习者自己的录音（口语陈述与追问、流利度、模考口语）的转写发给 Google；课本、Édito、内容库和听力材料的音频永远由本机模型转写，不受这个选择影响。
 - **法语朗读**：本机 Qwen3-TTS，或 Google `gemini-3.8-flash-tts`（预置声音 Aoede）。改选 Google 后，只有用户主动点的朗读（喇叭按钮、划词或右键朗读、设置里的试听）把那段文字发给 Google；考官提问的自动朗读和跟读的下一句预载仍在本机生成。Google 没有语速参数，朗读默认速度照旧由播放器调速。
 - 两项都用「设置 › AI 服务」里粘贴的 Gemini 密钥（钥匙串 `Parcours Gemini API`），密钥只放在请求头 `x-goog-api-key`。没有密钥时 Google 选项仍可选，选中后那一行提示「还没有 Gemini 密钥」。Google 失败（没有密钥、密钥无效、额度、频率、断网、超时）时显示固定的中文说明，不改用本机，也不显示 Google 返回的原文。
-- **口语考官**：默认「只录音」（考试口语只在本机录音，没有考官，和以前一样），或 Google `gemini-4-live`（Live API，实时语音对话）。改选 Google 后，样题分项练习和模拟考的口语考试段可以和考官实时对话：对话期间学习者的实时语音和考官指令（服务端按等级写好的 DELF/DALF 口语流程，不含题目原文）发给 Google，考官的语音和双方转写从 Google 传回。页面用 WebSocket 直连 Google，但拿不到密钥：服务端用密钥向 `v1beta/auth_tokens` 换一次性的短期凭证（锁定模型和全部会话设置），页面只拿这张凭证。结束对话后，双方转写存为这次口语的转写稿，学习者一侧的录音照旧存本机；考官不打分，结构建议和自评仍走交卷后的原有流程。断线、没有密钥、凭证失败都显示固定的中文原因，不改用本机录音代替。
-- Édito 与私有教材的音频、样题的题目原文不发送给 Google。
+- Édito 与私有教材的音频不发送给 Google。
 
 ## 配置本地语音转写
 

@@ -8,5 +8,3 @@ export const GOOGLE_SPEECH_MODEL: string
 export const GOOGLE_SPEECH_VOICE: string
 export function transcriptionServiceOf(settings?: { transcriptionService?: unknown }): VoiceService
 export function speechServiceOf(settings?: { speechService?: unknown }): VoiceService
-export const LIVE_EXAMINER_MODEL: string
-export function oralExaminerServiceOf(settings?: { oralExaminerService?: unknown }): VoiceService
