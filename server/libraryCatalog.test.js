@@ -25,6 +25,10 @@ function setup({ provider, settings = { generationService: 'deepseek' }, generat
   const issuePdf = join(assets, 'revue.pdf'); writeFileSync(issuePdf, 'pdf inventé')
   const editoPdf = join(assets, 'edito.pdf'); writeFileSync(editoPdf, 'pdf inventé')
   const textbookDir = join(assets, 'latelier-b1'); mkdirSync(join(textbookDir, 'pages'), { recursive: true }); writeFileSync(join(textbookDir, 'pages', '0001.png'), 'png inventé')
+  // A book kept as HTML pages: its first page shows one picture from the book's assets, which is the cover.
+  const htmlDir = join(assets, 'none-1'); mkdirSync(join(htmlDir, 'pages'), { recursive: true }); mkdirSync(join(htmlDir, 'assets', 'images'), { recursive: true })
+  writeFileSync(join(htmlDir, 'pages', 'front-1.html'), '<div><img class="p" src="/api/textbooks/latelier-a1-cahier/assets/images/img-1-1.jpg"></div>')
+  writeFileSync(join(htmlDir, 'assets', 'images', 'img-1-1.jpg'), 'jpg inventé')
   const sources = {
     cahiers: async () => issues ?? [
       { id: BUNDLED_NOV, title: 'Cahiers du cinéma · Novembre 2026', number: '836', pageCount: 100, month: 202611, path: issuePdf, articles: [
@@ -44,7 +48,7 @@ function setup({ provider, settings = { generationService: 'deepseek' }, generat
     textbooks: async () => [
       { id: 'latelier-b1', dir: textbookDir, manifest: { id: 'latelier-b1', title: "L'atelier B1", pageCount: 10, pages: [{ key: '0001', page: 1 }],
         units: [{ unit: '1', title: 'Jardin', startPage: 2, endPage: 4 }, { unit: '2', title: 'Mer', startPage: 5, endPage: 9 }] } },
-      { id: 'latelier-a1-cahier', dir: join(assets, 'none-1'), manifest: { id: 'latelier-a1-cahier', title: "L'atelier A1 · Cahier", pageCount: 4, sections: [{ title: 'Partie', startPage: 1, endPage: 4 }] } },
+      { id: 'latelier-a1-cahier', dir: join(assets, 'none-1'), manifest: { id: 'latelier-a1-cahier', title: "L'atelier A1 · Cahier", pageCount: 4, pages: [{ key: 'front-1' }], sections: [{ title: 'Partie', startPage: 1, endPage: 4 }] } },
       { id: 'latelier-a1', dir: join(assets, 'none-2'), manifest: { id: 'latelier-a1', title: "L'atelier A1", pageCount: 20, authors: ['Auteure Inventée'] } },
     ],
     edito: async () => [{ kind: 'student', title: 'Édito B2 · 学生用书', pdf: editoPdf, tracks: [{ number: 1, title: 'Une piste', page: 13 }, { number: 2 }] }],
@@ -428,6 +432,7 @@ describe('covers', () => {
     expect(await catalog.cover(BUNDLED_OCT)).toBeUndefined()
     expect(await catalog.cover('textbook-latelier-a1')).toBeUndefined()
     expect((await catalog.cover('textbook-latelier-b1')).subarray(2).toString()).toBe('png inventé')
+    expect((await catalog.cover('textbook-latelier-a1-cahier')).subarray(2).toString()).toBe('jpg inventé')
     const failing = createLibraryCatalog({ learnDirectory: () => temp(), covers, render: { firstPage: async () => { throw new Error('illisible') }, edgeTexts: async () => [], jpeg: async (bytes) => bytes },
       sources: { cahiers: async () => [{ id: 'cahiers-cccccccccccc', title: 'T', number: '', month: 0, path: join(temp(), 'missing.pdf'), articles: [] }], literature: async () => [], textbooks: async () => [],
         edito: async () => [{ kind: 'workbook', title: 'Édito', pdf: setup().issuePdf, tracks: [] }], credits: async () => ({}) } })

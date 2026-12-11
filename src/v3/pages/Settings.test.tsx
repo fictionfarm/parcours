@@ -183,6 +183,36 @@ describe('settings added in v7', () => {
     expect(await screen.findByText('备份没有导出成功，「下载」里没有留下文件。')).toHaveAttribute('role', 'alert')
   })
 
+  describe('starting again from nothing', () => {
+    it('wipes only after the sentence is typed three times, then reloads the app', async () => {
+      const reset = vi.spyOn(api.settingsApi, 'resetLearning').mockResolvedValue({ reset: true, safetyBackup: { name: 'x.zip', path: '/x.zip' }, previous: 'learn.before-reset-1' })
+      const reload = vi.spyOn(api.appReload, 'toRoot').mockImplementation(() => undefined)
+      const user = setup()
+      await user.click(screen.getByRole('button', { name: '抹掉学习记录…' }))
+      const form = screen.getByRole('form', { name: '确认抹掉学习记录' })
+      const submit = within(form).getByRole('button', { name: '抹掉并重新开始' })
+      expect(submit).toBeDisabled()
+      await user.type(within(form).getByLabelText('第 1 次输入'), "Je suis d'accord")
+      await user.type(within(form).getByLabelText('第 2 次输入'), 'je suis d’accord')
+      await user.type(within(form).getByLabelText('第 3 次输入'), 'oui')
+      expect(submit).toBeDisabled()
+      await user.clear(within(form).getByLabelText('第 3 次输入'))
+      await user.type(within(form).getByLabelText('第 3 次输入'), "Je suis d'accord")
+      await user.click(submit)
+      expect(reset).toHaveBeenCalledWith(["Je suis d'accord", 'je suis d’accord', "Je suis d'accord"])
+      expect(await screen.findByText(/已抹掉，原记录已导出为 x\.zip/u)).toBeInTheDocument()
+      await vi.waitFor(() => expect(reload).toHaveBeenCalledOnce(), { timeout: 3000 })
+    })
+    it('cancelling asks nothing of the service', async () => {
+      const reset = vi.spyOn(api.settingsApi, 'resetLearning')
+      const user = setup()
+      await user.click(screen.getByRole('button', { name: '抹掉学习记录…' }))
+      await user.click(within(screen.getByRole('form', { name: '确认抹掉学习记录' })).getByRole('button', { name: '取消' }))
+      expect(screen.queryByRole('form', { name: '确认抹掉学习记录' })).not.toBeInTheDocument()
+      expect(reset).not.toHaveBeenCalled()
+    })
+  })
+
   describe('restoring from a backup', () => {
     const counts = { attempts: 12, listening: 3, reading: 0, writing: 0, speaking: 0, fluency: 0, words: 40, exams: 0 }
     const preview: api.RestorePreview = { id: 'r-1', fileName: 'Parcours 学习记录 2026-11-20 0930.zip', backupAt: new Date(2026, 10, 20, 9, 30).toISOString(), backupAtFrom: 'name', counts, current: { ...counts, attempts: 20, words: 41 } }

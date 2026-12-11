@@ -141,6 +141,11 @@ export interface RestoreCounts { attempts: number; listening: number; reading: n
 /** `backupAtFrom`: the time comes from the exported file name, or else from the newest file inside. */
 export interface RestorePreview { id: string; fileName: string; backupAt: string; backupAtFrom: 'name' | 'files'; counts: RestoreCounts; current: RestoreCounts | null }
 export interface RestoreResult { restored: true; safetyBackup: { name: string; path: string } | null; previous: string | null; counts: RestoreCounts; library?: { restored: true; books: number; previous: string | null } | null }
+export interface ResetResult { reset: true; safetyBackup: { name: string; path: string } | null; previous: string | null }
+/** The sentence typed three times before the records are wiped (server/learnRestore.mjs checks it again). */
+export const RESET_PHRASE = "Je suis d'accord"
+const foldPhrase = (value: string) => value.normalize('NFC').trim().replace(/[’ʼ`´]/gu, "'").replace(/\s+/gu, ' ').toLowerCase()
+export const isResetPhrase = (value: string) => foldPhrase(value) === foldPhrase(RESET_PHRASE)
 export const MAX_RESTORE_BYTES = 1024 * 1024 * 1024
 /** After a restore the whole app starts again from 今天, so nothing shows the replaced records. */
 export const appReload = { toRoot: () => { window.location.replace('/') } }
@@ -155,6 +160,8 @@ export const settingsApi = {
   }),
   confirmRestore: (id: string) => fetchJson<RestoreResult>('/api/learn/restore/confirm', { method: 'POST', body: JSON.stringify({ id }) }),
   cancelRestore: (id: string) => fetchJson<{ cancelled: true }>('/api/learn/restore/cancel', { method: 'POST', body: JSON.stringify({ id }) }),
+  /** 从零开始 (learnRestore.reset): the records are exported, the folder is renamed beside itself, an empty one takes its place. */
+  resetLearning: (phrases: string[]) => fetchJson<ResetResult>('/api/learn/reset', { method: 'POST', body: JSON.stringify({ phrases }) }),
   refreshCahiers: () => fetchJson<CahiersRefresh>('/api/library/cahiers/refresh', { method: 'POST' }),
 }
 

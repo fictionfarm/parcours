@@ -544,6 +544,15 @@ export function createLibraryCatalog({ learnDirectory, books, covers, sources = 
     const candidates = [join(book.dir, 'pages', '0001.png'), ...(first?.key ? [join(book.dir, 'pages', `${first.key}.png`)] : [])]
     for (const path of candidates) if (existsSync(path)) return path
     const assets = join(book.dir, 'assets')
+    // A book kept as HTML pages (L'atelier B1, B2): its first page is the cover, drawn as one picture from the book's own assets.
+    if (first?.key) {
+      const html = await readFile(join(book.dir, 'pages', `${first.key}.html`), 'utf8').catch(() => '')
+      const name = /<img\b[^>]*\bsrc="[^"]*\/assets\/([^"?#]+)"/iu.exec(html)?.[1]
+      if (name && !name.split('/').includes('..') && IMAGE.has(extname(name).toLowerCase())) {
+        const path = join(assets, ...name.split('/'))
+        if (existsSync(path)) return path
+      }
+    }
     const walk = async (folder, depth) => {
       for (const entry of await readdir(folder, { withFileTypes: true }).catch(() => [])) {
         const path = join(folder, entry.name)

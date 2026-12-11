@@ -1,5 +1,5 @@
 import { useContext, useEffect, useRef, useState } from 'react'
-import { generationServicesStatus, readingProviderStatus, appReload, MAX_RESTORE_BYTES, settingsApi, type BackupExport, type RestoreCounts, type RestorePreview, type RestoreResult, type GenerationServicesStatus, type ReadingProviderStatus } from '@/v3/api'
+import { generationServicesStatus, readingProviderStatus, appReload, isResetPhrase, MAX_RESTORE_BYTES, RESET_PHRASE, settingsApi, type BackupExport, type ResetResult, type RestoreCounts, type RestorePreview, type RestoreResult, type GenerationServicesStatus, type ReadingProviderStatus } from '@/v3/api'
 import { generationServiceName, generationServiceOf, type GenerationService } from '@/v3/learn/generationService'
 import { OutboxNotice } from '@/v3/learn/OutboxNotice'
 import { useRecords } from '@/v3/learn/recordsContext'
@@ -55,6 +55,10 @@ export function SettingsPage() {
   const [restore, setRestore] = useState<{ phase: 'idle' | 'checking' | 'replacing' | 'done'; preview?: RestorePreview; result?: RestoreResult; error?: string }>({ phase: 'idle' })
   const restoreInput = useRef<HTMLInputElement>(null)
   const restoring = restore.phase !== 'idle' || Boolean(restore.preview)
+  // 从零开始: the sentence typed three times, then the records are exported, set aside and replaced by an empty folder.
+  const [wipe, setWipe] = useState<{ phase: 'idle' | 'asking' | 'wiping' | 'done'; typed: string[]; result?: ResetResult; error?: string }>({ phase: 'idle', typed: ['', '', ''] })
+  const wipeReady = wipe.typed.every(isResetPhrase)
+  const wiping = wipe.phase === 'wiping' || wipe.phase === 'done'
 
   useEffect(() => {
     let alive = true
@@ -104,6 +108,18 @@ export function SettingsPage() {
     } catch (reason) {
       held?.release()
       setRestore({ phase: 'idle', error: failure(reason, '没有恢复成功，学习记录没有改动。') })
+    }
+  }
+  const confirmWipe = async () => {
+    if (!wipeReady) return
+    setWipe((now) => ({ ...now, phase: 'wiping', error: undefined }))
+    const held = holdRecordQueue?.() // As in a restore: what is still queued belongs to the records being wiped.
+    try {
+      setWipe({ phase: 'done', typed: ['', '', ''], result: await settingsApi.resetLearning(wipe.typed) })
+      window.setTimeout(appReload.toRoot, RESTORE_RELOAD_MS)
+    } catch (reason) {
+      held?.release()
+      setWipe((now) => ({ ...now, phase: 'asking', error: failure(reason, '没有抹掉，学习记录没有改动。') }))
     }
   }
   const save = (settings: Parameters<typeof saveSettings>[0]) => void saveSettings(settings).then(() => setSaveError(undefined))
@@ -185,6 +201,25 @@ export function SettingsPage() {
               </span>
             </div>
           })()}
+          <Row name="从零开始" note="抹掉学习进度，像第一次打开一样重新开始" error={wipe.phase === 'idle' ? wipe.error : undefined}>
+            <button type="button" className="btn3 quiet" disabled={restoring || backingUp || wipe.phase !== 'idle'} onClick={() => setWipe({ phase: 'asking', typed: ['', '', ''] })}>抹掉学习记录…</button>
+          </Row>
+          {(wipe.phase === 'asking' || wipe.phase === 'wiping') && <form className="rd-settings-restore rd-settings-wipe" aria-label="确认抹掉学习记录" onSubmit={(event) => { event.preventDefault(); void confirmWipe() }}>
+            <p>学习进度、做题记录、生词和设置都会清空。书库里的书、密钥和内置教材不动。</p>
+            <small>抹掉前会先导出一份备份到「下载」；原文件夹改名留在旁边，不会删除。</small>
+            <small>确认请输入三次 <span lang="fr">{RESET_PHRASE}</span></small>
+            <span className="rd-settings-wipe-fields">
+              {wipe.typed.map((value, index) => <input key={index} type="text" lang="fr" aria-label={`第 ${index + 1} 次输入`} placeholder={RESET_PHRASE} autoComplete="off" autoCapitalize="off" spellCheck={false}
+                value={value} data-ok={isResetPhrase(value) || undefined} disabled={wiping}
+                onChange={(event) => setWipe((now) => ({ ...now, typed: now.typed.map((old, at) => at === index ? event.target.value : old) }))} />)}
+            </span>
+            {wipe.error && <small className="error3" role="alert">{wipe.error}</small>}
+            <span className="rd-settings-actions">
+              <button type="submit" className="btn3" aria-busy={wipe.phase === 'wiping'} disabled={!wipeReady || wiping}>抹掉并重新开始</button>
+              <button type="button" className="btn3 quiet" disabled={wiping} onClick={() => setWipe({ phase: 'idle', typed: ['', '', ''] })}>取消</button>
+            </span>
+          </form>}
+          {wipe.phase === 'done' && wipe.result && <p className="rd-settings-restore" role="status">已抹掉{wipe.result.safetyBackup ? `，原记录已导出为 ${wipe.result.safetyBackup.name}` : ''}。正在重新载入…</p>}
           {restore.phase === 'done' && restore.result && <p className="rd-settings-restore" role="status">已恢复{restore.result.safetyBackup ? `，原记录已导出为 ${restore.result.safetyBackup.name}` : ''}。正在重新载入…</p>}
         </Group>
         <Group name="资料来源与关于"><CahiersRow /><Row name="Parcours 版本"><span className="rd-settings-value">{__APP_VERSION__}</span></Row></Group>

@@ -87,6 +87,11 @@ export function createProfileKeychain({
       const shared = await sharedSearch({ secret: true })
       return shared ? { key: shared, scope: 'shared' } : null
     },
+    /** This profile's own item only, never the shared one. */
+    async readOwn() {
+      if (platform !== 'darwin') return null
+      return await find(own, { secret: true })
+    },
     /** Without -w, `security` prints the item's attributes, never its secret; the output is discarded. */
     async presence() {
       if (platform !== 'darwin') return { profile: false, shared: false }

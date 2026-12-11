@@ -223,6 +223,14 @@ async function api(request, response, url) {
       json(response, 200, await learnRestore[action](typeof id === 'string' ? id : undefined)); return true
     } finally { release() }
   }
+  // 设置 › 从零开始 (learnRestore.reset): the same lock and the same pause as a restore.
+  if (url.pathname === '/api/learn/reset' && request.method === 'POST') {
+    const release = maintenanceLock.acquire('restore')
+    try {
+      const { phrases } = await bodyJson(request)
+      json(response, 200, await learnRestore.reset(phrases)); return true
+    } finally { release() }
+  }
   if (url.pathname === '/api/learn/backup' && request.method === 'POST') {
     const release = maintenanceLock.acquire('export')
     try { json(response, 201, await backupExport.run()); return true } finally { release() }

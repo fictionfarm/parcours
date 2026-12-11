@@ -31,40 +31,49 @@ const serviceNames = () => security.mock.calls.map(([, args]) => args[2])
 // darwin stand-in above: on other systems it never reaches the Keychain, so these cases only run on macOS.
 const itOnMac = it.skipIf(process.platform !== 'darwin')
 describe('read-only reading credential lookup', () => {
+  itOnMac('uses the key pasted for this profile before the DSH item and the environment', async () => {
+    vi.stubEnv('DEEPSEEK_API_KEY', environment)
+    security.mockResolvedValueOnce({ stdout: `${legacy}\n` })
+    const found = await getReadingCredential()
+    expect(found?.source).toBe('profile-keychain')
+    expect(found?.key === legacy).toBe(true)
+    expect(security.mock.calls[0][1].slice(0, 4)).toEqual(['find-generic-password', '-s', 'Parcours DeepSeek API', '-a'])
+    expect(security.mock.calls[0][1][4]).toMatch(/^local-user [a-f0-9]{10}$/u)
+    expect(security).toHaveBeenCalledOnce()
+  })
   it('prefers the DSH item even when an environment key exists, without modifying keychain', async () => {
     vi.stubEnv('DEEPSEEK_API_KEY', environment)
-    security.mockResolvedValueOnce({ stdout: ` ${dsh}\n` })
+    security.mockImplementation(async (_command, args) => args[2] === 'Parcours DSH DeepSeek API' ? { stdout: ` ${dsh}\n` } : Promise.reject(new Error('not found')))
     const found = await getReadingCredential()
     expect(found?.source).toBe('dsh-keychain')
     expect(found?.key === dsh).toBe(true)
-    const [command, args] = security.mock.calls[0]
+    const [command, args] = security.mock.calls.at(-1)
     expect(command).toBe('/usr/bin/security')
     expect(args.slice(0, 6)).toEqual(['find-generic-password', '-s', 'Parcours DSH DeepSeek API', '-a', 'local-user', '-w'])
     // Only the real login keychain may be named, so the isolated trial reads the same item.
     expect(args.slice(6).every((path) => path.endsWith('/Library/Keychains/login.keychain-db'))).toBe(true)
-    expect(security).toHaveBeenCalledOnce()
   })
   it('falls back to the existing environment preference after a missing DSH item', async () => {
     vi.stubEnv('DEEPSEEK_API_KEY', environment)
     const found = await getReadingCredential()
     expect(found?.source).toBe('environment')
     expect(found?.key === environment).toBe(true)
-    expect(serviceNames()).toEqual(['Parcours DSH DeepSeek API'])
+    expect(serviceNames().at(-1)).toBe('Parcours DSH DeepSeek API')
   })
   itOnMac('tries the legacy item after DSH when the environment is empty: this profile\'s item, then the shared one', async () => {
-    security.mockRejectedValueOnce(new Error('not found')).mockRejectedValueOnce(new Error('not found')).mockResolvedValueOnce({ stdout: legacy })
+    security.mockRejectedValueOnce(new Error('not found')).mockRejectedValueOnce(new Error('not found')).mockRejectedValueOnce(new Error('not found')).mockResolvedValueOnce({ stdout: legacy })
     const found = await getReadingCredential()
     expect(found?.source).toBe('keychain')
     expect(found?.key === legacy).toBe(true)
-    expect(serviceNames()).toEqual(['Parcours DSH DeepSeek API', 'Parcours DeepSeek API', 'Parcours DeepSeek API'])
+    expect(serviceNames()).toEqual(['Parcours DeepSeek API', 'Parcours DSH DeepSeek API', 'Parcours DeepSeek API', 'Parcours DeepSeek API'])
     expect(security.mock.calls.every(([command, args]) => command === '/usr/bin/security' && args[0] === 'find-generic-password')).toBe(true)
     // Each lookup (the DSH item, then the DeepSeek items) stops after 15 s if the Keychain hangs or prompts.
-    expect(security.mock.calls.map(([, , options]) => options?.timeout)).toEqual([15_000, 15_000, 15_000])
+    expect(security.mock.calls.map(([, , options]) => options?.timeout)).toEqual([15_000, 15_000, 15_000, 15_000])
     // Per profile (profileKeychain.mjs): « local-user <hash of this profile's folder> », then the shared « local-user ».
-    expect(security.mock.calls.map(([, args]) => args[4])).toEqual(['local-user', expect.stringMatching(/^local-user [a-f0-9]{10}$/u), 'local-user'])
+    expect(security.mock.calls.map(([, args]) => args[4])).toEqual([expect.stringMatching(/^local-user [a-f0-9]{10}$/u), 'local-user', expect.stringMatching(/^local-user [a-f0-9]{10}$/u), 'local-user'])
   })
   itOnMac('treats an empty DSH item as missing and reports only existence, without a provider request', async () => {
-    security.mockResolvedValueOnce({ stdout: '\n' }).mockResolvedValueOnce({ stdout: legacy })
+    security.mockRejectedValueOnce(new Error('not found')).mockResolvedValueOnce({ stdout: '\n' }).mockResolvedValueOnce({ stdout: legacy })
     expect(await readingProviderStatus()).toEqual({ configured: true, model: READING_MODEL, message: '已找到密钥；还没有成功调用过，联网和额度尚未验证。' })
     expect(await readingProviderStatus()).toEqual({ configured: false, model: READING_MODEL, message: '没有找到 DeepSeek 密钥，暂时不能翻译或讲解。' })
     expect(fetch).not.toHaveBeenCalled()

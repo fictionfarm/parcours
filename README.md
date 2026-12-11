@@ -54,7 +54,7 @@ pnpm mac:dmg
 
 出题、重新讲解和「再估一次」等生成任务使用「设置 › AI 服务」里选定的服务，都走各家官方 API、用自己的密钥：
 
-- **DeepSeek**（新档案默认，2026-11-27 起）：出题用 `deepseek-v4-pro`，答案核对和盲猜检查用 `deepseek-flash`。密钥可以在「设置 › AI 服务」或首次引导里粘贴（存入钥匙串 `Parcours DeepSeek API`）；读取顺序是钥匙串项 `Parcours DSH DeepSeek API`、环境变量 `DEEPSEEK_API_KEY`、再到粘贴的这一项，前两者存在时设置页会写明在用哪一处，不再提供输入框。设置页显示最近一次调用成功或失败的类型，不为此额外发请求。
+- **DeepSeek**（新档案默认，2026-11-27 起）：出题用 `deepseek-v4-pro`，答案核对和盲猜检查用 `deepseek-flash`。密钥可以在「设置 › AI 服务」或首次引导里粘贴（存入钥匙串 `Parcours DeepSeek API`）；读取顺序是本档案在设置里粘贴的这一项、钥匙串项 `Parcours DSH DeepSeek API`、环境变量 `DEEPSEEK_API_KEY`、再到旧的共用项；在用后几处时设置页会写明是哪一处，输入框照常提供，粘贴后优先用粘贴的。设置页显示最近一次调用成功或失败的类型，不为此额外发请求。
 - **Claude**：使用 `claude-opus-5-5`，密钥在「设置 › AI 服务」粘贴后存入钥匙串 `Parcours Claude API`；出题、答案核对和盲猜检查都用它，不再经过 DeepSeek（用户 2026-12-10 定：选哪个服务就全用哪个）。
 - **OpenAI**：官方 Responses API，默认 `gpt-6.2-astra`，密钥在「设置 › AI 服务」粘贴后存入钥匙串 `Parcours OpenAI API`；答案核对和盲猜检查也用它。
 - **Gemini**：官方 Gemini API（`generateContent`），默认 `gemini-4-carbon`，密钥存入钥匙串 `Parcours Gemini API`，只放在请求头里，不进网址；答案核对和盲猜检查也用它。流利度（跟读、重复朗读、4/3/2 限时复述）和口语（陈述与追问）的录音分析也固定使用 Gemini，只在用户主动点「分析录音」时发送学习者自己的录音和必要参考文本。
