@@ -225,10 +225,12 @@ const keyApi = (service: KeyedService) => ({
 export const keyApis: Record<KeyedService, ReturnType<typeof keyApi>> = { deepseek: keyApi('deepseek'), claude: keyApi('claude'), openai: keyApi('openai'), gemini: keyApi('gemini') }
 export const claudeApi = keyApis.claude
 
-export async function frenchSpeech(text: string, speed = 1, signal?: AbortSignal): Promise<Blob> {
+/** `onDemand`: the learner clicked to hear this text. Only then may the server use Google when it is chosen in
+    设置 › 语音与朗读; automatic reading and prefetching leave it out and are read on this Mac. */
+export async function frenchSpeech(text: string, speed = 1, signal?: AbortSignal, onDemand = false): Promise<Blob> {
   let response: Response
   try {
-    response = await fetch('/api/speech/french', { method: 'POST', signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, speed }) })
+    response = await fetch('/api/speech/french', { method: 'POST', signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, speed, ...(onDemand ? { onDemand } : {}) }) })
   } catch (error) {
     throw new Error('本机朗读服务没有响应。', { cause: error })
   }
@@ -247,7 +249,7 @@ export function translateServices(startLookup?: () => () => void): TranslateServ
       if (!signal?.aborted) completed?.()
       return result
     },
-    speak: (text) => frenchSpeech(text),
+    speak: (text) => frenchSpeech(text, 1, undefined, true),
   }
 }
 

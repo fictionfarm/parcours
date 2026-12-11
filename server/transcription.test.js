@@ -14,6 +14,7 @@ import {
   joinChunkTranscriptions,
   normalizeTranscriptionResult,
   parseFloat32Wave,
+  preferredInstalledModelId,
   probeAudioDecoder,
   startModelDownload,
   transcribeAudioPath,
@@ -42,6 +43,7 @@ afterEach(() => {
 describe('local transcription service', () => {
   it('reports engine, system audio decoder and installed-model state without exposing model contents', async () => {
     const directory = temporaryDirectory()
+    // A base model downloaded before 2026-12-11 stays on disk but is neither listed nor used.
     writeModel(join(directory, 'whisper-base-Q5_K_M.gguf'))
     const corrupt = join(directory, 'whisper-large-v3-turbo-Q5_K_M.gguf')
     writeFileSync(corrupt, Buffer.from('NOPE'))
@@ -55,8 +57,12 @@ describe('local transcription service', () => {
 
     expect(status.engine).toMatchObject({ available: true, backend: 'metal' })
     expect(status.audioDecoder).toMatchObject({ available: true, kind: 'afconvert' })
-    expect(status.models.find(({ id }) => id === 'whisper-base-q5')).toMatchObject({ installed: true, installedBytes: 1_000_100 })
-    expect(status.models.find(({ id }) => id === 'whisper-large-v3-turbo-q5')).toMatchObject({ installed: false, installedBytes: 1_000_100 })
+    expect(status.models.map(({ id }) => id)).toEqual(['whisper-large-v3-turbo-q5'])
+    expect(status.models[0]).toMatchObject({ installed: false, installedBytes: 1_000_100 })
+    expect(preferredInstalledModelId(directory)).toBeUndefined()
+    expect(existsSync(join(directory, 'whisper-base-Q5_K_M.gguf'))).toBe(true)
+    writeModel(corrupt)
+    expect(preferredInstalledModelId(directory)).toBe('whisper-large-v3-turbo-q5')
   })
 
   it('accepts only GGUF model artifacts and imports them into the fixed model directory', async () => {
@@ -65,10 +71,10 @@ describe('local transcription service', () => {
     payload.write('GGUF')
     const request = Object.assign(Readable.from([payload]), { headers: { 'content-length': String(payload.length) } })
 
-    await expect(importModelFromRequest(request, 'whisper-base-q5', { directory })).resolves.toMatchObject({
-      modelId: 'whisper-base-q5', installed: true, installedBytes: payload.length,
+    await expect(importModelFromRequest(request, 'whisper-large-v3-turbo-q5', { directory })).resolves.toMatchObject({
+      modelId: 'whisper-large-v3-turbo-q5', installed: true, installedBytes: payload.length,
     })
-    const installedPath = join(directory, 'whisper-base-Q5_K_M.gguf')
+    const installedPath = join(directory, 'whisper-large-v3-turbo-Q5_K_M.gguf')
     expect(hasGgufMagic(installedPath)).toBe(true)
     expect(readFileSync(installedPath).subarray(0, 4).toString('ascii')).toBe('GGUF')
 
@@ -78,7 +84,7 @@ describe('local transcription service', () => {
 
     const invalidPayload = Buffer.alloc(1_000_100)
     const invalidRequest = Object.assign(Readable.from([invalidPayload]), { headers: { 'content-length': String(invalidPayload.length) } })
-    await expect(importModelFromRequest(invalidRequest, 'whisper-base-q5', { directory })).rejects.toThrow(/不是有效的 GGUF/)
+    await expect(importModelFromRequest(invalidRequest, 'whisper-large-v3-turbo-q5', { directory })).rejects.toThrow(/不是有效的 GGUF/)
   })
 
   it('pins every model download URL to an upstream commit instead of a branch', () => {
@@ -103,7 +109,7 @@ describe('local transcription service', () => {
       headers: { 'content-length': String(payload.length) },
     }))))
 
-    expect(startModelDownload('whisper-base-q5', { directory })).toMatchObject({ state: 'downloading' })
+    expect(startModelDownload('whisper-large-v3-turbo-q5', { directory })).toMatchObject({ state: 'downloading' })
     await vi.waitFor(async () => {
       const status = await transcriptionStatus({
         directory,
@@ -112,7 +118,7 @@ describe('local transcription service', () => {
       })
       expect(status.download).toMatchObject({ state: 'failed', error: expect.stringMatching(/SHA-256/) })
     })
-    expect(existsSync(join(directory, 'whisper-base-Q5_K_M.gguf'))).toBe(false)
+    expect(existsSync(join(directory, 'whisper-large-v3-turbo-Q5_K_M.gguf'))).toBe(false)
   })
 
   it('runs French segment transcription without an initial prompt and records engine provenance', async () => {
@@ -128,7 +134,7 @@ describe('local transcription service', () => {
       device: { kind: 'metal', name: 'MTL0', description: 'Apple GPU' },
     }
 
-    const result = await transcribeAudioPath('/private/audio.mp3', 'whisper-base-q5', {
+    const result = await transcribeAudioPath('/private/audio.mp3', 'whisper-large-v3-turbo-q5', {
       directory,
       model,
       decodeAudio: () => Promise.resolve({ pcm: new Float32Array(32_000).fill(0.2), durationSeconds: 2 }),
@@ -138,7 +144,7 @@ describe('local transcription service', () => {
       task: 'transcribe', language: 'fr', timestamps: 'segment',
     })
     expect(result).toMatchObject({
-      text: 'Bonjour à toutes et à tous.', language: 'fr', modelId: 'whisper-base-q5',
+      text: 'Bonjour à toutes et à tous.', language: 'fr', modelId: 'whisper-large-v3-turbo-q5',
       modelVariant: 'whisper-base', backend: 'metal', device: 'Apple GPU', audioSeconds: 2,
       source: 'local-machine-draft', truncated: false,
     })
@@ -205,7 +211,7 @@ describe('local transcription service', () => {
 
   it('rejects empty model output before it can become a correction reference', () => {
     expect(() => normalizeTranscriptionResult({ text: '   ' }, {
-      modelId: 'whisper-base-q5', modelLabel: 'Whisper Base', modelVariant: 'whisper-base',
+      modelId: 'whisper-large-v3-turbo-q5', modelLabel: 'Whisper large-v3-turbo · Q5', modelVariant: 'whisper-large-v3-turbo',
       backend: 'metal', device: 'Apple GPU', audioSeconds: 1, inferenceMs: 1,
     })).toThrow(/没有生成可用文本/)
   })
@@ -222,7 +228,7 @@ it('chooses the quiet 200 ms interval in 18–25 s and offsets every chunk times
     lengths.push(pcm.length / 16_000)
     return { text: lengths.length === 1 ? 'Le jardin est ouvert.' : 'Les oiseaux arrivent.', segments: [{ text: lengths.length === 1 ? 'Le jardin est ouvert.' : 'Les oiseaux arrivent.', t0Ms: 100, t1Ms: pcm.length / 16 }] }
   }) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => decoded })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => decoded })
   expect(lengths).toHaveLength(2)
   expect(lengths[0]).toBeCloseTo(21.3, 2); expect(lengths[1]).toBeCloseTo(20.7, 2)
   expect(result.segments[1].t0Ms).toBeCloseTo(21_400, 0)
@@ -234,7 +240,7 @@ it('uses 25 s / 3 s overlap for continuous speech and removes aligned words acro
   const model = { transcribe: vi.fn()
     .mockResolvedValueOnce({ text: 'Nous allons au jardin bleu.', segments: [{ text: 'Nous allons', t0Ms: 0, t1Ms: 2000 }, { text: 'au jardin bleu.', t0Ms: 22_000, t1Ms: 25_000 }] })
     .mockResolvedValueOnce({ text: 'Au jardin bleu, les oiseaux chantent. Au jardin bleu.', segments: [{ text: 'Au jardin', t0Ms: 0, t1Ms: 2000 }, { text: 'bleu, les oiseaux chantent.', t0Ms: 2000, t1Ms: 5000 }, { text: 'Au jardin bleu.', t0Ms: 6000, t1Ms: 8000 }] }) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(30) })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(30) })
   expect(model.transcribe.mock.calls.map(([p]) => p.length / 16_000)).toEqual([25, 8])
   expect(result.text).toBe('Nous allons au jardin bleu. les oiseaux chantent. Au jardin bleu.')
   expect(result.segments.at(-1)).toMatchObject({ t0Ms: 28_000, t1Ms: 30_000 })
@@ -250,20 +256,20 @@ it('keeps timestamps ordered when an overlapping segment ends before the previou
 })
 it('keeps fully covered short audio in one call, including the 28 s boundary', async () => {
   const model = { transcribe: vi.fn(async () => ({ text: 'Bonjour.', segments: [{ text: 'Bonjour.', t0Ms: 250, t1Ms: 28_050 }] })) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(28) })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(28) })
   expect(model.transcribe).toHaveBeenCalledTimes(1)
   expect(result.segments[0].t0Ms).toBe(250)
   expect(result.segments[0].t1Ms).toBe(28_000)
 })
 it('does not deduplicate repeated words across a silence cut, and propagates truncation', async () => {
   const model = { transcribe: vi.fn(async (pcm) => ({ text: 'Encore.', segments: [{ text: 'Encore.', t0Ms: 0, t1Ms: pcm.length / 16 }], truncated: true })) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(40, [20, 20.2]) })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(40, [20, 20.2]) })
   expect(result.text).toBe('Encore. Encore.')
   expect(result.truncated).toBe(true)
 })
 it('joins nonempty chunks even when a quiet tail produces no text', async () => {
   const model = { transcribe: vi.fn().mockResolvedValueOnce({ text: 'Bonjour.', segments: [{ text: 'Bonjour.', t0Ms: 0, t1Ms: 1000 }] }).mockResolvedValueOnce({ text: '', segments: [] }) }
-  expect((await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(30, [1, 30]) })).text).toBe('Bonjour.')
+  expect((await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(30, [1, 30]) })).text).toBe('Bonjour.')
 })
 
 const segmentResult = (text, t0Ms = 0, t1Ms = 2000) => ({ text, segments: [{ text, t0Ms, t1Ms }] })
@@ -272,7 +278,7 @@ it('resumes after a title and pause, ignoring empty trailing segments and adding
   const model = { transcribe: vi.fn()
     .mockResolvedValueOnce({ ...segmentResult('Exercice 2, page 14.'), segments: [...segmentResult('Exercice 2, page 14.').segments, { text: ' ', t0Ms: 2000, t1Ms: 12_000 }] })
     .mockResolvedValueOnce(segmentResult('Nous allons au jardin.', 600, 8600)) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => decoded })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => decoded })
   expect(model.transcribe.mock.calls.map(([p]) => p.length / 16_000)).toEqual([12, 8.6])
   expect(result.text).toBe('Exercice 2, page 14. Nous allons au jardin.')
   expect(result.segments[1]).toEqual({ text: 'Nous allons au jardin.', t0Ms: 4000, t1Ms: 12_000 })
@@ -281,7 +287,7 @@ it('resumes after a title and pause, ignoring empty trailing segments and adding
 it('does not resume in silence, low energy noise, or the last subsecond of a chunk', async () => {
   for (const decoded of [fakeAudio(12, [2, 12]), { pcm: new Float32Array(12 * 16000).fill(CONTINUATION_RMS / 4), durationSeconds: 12 }, fakeAudio(2.9)]) {
     const model = { transcribe: vi.fn(async () => segmentResult('Bonjour.')) }
-    const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => decoded })
+    const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => decoded })
     expect(model.transcribe).toHaveBeenCalledTimes(1)
     expect(result.continuations).toEqual([])
   }
@@ -289,7 +295,7 @@ it('does not resume in silence, low energy noise, or the last subsecond of a chu
 })
 it.each(['Sous-titrage…', 'Sous-titrage Société Radio-Canada', 'Sous-titrage ST’ 501', 'Sous-titres réalisés par la communauté Amara.org', "Merci d'avoir regardé cette vidéo !", "Merci d’avoir visionné cette vidéo.", 'Abonnez-vous à notre chaîne !'])('drops a whole continuation hallucination and records its absolute time: %s', async (phrase) => {
   const model = { transcribe: vi.fn().mockResolvedValueOnce(segmentResult('Bonjour.')).mockResolvedValueOnce(segmentResult(phrase, 300, 1200)) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(10), referenceText: 'Bonjour au jardin.' })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(10), referenceText: 'Bonjour au jardin.' })
   expect(model.transcribe).toHaveBeenCalledTimes(2)
   expect(result.text).toBe('Bonjour.')
   expect(result.dropped).toEqual([{ text: phrase, t0Ms: 2300, t1Ms: 3200, reason: 'continuation-hallucination-not-in-print', continuation: 1, chunk: 0 }])
@@ -300,7 +306,7 @@ it('keeps matching printed phrases, embedded phrases and unknown references; scr
   expect(continuationHallucination(`Il dit : ${phrase}`, 'Bonjour.')).toBe(false)
   expect(continuationHallucination(phrase)).toBe(false)
   const model = { transcribe: vi.fn().mockResolvedValueOnce(segmentResult(phrase)).mockResolvedValueOnce(segmentResult('Nous partons. Merci d’avoir regardé.', 300, 8200)) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(10), referenceText: 'Bonjour.' })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(10), referenceText: 'Bonjour.' })
   // The first pass is screened too now (transcriptGuard.mjs): a whole-segment credit not in print is dropped;
   // inside a real sentence it stays.
   expect(result.text).toBe('Nous partons. Merci d’avoir regardé.')
@@ -309,7 +315,7 @@ it('keeps matching printed phrases, embedded phrases and unknown references; scr
 it('stops when continuation is empty or adds only punctuation', async () => {
   for (const retry of [{ text: '', segments: [] }, segmentResult('…', 0, 200)]) {
     const model = { transcribe: vi.fn().mockResolvedValueOnce(segmentResult('Bonjour.', 1800, 2000)).mockResolvedValueOnce(retry) }
-    const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(10) })
+    const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(10) })
     expect(model.transcribe).toHaveBeenCalledTimes(2)
     expect(result.text).toBe('Bonjour.')
     expect(result.continuations[0].newWords).toBe(0)
@@ -318,7 +324,7 @@ it('stops when continuation is empty or adds only punctuation', async () => {
 it('limits continuations to four per chunk, including nonzero chunk offsets', async () => {
   let count = 0
   const model = { transcribe: vi.fn(async () => segmentResult(`Phrase ${++count}.`, 200, 1000)) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(40, [20, 20.2]) })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(40, [20, 20.2]) })
   expect(model.transcribe).toHaveBeenCalledTimes(10)
   expect(result.continuations.map((c) => c.pass)).toEqual([1, 2, 3, 4, 1, 2, 3, 4])
   expect(result.continuations[4]).toMatchObject({ chunk: 1, startMs: 21_100, coveredMs: 21_100 })
@@ -330,7 +336,7 @@ it('offsets dropped segments in later chunks and retains real speech from the sa
     .mockResolvedValueOnce(segmentResult('Exercice 2.', 0, 2000))
     .mockResolvedValueOnce({ text: "Le jardin est ouvert. Merci d'avoir regardé.", segments: [{ text: 'Le jardin est ouvert.', t0Ms: 200, t1Ms: 4000 }, { text: "Merci d'avoir regardé.", t0Ms: 4000, t1Ms: 8000 }] })
     .mockResolvedValueOnce({ text: '', segments: [] }) }
-  const result = await transcribeAudioPath('authored', 'whisper-base-q5', { model, decodeAudio: () => fakeAudio(40, [20, 20.2]), referenceText: 'Le jardin est ouvert.' })
+  const result = await transcribeAudioPath('authored', 'whisper-large-v3-turbo-q5', { model, decodeAudio: () => fakeAudio(40, [20, 20.2]), referenceText: 'Le jardin est ouvert.' })
   expect(result.text).toBe('Première partie. Exercice 2. Le jardin est ouvert.')
   expect(result.segments.at(-1)).toEqual({ text: 'Le jardin est ouvert.', t0Ms: 22_300, t1Ms: 26_100 })
   expect(result.dropped).toEqual([{ text: "Merci d'avoir regardé.", t0Ms: 26_100, t1Ms: 30_100, reason: 'continuation-hallucination-not-in-print', continuation: 1, chunk: 1 }])

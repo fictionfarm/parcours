@@ -91,6 +91,10 @@ export interface LearnSettings {
   generationService?: 'codex' | 'deepseek' | 'claude' | 'openai' | 'gemini'
   /** The model the AI page talks to, as the learner last chose it there; absent until they choose. */
   aiChat?: { service: 'deepseek' | 'claude' | 'openai' | 'gemini' | 'codex'; model: string }
+  /** 设置 › 语音与朗读 (server/voicePreferences.mjs): the learner's own recordings, and French they click to hear,
+      on this Mac or by Google. Absent means this Mac. */
+  transcriptionService?: 'local' | 'google'
+  speechService?: 'local' | 'google'
   /** Where the main line begins (设置 › 学习记录 › 主线起点); absent means A1. Earlier units stay open, never marked done. */
   startLevel?: 'A1' | 'A2' | 'B1' | 'B2'
 }

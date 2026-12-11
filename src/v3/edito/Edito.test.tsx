@@ -51,7 +51,7 @@ function stubFetch(feed: EditoFeed | 'fail', saved: string | null = null, words:
     if (url === '/api/listening/edito/feed') return feed === 'fail' ? reply({ error: 'down' }, 500) : reply(feed)
     if (url === '/api/listening/edito/transcript') return reply({ transcript: TRANSCRIPT, title: 'Piste inventée 1', page: 11 })
     if (url.startsWith('/api/learn/edito/transcript?')) return reply(saved ? { transcript: saved } : { transcript: null })
-    if (url === '/api/learn/edito/transcribe') return reply({ transcript: WHISPER, modelId: 'demo-base' })
+    if (url === '/api/learn/edito/transcribe') return reply({ transcript: WHISPER, modelId: 'demo-large' })
     // The vocabulary kept on this Mac, read to dot the transcript's words: a read, nothing sent.
     if (url === '/api/learn/words' && method === 'GET') return reply(words)
     return reply({ error: `unexpected ${url}` }, 404)

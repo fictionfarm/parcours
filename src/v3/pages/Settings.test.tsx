@@ -311,3 +311,47 @@ describe('settings added in v7', () => {
     expect(await screen.findByText('杂志索引更新意外中止（1）。')).toHaveAttribute('role', 'alert')
   })
 })
+
+describe('语音与朗读: this Mac or Google', () => {
+  const render2 = (settings: object, gemini: { configured: boolean; message?: string }) => {
+    vi.spyOn(api.speakingApi, 'status').mockResolvedValue({ engine: { available: true }, models: [], download: null })
+    vi.spyOn(api, 'readingProviderStatus').mockResolvedValue({ configured: true, model: 'deepseek-flash', message: '已找到密钥' })
+    vi.spyOn(api, 'generationServicesStatus').mockResolvedValue({ ...generationStatus, gemini })
+    vi.spyOn(api.audioAnalysisApi, 'status').mockResolvedValue({ configured: gemini.configured, provider: 'gemini', model: 'gemini-test-model', maxSeconds: 420, maxBytes: 1, message: '' })
+    const save = vi.fn().mockResolvedValue(undefined)
+    const page = (value: object) => <RecordsContext.Provider value={{
+      records: { directory: '/tmp/settings-voice-test', settings: value, attempts: [], flags: [], fluency: [], reading: [], listening: [], writing: [], speaking: [] },
+      recordMaterialAttempt: vi.fn(), recordAttempt: vi.fn(), recordFluency: vi.fn(), recordReading: vi.fn(), recordListening: vi.fn(), recordWriting: vi.fn(), recordSpeaking: vi.fn(), flagItem: vi.fn(), reload: vi.fn(), flush: vi.fn(), saveSettings: save,
+    }}><SettingsPage /></RecordsContext.Provider>
+    const view = render(page(settings))
+    return { save, rerender: (value: object) => view.rerender(page(value)) }
+  }
+
+  it('starts on this Mac, names each model, and saves either choice', async () => {
+    const { save, rerender } = render2({}, { configured: true })
+    const listen = screen.getByRole('radiogroup', { name: '语音转写' }), read = screen.getByRole('radiogroup', { name: '法语朗读' })
+    expect(within(listen).getAllByRole('radio').map((radio) => radio.textContent)).toEqual(['本机 Whisper large-v3-turbo', 'Google gemini-transcribe-1'])
+    expect(within(read).getAllByRole('radio').map((radio) => radio.textContent)).toEqual(['本机 Qwen3-TTS', 'Google gemini-3.8-flash-tts'])
+    expect(within(listen).getByRole('radio', { name: '本机 Whisper large-v3-turbo' })).toBeChecked()
+    expect(within(read).getByRole('radio', { name: '本机 Qwen3-TTS' })).toBeChecked()
+    const user = userEvent.setup()
+    await user.click(within(listen).getByRole('radio', { name: 'Google gemini-transcribe-1' }))
+    expect(save).toHaveBeenLastCalledWith({ transcriptionService: 'google' })
+    await user.click(within(read).getByRole('radio', { name: 'Google gemini-3.8-flash-tts' }))
+    expect(save).toHaveBeenLastCalledWith({ speechService: 'google' })
+    rerender({ transcriptionService: 'google', speechService: 'google' })
+    expect(within(screen.getByRole('radiogroup', { name: '法语朗读' })).getByRole('radio', { name: 'Google gemini-3.8-flash-tts' })).toBeChecked()
+    expect(screen.queryByText('还没有 Gemini 密钥')).not.toBeInTheDocument()
+    // The recording-analysis row names its model too.
+    expect(await screen.findByText('Google gemini-test-model')).toBeInTheDocument()
+  })
+
+  it('Google stays offered without a Gemini key, and its row says the key is missing once chosen', async () => {
+    const { rerender } = render2({}, { configured: false, message: '还没有 Gemini 密钥' })
+    const listen = screen.getByRole('radiogroup', { name: '语音转写' })
+    await vi.waitFor(() => expect(within(listen).getByRole('radio', { name: 'Google gemini-transcribe-1' })).toHaveAttribute('data-muted', 'true'))
+    expect(screen.queryAllByRole('alert').filter((node) => node.textContent === '还没有 Gemini 密钥')).toHaveLength(0)
+    rerender({ transcriptionService: 'google', speechService: 'google' })
+    expect(screen.getAllByRole('alert').filter((node) => node.textContent === '还没有 Gemini 密钥')).toHaveLength(2)
+  })
+})

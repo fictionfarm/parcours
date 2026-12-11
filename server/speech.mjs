@@ -69,7 +69,8 @@ export function decodeSpeechWave(encoded) {
   return { buffer, sampleRate: 24_000, durationSeconds: (buffer.length - 44) / 48_000, voice }
 }
 
-export function synthesizeFrench(text, speed = 1, { signal } = {}) {
+/** The same limits whichever service reads (this Mac or Google). */
+export function speechInput(text, speed = 1) {
   const normalized = typeof text === 'string' ? text.trim() : ''
   if (!normalized) throw new Error('朗读内容不能为空。')
   if (normalized.length > 500) throw new Error('单次朗读不能超过 500 个字符。')
@@ -77,6 +78,11 @@ export function synthesizeFrench(text, speed = 1, { signal } = {}) {
   if (!Number.isFinite(normalizedSpeed) || normalizedSpeed < 0.7 || normalizedSpeed > 1.3) {
     throw new Error('朗读速度必须在 0.7 到 1.3 之间。')
   }
+  return { text: normalized, speed: normalizedSpeed }
+}
+
+export function synthesizeFrench(text, speed = 1, { signal } = {}) {
+  const { text: normalized, speed: normalizedSpeed } = speechInput(text, speed)
   signal?.throwIfAborted()
   const status = speechStatus()
   if (!status.available) throw new Error(status.message)

@@ -26,7 +26,8 @@ import { listeningTasks } from './listeningTasks.mjs'
 import { listeningRetell, readListeningFeedback } from './listeningRetell.mjs'
 import { listeningResponse } from './listeningResponse.mjs'
 import { listeningCatalogue, resolveTextbookTrack } from './listeningMaterials.mjs'
-import { speechStatus, synthesizeFrench, closeSpeechEngine } from './speech.mjs'
+import { speechStatus, closeSpeechEngine } from './speech.mjs'
+import { readAloud } from './readAloud.mjs'
 import { refreshCahiersIndexInWorker } from './cahiersRefreshWorker.mjs'
 import { translateSelection, TranslateError } from './selectionTranslate.mjs'
 import { createLearnStore, LearnError } from './learn.mjs'
@@ -484,7 +485,7 @@ async function api(request, response, url) {
     const disconnected = () => { if (!response.writableEnded) controller.abort(new DOMException('朗读已取消。', 'AbortError')) }
     response.once('close', disconnected)
     let result
-    try { result = await synthesizeFrench(payload.text, payload.speed, { signal: controller.signal }) }
+    try { result = await readAloud(payload, { signal: controller.signal, settings: () => learnStore.settings() }) }
     finally { response.off('close', disconnected) }
     if (response.destroyed) return true
     response.writeHead(200, {
@@ -518,7 +519,7 @@ async function api(request, response, url) {
   const retired = retiredRoute(request.method, url.pathname)
   if (retired) { json(response, 410, { error: retired }); return true }
   if (url.pathname === '/api/speaking/transcribe' && request.method === 'POST') {
-    json(response, 200, await transcribeSpeech(await readSpeechBody(request))); return true
+    json(response, 200, await transcribeSpeech(await readSpeechBody(request), { settingsDirectory: learnStore.directory })); return true
   }
   if (url.pathname === '/api/audio/status' || url.pathname === '/api/audio/analyze') {
     const controller = new AbortController()

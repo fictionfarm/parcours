@@ -19,7 +19,6 @@ export function createDemoOnboardingServices(): OnboardingServices {
   // Labels and sizes mirror server/transcription.mjs. Only metadata is copied here.
   const models: TranscriptionModel[] = [
     { id: 'whisper-large-v3-turbo-q5', label: 'Whisper large-v3-turbo · Q5', expectedBytes: 619_628_192, recommended: true, installed: false },
-    { id: 'whisper-base-q5', label: 'Whisper Base · Q5', expectedBytes: 63_786_048, installed: false },
   ]
   const checking = { state: 'checking' } as const
   let snapshot: OnboardingSnapshot = {
@@ -446,12 +445,11 @@ function demoCatalogRoute(method: string, url: URL, body: unknown): Response | u
 
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } })
 type Route = [method: string, pattern: RegExp, reply: (body: unknown, url: URL) => Response | Promise<Response>]
-// Settings: two invented transcription models. Downloading the larger one takes about six seconds here.
+// Settings: one invented transcription model, as server/transcription.mjs offers one; it starts installed.
 const MODELS = [
   { id: 'demo-large', label: '演示模型 · 推荐', description: '更准', recommended: true, expectedBytes: 620_000_000 },
-  { id: 'demo-base', label: '演示模型 · 轻量', description: '更快', recommended: false, expectedBytes: 64_000_000 },
 ]
-const installedModels = new Set(['demo-base'])
+const installedModels = new Set(['demo-large'])
 let modelDownload: { modelId: string; startedAt: number } | undefined
 function transcription() {
   const model = MODELS.find((item) => item.id === modelDownload?.modelId)
@@ -487,14 +485,14 @@ const routes: Route[] = [
   }],
   ['GET', /^\/api\/learn\/edito\/transcript$/u, (_body, url) => {
     const transcript = editoWorkbookTranscripts.get(`${url.searchParams.get('collection')}:${url.searchParams.get('track')}`)
-    return json(transcript ? { transcript, modelId: 'demo-base', at } : { transcript: null })
+    return json(transcript ? { transcript, modelId: 'demo-large', at } : { transcript: null })
   }],
   ['POST', /^\/api\/learn\/edito\/transcribe$/u, async (body) => {
     const { collection, trackNumber } = body as { collection: string; trackNumber: number }
     await new Promise((resolve) => setTimeout(resolve, 900))
     const transcript = EDITO_TEXTS[(trackNumber - 1) % EDITO_TEXTS.length]
     editoWorkbookTranscripts.set(`${collection}:${trackNumber}`, transcript)
-    return json({ transcript, modelId: 'demo-base', at: new Date().toISOString() })
+    return json({ transcript, modelId: 'demo-large', at: new Date().toISOString() })
   }],
   ['GET', /^\/api\/learn\/mainline\/catalogue$/u, () => json([book, ...laterBooks])],
   ['POST', /^\/api\/learn\/mainline\/sync$/u, () => json({})],

@@ -59,8 +59,8 @@ export function createProductionActions({ directory, context, save, serial, base
       const names = ctx.result.recordings
       if (!names.length) throw new ExamError('没有录音，可以直接输入发言内容。')
       const chunks = []
-      try { for (const name of names) chunks.push(await transcribe(recordingForTranscription(await recording(name)))) }
-      catch (error) { throw new ExamError(error?.name === 'AbortError' ? '转写已取消，可以重试。' : error?.statusCode ? error.message : '本机转写失败，请检查设置中的转写模型。', error?.statusCode ?? 502) }
+      try { for (const name of names) chunks.push(await transcribe(recordingForTranscription(await recording(name)), directory ? { settingsDirectory: directory } : {})) }
+      catch (error) { throw new ExamError(error?.name === 'AbortError' ? '转写已取消，可以重试。' : error?.statusCode ? error.message : '转写失败，请检查「设置 › 语音与朗读」里的语音转写。', error?.statusCode ?? 502) }
       if (chunks.some((c) => c.truncated)) throw new ExamError('录音转写未完整完成，请分段录音后重试，或手动输入。', 502)
       const text = chunks.map((c) => c.text).join('\n\n')
       if (!text.trim() || text.length > 60000) throw new ExamError('没有识别到可用的发言内容，请手动输入或重试。', 502)
