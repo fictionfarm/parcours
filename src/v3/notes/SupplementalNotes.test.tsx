@@ -71,7 +71,8 @@ it('uses the existing single player, announces synthesis/play state, and stops w
   await act(async () => { resolve(new Blob(['fixture'])); await Promise.resolve() })
   await waitFor(() => expect(speech).toHaveAttribute('aria-pressed', 'true'))
   expect(player.getSnapshot().source?.title).toBe('朗读 · Un ballon violet flotte près du hangar.')
-  expect(frenchSpeech).toHaveBeenCalledWith('Un ballon violet flotte près du hangar.')
+  // A clicked reading: default speed, no signal, marked on demand.
+  expect(frenchSpeech).toHaveBeenCalledWith('Un ballon violet flotte près du hangar.', 1, undefined, true)
   await user.keyboard('{Escape}')
   expect(screen.getByRole('button', { name: /补充讲解/ })).toHaveFocus()
   expect(player.getSnapshot().source).toBeUndefined()

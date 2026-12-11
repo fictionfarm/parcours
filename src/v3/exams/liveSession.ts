@@ -193,7 +193,8 @@ export function createLiveSession(options: LiveSessionOptions): LiveSession {
       // The docs' own examples read both text and binary frames.
       let message: Record<string, unknown> | undefined
       try {
-        const text = typeof event.data === 'string' ? event.data : event.data instanceof ArrayBuffer ? new TextDecoder().decode(event.data) : ''
+        const data = event.data
+        const text = typeof data === 'string' ? data : data && typeof data === 'object' && 'byteLength' in data ? new TextDecoder().decode(data as ArrayBuffer) : ''
         message = record(JSON.parse(text))
       } catch { message = undefined }
       if (message) receive(ws, message, () => { ready = true; clearTimeout(timer) })

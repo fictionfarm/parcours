@@ -350,6 +350,18 @@ describe('语音与朗读: this Mac or Google', () => {
     expect(await screen.findByText('Google gemini-test-model')).toBeInTheDocument()
   })
 
+  it('the oral examiner starts as a recording only, and Google is the learner’s own choice', async () => {
+    const { save, rerender } = render2({}, { configured: true })
+    const examiner = screen.getByRole('radiogroup', { name: '口语考官' })
+    expect(within(examiner).getAllByRole('radio').map((radio) => radio.textContent)).toEqual(['只录音', 'Google'])
+    expect(within(examiner).getByRole('radio', { name: '只录音' })).toBeChecked()
+    expect(screen.getByText('考试口语只在本机录音，没有考官')).toBeInTheDocument()
+    await userEvent.setup().click(within(examiner).getByRole('radio', { name: 'Google' }))
+    expect(save).toHaveBeenLastCalledWith({ oralExaminerService: 'google' })
+    rerender({ oralExaminerService: 'google' })
+    expect(screen.getByText('gemini-4-live · 考试口语时你的实时语音和考官指令发给 Google')).toBeInTheDocument()
+  })
+
   it('Google stays offered without a Gemini key, and its row says the key is missing once chosen', async () => {
     const { rerender } = render2({}, { configured: false, message: '还没有 Gemini 密钥' })
     const listen = screen.getByRole('radiogroup', { name: '语音转写' })
@@ -357,5 +369,7 @@ describe('语音与朗读: this Mac or Google', () => {
     expect(screen.queryAllByRole('alert').filter((node) => node.textContent === '还没有 Gemini 密钥')).toHaveLength(0)
     rerender({ transcriptionService: 'google', speechService: 'google' })
     expect(screen.getAllByRole('alert').filter((node) => node.textContent === '还没有 Gemini 密钥')).toHaveLength(2)
+    rerender({ oralExaminerService: 'google' })
+    expect(screen.getAllByRole('alert').filter((node) => node.textContent === '还没有 Gemini 密钥')).toHaveLength(1)
   })
 })

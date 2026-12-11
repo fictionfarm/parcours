@@ -3,7 +3,7 @@ import { frenchSpeech } from '../api'
 import { cachedSpeech, clearSpeechCache } from './speechCache'
 
 afterEach(() => { vi.restoreAllMocks(); clearSpeechCache() })
-const reply = () => Promise.resolve(new Response(new Blob(['RIFF']), { status: 200 }))
+const reply = () => Promise.resolve(new Response('RIFF', { status: 200 }))
 const bodies = (calls: unknown[][]) => calls.map((call) => JSON.parse((call[1] as { body: string }).body) as unknown)
 
 it('marks clicked read-aloud as on demand, and leaves automatic reading unmarked', async () => {

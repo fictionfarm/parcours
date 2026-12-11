@@ -1,16 +1,10 @@
-import { forwardRef, useContext, useEffect, useImperativeHandle, useRef, useState } from 'react'
+import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react'
 import { examsApi } from '../api'
-import { RecordsContext } from '../learn/recordsContext'
 import { usePlayer } from '../shell/playerContext'
-import { LIVE_EXAMINER_MODEL, oralExaminerServiceOf, type VoiceService } from '../../../server/voicePreferences.mjs'
+import { LIVE_EXAMINER_MODEL } from '../../../server/voicePreferences.mjs'
 import type { MockRecordingHandle } from './MockRecording'
 import { createLivePlayer, startLiveMicrophone, type LiveMicrophone, type LivePlayer } from './liveAudio'
 import { createLiveSession, type LiveSession, type LiveState, type LiveTurn } from './liveSession'
-
-/** 设置 › 语音与朗读 › 口语考官: 'google' is the live examiner; anything else records on this Mac as before. */
-export function useOralExaminerService(): VoiceService {
-  return oralExaminerServiceOf(useContext(RecordsContext)?.records?.settings)
-}
 
 interface Unsaved { partId: string; turns: LiveTurn[]; transcriptSaved: boolean; recording?: Blob }
 const STATUS: Record<LiveState, string> = { idle: '', connecting: '正在接通考官…', live: '考官在线，直接说话。', reconnecting: '正在续接考官…', ended: '', failed: '' }
@@ -98,7 +92,8 @@ export const LiveExaminer = forwardRef<MockRecordingHandle, { mockId?: string; a
     } catch (reason) { if (alive.current) setError(reason instanceof Error ? reason.message : '麦克风不可用，考官没有接通。') }
     finally { opening.current = false; if (alive.current) setBusy(false) }
   }
-  const running = Boolean(session.current) && state !== 'ended'
+  // A conversation is open from the first connection attempt until it is ended, a lost examiner included.
+  const running = state === 'connecting' || state === 'live' || state === 'reconnecting' || state === 'failed'
   return <div>
     <p className="note3">考官由 Google {LIVE_EXAMINER_MODEL} 实时扮演：对话期间你的声音和考官指令会发给 Google，题目原文不发送，考官会先问你选了哪个题。建议戴耳机。考官不打分，交卷后照常自评。</p>
     <div className="row3">

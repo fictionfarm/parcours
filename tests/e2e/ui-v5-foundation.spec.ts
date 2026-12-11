@@ -116,8 +116,8 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1040, height: 700
       const input = await selectLine(page, '输入')
       await expect(input.getByRole('link', { name: '先盲听' })).toHaveCount(12)
       expect(await page.locator('.main3').evaluate((el) => el.scrollHeight <= el.clientHeight)).toBe(true)
-      // The daily example sits at the foot of 今日复利, on the same screen.
-      const sentence = page.getByRole('region', { name: '今日复利' }).getByRole('region', { name: '今日例句' })
+      // The daily example is its own card above 今日复利, on the same screen.
+      const sentence = page.getByRole('region', { name: '今日例句' })
       await expect(sentence.locator('.example3-fr')).toHaveText('Le port se réveille doucement.')
       await tabTo(page, sentence.getByRole('button', { name: '收藏', exact: true })); await page.keyboard.press('Enter')
       await expect(sentence.getByRole('button', { name: '取消收藏' })).toHaveAttribute('aria-pressed', 'true')
