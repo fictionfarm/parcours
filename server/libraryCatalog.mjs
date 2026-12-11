@@ -805,7 +805,7 @@ export function createLibraryCatalogRoutes(catalog) {
       if (action === 'cover' && request.method === 'GET') {
         const jpeg = await catalog.cover(id)
         if (!jpeg) { send(response, 404, { error: '这一项没有封面。' }); return true }
-        response.writeHead(200, { 'Content-Type': 'image/jpeg', 'Content-Length': jpeg.length, 'Cache-Control': 'private, max-age=86400', 'X-Content-Type-Options': 'nosniff' })
+        response.writeHead(200, { 'Content-Type': 'image/jpeg', 'Content-Length': jpeg.length, 'Cache-Control': 'private, no-cache', 'X-Content-Type-Options': 'nosniff' })
         response.end(jpeg); return true
       }
       if (action === 'authors' && request.method === 'GET') { send(response, 200, await catalog.authorsPreview(id)); return true }

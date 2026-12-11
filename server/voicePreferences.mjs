@@ -19,3 +19,9 @@ export const GOOGLE_SPEECH_VOICE = 'Aoede'
 /** Nothing saved, or anything unknown, is this Mac: no saved file starts sending to Google because of this change. */
 export const transcriptionServiceOf = (settings) => settings?.transcriptionService === 'google' ? 'google' : 'local'
 export const speechServiceOf = (settings) => settings?.speechService === 'google' ? 'google' : 'local'
+
+/** Live API model that plays the examiner in an exam's oral section; docs read 2026-12-11 (aistudio.google.com/docs/live-api). */
+export const LIVE_EXAMINER_MODEL = 'gemini-4-live'
+/** 口语考官: 'local' is what the oral section did before (a recording on this Mac, nobody answering); 'google' is the
+    live examiner (server/liveExaminer.mjs). Nothing saved, or anything unknown, is 'local'. */
+export const oralExaminerServiceOf = (settings) => settings?.oralExaminerService === 'google' ? 'google' : 'local'

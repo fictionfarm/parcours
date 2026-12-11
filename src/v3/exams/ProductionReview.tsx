@@ -48,7 +48,7 @@ export function ProductionReview({ result, section, onGrade, onReviewSaved }: { 
       {!!result.recordings?.length && <><p className="note3">Whisper 在本机转写，不发送录音到网上。重新转写会替换下方文字。</p><button className="btn3" data-motion-busy={busy} data-motion-done={Boolean(status && !busy && !error)} disabled={busy} onClick={() => void action(async () => { const saved = await examsApi.oralTranscribe(activity); setTranscript(saved); setText(saved.text); await onReviewSaved?.(); setStatus('转写已保存，可以改正识别错误。') })}>转写录音</button></>}
       <label>转写稿（可以修改；没有录音也可直接输入）<textarea ref={field} lang="fr" rows={6} maxLength={60000} value={text} disabled={busy} onChange={(e) => setText(e.target.value)} /></label>
       <button className="btn3" data-motion-busy={busy} data-motion-done={Boolean(status && !busy && !error)} disabled={busy} onClick={() => void action(async () => { await saveTranscript(); await onReviewSaved?.(); setStatus('转写稿已保存。') })}>保存转写稿</button>
-      {transcript && <p className="note3">{transcript.model ? `本机转写 · ${transcript.model}${transcript.edited ? ' · 已手动修改' : ''}` : '手动输入'}{transcript.text !== text && ' · 有未保存修改'}</p>}
+      {transcript && <p className="note3">{transcript.model ? `${transcript.source === 'live' ? '考官对话（Google 转写）' : '本机转写'} · ${transcript.model}${transcript.edited ? ' · 已手动修改' : ''}` : '手动输入'}{transcript.text !== text && ' · 有未保存修改'}</p>}
     </div>}
     {missing ? <p className="note3">缺少{missing}，暂不能{oral ? '获取结构建议' : 'AI 估分'}，请按评分表手动自评。</p> : <>
       <p className="note3">会发送：题目、评分表、{oral ? '转写稿' : '你的作文'}</p>

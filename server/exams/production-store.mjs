@@ -5,6 +5,8 @@ import { transcribeSpeech } from '../speaking.mjs'
 import { ExamError, gradingItems } from './content.mjs'
 import { runExamAI } from './ai.mjs'
 import { saveExamRecording, recordingForTranscription } from './recording.mjs'
+import { cleanLiveTurns, createLiveExaminerToken, LiveExaminerError, liveTranscriptText } from '../liveExaminer.mjs'
+import { LIVE_EXAMINER_MODEL, oralExaminerServiceOf } from '../voicePreferences.mjs'
 
 export function productionResult(history, activityId) {
   const local = history.filter((e) => e.activityId === activityId)
@@ -24,11 +26,17 @@ export function confirmedCriteria(input, history, result) {
   })
   return { criteria, estimateId: estimate.estimateId, points: criteria.reduce((n, c) => n + c.points, 0) }
 }
-export function createProductionActions({ directory, context, save, serial, base, recording, aiOptions = {}, transcribe = transcribeSpeech }) {
+export function createProductionActions({ directory, context, save, serial, base, recording, aiOptions = {}, transcribe = transcribeSpeech, liveToken = createLiveExaminerToken }) {
   async function submitted(id, code) {
     const ctx = await context(id)
     if (ctx.started.section !== code || !ctx.result.submitted) throw new ExamError('请先完成并交本项。')
     if (ctx.started.mockId && ctx.history.filter((e) => e.mockId === ctx.started.mockId && e.type === 'section-submitted').length !== 4) throw new ExamError('请完成四项后再使用 AI 或转写。', 409)
+    return ctx
+  }
+  // The live examiner (server/liveExaminer.mjs) works inside the oral exam itself, for a practice or a mock alike.
+  async function oralLive(id) {
+    const ctx = await context(id)
+    if (ctx.started.section !== 'po' || !ctx.history.some((e) => e.activityId === id && e.type === 'oral-exam-started')) throw new ExamError('请在口语考试段和考官对话。')
     return ctx
   }
   async function ai(input, code) {
@@ -76,7 +84,30 @@ export function createProductionActions({ directory, context, save, serial, base
       const previous = ctx.history.findLast((e) => e.activityId === input.activityId && e.type === 'oral-transcribed')
       const originalText = previous?.originalText ?? null
       const event = { ...base(ctx.started), type: 'oral-transcribed', text: input.text, originalText, model: previous?.model ?? null,
-        source: originalText === null ? 'manual' : 'whisper', edited: originalText !== null && input.text !== originalText, recordings: previous?.recordings ?? [] }
+        source: originalText === null ? 'manual' : previous?.source === 'live' ? 'live' : 'whisper', edited: originalText !== null && input.text !== originalText, recordings: previous?.recordings ?? [] }
+      await save(event); return event
+    }),
+    // A single-use token for one connection to Google's Live API; the page never receives the key.
+    // Nothing else is tried when it fails: the reason goes back as a fixed message.
+    oralLiveToken: async (input) => {
+      const ctx = await oralLive(input?.activityId)
+      if (ctx.result.submitted) throw new ExamError('本项已交卷，不能再连接考官。', 409)
+      const settings = await createLearnStore(directory).settings()
+      if (oralExaminerServiceOf(settings) !== 'google') throw new ExamError('实时口语考官没有开启。请在「设置 › 语音与朗读」把口语考官改为 Google。', 409)
+      try { return await liveToken({ level: ctx.manifest.level, ...(input.handle === undefined ? {} : { handle: input.handle }) }) }
+      catch (error) { throw new ExamError(error instanceof LiveExaminerError ? error.message : '考官没有接通，请稍后重试。', error instanceof LiveExaminerError ? error.statusCode : 502) }
+    },
+    // Both sides of the live conversation, as Google transcribed them, become this oral's transcript.
+    // Each conversation of the same oral is a part (a pause or a new start begins another); a part saved again replaces itself.
+    oralLiveTranscript: (input) => serial(async () => {
+      const ctx = await oralLive(input?.activityId), turns = cleanLiveTurns(input.turns)
+      if (typeof input.partId !== 'string' || !/^[a-zA-Z0-9-]{1,80}$/u.test(input.partId) || !turns?.length) throw new ExamError('考官对话内容无效，没有保存。')
+      const previous = ctx.history.findLast((e) => e.activityId === input.activityId && e.type === 'oral-transcribed')
+      if (previous && (previous.source !== 'live' || previous.edited)) throw new ExamError('这次口语已有转写稿，考官对话没有覆盖它。', 409)
+      const parts = [...(previous?.parts ?? []).filter((part) => part.id !== input.partId), { id: input.partId, text: liveTranscriptText(turns) }]
+      const text = parts.map((part) => part.text).join('\n')
+      if (text.length > 60000) throw new ExamError('考官对话过长，没有保存。', 413)
+      const event = { ...base(ctx.started), type: 'oral-transcribed', text, originalText: text, model: LIVE_EXAMINER_MODEL, edited: false, source: 'live', recordings: [], parts }
       await save(event); return event
     }),
     oralExam: (input) => serial(async () => {

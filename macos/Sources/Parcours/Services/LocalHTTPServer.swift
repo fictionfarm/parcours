@@ -215,7 +215,7 @@ final class LocalHTTPServer: @unchecked Sendable {
     return HTTPResponse(status: 200, reason: "OK", headers: [
       "Content-Type": mimeType(for: candidate.pathExtension),
       "Cache-Control": relative == "index.html" ? "no-store" : "no-cache",
-      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' http://127.0.0.1:\(port) http://127.0.0.1:\(allowedFeaturePort); media-src 'self' http://127.0.0.1:\(allowedFeaturePort); worker-src 'self' blob:; frame-ancestors 'none'",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' http://127.0.0.1:\(port) http://127.0.0.1:\(allowedFeaturePort) wss://generativelanguage.googleapis.com; media-src 'self' http://127.0.0.1:\(allowedFeaturePort); worker-src 'self' blob:; frame-ancestors 'none'",
       "Referrer-Policy": "no-referrer",
     ], body: data)
   }

@@ -8,6 +8,7 @@ import { FilterTabs } from '../ui/FilterTabs'
 import { PageViewer } from './PageViewer'
 import { WritingField } from './WritingField'
 import { MockRecording, type MockRecordingHandle } from './MockRecording'
+import { LiveExaminer, useOralExaminerService } from './LiveExaminer'
 import { ProductionReview, RubricSource } from './ProductionReview'
 import { sectionNames, type Exam, type ExamResult } from './types'
 import { usePlayer } from '../shell/playerContext'
@@ -31,7 +32,7 @@ export function ProductionPractice({ id, code }: { id: string; code: 'pe' | 'po'
   const [tab, setTab] = useState('candidate'), [busy, setBusy] = useState(false), [error, setError] = useState(''), [retry, setRetry] = useState(0)
   const [draftError, setDraftError] = useState(false), [requestId] = useState(() => `exam-${crypto.randomUUID()}`)
   const recording = useRef<MockRecordingHandle>(null), heading = useRef<HTMLHeadingElement>(null), lock = useRef(false)
-  const { player } = usePlayer()
+  const { player } = usePlayer(), examiner = useOralExaminerService()
   useEffect(() => {
     const controller = new AbortController()
     void Promise.all([examsApi.exam(id, controller.signal), activity ? examsApi.result(activity, controller.signal) : Promise.resolve(undefined)]).then(([value, saved]) => {
@@ -109,7 +110,10 @@ export function ProductionPractice({ id, code }: { id: string; code: 'pe' | 'po'
             <div className="row3"><button ref={keepWriting} className="btn3" type="button" onClick={() => setConfirmSubmit(false)}>继续作答</button>
               <button className="btn3" type="button" disabled={busy} onClick={() => { setConfirmSubmit(false); void submit() }}>仍然交卷</button></div>
           </div>}<p className="note3" role="status">已暂存在本窗口，关闭 App 后不保留；交卷成功后记入记录。</p>{section.items.length === 1 && section.items[0].exercise === '整项' && <p className="note3">本套尚未导入逐练习分值，请按原卷题号分段作答，按整项 25 分自评。</p>}{section.items.map((item) => <WritingField key={item.itemId} item={item} value={answers[item.itemId] ?? ''} onChange={(v) => change(item.itemId, v)} />)}</>
-          : preparation ? <><h2>准备发言</h2><p>看题目并准备，准备好后进入口语考试。计时只作提示。</p></> : <><h2>口语作答</h2><MockRecording ref={recording} activityId={activity!} maximum={(durations?.po.exam ?? 30) * 60} disabled={busy} recordings={active.recordings ?? []} onSaved={() => { void examsApi.result(activity!).then((value) => setResult((previous) => previous?.submitted && !value.submitted ? previous : value)).catch((e: unknown) => setError(e instanceof Error ? e.message : '读取录音失败。')) }} /></>)}
+          : preparation ? <><h2>准备发言</h2><p>看题目并准备，准备好后进入口语考试。计时只作提示。</p></> : <><h2>口语作答</h2>{(() => {
+            const Recorder = examiner === 'google' ? LiveExaminer : MockRecording
+            return <Recorder ref={recording} activityId={activity!} maximum={(durations?.po.exam ?? 30) * 60} disabled={busy} recordings={active.recordings ?? []} onSaved={() => { void examsApi.result(activity!).then((value) => setResult((previous) => previous?.submitted && !value.submitted ? previous : value)).catch((e: unknown) => setError(e instanceof Error ? e.message : '读取录音失败。')) }} />
+          })()}</>)}
         {submitted && <><h2>{sectionNames[code]}自评</h2>
           {submitted.recordings?.map((name, i) => <button key={name} className="btn3" onClick={() => void player.play({ key: `exam-recording:${name}`, src: `/api/learn/exams/recordings/${name}`, title: `口语录音 ${i + 1}` })}>回放口语录音 {i + 1}</button>)}
           <ProductionReview key={submitted.started.activityId} result={submitted} section={section} onReviewSaved={async () => { setResult(await examsApi.result(submitted.started.activityId)) }} onGrade={async (item, points, confirmation) => { setResult(await examsApi.selfGrade(submitted.started.activityId, item, points, confirmation)); window.dispatchEvent(new Event('parcours:learning-changed')) }} />

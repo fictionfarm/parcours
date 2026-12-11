@@ -95,6 +95,8 @@ export interface LearnSettings {
       on this Mac or by Google. Absent means this Mac. */
   transcriptionService?: 'local' | 'google'
   speechService?: 'local' | 'google'
+  /** 口语考官 in an exam's oral section: absent or 'local' records on this Mac only; 'google' is the live examiner. */
+  oralExaminerService?: 'local' | 'google'
   /** Where the main line begins (设置 › 学习记录 › 主线起点); absent means A1. Earlier units stay open, never marked done. */
   startLevel?: 'A1' | 'A2' | 'B1' | 'B2'
 }

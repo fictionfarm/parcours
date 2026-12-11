@@ -464,7 +464,7 @@ describe('电影手册 issues and routes', () => {
     try {
       expect((await (await fetch(`${base}/api/library/catalog`)).json()).items.length).toBe(8)
       const cover = await fetch(`${base}/api/library/catalog/${BUNDLED_NOV}/cover`)
-      expect([cover.status, cover.headers.get('content-type'), cover.headers.get('cache-control')]).toEqual([200, 'image/jpeg', 'private, max-age=86400'])
+      expect([cover.status, cover.headers.get('content-type'), cover.headers.get('cache-control')]).toEqual([200, 'image/jpeg', 'private, no-cache'])
       expect((await fetch(`${base}/api/library/catalog/literature-conte-zola/cover`)).status).toBe(404)
       expect((await fetch(`${base}/api/library/catalog/nope-1`)).status).toBe(404)
       const patched = await fetch(`${base}/api/library/catalog/literature-conte-zola`, { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ author: 'Quelqu’un Autre' }) })

@@ -11,7 +11,7 @@ import { PlayerContext } from '@/v3/shell/playerContext'
 import { TranscriptionSettings } from '@/v3/speaking/TranscriptionSettings'
 import { SpeechSettings } from '@/v3/ui/SpeechSettings'
 import { clearSpeechCache } from '@/v3/ui/speechCache'
-import { GOOGLE_SPEECH_MODEL, GOOGLE_TRANSCRIBE_MODEL, LOCAL_SPEECH_LABEL, LOCAL_TRANSCRIPTION_LABEL, speechServiceOf, transcriptionServiceOf, type VoiceService } from '../../../server/voicePreferences.mjs'
+import { GOOGLE_SPEECH_MODEL, GOOGLE_TRANSCRIBE_MODEL, LIVE_EXAMINER_MODEL, LOCAL_SPEECH_LABEL, LOCAL_TRANSCRIPTION_LABEL, oralExaminerServiceOf, speechServiceOf, transcriptionServiceOf, type VoiceService } from '../../../server/voicePreferences.mjs'
 import { crayonActive, setCrayonSkin } from '@/v3/skins/crayon'
 import { Segmented } from '@/v3/ui/Segmented'
 import { CahiersRow } from './SettingsSources'
@@ -144,7 +144,7 @@ export function SettingsPage() {
   const serviceNotes = Object.fromEntries(OFFERED.map((key) => [key, generationError ?? generation?.[key]?.message ?? '正在检查…'])) as Record<Offered, string>
   const notReady = OFFERED.filter((key) => !generation?.[key]?.configured)
   // 语音转写 and 法语朗读: this Mac unless the learner picks Google; Google with no Gemini key says so on its row.
-  const listener = transcriptionServiceOf(records.settings), reader = speechServiceOf(records.settings)
+  const listener = transcriptionServiceOf(records.settings), reader = speechServiceOf(records.settings), examiner = oralExaminerServiceOf(records.settings)
   const geminiMissing = generation?.gemini?.configured === false
   const noGeminiKey = '还没有 Gemini 密钥'
   const chooseReader = (value: VoiceService) => { if (value !== reader) clearSpeechCache(); save({ speechService: value }) }
@@ -174,6 +174,10 @@ export function SettingsPage() {
           <Row name="法语朗读" note={reader === 'google' ? `${GOOGLE_SPEECH_MODEL} · 点朗读时文字发给 Google` : LOCAL_SPEECH_LABEL} error={reader === 'google' && geminiMissing ? noGeminiKey : undefined}>
             <Segmented<VoiceService> label="法语朗读" items={[['local', '本机'], ['google', 'Google']]} value={reader}
               muted={geminiMissing ? ['google'] : undefined} onChange={chooseReader} /></Row>
+          {/* The oral of an exam: a recording on this Mac as before, or a live examiner (server/liveExaminer.mjs). */}
+          <Row name="口语考官" note={examiner === 'google' ? `${LIVE_EXAMINER_MODEL} · 考试口语时你的实时语音和考官指令发给 Google` : '考试口语只在本机录音，没有考官'} error={examiner === 'google' && geminiMissing ? noGeminiKey : undefined}>
+            <Segmented<VoiceService> label="口语考官" items={[['local', '只录音'], ['google', 'Google']]} value={examiner}
+              muted={geminiMissing ? ['google'] : undefined} onChange={(value) => save({ oralExaminerService: value })} /></Row>
           <TranscriptionSettings /><SpeechSettings />
           <Row name="朗读默认速度" note="录音和朗读都从这个速度开始"><Segmented label="朗读默认速度" items={[[0.75, '0.75×'], [1, '1×'], [1.25, '1.25×']]} value={rate} onChange={chooseRate} /></Row>
         </Group>

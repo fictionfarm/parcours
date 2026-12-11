@@ -656,7 +656,7 @@ export function createLearnStore(directory = learnDirectory(), { now = () => new
       next.generationService = payload.generationService
     }
     // 设置 › 语音与朗读: this Mac or Google for the learner's own recordings and for clicked read-aloud (voicePreferences.mjs).
-    for (const [field, label] of [['transcriptionService', '语音转写'], ['speechService', '法语朗读']]) {
+    for (const [field, label] of [['transcriptionService', '语音转写'], ['speechService', '法语朗读'], ['oralExaminerService', '口语考官']]) {
       if (payload[field] === undefined) continue
       if (!isVoiceService(payload[field])) throw new LearnError(`${label}的服务无效，请在设置中重新选择。`)
       next[field] = payload[field]

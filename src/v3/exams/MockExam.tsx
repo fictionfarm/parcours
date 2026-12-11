@@ -13,6 +13,7 @@ import { ProductionReview, RubricSource } from './ProductionReview'
 import { AnswerField } from './ExamPractice'
 import { ItemFeedback } from './ItemFeedback'
 import { MockRecording, type MockRecordingHandle } from './MockRecording'
+import { LiveExaminer, useOralExaminerService } from './LiveExaminer'
 import { useMockAudio } from './useMockAudio'
 import { sectionNames, type Exam, type MockState, type SectionCode, type CriterionConfirmation } from './types'
 import './exams7.css'
@@ -109,7 +110,7 @@ function ActiveSection({ exam, state, perform, feedback }: { exam: Exam; state: 
   const [tab, setTab] = useState('candidate'), [page, setPage] = useState(0)
   const [localError, setLocalError] = useState('')
   const saveTimer = useRef<number | undefined>(undefined), recording = useRef<MockRecordingHandle>(null), heading = useRef<HTMLHeadingElement>(null)
-  const { player } = usePlayer()
+  const { player } = usePlayer(), examiner = useOralExaminerService()
   const flush = useCallback(async () => {
     window.clearTimeout(saveTimer.current)
     if (latest.current === saved.current) return
@@ -163,7 +164,8 @@ function ActiveSection({ exam, state, perform, feedback }: { exam: Exam; state: 
           {code !== 'po' && <p className="note3" role="status">{draftStatus}{draftStatus.includes('失败') && <button className="btn3 quiet" onClick={() => void flush().catch(() => {})}>重试保存</button>}</p>}
           {code === 'pe' && section.items.length === 1 && section.items[0].exercise === '整项' && <p className="note3">本套尚未导入逐练习分值。请在此按原卷题号分段作答，交卷后按整项 25 分自评。</p>}
           {code === 'pe' ? section.items.map((item) => <WritingField key={item.itemId} item={item} value={answers[item.itemId] ?? ''} onChange={(text) => change(item.itemId, text)} />)
-            : code === 'po' ? <>{current.phase === 'preparation' ? <p>先看题目并准备。准备时间结束后自动进入考试。</p> : <MockRecording ref={recording} mockId={state.mockId} maximum={state.durations.po.exam * 60} disabled={busy || current.paused} recordings={current.recordings} onSaved={() => { void perform('sync').catch(() => {}) }} />}</>
+            : code === 'po' ? <>{current.phase === 'preparation' ? <p>先看题目并准备。准备时间结束后自动进入考试。</p> : examiner === 'google' ? <LiveExaminer ref={recording} mockId={state.mockId} activityId={current.activityId} maximum={state.durations.po.exam * 60} disabled={busy || current.paused} recordings={current.recordings} onSaved={() => { void perform('sync').catch(() => {}) }} />
+              : <MockRecording ref={recording} mockId={state.mockId} maximum={state.durations.po.exam * 60} disabled={busy || current.paused} recordings={current.recordings} onSaved={() => { void perform('sync').catch(() => {}) }} />}</>
               : [...new Set(section.items.map((i) => i.exercise))].map((group) => <section key={group} aria-label={`练习 ${group}`}><h3><button className="btn3 quiet" onClick={() => { const target = section.exercises.find((e) => e.number === group)?.page; const index = section.pages.findIndex((p) => p.file === target?.file && p.number === target.number); if (index >= 0) setPage(index) }}>练习 {group}</button></h3>{section.items.filter((i) => i.exercise === group).map((item) => <div className="exam6-answer" key={item.itemId}><AnswerField item={item} value={answers[item.itemId] ?? ''} onChange={(text) => change(item.itemId, text)} /></div>)}</section>)}
         </Panel>
       </div>}

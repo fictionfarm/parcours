@@ -274,3 +274,4 @@ html:root .main3 .page5-scroll { scrollbar-width: thin; scrollbar-color: rgb(0 0
 @media (prefers-reduced-motion: reduce) { .rd-cover-image { transition: none; } }
 /* The key fields are capsules: 12px keeps the text off the rounded end, and the placeholder sits on the field's middle line. */
 .app3 .rd-settings input.rd-settings-secret::placeholder { line-height: 30px; font-size: var(--t-meta); }
+.rd-settings-wipe-fields small { flex: none; white-space: nowrap; }
