@@ -170,7 +170,10 @@ html:root .main3 .page5-scroll { scrollbar-width: thin; scrollbar-color: rgb(0 0
 .main3 .rd-settings select { height: 26px; padding: 0 var(--s-2); border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
 .rd-settings input[type="range"] { width: 140px; accent-color: var(--skin-accent); }
 /* Settings opens in a sheet as well as in the page, so no `.main3` here: inside the sheet the old selector never applied. */
-.app3 .rd-settings input.rd-settings-secret { box-sizing: border-box; width: 220px; height: 30px; padding: 0 12px; line-height: 30px; border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
+/* The label keeps its width and the field gives way: at 220px fixed the label wrapped to four lines in the sheet. */
+.rd-settings-row:has(.rd-settings-secret) > div { flex: none; }
+.rd-settings-row > form.rd-settings-actions:has(.rd-settings-secret) { flex: 0 1 auto; min-width: 0; }
+.app3 .rd-settings input.rd-settings-secret { box-sizing: border-box; flex: 0 1 220px; min-width: 0; width: 220px; height: 30px; padding: 0 12px; line-height: 30px; border: 0; border-radius: var(--r-control); background: rgb(0 0 0 / .05); color: var(--ui-ink); font: var(--type-body); }
 /* A segmented control (Segmented.tsx): 2px of track round 22px segments, 26px in all; the top row
    of a tool page makes the segments 24 so the control is 28 like the fields beside it. */
 .rd-seg { flex: none; display: inline-grid; grid-auto-flow: column; grid-auto-columns: minmax(44px, auto); padding: 2px; border-radius: var(--r-control); background: var(--skin-control-bg); }
