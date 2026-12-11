@@ -6,6 +6,7 @@ import { levelOf } from '@/learn/unitSteps.mjs'
 import { materialWithdrawn } from '@/learn/pruning.mjs'
 import type { CahiersArticleReading } from '@/lib/api'
 import { libraryApi, listeningApi } from '@/v3/api'
+import { catalogApi } from '../learn/catalog'
 import { DailyExample } from '@/v3/examples/DailyExample'
 import { ITEMS_BY_ID, POINTS_BY_KEY } from '@/v3/learn/bank'
 import { compoundOf, evidenceOf, type CompoundItem } from '@/v3/learn/compound'
@@ -171,8 +172,9 @@ function Rhythm({ pig, records, today }: { pig: Pig; records: LearnRecords; toda
       </div>
     </div>
     <div>
-      <p className="v8-zone-title"><span>近 14 天节奏</span><Link to="/me">月历 ›</Link></p>
-      <ol className="v8-days14" aria-hidden="true">{recentDays(records, today).map((day) =>
+      {/* Five weeks, seven days across; a short window keeps the last two weeks in one line (today8.css). */}
+      <p className="v8-zone-title"><span><span className="v8-days-wide">近 5 周节奏</span><span className="v8-days-short">近 14 天节奏</span></span><Link to="/me">月历 ›</Link></p>
+      <ol className="v8-days14" aria-hidden="true">{recentDays(records, today, 35).map((day) =>
         <li key={day.day} data-level={day.level} data-today={day.day === today || undefined} />)}</ol>
     </div>
   </section>
@@ -632,7 +634,7 @@ function MagazineItem({ reading }: { reading: ImportedMagazineDaily }) {
 function CahiersItem({ cahiers }: { cahiers?: CahiersArticleReading }) {
   const article = cahiers?.article
   return <Item to={article ? `/library/cahiers/${encodeURIComponent(article.id)}` : '/library/cahiers'} kind="今天的一篇 · 电影手册"
-    thumb={article && cahiers ? <Cover id={cahiers.issue.id} title={article.title} line={`N° ${cahiers.issue.number}`} kind="magazine" /> : <Tile tone="sage">N°</Tile>}
+    thumb={article && cahiers ? <Cover id={cahiers.issue.id} title={article.title} line={`N° ${cahiers.issue.number}`} kind="magazine" image={catalogApi.coverUrl(cahiers.issue.id)} /> : <Tile tone="sage">N°</Tile>}
     title={article ? <span lang="fr">{article.title}</span> : '电影手册'} by={article?.author}
     meta={article && `${article.readMinutes} 分钟 · ${article.level}`} />
 }

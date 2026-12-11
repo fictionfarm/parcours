@@ -7,7 +7,7 @@ html:root .main3 .page3.v8-page.v8-me { padding: 16px var(--v8-page-x) 18px; }
 .v8-me-kept { color: var(--muted); font: 400 var(--t-meta)/1 var(--font-sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 /* The month. As tall as the grid and the chosen day's records; in a short window the records scroll inside it. */
-.v8-cal { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+.v8-cal { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
 .v8-cal-head { flex: none; display: flex; align-items: center; gap: 10px; }
 .v8-cal-pig { flex: none; width: 34px; height: 44px; margin: -6px 0 -4px -2px; object-fit: contain; mix-blend-mode: multiply; transform-origin: 50% 90%; }
 .v8-cal-pig[data-mood='tired'] { filter: saturate(0.28); opacity: 0.74; }
@@ -28,7 +28,7 @@ html:root .main3 .v8-me .v8-cal-day[data-today]:not([data-level]) { box-shadow: 
 html:root .main3 .v8-me .v8-cal-day[aria-pressed='true'] { box-shadow: 0 0 0 1.5px var(--paper), 0 0 0 3px var(--slate); }
 html:root .main3 .v8-me .v8-cal-day[aria-pressed='true']:not([data-level]) { background: #fff; color: var(--ink); }
 
-.v8-day { flex: 0 1 auto; min-height: 56px; overflow-y: auto; scrollbar-width: none; padding: 10px 12px; border-radius: var(--r-control); background: rgba(255, 255, 255, 0.72); box-shadow: inset 0 0 0 0.5px var(--line); }
+.v8-day { flex: 1 1 auto; min-height: 56px; overflow-y: auto; scrollbar-width: none; padding: 10px 12px; border-radius: var(--r-control); background: rgba(255, 255, 255, 0.72); box-shadow: inset 0 0 0 0.5px var(--line); }
 .v8-day-date { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; color: var(--ink); font: 400 var(--t-meta)/1.4 var(--font-sans); }
 .v8-day ul { display: flex; flex-direction: column; gap: 6px; }
 .v8-day li { display: grid; grid-template-columns: 50px minmax(0, 1fr); align-items: baseline; gap: 8px; color: var(--ink-2); font: 400 var(--t-meta)/1.5 var(--font-sans); font-variant-numeric: tabular-nums; }
@@ -50,7 +50,15 @@ html:root .app3 .main3 .v8-me .v8-kicker h2 { margin: 0; color: var(--muted); fo
 .v8-me-compare td[data-better='false'] { color: var(--rose); }
 
 /* Then and now. */
-html:root .main3 .v8-me .v8-me-sides { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+/* 听说读写: four thin bars, each as long as its share of the last 28 days. */
+html:root .main3 .v8-me .v8-me-skills { flex: none; display: flex; flex-direction: column; gap: 8px; }
+.v8-me-skills ul { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.v8-me-skills li { display: grid; grid-template-columns: 1.4em minmax(0, 1fr) 3.4em; align-items: center; gap: 10px; color: var(--ink-2); font: 500 var(--t-meta)/1.3 var(--font-sans); font-variant-numeric: tabular-nums; }
+.v8-me-skills li > span:last-child { color: var(--muted); font-weight: 400; text-align: right; }
+.v8-me-skills i { display: block; height: 6px; border-radius: 3px; background: rgba(58, 54, 48, 0.08); overflow: hidden; }
+.v8-me-skills b { display: block; height: 100%; min-width: 6px; border-radius: 3px; background: var(--sage); }
+.v8-me-skills b[data-none] { min-width: 0; }
+html:root .main3 .v8-me .v8-me-sides { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
 .v8-me-sides-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 html:root .app3 .main3 .v8-me .v8-me-sides-head h2 { margin: 0; color: var(--muted); font: 600 var(--t-micro)/1.4 var(--font-sans); letter-spacing: 0.03em; }
 .v8-me-sides-head small { display: block; margin-top: 2px; color: var(--muted); font: 400 var(--t-meta)/1.4 var(--font-sans); }
@@ -82,6 +90,8 @@ html:root .main3 .v8-me .m7-panel .m7-scroll { flex: 1; }
 html:root .main3 .v8-me .v8-me-cols { padding: 18px 20px; border-radius: var(--r-panel); background: rgba(255, 255, 255, 0.62); box-shadow: inset 0 0 0 0.5px var(--line); }
 
 @media (max-width: 1100px) { .v8-me-grid, .v8-me-col { gap: 12px; } }
+/* A short window keeps the measures and the two pieces. */
+@media (max-height: 700px) { html:root .main3 .v8-me .v8-me-skills { display: none; } }
 @media (max-height: 760px) {
   .v8-me-compare th, .v8-me-compare td { padding-block: 6px; }
   html:root .main3 .v8-me .v8-cal-day { height: 25px; }
